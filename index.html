@@ -116,7 +116,18 @@ source code in the <a href="https://github.com/kheper1970/guardian">GitHub repos
 your national agency (BOM/JATWC in Australia, PTWC, USGS, GDACS).</p>
 </div>
 
-</div></main>
+</div>
+<div class="card" id="api">
+<h2>API</h2>
+<p>Guardian data is also available as a JSON API. No key required.</p>
+<pre>curl https://combination-jack-sandwich-fifteen.trycloudflare.com/earthquakes
+curl https://combination-jack-sandwich-fifteen.trycloudflare.com/space-weather
+curl https://combination-jack-sandwich-fifteen.trycloudflare.com/latest</pre>
+<p>Endpoints: <code>/earthquakes</code> <code>/volcanoes</code> <code>/space-weather</code> <code>/asteroids</code> <code>/tsunami</code> <code>/latest</code> <code>/briefing</code> <code>/status</code> <code>/health</code></p>
+<p>Full docs: <a href="https://github.com/kheper1970/guardian-api">github.com/kheper1970/guardian-api</a></p>
+</div>
+
+</main>
 <footer><div class="wrap">
 Generated automatically by the Guardian pipeline (<a href="https://github.com/kheper1970/guardian">open source on GitHub</a>).
 Every figure traces to a public feed; sources cited inline.

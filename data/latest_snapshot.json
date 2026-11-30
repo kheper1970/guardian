@@ -1,6 +1,54 @@
 {
- "collected_utc": "2026-11-30T04:45:01.954965+00:00",
+ "collected_utc": "2026-11-30T05:45:02.036993+00:00",
  "earthquakes": [
+  {
+   "mag": 4.8,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "time": 1796016124123,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrmanq",
+   "type": "earthquake"
+  },
+  {
+   "mag": 5.5,
+   "place": "274 km SSE of Attu Station, Alaska",
+   "time": 1796016110000,
+   "tsunami": true,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/attpauwe",
+   "type": "earthquake"
+  },
+  {
+   "mag": 5,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "time": 1796015905936,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uef8",
+   "type": "earthquake"
+  },
+  {
+   "mag": 4.8,
+   "place": "272 km ESE of Attu Station, Alaska",
+   "time": 1796014515285,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uef2",
+   "type": "earthquake"
+  },
+  {
+   "mag": 4.7,
+   "place": "292 km ESE of Attu Station, Alaska",
+   "time": 1796013362768,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueey",
+   "type": "earthquake"
+  },
+  {
+   "mag": 4.5,
+   "place": "281 km ESE of Attu Station, Alaska",
+   "time": 1796012905470,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrkfzu",
+   "type": "earthquake"
+  },
   {
    "mag": 4.6,
    "place": "15 km S of Karluk, Alaska",
@@ -11,10 +59,10 @@
   },
   {
    "mag": 4.8,
-   "place": "296 km ESE of Attu Station, Alaska",
-   "time": 1796010437324,
+   "place": "293 km ESE of Attu Station, Alaska",
+   "time": 1796010437933,
    "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xriwbs",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueem",
    "type": "earthquake"
   },
   {
@@ -59,8 +107,8 @@
   },
   {
    "mag": 5.1,
-   "place": "71 km NNW of Thang, India",
-   "time": 1796006906112,
+   "place": "78 km NNW of Thang, India",
+   "time": 1796006910339,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1",
    "type": "earthquake"
@@ -119,14 +167,6 @@
    "time": 1795937699746,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uea9",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.9,
-   "place": "182 km NW of Tobelo, Indonesia",
-   "time": 1795928064382,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue9f",
    "type": "earthquake"
   }
  ],
@@ -196,7 +236,7 @@
     "time_uncertainty": "03:19"
    }
   ],
-  "upcoming_count": 4,
+  "upcoming_count": 5,
   "upcoming": [
    {
     "name": "(2026 WK4)",
@@ -236,6 +276,19 @@
     "velocity_kph": 36732,
     "h": 27.1,
     "time_uncertainty": "2_19:21"
+   },
+   {
+    "name": "(2026 WN4)",
+    "designation": "2026 WN4",
+    "approach_utc": "2026-Dec-05 07:43",
+    "diameter_min_m": 10,
+    "diameter_max_m": 22,
+    "hazardous": false,
+    "miss_km": 2530604,
+    "miss_au": 0.0169160399818397,
+    "velocity_kph": 23563,
+    "h": 27.173,
+    "time_uncertainty": "00:49"
    },
    {
     "name": "(2023 XH3)",
@@ -301,21 +354,15 @@
  ],
  "gdacs": [],
  "tsunami": {
-  "latest_product": "Tsunami Message Number 3",
+  "latest_product": "Tsunami Information Statement Number 1",
   "entries": [
    {
-    "event": "65 miles SE of Buldir I., Alaska",
-    "updated": "2026-11-30T04:15:59Z",
-    "category": "Advisory"
+    "event": "105 miles SW of Buldir I., Alaska",
+    "updated": "2026-11-30T05:30:14Z",
+    "category": "Information"
    }
   ],
-  "threatening": [
-   {
-    "event": "65 miles SE of Buldir I., Alaska",
-    "updated": "2026-11-30T04:15:59Z",
-    "category": "Advisory"
-   }
-  ]
+  "threatening": []
  },
  "volcano": {
   "elevated": [
@@ -763,36 +810,68 @@
    "pubDate": "Fri, 27 Nov 2026 10:03:05 GMT"
   },
   {
-   "title": "American Heart Association, IMPD tackle food insecurity - www.heart.org",
-   "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT"
-  },
-  {
-   "title": "Food insecurity persists in Lebanon as fragile conditions stall recovery efforts, new analysis shows - Food and Agriculture Organization",
-   "pubDate": "Wed, 11 Nov 2026 17:30:51 GMT"
-  },
-  {
-   "title": "Food insecurity and child malnutrition worsen in Afghanistan despite strong agricultural season - World Food Program USA",
-   "pubDate": "Thu, 15 Oct 2026 13:08:04 GMT"
-  },
-  {
-   "title": "Afghanistan faces record hunger levels amid rampant rights violations - UN News",
-   "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT"
+   "title": "Somalia - UN World Food Programme",
+   "pubDate": "Mon, 24 Aug 2026 14:40:59 GMT"
   },
   {
    "title": "Can emergency cash buy food security? - UNU | United Nations University",
    "pubDate": "Wed, 08 Jul 2026 07:00:00 GMT"
   },
   {
-   "title": "When Getting Food Means Filling Out Forms - NYC Food Policy Center",
-   "pubDate": "Tue, 30 Jun 2026 07:00:00 GMT"
+   "title": "More than half of Haitians continue to face food crisis - UN News",
+   "pubDate": "Fri, 17 Apr 2026 07:00:00 GMT"
   },
   {
-   "title": "Yemen\u2019s hunger crisis deepens quickly as conflict escalates - UN World Food Programme",
-   "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT"
+   "title": "FAO strengthens food security across Haiti and the Dominican Republic through emergency agriculture and regional agrifood system protection - Food and Agriculture Organization",
+   "pubDate": "Mon, 26 Jan 2026 08:00:00 GMT"
+  },
+  {
+   "title": "WFP at a Glance - UN World Food Programme",
+   "pubDate": "Tue, 21 Jul 2026 07:00:00 GMT"
+  },
+  {
+   "title": "Sudan Conflict and Complex Emergency - Public Health Situation Analysis (PHSA) - ReliefWeb",
+   "pubDate": "Tue, 24 Nov 2026 09:51:09 GMT"
+  },
+  {
+   "title": "Many families will find it difficult to afford to stock up for emergency \u2013 poll - Radio News Hub",
+   "pubDate": "Fri, 27 Nov 2026 06:33:04 GMT"
   }
  ],
  "australia": {
   "abc_news": [
+   {
+    "title": "Why the Greens could become Victoria's next opposition",
+    "pubDate": "Mon, 30 Nov 2026 05:37:36 +0000"
+   },
+   {
+    "title": "Boy told he couldn't watch Matildas match from sensory space",
+    "pubDate": "Mon, 30 Nov 2026 05:33:57 +0000"
+   },
+   {
+    "title": "Missing prospector's daughter holding out hope for his safe return",
+    "pubDate": "Mon, 30 Nov 2026 05:33:17 +0000"
+   },
+   {
+    "title": "Chopper pilot pleads guilty to role in crocodile egg stealing case",
+    "pubDate": "Mon, 30 Nov 2026 05:27:53 +0000"
+   },
+   {
+    "title": "Antarctic mission cancelled last minute over helicopter safety",
+    "pubDate": "Mon, 30 Nov 2026 05:22:00 +0000"
+   },
+   {
+    "title": "Backlash over plan to turn dormant COVID quarantine facility into prison",
+    "pubDate": "Mon, 30 Nov 2026 05:20:44 +0000"
+   },
+   {
+    "title": "From salads to skewers, here's what to cook this summer",
+    "pubDate": "Mon, 30 Nov 2026 05:00:55 +0000"
+   },
+   {
+    "title": "World's biggest cattle station guilty of heritage damage",
+    "pubDate": "Mon, 30 Nov 2026 04:56:05 +0000"
+   },
    {
     "title": "Newly elected Victorian government confirms plans to scrap VNI West",
     "pubDate": "Mon, 30 Nov 2026 04:30:40 +0000"
@@ -800,45 +879,9 @@
    {
     "title": "Man jailed over $21 million wharf cocaine bust",
     "pubDate": "Mon, 30 Nov 2026 04:28:38 +0000"
-   },
-   {
-    "title": "Former childcare centre director fined $2,500 over toddler's 2023 death",
-    "pubDate": "Mon, 30 Nov 2026 04:16:54 +0000"
-   },
-   {
-    "title": "Alleged kidnapper charged after 270km drive, police pursuit",
-    "pubDate": "Mon, 30 Nov 2026 04:08:45 +0000"
-   },
-   {
-    "title": "Spanish election may give far right power for first time since dictatorship",
-    "pubDate": "Mon, 30 Nov 2026 04:06:49 +0000"
-   },
-   {
-    "title": "Canberra Liberals urge government to halt debate on gun laws",
-    "pubDate": "Mon, 30 Nov 2026 03:49:56 +0000"
-   },
-   {
-    "title": "Papua New Guinea Chiefs land yet another NRL star",
-    "pubDate": "Mon, 30 Nov 2026 03:30:42 +0000"
-   },
-   {
-    "title": "Australians splurging on sport gambling despite cost-of-living crunch",
-    "pubDate": "Mon, 30 Nov 2026 02:59:29 +0000"
-   },
-   {
-    "title": "Builder appointed to start work on controversial Albury hospital project",
-    "pubDate": "Mon, 30 Nov 2026 02:56:17 +0000"
-   },
-   {
-    "title": "'Outrageous' watch house overcapacity on first day of Queensland bail reforms",
-    "pubDate": "Mon, 30 Nov 2026 02:16:10 +0000"
    }
   ],
   "nsw_rfs_incidents": [
-   {
-    "title": "BENSLEY RD, INGLEBURN",
-    "category": "Advice"
-   },
    {
     "title": "Bryces Road Fire",
     "category": "Advice"
@@ -848,20 +891,12 @@
     "category": "Advice"
    },
    {
-    "title": "Heyson St, Greenhill",
-    "category": "Advice"
-   },
-   {
     "title": "RED POINT RD, WOLLUMBOOLA",
     "category": "Advice"
    },
    {
     "title": "DUNEDOO RD, MUGGA DOWNS",
     "category": "Planned Burn"
-   },
-   {
-    "title": "ALEXANDRA ST, KURRI KURRI",
-    "category": "Not Applicable"
    },
    {
     "title": "ANDALUSIAN ST, AUSTRAL",
@@ -880,27 +915,19 @@
     "category": "Not Applicable"
    },
    {
-    "title": "HASSANS WALLS",
+    "title": "COONAMBLE, COONAMBLE (NSW)",
     "category": "Not Applicable"
    },
    {
-    "title": "HEATH RD, LEPPINGTON",
+    "title": "FERNVALE RD, FERNVALE",
     "category": "Not Applicable"
    },
    {
-    "title": "HUME HWY, COOLAC",
+    "title": "PEATS RIDGE RD, SOMERSBY",
     "category": "Not Applicable"
    },
    {
-    "title": "NEWELL HWY, COONABARABRAN",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "OCONNELL RD, OBERON",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "UPPER WILSONS CREEK RD",
+    "title": "WYEE RD, DOYALSON",
     "category": "Not Applicable"
    }
   ],
@@ -926,16 +953,16 @@
   ],
   "au_emergency_news": [
    {
+    "title": "Experts' forecast sparks advice to plan for higher summer bushfire risk - Region Canberra",
+    "pubDate": "Sun, 29 Nov 2026 23:44:22 GMT"
+   },
+   {
     "title": "Australia\u2019s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria - The Guardian",
     "pubDate": "Sat, 28 Nov 2026 06:19:00 GMT"
    },
    {
-    "title": "Flood risk and travel warning as heavy rain to hit Scotland - Yahoo News Australia",
-    "pubDate": "Sun, 29 Nov 2026 15:53:10 GMT"
-   },
-   {
-    "title": "NSW Flood Watch: Upper Murray and Upper Macintyre River Catchments - Early Warning Network",
-    "pubDate": "Sat, 28 Nov 2026 05:01:48 GMT"
+    "title": "QLD Flood Watch: Parts of Southern and South East Queensland - Early Warning Network",
+    "pubDate": "Sun, 29 Nov 2026 01:47:03 GMT"
    },
    {
     "title": "Final spring deluge delivers storms and flood warnings - The Canberra Times",
@@ -954,13 +981,17 @@
     "pubDate": "Sat, 28 Nov 2026 17:03:16 GMT"
    },
    {
-    "title": "Experts' forecast sparks advice to plan for higher summer bushfire risk - Region Canberra",
-    "pubDate": "Sun, 29 Nov 2026 23:44:22 GMT"
+    "title": "Hundreds call for help amid widespread storm downpours - The Canberra Times",
+    "pubDate": "Sat, 28 Nov 2026 11:55:28 GMT"
    }
   ],
   "au_security_news": [
    {
-    "title": "2026 11th Singapore-Australia Annual Leaders\u2019 Meeting - Department of the Prime Minister and Cabinet",
+    "title": "Wedgetail soars ahead with major capability upgrade - Defence News",
+    "pubDate": "Mon, 30 Nov 2026 03:04:14 GMT"
+   },
+   {
+    "title": "11th Singapore-Australia Annual Leaders\u2019 Meeting 2026 - Department of the Prime Minister and Cabinet",
     "pubDate": "Mon, 30 Nov 2026 00:46:00 GMT"
    },
    {
@@ -968,12 +999,16 @@
     "pubDate": "Mon, 30 Nov 2026 01:25:30 GMT"
    },
    {
-    "title": "JFD opens Canberra office and appoints new BDM - Australian Defence Magazine",
-    "pubDate": "Sun, 29 Nov 2026 23:01:29 GMT"
-   },
-   {
     "title": "Australia names head for Defence Strategic Sales Office - Asia Pacific Defence Reporter",
     "pubDate": "Mon, 30 Nov 2026 02:56:58 GMT"
+   },
+   {
+    "title": "Defence estate must be commanded and prioritised as weapon system, says new report - www.defenceconnect.com.au",
+    "pubDate": "Mon, 30 Nov 2026 02:04:47 GMT"
+   },
+   {
+    "title": "South Australian company to strengthen AUKUS industrial base - Australian Defence Magazine",
+    "pubDate": "Mon, 30 Nov 2026 00:23:05 GMT"
    },
    {
     "title": "Defence law reveals a government invested in handing over Australian sovereignty - Crikey",
@@ -982,14 +1017,6 @@
    {
     "title": "NT Chief Minister headed to Australian American Leadership Dialogue - Inside State Government",
     "pubDate": "Mon, 30 Nov 2026 03:38:01 GMT"
-   },
-   {
-    "title": "Outback fertiliser plant aims to reduce Australia's reliance on imports - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Sun, 29 Nov 2026 23:48:02 GMT"
-   },
-   {
-    "title": "Make fuel in Australia to break reliance on imports. There\u2019s no other way - The Strategist | ASPI's analysis and commentary site",
-    "pubDate": "Sun, 29 Nov 2026 19:09:17 GMT"
    }
   ],
   "au_health_news": [
@@ -1026,7 +1053,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-11-30T04:46:03+00:00",
+  "generated": "2026-11-30T05:46:03+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 33,
   "errors": 0,
@@ -1040,8 +1067,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 1:23 pm EDT on Monday 30 November 2026 for the period until midnight EDT Tuesday 1 December 2026. Wind Warnings for Monday 30 November Gale Warning for the following area: Eden Coast Strong Wind Warning for the following areas: Coffs Coast, Illawarra Coast and Bate",
-    "fetched_at": "2026-11-30T04:45:44+00:00"
+    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 4:05 pm EDT on Monday 30 November 2026 for the period until midnight EDT Tuesday 1 December 2026. Wind Warnings for Monday 30 November Gale Warning for the following area: Eden Coast Strong Wind Warning for the following areas: Coffs Coast and Batemans Coast Wind Warnings ",
+    "fetched_at": "2026-11-30T05:45:44+00:00"
    },
    {
     "id": "IDN36503",
@@ -1052,7 +1079,7 @@
      "flood"
     ],
     "headline": "IDN36503 Australian Government Bureau of Meteorology This Flood Watch provides early advice of possible flooding within the specified catchments Final Flood Watch for the Upper Murray and Upper Macintyre River Catchments in New South Wales Issued at 1:48 pm AEDT on Sunday 29 November 2026 Flood Watch Number: 3 MINOR FLOOD WARNING TO BE ISSUED FOR THE UPPER MACINTYRE CATCHMENT FLOODING NO LONGER EX",
-    "fetched_at": "2026-11-30T04:45:45+00:00"
+    "fetched_at": "2026-11-30T05:45:44+00:00"
    },
    {
     "id": "IDN36620",
@@ -1063,7 +1090,7 @@
      "flood"
     ],
     "headline": "IDN36620 Australian Government Bureau of Meteorology Final Flood Warning for the Upper Macintyre River at Ashford Issued at 9:55 am Australian Eastern Daylight Time on Monday 30 November 2026 Flood Warning Number: 2 NO FURTHER FLOODING EXPECTED AT ASHFORD The Severn River at Ashford fell below the minor flood level overnight Sunday. Severn River: Minor flooding is no longer occurring along the Sev",
-    "fetched_at": "2026-11-30T04:45:45+00:00"
+    "fetched_at": "2026-11-30T05:45:45+00:00"
    },
    {
     "id": "IDN36631",
@@ -1074,7 +1101,7 @@
      "flood"
     ],
     "headline": "IDN36631 Australian Government Bureau of Meteorology Final Flood Warning for the Warrego River (NSW) at Fords Bridge Bywash Issued at 12:24 pm Australian Eastern Daylight Time on Saturday 28 November 2026 Flood Warning Number: 20 MINOR FLOODING NO LONGER OCCURRING AT FORDS BRIDGE BYWASH Minor flooding has eased along the Warrego River at Fords Bridge Bywash, with river levels falling below the min",
-    "fetched_at": "2026-11-30T04:45:46+00:00"
+    "fetched_at": "2026-11-30T05:45:46+00:00"
    },
    {
     "id": "IDN36632",
@@ -1085,7 +1112,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing Issued at 2:24 pm Australian Eastern Daylight Time on Monday 30 November 2026 Flood Warning Number: 5 MINOR FLOODING OCCURRING AT WILLARA CROSSING Heavy rainfall across parts of the Paroo River catchment during the last few days has caused river level rises, with minor flooding oc",
-    "fetched_at": "2026-11-30T04:45:46+00:00"
+    "fetched_at": "2026-11-30T05:45:46+00:00"
    },
    {
     "id": "IDQ20085",
@@ -1096,8 +1123,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 9:44 am EST on Monday 30 November 2026 for the period until midnight EST Tuesday 1 December 2026. Wind Warnings for Tuesday 1 December Strong Wind Warning for the following areas: Mackay Coast and Capricornia Coast The next marine wind warning summary will be issued by 3:00 pm EST M",
-    "fetched_at": "2026-11-30T04:45:47+00:00"
+    "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 3:00 pm EST on Monday 30 November 2026 for the period until midnight EST Tuesday 1 December 2026. Wind Warnings for Tuesday 1 December Strong Wind Warning for the following areas: Mackay Coast and Capricornia Coast The next marine wind warning summary will be issued by 9:00 pm EST M",
+    "fetched_at": "2026-11-30T05:45:47+00:00"
    },
    {
     "id": "IDQ20809",
@@ -1108,7 +1135,7 @@
      "flood"
     ],
     "headline": "IDQ20809 Australian Government Bureau of Meteorology Moderate Flood Warning for Warrill Creek and Final Flood Warning for the Bremer River Issued at 8:21 am AEST on Monday 30 November 2026 Flood Warning Number: 9 NEAR MODERATE FLOOD PEAK OCCURRING AT AMBERLEY MINOR FLOODING EASING AT HARRISVILLE Moderate to locally heavy rainfall across the Bremer River and Warrill Creek catchments since Friday re",
-    "fetched_at": "2026-11-30T04:45:48+00:00"
+    "fetched_at": "2026-11-30T05:45:47+00:00"
    },
    {
     "id": "IDQ20815",
@@ -1119,7 +1146,7 @@
      "flood"
     ],
     "headline": "IDQ20815 Australian Government Bureau of Meteorology Final Flood Warning for Teviot Brook Issued at 9:53 am AEST on Monday 30 November 2026 Flood Warning Number: 4 RIVER LEVELS EASING ALONG TEVIOT BROOK Moderate to locally heavy rainfall across the Logan-Albert catchment from Friday into the weekend caused minor to moderate flooding through the catchment. Flooding has now eased over the upper Tevi",
-    "fetched_at": "2026-11-30T04:45:48+00:00"
+    "fetched_at": "2026-11-30T05:45:48+00:00"
    },
    {
     "id": "IDQ20850",
@@ -1130,7 +1157,7 @@
      "flood"
     ],
     "headline": "IDQ20850 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (QLD) Issued at 11:47 am AEST on Monday 30 November 2026 Flood Warning Number: 5 MINOR FLOODING OCCURRING AT HUNGERFORD Along the Paroo River at Eulo, river levels peaked below the minor flood level Sunday afternoon. Further downstream, renewed river level rises and minor flooding are occurring at Hungerfo",
-    "fetched_at": "2026-11-30T04:45:49+00:00"
+    "fetched_at": "2026-11-30T05:45:49+00:00"
    },
    {
     "id": "IDQ20855",
@@ -1141,7 +1168,7 @@
      "flood"
     ],
     "headline": "IDQ20855 Australian Government Bureau of Meteorology Moderate Flood Warning for the Bulloo River Issued at 11:54 am AEST on Monday 30 November 2026 Flood Warning Number: 5 MODERATE FLOODING OCCURRING AT THARGOMINDAH River levels are rising along the Bulloo River at Autumnvale in response to rainfall from Friday into the weekend. Further downstream at Thargomindah, moderate flooding is occurring. F",
-    "fetched_at": "2026-11-30T04:45:49+00:00"
+    "fetched_at": "2026-11-30T05:45:49+00:00"
    },
    {
     "id": "IDQ20860",
@@ -1152,7 +1179,7 @@
      "flood"
     ],
     "headline": "IDQ20860 Australian Government Bureau of Meteorology Minor Flood Warning for the Barcoo River and Cooper Creek Issued at 2:13 pm AEST on Monday 30 November 2026 Flood Warning Number: 37 MINOR FLOODING OCCURRING AT WINDORAH AND RETREAT Along the Barcoo River, minor flooding is easing at Retreat. Further downstream, a minor flood peak is around Windorah. Barcoo River downstream of Isisford: Minor fl",
-    "fetched_at": "2026-11-30T04:45:50+00:00"
+    "fetched_at": "2026-11-30T05:45:50+00:00"
    },
    {
     "id": "IDQ20865",
@@ -1163,7 +1190,7 @@
      "flood"
     ],
     "headline": "IDQ20865 Australian Government Bureau of Meteorology Flood Warning for the Diamantina River Issued at 11:32 am AEST on Monday 30 November 2026 Flood Warning Number: 3 DIAMANTINA LAKES REMAINS ABOVE THE SPRINGVALE DIAMANTINA LAKES ROAD CAUSEWAY Minor flooding is easing along the Diamantina River at Diamantina Lakes but the river level remains above the causeway. Diamantina River to Diamantina Lakes",
-    "fetched_at": "2026-11-30T04:45:50+00:00"
+    "fetched_at": "2026-11-30T05:45:50+00:00"
    },
    {
     "id": "IDQ20900",
@@ -1174,7 +1201,7 @@
      "flood"
     ],
     "headline": "IDQ20900 Australian Government Bureau of Meteorology This Flood Watch provides early advice of possible flooding within the specified catchments Final Flood Watch for parts of Southern and South East Queensland Issued at 9:39 am AEST on Monday 30 November 2026 Flood Watch Number: 4 NO FURTHER FLOODING EXPECTED ACROSS THE FLOOD WATCH AREA Moderate to heavy rainfall was recorded across parts of sout",
-    "fetched_at": "2026-11-30T04:45:51+00:00"
+    "fetched_at": "2026-11-30T05:45:51+00:00"
    },
    {
     "id": "IDT20100",
@@ -1185,8 +1212,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:44 am EDT on Monday 30 November 2026 for the period until midnight EDT Tuesday 1 December 2026. Wind Warnings for Monday 30 November Gale Warning for the following areas: Lower East Coast, South East Coast and South West Coast Strong Wind Warning for the following areas: Derw",
-    "fetched_at": "2026-11-30T04:45:52+00:00"
+    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Monday 30 November 2026 for the period until midnight EDT Tuesday 1 December 2026. Wind Warnings for Monday 30 November Gale Warning for the following areas: Lower East Coast and South East Coast Strong Wind Warning for the following areas: Frederick Henry Bay and",
+    "fetched_at": "2026-11-30T05:45:52+00:00"
    },
    {
     "id": "IDT20609",
@@ -1197,7 +1224,7 @@
      "flood"
     ],
     "headline": "IDT20609 Australian Government Bureau of Meteorology Minor Flood Warning for the Meander River Issued at 11:11 am Australian Eastern Daylight Time on Monday 30 November 2026 Flood Warning Number: 8 Reissued to correct next update time. MINOR FLOOD PEAK OCCURRING AT STRATHBRIDGE WESTWOOD BRIDGE MAY PEAK NEAR MINOR OVERNIGHT MONDAY The flood peak along the Meander River is currently around Strathbri",
-    "fetched_at": "2026-11-30T04:45:52+00:00"
+    "fetched_at": "2026-11-30T05:45:52+00:00"
    },
    {
     "id": "IDT20612",
@@ -1208,7 +1235,7 @@
      "flood"
     ],
     "headline": "IDT20612 Australian Government Bureau of Meteorology Final Flood Warning for the Macquarie River Issued at 11:37 am Australian Eastern Daylight Time on Monday 30 November 2026 Flood Warning Number: 3 FLOODING NO LONGER OCCURRING ALONG THE LOWER MACQUARIE RIVER The minor flood peak along the lower Macquarie River passed through Cressy Pumps during Sunday afternoon. Minor flooding is no longer occur",
-    "fetched_at": "2026-11-30T04:45:53+00:00"
+    "fetched_at": "2026-11-30T05:45:53+00:00"
    },
    {
     "id": "IDT20625",
@@ -1219,19 +1246,19 @@
      "flood"
     ],
     "headline": "IDT20625 Australian Government Bureau of Meteorology This Flood Watch provides early advice of possible flooding within the specified catchments Final Flood Watch for parts of North West, Central and North East Tasmania Issued at 1:52 pm AEDT on Sunday 29 November 2026 Flood Watch Number: 4 Heavy rainfall has eased and flooding is no longer expected across the flood watch area except in the Meande",
-    "fetched_at": "2026-11-30T04:45:53+00:00"
+    "fetched_at": "2026-11-30T05:45:53+00:00"
    },
    {
     "id": "IDV20600",
     "title": "Updated Marine Wind Warning Summary for Victoria",
     "issued": "",
-    "severity": "medium",
+    "severity": "low",
     "ptype": [
      "wind",
      "marine"
     ],
-    "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 1:23 pm EDT on Monday 30 November 2026 for the period until midnight EDT Monday 30 November 2026. Wind Warnings for Monday 30 November Gale Warning for the following area: East Gippsland Coast Strong Wind Warning for the following areas: Central Coast and Central Gippsland Coast",
-    "fetched_at": "2026-11-30T04:45:54+00:00"
+    "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 4:15 pm EDT on Monday 30 November 2026 for the period until midnight EDT Monday 30 November 2026. Wind Warnings for Monday 30 November Strong Wind Warning for the following areas: Central Gippsland Coast and East Gippsland Coast Cancellation for the following area: Central Coast",
+    "fetched_at": "2026-11-30T05:45:54+00:00"
    },
    {
     "id": "IDV36330",
@@ -1242,7 +1269,7 @@
      "flood"
     ],
     "headline": "IDV36330 Australian Government Bureau of Meteorology Minor Flood Warning for the Bunyip River Issued at 1:45 pm Australian Eastern Daylight Time on Monday 30 November 2026 Flood Warning Number: 4 MINOR FLOODING CONTINUING AT CORA LYNN Moderate rainfall was observed during Friday and Saturday, resulting in river level rises across the Bunyip River catchment with minor flooding occurring at Cora Lyn",
-    "fetched_at": "2026-11-30T04:45:54+00:00"
+    "fetched_at": "2026-11-30T05:45:54+00:00"
    },
    {
     "id": "IDV36390",
@@ -1253,7 +1280,7 @@
      "flood"
     ],
     "headline": "IDV36390 Australian Government Bureau of Meteorology Final Flood Warning for the Werribee River Issued at 8:49 am Australian Eastern Daylight Time on Monday 30 November 2026 Flood Warning Number: 4 FLOODING NO LONGER OCCURRING ALONG THE WERRIBEE RIVER Flooding along the Upper Werribee River at Ballan has eased, where the river levels fell below the minor flood level during Sunday morning. Further ",
-    "fetched_at": "2026-11-30T04:45:55+00:00"
+    "fetched_at": "2026-11-30T05:45:55+00:00"
    },
    {
     "id": "IDV36620",
@@ -1264,7 +1291,7 @@
      "flood"
     ],
     "headline": "IDV36620 Australian Government Bureau of Meteorology Minor Flood Warning for the Kiewa River Issued at 1:35 pm Australian Eastern Daylight Time on Monday 30 November 2026 Flood Warning Number: 3 MINOR FLOODING OCCURRING AT KIEWA AND NEAR MINOR FLOODING OCCURRING AT BANDIANA Moderate to heavy rainfall has been recorded across the Kiewa catchment since early Saturday morning, causing river level ris",
-    "fetched_at": "2026-11-30T04:45:56+00:00"
+    "fetched_at": "2026-11-30T05:45:56+00:00"
    },
    {
     "id": "IDV36630",
@@ -1275,7 +1302,7 @@
      "flood"
     ],
     "headline": "IDV36630 Australian Government Bureau of Meteorology Final Flood Warning for the Ovens and King Rivers Issued at 10:41 am Australian Eastern Daylight Time on Monday 30 November 2026 Flood Warning Number: 4 MINOR FLOODING EASED AT DOCKER RD BRIDGE AND NO LONGER EXPECTED AT WANGARATTA Moderate to heavy rainfall across the Ovens and King catchment since early Saturday has caused river level rises. Al",
-    "fetched_at": "2026-11-30T04:45:56+00:00"
+    "fetched_at": "2026-11-30T05:45:56+00:00"
    },
    {
     "id": "IDV36641",
@@ -1286,7 +1313,7 @@
      "flood"
     ],
     "headline": "IDV36641 Australian Government Bureau of Meteorology Final Flood Warning for the Seven Creeks Issued at 8:41 am Australian Eastern Daylight Time on Monday 30 November 2026 Flood Warning Number: 2 FLOODING NO LONGER EXPECTED AT EUROA Moderate rainfall has been observed in the Seven Creeks catchment since Friday. This has resulted in creek level rises, but minor flooding is no longer expected at Eur",
-    "fetched_at": "2026-11-30T04:45:57+00:00"
+    "fetched_at": "2026-11-30T05:45:57+00:00"
    },
    {
     "id": "IDV36810",
@@ -1297,7 +1324,7 @@
      "flood"
     ],
     "headline": "IDV36810 Australian Government Bureau of Meteorology Moderate Flood Warning for the Loddon River Issued at 12:46 pm Australian Eastern Daylight Time on Monday 30 November 2026 Flood Warning Number: 6 MODERATE FLOODING OCCURRING AT LODDON WEIR D/S AND MINOR FLOODING OCCURRING AT LAANECOORIE Moderate to locally heavy rainfall occurred across the Loddon River catchment in the last few days. Moderate ",
-    "fetched_at": "2026-11-30T04:45:57+00:00"
+    "fetched_at": "2026-11-30T05:45:57+00:00"
    },
    {
     "id": "IDV36820",
@@ -1308,7 +1335,7 @@
      "flood"
     ],
     "headline": "IDV36820 Australian Government Bureau of Meteorology Major Flood Warning for the Avoca River Issued at 2:35 pm Australian Eastern Daylight Time on Monday 30 November 2026 Flood Warning Number: 8 MODERATE FLOODING NEARING A PEAK AT CHARLTON TOWN MAJOR FLOODING PEAKING AT CHARLTON DOWNSTREAM Moderate to locally heavy rainfall across the Avoca River catchment in the last few days has caused river lev",
-    "fetched_at": "2026-11-30T04:45:58+00:00"
+    "fetched_at": "2026-11-30T05:45:58+00:00"
    },
    {
     "id": "IDW20100",
@@ -1319,8 +1346,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 11:38 am WST on Monday 30 November 2026 for the period until midnight WST Tuesday 1 December 2026. Wind Warnings for Tuesday 1 December Strong Wind Warning for the following area: Perth Coast The next marine wind warning summary will be issued by 1:01 pm WST Monday. ==",
-    "fetched_at": "2026-11-30T04:45:59+00:00"
+    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 1:01 pm WST on Monday 30 November 2026 for the period until midnight WST Tuesday 1 December 2026. Wind Warnings for Tuesday 1 December Strong Wind Warning for the following areas: Perth Local Waters, Perth Coast, Bunbury Geographe Coast and Eucla Coast The next",
+    "fetched_at": "2026-11-30T05:45:59+00:00"
    },
    {
     "id": "IDW30100",
@@ -1331,7 +1358,7 @@
      "fire"
     ],
     "headline": "IDW30100 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Watheroo and Swan Inland North fire weather districts. Issued at 3:15 am WST on Monday 30 November 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa",
-    "fetched_at": "2026-11-30T04:45:59+00:00"
+    "fetched_at": "2026-11-30T05:45:59+00:00"
    },
    {
     "id": "IDY21020",
@@ -1342,8 +1369,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21020 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2356UTC 29 November 2026 GALE WARNING 3 FOR SOUTHERN AREA SITUATION AT 300000UTC Vigorous clockwise flow associated with low 973hPa near 58S113E. Forecast low 971hPa near 58S115E at 300600UTC and 970hPa near 58S117E at 301200UTC then weakening. AREA A",
-    "fetched_at": "2026-11-30T04:46:00+00:00"
+    "headline": "IDY21020 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0532UTC 30 November 2026 FINAL GALE WARNING 3 FOR SOUTHERN AREA SITUATION AT 300600UTC Vigorous clockwise flow associated low 971hPa near 58S115E. Forecast 970hPa near 58S117E at 301200UTC then weakening. AREA AFFECTED Bounded by 57S111E 55S113E 55S11",
+    "fetched_at": "2026-11-30T05:46:00+00:00"
    },
    {
     "id": "IDY21030",
@@ -1354,8 +1381,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21030 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2358UTC 29 November 2026 GALE WARNING 4 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 300000UTC Vigorous northwesterly flow developing associated with forecast cold front 47S072E 49S079E 51S079E to low 956hPa near 53S074E at 301200UTC, 46S077E 53S087E 5",
-    "fetched_at": "2026-11-30T04:46:00+00:00"
+    "headline": "IDY21030 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0531UTC 30 November 2026 GALE WARNING 4 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 300600UTC Vigorous northwesterly flow developing associated with forecast cold front 47S072E 49S079E 51S079E to low 956hPa near 53S074E at 301200UTC, 46S077E 53S087E 5",
+    "fetched_at": "2026-11-30T05:46:00+00:00"
    },
    {
     "id": "IDY21040",
@@ -1366,8 +1393,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21040 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2358UTC 29 November 2026 GALE WARNING 5 FOR SOUTHERN AREA SITUATION AT 300000UTC Vigorous flow developing associated with forecast low 984hPa near 53S127E at 300600UTC, then 981hPa near 54S131E at 301200UTC, 978hPa near 55S135E at 301800UTC and low 97",
-    "fetched_at": "2026-11-30T04:46:01+00:00"
+    "headline": "IDY21040 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0531UTC 30 November 2026 GALE WARNING 5 FOR SOUTHERN AREA SITUATION AT 300600UTC Vigorous flow associated with low 984hPa near 53S127E. Forecast 981hPa near 54S131E at 301200UTC, 978hPa near 55S135E at 301800UTC, low 975hPa near 55S139E at 010000UTC a",
+    "fetched_at": "2026-11-30T05:46:01+00:00"
    },
    {
     "id": "IDY21050",
@@ -1378,8 +1405,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2356UTC 29 November 2026 GALE WARNING 6 FOR SOUTHEASTERN AREA SITUATION AT 300000UTC Vigorous southwesterly flow. AREA AFFECTED Bounded by 43S145E 40S155E 46S152E 48S144E 45S144E 43S145E. FORECAST Southwesterly quarter winds 30/40 knots throughout are",
-    "fetched_at": "2026-11-30T04:46:02+00:00"
+    "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0531UTC 30 November 2026 GALE WARNING 6 FOR SOUTHEASTERN AREA SITUATION AT 300600UTC Vigorous southwesterly flow. AREA AFFECTED Bounded by 43S145E 40S155E 46S152E 48S144E 45S144E 43S145E. FORECAST Southwesterly quarter winds 30/40 knots initially nort",
+    "fetched_at": "2026-11-30T05:46:01+00:00"
    },
    {
     "id": "IDY21092",
@@ -1390,8 +1417,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21092 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2359UTC 29 November 2026 GALE WARNING 12 FOR SOUTHEASTERN AND SOUTHERN AREAS SITUATION AT 300000UTC Vigorous southwesterly flow. AREA AFFECTED Bounded by 50S157E 55S158E 57S135E 49S139E 50S157E. FORECAST Southwesterly flow initially west of 145E, beco",
-    "fetched_at": "2026-11-30T04:46:02+00:00"
+    "headline": "IDY21092 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0531UTC 30 November 2026 GALE WARNING 12 FOR SOUTHEASTERN AND SOUTHERN AREAS SITUATION AT 300600UTC Vigorous southwesterly flow. AREA AFFECTED Bounded by 50S157E 55S158E 55S142E 49S144E 50S157E. FORECAST Southwesterly flow initially west of 151E becom",
+    "fetched_at": "2026-11-30T05:46:02+00:00"
    },
    {
     "id": "IDY28000",
@@ -1400,7 +1427,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 12:04 pm EDT Monday on 30 November 2026 A heat trough extends from a low off the west of of Western Australia, up through southern parts of the Top End and through Queensland towards the southeast districts. Scattered thunderstorms are seen to the north of the feature,",
-    "fetched_at": "2026-11-30T04:46:03+00:00"
+    "fetched_at": "2026-11-30T05:46:03+00:00"
    }
   ]
  },
@@ -1494,6 +1521,16 @@
     "title": "Gaza war has undone 77 years of human development, UN warns",
     "pubDate": "Mon, 23 Nov 2026 12:00:00 +0000",
     "source": "UN News"
+   },
+   {
+    "title": "UK education support in Syria reaches one million children [EN/AR]",
+    "pubDate": "Mon, 30 Nov 2026 03:39:02 +0000",
+    "source": "ReliefWeb"
+   },
+   {
+    "title": "Remarks by the Special Representative of the Secretary-General and Head of the United Nations Mission in South Sudan, Anita Kiki Gbeho - AU-IGAD-UN Joint Task Force, Addis Ababa (27 November 2026)",
+    "pubDate": "Mon, 30 Nov 2026 02:37:45 +0000",
+    "source": "ReliefWeb"
    },
    {
     "title": "Syrian Arab Republic - Emergency Mobility Tracking and Cross Border Monitoring Situation Update - Round 25 (17 November 2026)",

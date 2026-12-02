@@ -1,6 +1,22 @@
 {
- "collected_utc": "2026-12-02T15:45:01.124976+00:00",
+ "collected_utc": "2026-12-02T16:45:01.557427+00:00",
  "earthquakes": [
+  {
+   "mag": 5.2,
+   "place": "171 km NW of Tobelo, Indonesia",
+   "time": 1796227177071,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf3p",
+   "type": "earthquake"
+  },
+  {
+   "mag": 4.6,
+   "place": "64 km N of Chickaloon, Alaska",
+   "time": 1796226363432,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvywrc",
+   "type": "earthquake"
+  },
   {
    "mag": 5,
    "place": "21 km W of Pariaman, Indonesia",
@@ -127,14 +143,6 @@
    "time": 1796171079898,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey4",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.8,
-   "place": "Rat Islands, Aleutian Islands, Alaska",
-   "time": 1796140781743,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu4",
    "type": "earthquake"
   }
  ],
@@ -817,28 +825,28 @@
    "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT"
   },
   {
-   "title": "IAEA and Japan Strengthen Emergency Preparedness in Fukushima - International Atomic Energy Agency",
-   "pubDate": "Wed, 15 Apr 2026 07:00:00 GMT"
+   "title": "European nuclear regulators warn of escalating accident risks in Ukraine this winter - Bellona Foundation",
+   "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "Building a Safer World: 20 Years of the Incident and Emergency Centre | IAEA - International Atomic Energy Agency",
-   "pubDate": "Mon, 29 Dec 2025 16:20:58 GMT"
+   "title": "UN nuclear agency chief \u2018deeply concerned\u2019 by reports of latest attack on Iran power plant - UN News",
+   "pubDate": "Sat, 04 Apr 2026 07:00:00 GMT"
   },
   {
-   "title": "IAEA Database: About 55% of Nuclear and Other Radioactive Material Thefts Since 1993 Occurred During Transport - International Atomic Energy Agency",
-   "pubDate": "Mon, 23 Mar 2026 07:00:00 GMT"
+   "title": "Radiation Levels Normal After Barakah Nuclear Plant Drone Attack, Says IAEA - NucNet",
+   "pubDate": "Mon, 18 May 2026 07:00:00 GMT"
   },
   {
-   "title": "New E-Learning Course Supports First Responders in Radiological Emergencies - International Atomic Energy Agency",
-   "pubDate": "Tue, 27 Jan 2026 08:00:00 GMT"
+   "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
+   "pubDate": "Fri, 10 Jul 2026 12:44:51 GMT"
   },
   {
-   "title": "Protecting Food and Agriculture in Nuclear and Radiological Emergencies | IAEA - International Atomic Energy Agency",
-   "pubDate": "Tue, 09 Dec 2025 17:43:22 GMT"
+   "title": "Transport of Radioactive Material - World Nuclear Association",
+   "pubDate": "Sun, 16 Aug 2026 07:00:00 GMT"
   },
   {
-   "title": "From Preparedness to Resilience: The Role of the IAEA in Nuclear and Radiological Emergency Response - International Atomic Energy Agency",
-   "pubDate": "Fri, 11 Oct 2024 07:00:00 GMT"
+   "title": "IAEA Helps Latin American and the Caribbean Countries Prepare for Nuclear and Radiological Emergencies Coinciding with Other Crises - International Atomic Energy Agency",
+   "pubDate": "Wed, 08 Jul 2026 07:00:00 GMT"
   }
  ],
  "famine_news": [
@@ -859,26 +867,30 @@
    "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "American Heart Association, IMPD tackle food insecurity - www.heart.org",
-   "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT"
+   "title": "1.81cr people at risk of acute food insecurity in Sept\u2013Dec: WB - Amader Barta",
+   "pubDate": "Wed, 02 Dec 2026 05:36:10 GMT"
   },
   {
-   "title": "Trump administration plans to make it harder to get grocery assistance - PBS",
-   "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT"
+   "title": "Somalia - UN World Food Programme",
+   "pubDate": "Mon, 24 Aug 2026 14:40:59 GMT"
   },
   {
-   "title": "Mali - UN World Food Programme",
-   "pubDate": "Tue, 08 Sep 2026 07:14:10 GMT"
+   "title": "Can emergency cash buy food security? - UNU | United Nations University",
+   "pubDate": "Wed, 08 Jul 2026 07:00:00 GMT"
   },
   {
-   "title": "Food insecurity and child malnutrition worsen in Afghanistan despite strong agricultural season - World Food Program USA",
-   "pubDate": "Thu, 15 Oct 2026 13:08:04 GMT"
+   "title": "WFP at a Glance - UN World Food Programme",
+   "pubDate": "Tue, 21 Jul 2026 07:00:00 GMT"
   }
  ],
  "australia": {
   "abc_news": [
    {
-    "title": "Nine killed in Russian strikes on Ukraine",
+    "title": "Rubio warns Ukraine war risks spreading beyond its borders",
+    "pubDate": "Wed, 02 Dec 2026 15:55:06 +0000"
+   },
+   {
+    "title": "Russia strikes heart of Kyiv, damaging historic opera house and German embassy",
     "pubDate": "Wed, 02 Dec 2026 13:40:48 +0000"
    },
    {
@@ -912,10 +924,6 @@
    {
     "title": "Board member loses position after Grace Tame 'raped again' remark",
     "pubDate": "Wed, 02 Dec 2026 08:09:04 +0000"
-   },
-   {
-    "title": "Glorious late strike earns Colombia draw against Matildas in Geelong",
-    "pubDate": "Wed, 02 Dec 2026 07:42:10 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -984,15 +992,15 @@
     "category": "Not Applicable"
    },
    {
+    "title": "HUME HWY, YASS",
+    "category": "Not Applicable"
+   },
+   {
     "title": "HYLANDS LOOKOUT DEANS GAP RD, YERRIYONG",
     "category": "Not Applicable"
    },
    {
     "title": "MID WESTERN HWY, WEETHALLE",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "MULLALEY RD, GUNNEDAH",
     "category": "Not Applicable"
    },
    {
@@ -1023,19 +1031,19 @@
   "au_emergency_news": [
    {
     "title": "Grassfire near western Victorian town likely sparked during harvest operations - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Wed, 02 Dec 2026 09:43:38 GMT"
+    "pubDate": "Wed, 02 Dec 2026 06:58:47 GMT"
    },
    {
     "title": "Flash flood warnings issued as powerful storm hits LA, California - Nine.com.au",
     "pubDate": "Tue, 01 Dec 2026 22:51:37 GMT"
    },
    {
-    "title": "BoM issues extreme heat warnings as every state expected to break 40c this week - Insurance Business",
-    "pubDate": "Wed, 02 Dec 2026 05:49:20 GMT"
+    "title": "Extreme heatwave hits Sydney as government rolls out new emergency shelters - SMH.com.au",
+    "pubDate": "Wed, 02 Dec 2026 01:05:49 GMT"
    },
    {
-    "title": "Hospitals' warning to visitors as flu cases rise - Yahoo News Australia",
-    "pubDate": "Wed, 02 Dec 2026 13:07:39 GMT"
+    "title": "BoM issues extreme heat warnings as every state expected to break 40c this week - Insurance Business",
+    "pubDate": "Wed, 02 Dec 2026 05:49:20 GMT"
    },
    {
     "title": "Residents urged to evacuate immediately as Australian bushfire threatens homes and lives - MSN",
@@ -1046,12 +1054,12 @@
     "pubDate": "Wed, 02 Dec 2026 01:11:00 GMT"
    },
    {
-    "title": "Is there a heat warning for Sydney this week? Yes: an extreme heatwave warning, peaking around Friday - Nacionale",
-    "pubDate": "Tue, 01 Dec 2026 10:33:33 GMT"
+    "title": "Australia braces for extreme heatwave with temperatures to reach 40C - AOL.co.uk",
+    "pubDate": "Wed, 02 Dec 2026 13:52:37 GMT"
    },
    {
-    "title": "The flood cover gap no-one fixed before the Wales storms arrived - Insurance Business",
-    "pubDate": "Wed, 02 Dec 2026 08:26:40 GMT"
+    "title": "Emergency alerts to mobiles should be sent in English first, PM says - Yahoo News Australia",
+    "pubDate": "Tue, 01 Dec 2026 10:59:46 GMT"
    }
   ],
   "au_security_news": [
@@ -1076,8 +1084,8 @@
     "pubDate": "Wed, 02 Dec 2026 00:54:23 GMT"
    },
    {
-    "title": "Canadian personnel complete specialist training under radar export milestone - www.defenceconnect.com.au",
-    "pubDate": "Wed, 02 Dec 2026 05:33:20 GMT"
+    "title": "Australia\u2019s critical minerals strategy needs a substitution revolution - www.defenceconnect.com.au",
+    "pubDate": "Wed, 02 Dec 2026 01:42:58 GMT"
    },
    {
     "title": "Australia shouldn\u2019t let AI build its own successors - The Strategist | ASPI's analysis and commentary site",
@@ -1122,7 +1130,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-02T15:45:59+00:00",
+  "generated": "2026-12-02T16:45:58+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 21,
   "errors": 0,
@@ -1137,7 +1145,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 10:00 pm EDT on Wednesday 2 December 2026 for the period until midnight EDT Thursday 3 December 2026. Wind Warnings for Wednesday 2 December Strong Wind Warning for the following areas: Macquarie Coast, Hunter Coast and Sydney Coast Wind Warnings for Thursday 3 December St",
-    "fetched_at": "2026-12-02T15:45:47+00:00"
+    "fetched_at": "2026-12-02T16:45:46+00:00"
    },
    {
     "id": "IDN22000",
@@ -1148,7 +1156,7 @@
      "fire"
     ],
     "headline": "IDN22000 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Eastern Riverina and Southern Riverina fire weather districts. Issued at 3:56 pm EDT on Wednesday 2 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au and www.",
-    "fetched_at": "2026-12-02T15:45:48+00:00"
+    "fetched_at": "2026-12-02T16:45:47+00:00"
    },
    {
     "id": "IDN36632",
@@ -1159,7 +1167,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing Issued at 1:22 pm Australian Eastern Daylight Time on Wednesday 2 December 2026 Flood Warning Number: 6 MINOR FLOODING OCCURRING AT WILLARA CROSSING Heavy rainfall across parts of the Paroo River catchment during the weekend has caused river level rises, with minor flooding occurr",
-    "fetched_at": "2026-12-02T15:45:49+00:00"
+    "fetched_at": "2026-12-02T16:45:47+00:00"
    },
    {
     "id": "IDQ20829",
@@ -1170,7 +1178,7 @@
      "flood"
     ],
     "headline": "IDQ20829 Australian Government Bureau of Meteorology Minor Flood Warning for the Lower Condamine River Issued at 8:49 am AEST on Wednesday 2 December 2026 Flood Warning Number: 2 MINOR FLOODING OCCURRING AT LOUDOUN BRIDGE Rainfall during the weekend has resulted in river level rises in the Condamine River catchment. Flows from the Upper Condamine River are moving downstream resulting in river leve",
-    "fetched_at": "2026-12-02T15:45:49+00:00"
+    "fetched_at": "2026-12-02T16:45:48+00:00"
    },
    {
     "id": "IDQ20835",
@@ -1181,7 +1189,7 @@
      "flood"
     ],
     "headline": "IDQ20835 Australian Government Bureau of Meteorology Final Flood Warning for the Macintyre River Issued at 4:12 pm AEST on Wednesday 2 December 2026 Flood Warning Number: 3 MINOR FLOODING HAS EASED AT GOONDIWINDI The river level at Goondiwindi fell below the minor flood level during Wednesday afternoon following a minor flood peak Wednesday morning. River level rises are expected along the Macinty",
-    "fetched_at": "2026-12-02T15:45:50+00:00"
+    "fetched_at": "2026-12-02T16:45:48+00:00"
    },
    {
     "id": "IDQ20850",
@@ -1192,7 +1200,7 @@
      "flood"
     ],
     "headline": "IDQ20850 Australian Government Bureau of Meteorology Moderate Flood Warning for the Paroo River (QLD) Issued at 12:25 pm AEST on Wednesday 2 December 2026 Flood Warning Number: 6 MODERATE FLOODING POSSIBLE AT HUNGERFORD FROM LATE FRIDAY NIGHT Along the Paroo River at Caiwarro river levels are rising slowly. Further downstream, river level rises and minor flooding is occurring at Hungerford. Furthe",
-    "fetched_at": "2026-12-02T15:45:50+00:00"
+    "fetched_at": "2026-12-02T16:45:49+00:00"
    },
    {
     "id": "IDQ20855",
@@ -1203,7 +1211,7 @@
      "flood"
     ],
     "headline": "IDQ20855 Australian Government Bureau of Meteorology Moderate Flood Warning for the Bulloo River Issued at 9:48 am AEST on Wednesday 2 December 2026 Flood Warning Number: 7 MODERATE FLOODING CONTINUING AT THARGOMINDAH River levels rises along the Bulloo River have been observed in response to rainfall from Friday and during the weekend. The river level at Autumnvale peaked during Tuesday. Further ",
-    "fetched_at": "2026-12-02T15:45:51+00:00"
+    "fetched_at": "2026-12-02T16:45:50+00:00"
    },
    {
     "id": "IDQ20860",
@@ -1214,7 +1222,7 @@
      "flood"
     ],
     "headline": "IDQ20860 Australian Government Bureau of Meteorology Final Flood Warning for the Barcoo River and Cooper Creek Issued at 1:50 pm AEST on Wednesday 2 December 2026 Flood Warning Number: 38 MINOR FLOODING HAS NOW EASED AT WINDORAH AND RETREAT Along the Barcoo River, minor flooding has now eased at Retreat and along the Copper Creek at Windorah. Barcoo River downstream of Isisford: Minor flooding has",
-    "fetched_at": "2026-12-02T15:45:52+00:00"
+    "fetched_at": "2026-12-02T16:45:50+00:00"
    },
    {
     "id": "IDQ20865",
@@ -1225,7 +1233,7 @@
      "flood"
     ],
     "headline": "IDQ20865 Australian Government Bureau of Meteorology Flood Warning for the Diamantina River Issued at 12:53 pm AEST on Wednesday 2 December 2026 Flood Warning Number: 4 DIAMANTINA LAKES REMAINS ABOVE THE SPRINGVALE DIAMANTINA LAKES ROAD CAUSEWAY Minor flooding is easing along the Diamantina River at Diamantina Lakes but the river level remains above the causeway. Diamantina River to Diamantina Lak",
-    "fetched_at": "2026-12-02T15:45:52+00:00"
+    "fetched_at": "2026-12-02T16:45:51+00:00"
    },
    {
     "id": "IDS20299",
@@ -1236,7 +1244,7 @@
      "fire"
     ],
     "headline": "IDS20299 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the Riverland and Murraylands fire weather districts. Issued at 4:15 pm CDT on Wednesday 2 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, and www.bom.gov.au. - C",
-    "fetched_at": "2026-12-02T15:45:53+00:00"
+    "fetched_at": "2026-12-02T16:45:51+00:00"
    },
    {
     "id": "IDT20100",
@@ -1248,7 +1256,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Wednesday 2 December 2026 for the period until midnight EDT Thursday 3 December 2026. Wind Warnings for Wednesday 2 December Cancellation for the following area: Upper East Coast Wind Warnings for Thursday 3 December Gale Warning for the following areas: South Ea",
-    "fetched_at": "2026-12-02T15:45:53+00:00"
+    "fetched_at": "2026-12-02T16:45:52+00:00"
    },
    {
     "id": "IDV20600",
@@ -1260,7 +1268,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Marine Wind Warning Summary for Victoria Issued at 10:00 pm EDT on Wednesday 2 December 2026 for the period until midnight EDT Thursday 3 December 2026. Wind Warnings for Thursday 3 December Strong Wind Warning for the following areas: West Coast and Central Coast The next marine wind warning summary will be issued by 4:10 am EDT Thursd",
-    "fetched_at": "2026-12-02T15:45:54+00:00"
+    "fetched_at": "2026-12-02T16:45:52+00:00"
    },
    {
     "id": "IDV22000",
@@ -1271,7 +1279,7 @@
      "fire"
     ],
     "headline": "IDV22000 Australian Government Bureau of Meteorology Victoria Fire Weather Warning for the Mallee fire weather district. Issued at 3:56 pm EDT on Wednesday 2 December 2026. The CFA advises that you: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through ABC Local Radio, commercial and designated community radio stations, or Sky News TV, www.emergency.vic.gov.au ",
-    "fetched_at": "2026-12-02T15:45:54+00:00"
+    "fetched_at": "2026-12-02T16:45:53+00:00"
    },
    {
     "id": "IDV36620",
@@ -1282,7 +1290,7 @@
      "flood"
     ],
     "headline": "IDV36620 Australian Government Bureau of Meteorology Final Flood Warning for the Kiewa River Issued at 8:19 am Australian Eastern Daylight Time on Wednesday 2 December 2026 Flood Warning Number: 5 FLOODING HAS EASED AT KIEWA AND NO LONGER EXPECTED AT BANDIANA Moderate to heavy rainfall was recorded across the Kiewa catchment over the weekend, causing river level rises and areas of minor flooding. ",
-    "fetched_at": "2026-12-02T15:45:55+00:00"
+    "fetched_at": "2026-12-02T16:45:54+00:00"
    },
    {
     "id": "IDV36810",
@@ -1293,7 +1301,7 @@
      "flood"
     ],
     "headline": "IDV36810 Australian Government Bureau of Meteorology Moderate Flood Warning for the Loddon River Issued at 1:34 pm Australian Eastern Daylight Time on Wednesday 2 December 2026 Flood Warning Number: 8 MODERATE FLOODING CONTINUING TO EASE DOWNSTREAM OF LODDON WEIR MINOR FLOODING POSSIBLE AT APPIN SOUTH OVERNIGHT THURSDAY INTO FRIDAY Moderate flooding continues to ease along the Loddon River downstr",
-    "fetched_at": "2026-12-02T15:45:56+00:00"
+    "fetched_at": "2026-12-02T16:45:54+00:00"
    },
    {
     "id": "IDV36820",
@@ -1304,7 +1312,7 @@
      "flood"
     ],
     "headline": "IDV36820 Australian Government Bureau of Meteorology Minor Flood Warning for the Avoca River Issued at 2:35 pm Australian Eastern Daylight Time on Wednesday 2 December 2026 Flood Warning Number: 12 MINOR FLOODING POSSIBLE AT QUAMBATOOK FROM THURSDAY MORNING FLOODING EASED AT CHARLTON TOWN Moderate to locally heavy rainfall across the Avoca River catchment during Friday and Saturday has caused rive",
-    "fetched_at": "2026-12-02T15:45:56+00:00"
+    "fetched_at": "2026-12-02T16:45:55+00:00"
    },
    {
     "id": "IDW20100",
@@ -1316,7 +1324,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Wednesday 2 December 2026 for the period until midnight WST Thursday 3 December 2026. Wind Warnings for Wednesday 2 December Strong Wind Warning for the following areas: Ningaloo Coast, Gascoyne Coast and Geraldton Coast Wind Warnings for Thursday 3 Dece",
-    "fetched_at": "2026-12-02T15:45:57+00:00"
+    "fetched_at": "2026-12-02T16:45:55+00:00"
    },
    {
     "id": "IDY21030",
@@ -1327,7 +1335,7 @@
      "marine"
     ],
     "headline": "IDY21030 40:2:1:04:55S100E25060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1143UTC 2 December 2026 STORM FORCE WIND WARNING 4 FOR WESTERN, SOUTHEASTERN AND SOUTHERN AREAS SITUATION AT 021200UTC Vigorous flow associated with low 950hPa near 55S123E Forecast low 948hPa near 56S127E at 021800UTC, low 947hPa near 56S128E at 0300",
-    "fetched_at": "2026-12-02T15:45:57+00:00"
+    "fetched_at": "2026-12-02T16:45:56+00:00"
    },
    {
     "id": "IDY21040",
@@ -1339,7 +1347,7 @@
      "marine"
     ],
     "headline": "IDY21040 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1143UTC 2 December 2026 GALE WARNING 5 FOR SOUTHERN AREA SITUATION AT 021200UTC Vigorous westerly flow. AREA AFFECTED Bounded by 54S156E 53S160E 58S160E 58S154E 54S156E. FORECAST Westerly quarter winds 30/40 knots throughout area. Winds easing below 3",
-    "fetched_at": "2026-12-02T15:45:58+00:00"
+    "fetched_at": "2026-12-02T16:45:56+00:00"
    },
    {
     "id": "IDY21060",
@@ -1351,7 +1359,7 @@
      "marine"
     ],
     "headline": "IDY21060 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1144UTC 2 December 2026 CANCELLATION GALE WARNING 7 FOR WESTERN, SOUTHEASTERN AND SOUTHERN AREAS SITUATION AT 021200UTC Gales expected in this area will now be covered by Melbourne Storm Force Wind Warning 4. AREA AFFECTED Bounded by 44S125E 50S131E 5",
-    "fetched_at": "2026-12-02T15:45:58+00:00"
+    "fetched_at": "2026-12-02T16:45:57+00:00"
    },
    {
     "id": "IDY28000",
@@ -1360,7 +1368,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 12:00 am EDT Thursday on 03 December 2026 Convective activity can be seen associated with troughs in Western Australia and Queensland. A trough moving through the southeast of the country is bringing patchy high cloud to southeastern parts of South Australia and Victor",
-    "fetched_at": "2026-12-02T15:45:59+00:00"
+    "fetched_at": "2026-12-02T16:45:58+00:00"
    }
   ]
  },
@@ -1429,6 +1437,16 @@
  "humanitarian_watch": {
   "famine": [],
   "conflict": [
+   {
+    "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
+    "pubDate": "Wed, 02 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
+    "title": "World News in Brief: T\u00fcrk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
+    "pubDate": "Mon, 30 Nov 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
    {
     "title": "Resilience-Oriented Therapy: A Transdiagnostic Group-Based Intervention in Postgenocide Rwanda",
     "pubDate": "Wed, 02 Dec 2026 13:33:07 +0000",

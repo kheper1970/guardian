@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-04T03:45:56+00:00",
+ "generated": "2026-12-04T04:46:04+00:00",
  "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
- "count": 19,
+ "count": 21,
  "errors": 0,
  "warnings": [
   {
@@ -13,7 +13,33 @@
     "marine"
    ],
    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 10:26 am EDT on Friday 4 December 2026 for the period until midnight EDT Friday 4 December 2026. Wind Warnings for Friday 4 December Cancellation for the following area: Macquarie Coast The next Marine Wind Warning Summary will be issued when required. ====================",
-   "fetched_at": "2026-12-04T03:45:45+00:00"
+   "fetched_at": "2026-12-04T04:45:51+00:00"
+  },
+  {
+   "id": "IDN21033",
+   "title": "Severe Thunderstorm Warning",
+   "issued": "",
+   "severity": "high",
+   "ptype": [
+    "flood",
+    "severe_thunderstorm",
+    "wind"
+   ],
+   "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS For people in parts of Hunter Forecast District. Issued at 3:28 pm Friday, 4 December 2026. Locally damaging wind gusts possible with thunderstorms about the Hunter this afternoon. Weather Situation: Thunderstorms have developed in a hot and unstable airmass abou",
+   "fetched_at": "2026-12-04T04:45:52+00:00"
+  },
+  {
+   "id": "IDN21035",
+   "title": "Detailed Severe Thunderstorm Warning",
+   "issued": "",
+   "severity": "high",
+   "ptype": [
+    "flood",
+    "severe_thunderstorm",
+    "wind"
+   ],
+   "headline": "IDN21035 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Detailed Severe Thunderstorm Warning for DAMAGING WINDS For people in parts of Maitland/Cessnock and Greater Newcastle areas. Issued at 3:30 pm Friday, 4 December 2026. Locally damaging wind gusts possible with thunderstorms about the Hunter this afternoon. The Bureau of Meteorology warns that, at 3:30 pm, a ",
+   "fetched_at": "2026-12-04T04:45:52+00:00"
   },
   {
    "id": "IDN22001",
@@ -24,7 +50,7 @@
     "fire"
    ],
    "headline": "IDN22001 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Lower Central West Plains fire weather district. Issued at 6:55 am EDT on Friday 4 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au and www.bom.gov.au. - Cal",
-   "fetched_at": "2026-12-04T03:45:46+00:00"
+   "fetched_at": "2026-12-04T04:45:53+00:00"
   },
   {
    "id": "IDN36632",
@@ -35,7 +61,7 @@
     "flood"
    ],
    "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing Issued at 12:07 pm Australian Eastern Daylight Time on Friday 4 December 2026 Flood Warning Number: 7 MINOR FLOODING OCCURRING AT WILLARA CROSSING Flood waters along the Paroo River in Queensland continue to extend into New South Wales. Minor flooding is occurring at Willara Cross",
-   "fetched_at": "2026-12-04T03:45:46+00:00"
+   "fetched_at": "2026-12-04T04:45:54+00:00"
   },
   {
    "id": "IDQ20829",
@@ -46,7 +72,7 @@
     "flood"
    ],
    "headline": "IDQ20829 Australian Government Bureau of Meteorology Minor Flood Warning for the Lower Condamine River Issued at 10:05 am AEST on Friday 4 December 2026 Flood Warning Number: 3 Warning issue numbers may be out of sequence as a result of system changes, this is warning 5 for this event. MINOR FLOODING EASING AT LOUDOUN BRIDGE River levels along the Lower Condamine River at Loudoun Bridge are expect",
-   "fetched_at": "2026-12-04T03:45:47+00:00"
+   "fetched_at": "2026-12-04T04:45:54+00:00"
   },
   {
    "id": "IDQ20831",
@@ -57,7 +83,7 @@
     "flood"
    ],
    "headline": "IDQ20831 Australian Government Bureau of Meteorology Minor Flood Warning for the Upper Balonne River Issued at 11:01 am AEST on Friday 4 December 2026 Flood Warning Number: 2 MINOR FLOODING EXPECTED AT SURAT FRIDAY AFTERNOON, MAY PEAK OVERNIGHT SATURDAY INTO SUNDAY Rainfall over the weekend combined with river level rises and areas of flooding in the Lower Condamine River are causing river level r",
-   "fetched_at": "2026-12-04T03:45:48+00:00"
+   "fetched_at": "2026-12-04T04:45:55+00:00"
   },
   {
    "id": "IDQ20835",
@@ -68,7 +94,7 @@
     "flood"
    ],
    "headline": "IDQ20835 Australian Government Bureau of Meteorology Final Flood Warning for the Macintyre River Issued at 4:12 pm AEST on Wednesday 2 December 2026 Flood Warning Number: 3 MINOR FLOODING HAS EASED AT GOONDIWINDI The river level at Goondiwindi fell below the minor flood level during Wednesday afternoon following a minor flood peak Wednesday morning. River level rises are expected along the Macinty",
-   "fetched_at": "2026-12-04T03:45:48+00:00"
+   "fetched_at": "2026-12-04T04:45:55+00:00"
   },
   {
    "id": "IDQ20840",
@@ -79,7 +105,7 @@
     "flood"
    ],
    "headline": "IDQ20840 Australian Government Bureau of Meteorology Initial Minor Flood Warning for the Moonie River Issued at 8:05 am AEST on Friday 4 December 2026 Flood Warning Number: 1 MINOR FLOODING POSSIBLE AT FLINTON FROM FRIDAY AFTERNOON Rainfall during last weekend has resulted in river level rises and areas of flooding along the Moonie River upstream of Flinton. Minor flooding is possible at Flinton f",
-   "fetched_at": "2026-12-04T03:45:49+00:00"
+   "fetched_at": "2026-12-04T04:45:56+00:00"
   },
   {
    "id": "IDQ20850",
@@ -90,7 +116,7 @@
     "flood"
    ],
    "headline": "IDQ20850 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (QLD) Issued at 12:50 pm AEST on Friday 4 December 2026 Flood Warning Number: 7 MINOR FLOODING LIKELY TO CONTINUE THROUGH THE WEEKEND AT HUNGERFORD Along the Paroo River at Caiwarro, river levels have peaked and are now easing. As these floodwaters flow downstream, minor flooding is occurring and is likely",
-   "fetched_at": "2026-12-04T03:45:49+00:00"
+   "fetched_at": "2026-12-04T04:45:57+00:00"
   },
   {
    "id": "IDQ20855",
@@ -101,7 +127,7 @@
     "flood"
    ],
    "headline": "IDQ20855 Australian Government Bureau of Meteorology Moderate Flood Warning for the Bulloo River Issued at 11:43 am AEST on Friday 4 December 2026 Flood Warning Number: 8 Warning issue numbers may be out of sequence as a result of system changes, this is warning 9 for this event. MODERATE FLOODING AT THARGOMINDAH MAY CONTINUE UNTIL AT LEAST SUNDAY Moderate flooding has peaked at Thargomindah durin",
-   "fetched_at": "2026-12-04T03:45:50+00:00"
+   "fetched_at": "2026-12-04T04:45:57+00:00"
   },
   {
    "id": "IDQ20860",
@@ -112,7 +138,7 @@
     "flood"
    ],
    "headline": "IDQ20860 Australian Government Bureau of Meteorology Final Flood Warning for the Barcoo River and Cooper Creek Issued at 1:50 pm AEST on Wednesday 2 December 2026 Flood Warning Number: 38 MINOR FLOODING HAS NOW EASED AT WINDORAH AND RETREAT Along the Barcoo River, minor flooding has now eased at Retreat and along the Copper Creek at Windorah. Barcoo River downstream of Isisford: Minor flooding has",
-   "fetched_at": "2026-12-04T03:45:51+00:00"
+   "fetched_at": "2026-12-04T04:45:58+00:00"
   },
   {
    "id": "IDQ20865",
@@ -123,7 +149,7 @@
     "flood"
    ],
    "headline": "IDQ20865 Australian Government Bureau of Meteorology Final Flood Warning for the Diamantina River Issued at 1:46 pm AEST on Thursday 3 December 2026 Flood Warning Number: 5 FLOODING HAS EASED BELOW THE CAUSEWAY AT DIAMANTINA LAKES Flooding has eased along the Diamantina River below the level of the Springvale Diamantina Lakes Road Causeway. River level rises are expected along the Diamantina River",
-   "fetched_at": "2026-12-04T03:45:51+00:00"
+   "fetched_at": "2026-12-04T04:45:58+00:00"
   },
   {
    "id": "IDT20100",
@@ -135,7 +161,7 @@
     "marine"
    ],
    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:38 am EDT on Friday 4 December 2026 for the period until midnight EDT Saturday 5 December 2026. Wind Warnings for Friday 4 December Gale Warning for the following areas: Banks Strait and Franklin Sound, East of Flinders Island, South East Coast and South West Coast Strong Win",
-   "fetched_at": "2026-12-04T03:45:52+00:00"
+   "fetched_at": "2026-12-04T04:45:59+00:00"
   },
   {
    "id": "IDV20600",
@@ -147,7 +173,7 @@
     "marine"
    ],
    "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Marine Wind Warning Summary for Victoria Issued at 10:00 am EDT on Friday 4 December 2026 for the period until midnight EDT Saturday 5 December 2026. Wind Warnings for Friday 4 December Strong Wind Warning for the following areas: West Coast, Central Coast, Central Gippsland Coast and East Gippsland Coast Wind Warnings for Saturday 5 De",
-   "fetched_at": "2026-12-04T03:45:52+00:00"
+   "fetched_at": "2026-12-04T04:46:00+00:00"
   },
   {
    "id": "IDV36810",
@@ -158,7 +184,7 @@
     "flood"
    ],
    "headline": "IDV36810 Australian Government Bureau of Meteorology Minor Flood Warning for the Loddon River Issued at 12:39 pm Australian Eastern Daylight Time on Friday 4 December 2026 Flood Warning Number: 9 Warning issue numbers may be out of sequence as a result of system changes, this is warning 10 for this event. MINOR FLOODING POSSIBLE AT APPIN SOUTH FROM FRIDAY EVENING Minor flooding is easing along the",
-   "fetched_at": "2026-12-04T03:45:53+00:00"
+   "fetched_at": "2026-12-04T04:46:00+00:00"
   },
   {
    "id": "IDV36820",
@@ -169,7 +195,7 @@
     "flood"
    ],
    "headline": "IDV36820 Australian Government Bureau of Meteorology Minor Flood Warning for the Avoca River Issued at 10:40 am Australian Eastern Daylight Time on Friday 4 December 2026 Flood Warning Number: 14 Warning issue numbers may be out of sequence as a result of system changes, this is warning 16 for this event. MINOR FLOODING LIKELY AT QUAMBATOOK FROM FRIDAY AFTERNOON Moderate to locally heavy rainfall ",
-   "fetched_at": "2026-12-04T03:45:54+00:00"
+   "fetched_at": "2026-12-04T04:46:01+00:00"
   },
   {
    "id": "IDW20100",
@@ -181,7 +207,7 @@
     "marine"
    ],
    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 7:01 am WST on Friday 4 December 2026 for the period until midnight WST Saturday 5 December 2026. Wind Warnings for Friday 4 December Strong Wind Warning for the following areas: Perth Local Waters, Lancelin Coast, Perth Coast and Bunbury Geographe Coast Wind W",
-   "fetched_at": "2026-12-04T03:45:54+00:00"
+   "fetched_at": "2026-12-04T04:46:01+00:00"
   },
   {
    "id": "IDW30000",
@@ -192,7 +218,7 @@
     "fire"
    ],
    "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the North Midlands fire weather district. Issued at 3:54 am WST on Friday 4 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and www.bo",
-   "fetched_at": "2026-12-04T03:45:55+00:00"
+   "fetched_at": "2026-12-04T04:46:02+00:00"
   },
   {
    "id": "IDY21030",
@@ -204,7 +230,7 @@
     "marine"
    ],
    "headline": "IDY21030 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2336UTC 3 December 2026 GALE WIND WARNING 4 FOR WESTERN, SOUTHEASTERN AND SOUTHERN AREAS SITUATION AT 040000UTC Vigorous flow associated with low 948hPa near 58S140E. Forecast low 949hPa near 58S145E at 040600UTC, low 952hPa near 58S146E at 041200UTC,",
-   "fetched_at": "2026-12-04T03:45:55+00:00"
+   "fetched_at": "2026-12-04T04:46:03+00:00"
   },
   {
    "id": "IDY28000",
@@ -213,7 +239,7 @@
    "severity": "low",
    "ptype": [],
    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 12:17 pm EDT Friday on 04 December 2026 Mid to high level cloud can be seen through central Western Australia associated with a heat trough. In the wake of a cold front passing over Tasmania patchy low to mid level cloud remains. A high pressure ridge along in the Grea",
-   "fetched_at": "2026-12-04T03:45:56+00:00"
+   "fetched_at": "2026-12-04T04:46:03+00:00"
   }
  ]
 }

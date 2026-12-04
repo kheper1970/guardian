@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-04T07:45:01.427010+00:00",
+ "collected_utc": "2026-12-04T08:45:01.423515+00:00",
  "earthquakes": [
   {
    "mag": 5.4,
@@ -116,6 +116,11 @@
   "kp_max_24h": 3.33,
   "alerts_recent": [
    {
+    "id": "TIIA",
+    "issued": "2026-11-05 18:57:32.737",
+    "message": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1533\r\nIssue Time: 2026 Nov 05 1857 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Nov 05 1828 UTC\nEstimate Velocity: 609 km/s\nComment: "
+   },
+   {
     "id": "A20F",
     "issued": "2026-11-05 17:45:33.607",
     "message": "Space Weather Message Code: WATA20\r\nSerial Number: 1136\r\nIssue Time: 2026 Nov 05 1745 UTC\r\n\r\nWATCH: Geomagnetic Storm Category G1 Predicted \nHighest Storm Level Predicted by Day:\nNov 06:  G1 (Minor)   Nov 07:  G1 (Minor)   Nov 08:  G1 (Minor)   \nTHIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanat"
@@ -134,11 +139,6 @@
     "id": "EF3A",
     "issued": "2026-11-04 14:47:27.263",
     "message": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3766\r\nIssue Time: 2026 Nov 04 1447 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3765\nBegin Time: 2026 Nov 01 1302 UTC\n\nYesterday Maximum 2MeV Flux: 4077 pfu\nMax time: 2026 Nov 03 1620 UTC"
-   },
-   {
-    "id": "K04W",
-    "issued": "2026-11-04 08:19:40.677",
-    "message": "Space Weather Message Code: WARK04\r\nSerial Number: 5447\r\nIssue Time: 2026 Nov 04 0819 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Nov 04 0819 UTC\nValid To: 2026 Nov 04 1500 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 d"
    }
   ]
  },
@@ -793,12 +793,12 @@
    "pubDate": "Sat, 04 Apr 2026 07:00:00 GMT"
   },
   {
-   "title": "Radiation Levels Normal After Barakah Nuclear Plant Drone Attack, Says IAEA - NucNet",
-   "pubDate": "Mon, 18 May 2026 07:00:00 GMT"
-  },
-  {
    "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
    "pubDate": "Fri, 10 Jul 2026 12:44:51 GMT"
+  },
+  {
+   "title": "Radiation Levels Normal After Barakah Nuclear Plant Drone Attack, Says IAEA - NucNet",
+   "pubDate": "Mon, 18 May 2026 07:00:00 GMT"
   },
   {
    "title": "Transport of Radioactive Material - World Nuclear Association",
@@ -846,6 +846,22 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Indigenous harvesters praise sandalwood changes",
+    "pubDate": "Fri, 04 Dec 2026 08:30:14 +0000"
+   },
+   {
+    "title": "Cadia goldmine denies contaminating neighbours' land in class action",
+    "pubDate": "Fri, 04 Dec 2026 08:18:00 +0000"
+   },
+   {
+    "title": "Leishman stays in Australian Open hunt as McIlroy looks to his Masters wins",
+    "pubDate": "Fri, 04 Dec 2026 08:01:17 +0000"
+   },
+   {
+    "title": "Data centre boss wants rules rewritten after plan defeat",
+    "pubDate": "Fri, 04 Dec 2026 07:50:56 +0000"
+   },
+   {
     "title": "Two sustain life-threatening injuries in crash with police car",
     "pubDate": "Fri, 04 Dec 2026 07:43:36 +0000"
    },
@@ -858,7 +874,7 @@
     "pubDate": "Fri, 04 Dec 2026 07:28:27 +0000"
    },
    {
-    "title": "Breaking: Residents in Perth's south urged to evacuate as bushfire emergency issued",
+    "title": "Residents in Perth's south urged to evacuate as bushfire emergency issued",
     "pubDate": "Fri, 04 Dec 2026 06:59:08 +0000"
    },
    {
@@ -868,22 +884,6 @@
    {
     "title": "Former SA Premier Rob Kerin dies aged 72",
     "pubDate": "Fri, 04 Dec 2026 06:26:29 +0000"
-   },
-   {
-    "title": "Cleary last man left after Panthers signing spree",
-    "pubDate": "Fri, 04 Dec 2026 06:17:32 +0000"
-   },
-   {
-    "title": "Bed block in Tasmanian hospitals worst in Australia, report finds",
-    "pubDate": "Fri, 04 Dec 2026 06:04:33 +0000"
-   },
-   {
-    "title": "SA man who killed mother 'doesn't expect forgiveness', court hears",
-    "pubDate": "Fri, 04 Dec 2026 05:54:53 +0000"
-   },
-   {
-    "title": "Paterson dares Labor to test hate speech laws after zero charges",
-    "pubDate": "Fri, 04 Dec 2026 05:52:31 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -908,6 +908,10 @@
     "category": "Advice"
    },
    {
+    "title": "Heyson St, West Kempsey",
+    "category": "Advice"
+   },
+   {
     "title": "HYLANDS COMPLEX SOUTH",
     "category": "Advice"
    },
@@ -921,6 +925,10 @@
    },
    {
     "title": "LEE ST, KELSO",
+    "category": "Advice"
+   },
+   {
+    "title": "MAITLAND ST, CONDOBOLIN",
     "category": "Advice"
    },
    {
@@ -958,14 +966,6 @@
    {
     "title": "ARGYLE AV, DUBBO",
     "category": "Not Applicable"
-   },
-   {
-    "title": "BARRIER HWY, HERMIDALE",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "BOURNEWOOD RD, NORTH YEOVAL",
-    "category": "Not Applicable"
    }
   ],
   "au_quakes": [
@@ -996,8 +996,8 @@
   ],
   "au_emergency_news": [
    {
-    "title": "Breaking: Residents in Perth's south urged to evacuate as bushfire emergency issued - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Fri, 04 Dec 2026 06:59:08 GMT"
+    "title": "Residents in Perth's south urged to evacuate as bushfire emergency issued - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Fri, 04 Dec 2026 08:26:15 GMT"
    },
    {
     "title": "Australian National Weather Forecast - Nine.com.au",
@@ -1012,30 +1012,30 @@
     "pubDate": "Thu, 03 Dec 2026 08:24:47 GMT"
    },
    {
-    "title": "Nepal declares to be dead 3915 people missing after flood - The Australian",
-    "pubDate": "Thu, 03 Dec 2026 11:30:27 GMT"
+    "title": "Sydney bakes in first major heatwave of Australia\u2019s bushfire season - Al Jazeera",
+    "pubDate": "Fri, 04 Dec 2026 03:54:27 GMT"
    },
    {
-    "title": "Australian Emergency Services on Alert as Severe Heatwave Sweeps Country - Tempo.co English",
-    "pubDate": "Thu, 03 Dec 2026 07:32:16 GMT"
+    "title": "LEAVE NOW: Bushfire threatens homes near Kwinana Freeway - PerthNow",
+    "pubDate": "Fri, 04 Dec 2026 06:44:00 GMT"
    },
    {
-    "title": "Australia Heatwave: Sydney Warned to Limit Time Outdoors - FTN news",
-    "pubDate": "Wed, 02 Dec 2026 23:41:21 GMT"
+    "title": "Bushfire Threatens Kwinana Homes and Disrupts Perth Rail Services - www.suaralandak.co.id",
+    "pubDate": "Fri, 04 Dec 2026 08:33:27 GMT"
    },
    {
-    "title": "Australia Heatwave Triggers Garden Care Warning as Temperatures Top 40C - www.suaralandak.co.id",
-    "pubDate": "Thu, 03 Dec 2026 02:32:48 GMT"
+    "title": "Millions of Aussies fry as temps hit 40C - News.com.au",
+    "pubDate": "Fri, 04 Dec 2026 04:08:24 GMT"
    }
   ],
   "au_security_news": [
    {
-    "title": "Inquiry into Military Sexual Violence in the ADF commences - RSL Australia",
-    "pubDate": "Fri, 04 Dec 2026 03:01:28 GMT"
-   },
-   {
     "title": "Australia a big part of Japan\u2019s defence plans - Australian Defence Magazine",
     "pubDate": "Fri, 04 Dec 2026 04:33:12 GMT"
+   },
+   {
+    "title": "Small Yard, High Fence: A National Academic Security Strategy for Australia - Future Campus",
+    "pubDate": "Fri, 04 Dec 2026 07:41:15 GMT"
    },
    {
     "title": "Australia has a plan for quantum-safe security. But how do we know if it's working? - UNSW Sydney",
@@ -1054,8 +1054,8 @@
     "pubDate": "Fri, 04 Dec 2026 04:28:29 GMT"
    },
    {
-    "title": "Small Yard, High Fence: A National Academic Security Strategy for Australia - Future Campus",
-    "pubDate": "Fri, 04 Dec 2026 03:43:49 GMT"
+    "title": "Defence spared major cuts in pivot to autonomous tech - AFR",
+    "pubDate": "Fri, 04 Dec 2026 05:39:00 GMT"
    },
    {
     "title": "Australia: Additional emergency department security officers welcomed - Healthcare Today",
@@ -1096,7 +1096,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-04T07:45:51+00:00",
+  "generated": "2026-12-04T08:45:58+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 22,
   "errors": 0,
@@ -1111,7 +1111,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 4:22 pm EDT on Friday 4 December 2026 for the period until midnight EDT Friday 4 December 2026. Wind Warnings for Friday 4 December Strong Wind Warning for the following area: Eden Coast Cancellation for the following area: Macquarie Coast The next marine wind warn",
-    "fetched_at": "2026-12-04T07:45:39+00:00"
+    "fetched_at": "2026-12-04T08:45:43+00:00"
    },
    {
     "id": "IDN21033",
@@ -1123,19 +1123,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Hunter Forecast District. Issued at 4:05 pm Friday, 4 December 2026. Thunderstorms have eased about the Hunter. This warning is now cancelled. The State Emergency Service advises that people should: * Keep clear of fallen power lines. * Keep clear of c",
-    "fetched_at": "2026-12-04T07:45:39+00:00"
-   },
-   {
-    "id": "IDN21035",
-    "title": "Cancellation of Detailed Severe Thunderstorm Warning",
-    "issued": "",
-    "severity": "info",
-    "ptype": [
-     "flood",
-     "severe_thunderstorm"
-    ],
-    "headline": "IDN21035 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Detailed Severe Thunderstorm Warning For people in Sydney area. Issued at 4:30 pm Friday, 4 December 2026. Thunderstorms have eased about the eastern suburbs of Sydney. Severe thunderstorms are no longer affecting Sydney Newcastle Wollongong and surrounding areas. This warning is now cancelled",
-    "fetched_at": "2026-12-04T07:45:40+00:00"
+    "fetched_at": "2026-12-04T08:45:44+00:00"
    },
    {
     "id": "IDN22001",
@@ -1146,7 +1134,7 @@
      "fire"
     ],
     "headline": "IDN22001 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Lower Central West Plains fire weather district. Issued at 6:55 am EDT on Friday 4 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au and www.bom.gov.au. - Cal",
-    "fetched_at": "2026-12-04T07:45:41+00:00"
+    "fetched_at": "2026-12-04T08:45:44+00:00"
    },
    {
     "id": "IDN36632",
@@ -1157,7 +1145,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing Issued at 12:07 pm Australian Eastern Daylight Time on Friday 4 December 2026 Flood Warning Number: 7 MINOR FLOODING OCCURRING AT WILLARA CROSSING Flood waters along the Paroo River in Queensland continue to extend into New South Wales. Minor flooding is occurring at Willara Cross",
-    "fetched_at": "2026-12-04T07:45:41+00:00"
+    "fetched_at": "2026-12-04T08:45:45+00:00"
    },
    {
     "id": "IDQ20829",
@@ -1168,7 +1156,7 @@
      "flood"
     ],
     "headline": "IDQ20829 Australian Government Bureau of Meteorology Minor Flood Warning for the Lower Condamine River Issued at 10:05 am AEST on Friday 4 December 2026 Flood Warning Number: 3 Warning issue numbers may be out of sequence as a result of system changes, this is warning 5 for this event. MINOR FLOODING EASING AT LOUDOUN BRIDGE River levels along the Lower Condamine River at Loudoun Bridge are expect",
-    "fetched_at": "2026-12-04T07:45:42+00:00"
+    "fetched_at": "2026-12-04T08:45:46+00:00"
    },
    {
     "id": "IDQ20831",
@@ -1179,7 +1167,7 @@
      "flood"
     ],
     "headline": "IDQ20831 Australian Government Bureau of Meteorology Minor Flood Warning for the Upper Balonne River Issued at 11:01 am AEST on Friday 4 December 2026 Flood Warning Number: 2 MINOR FLOODING EXPECTED AT SURAT FRIDAY AFTERNOON, MAY PEAK OVERNIGHT SATURDAY INTO SUNDAY Rainfall over the weekend combined with river level rises and areas of flooding in the Lower Condamine River are causing river level r",
-    "fetched_at": "2026-12-04T07:45:42+00:00"
+    "fetched_at": "2026-12-04T08:45:46+00:00"
    },
    {
     "id": "IDQ20835",
@@ -1190,7 +1178,7 @@
      "flood"
     ],
     "headline": "IDQ20835 Australian Government Bureau of Meteorology Final Flood Warning for the Macintyre River Issued at 4:12 pm AEST on Wednesday 2 December 2026 Flood Warning Number: 3 MINOR FLOODING HAS EASED AT GOONDIWINDI The river level at Goondiwindi fell below the minor flood level during Wednesday afternoon following a minor flood peak Wednesday morning. River level rises are expected along the Macinty",
-    "fetched_at": "2026-12-04T07:45:43+00:00"
+    "fetched_at": "2026-12-04T08:45:47+00:00"
    },
    {
     "id": "IDQ20840",
@@ -1201,7 +1189,7 @@
      "flood"
     ],
     "headline": "IDQ20840 Australian Government Bureau of Meteorology Initial Minor Flood Warning for the Moonie River Issued at 8:05 am AEST on Friday 4 December 2026 Flood Warning Number: 1 MINOR FLOODING POSSIBLE AT FLINTON FROM FRIDAY AFTERNOON Rainfall during last weekend has resulted in river level rises and areas of flooding along the Moonie River upstream of Flinton. Minor flooding is possible at Flinton f",
-    "fetched_at": "2026-12-04T07:45:44+00:00"
+    "fetched_at": "2026-12-04T08:45:48+00:00"
    },
    {
     "id": "IDQ20850",
@@ -1212,7 +1200,7 @@
      "flood"
     ],
     "headline": "IDQ20850 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (QLD) Issued at 12:50 pm AEST on Friday 4 December 2026 Flood Warning Number: 7 MINOR FLOODING LIKELY TO CONTINUE THROUGH THE WEEKEND AT HUNGERFORD Along the Paroo River at Caiwarro, river levels have peaked and are now easing. As these floodwaters flow downstream, minor flooding is occurring and is likely",
-    "fetched_at": "2026-12-04T07:45:44+00:00"
+    "fetched_at": "2026-12-04T08:45:49+00:00"
    },
    {
     "id": "IDQ20855",
@@ -1223,7 +1211,7 @@
      "flood"
     ],
     "headline": "IDQ20855 Australian Government Bureau of Meteorology Moderate Flood Warning for the Bulloo River Issued at 11:43 am AEST on Friday 4 December 2026 Flood Warning Number: 8 Warning issue numbers may be out of sequence as a result of system changes, this is warning 9 for this event. MODERATE FLOODING AT THARGOMINDAH MAY CONTINUE UNTIL AT LEAST SUNDAY Moderate flooding has peaked at Thargomindah durin",
-    "fetched_at": "2026-12-04T07:45:45+00:00"
+    "fetched_at": "2026-12-04T08:45:50+00:00"
    },
    {
     "id": "IDQ20860",
@@ -1234,7 +1222,7 @@
      "flood"
     ],
     "headline": "IDQ20860 Australian Government Bureau of Meteorology Final Flood Warning for the Barcoo River and Cooper Creek Issued at 1:50 pm AEST on Wednesday 2 December 2026 Flood Warning Number: 38 MINOR FLOODING HAS NOW EASED AT WINDORAH AND RETREAT Along the Barcoo River, minor flooding has now eased at Retreat and along the Copper Creek at Windorah. Barcoo River downstream of Isisford: Minor flooding has",
-    "fetched_at": "2026-12-04T07:45:45+00:00"
+    "fetched_at": "2026-12-04T08:45:51+00:00"
    },
    {
     "id": "IDQ20865",
@@ -1245,7 +1233,7 @@
      "flood"
     ],
     "headline": "IDQ20865 Australian Government Bureau of Meteorology Final Flood Warning for the Diamantina River Issued at 1:46 pm AEST on Thursday 3 December 2026 Flood Warning Number: 5 FLOODING HAS EASED BELOW THE CAUSEWAY AT DIAMANTINA LAKES Flooding has eased along the Diamantina River below the level of the Springvale Diamantina Lakes Road Causeway. River level rises are expected along the Diamantina River",
-    "fetched_at": "2026-12-04T07:45:46+00:00"
+    "fetched_at": "2026-12-04T08:45:52+00:00"
    },
    {
     "id": "IDT20100",
@@ -1257,7 +1245,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Friday 4 December 2026 for the period until midnight EDT Saturday 5 December 2026. Wind Warnings for Friday 4 December Gale Warning for the following areas: Banks Strait and Franklin Sound, East of Flinders Island, South East Coast and South West Coast Strong Wind",
-    "fetched_at": "2026-12-04T07:45:46+00:00"
+    "fetched_at": "2026-12-04T08:45:53+00:00"
    },
    {
     "id": "IDV20600",
@@ -1269,7 +1257,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 6:11 pm EDT on Friday 4 December 2026 for the period until midnight EDT Saturday 5 December 2026. Wind Warnings for Friday 4 December Strong Wind Warning for the following areas: Central Coast, Central Gippsland Coast and East Gippsland Coast Cancellation for the following area:",
-    "fetched_at": "2026-12-04T07:45:47+00:00"
+    "fetched_at": "2026-12-04T08:45:53+00:00"
    },
    {
     "id": "IDV36810",
@@ -1280,7 +1268,7 @@
      "flood"
     ],
     "headline": "IDV36810 Australian Government Bureau of Meteorology Minor Flood Warning for the Loddon River Issued at 12:39 pm Australian Eastern Daylight Time on Friday 4 December 2026 Flood Warning Number: 9 Warning issue numbers may be out of sequence as a result of system changes, this is warning 10 for this event. MINOR FLOODING POSSIBLE AT APPIN SOUTH FROM FRIDAY EVENING Minor flooding is easing along the",
-    "fetched_at": "2026-12-04T07:45:48+00:00"
+    "fetched_at": "2026-12-04T08:45:54+00:00"
    },
    {
     "id": "IDV36820",
@@ -1291,7 +1279,7 @@
      "flood"
     ],
     "headline": "IDV36820 Australian Government Bureau of Meteorology Moderate Flood Warning for the Avoca River Issued at 4:18 pm Australian Eastern Daylight Time on Friday 4 December 2026 Flood Warning Number: 15 Warning issue numbers may be out of sequence as a result of system changes, this is warning 17 for this event. QUAMBATOOK MAY PEAK AROUND THE MODERATE FLOOD LEVEL SATURDAY MORNING Moderate to locally he",
-    "fetched_at": "2026-12-04T07:45:48+00:00"
+    "fetched_at": "2026-12-04T08:45:54+00:00"
    },
    {
     "id": "IDW20100",
@@ -1303,7 +1291,20 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 1:01 pm WST on Friday 4 December 2026 for the period until midnight WST Saturday 5 December 2026. Wind Warnings for Friday 4 December Strong Wind Warning for the following areas: Perth Local Waters, Lancelin Coast, Perth Coast and Bunbury Geographe Coast Wind Warnings ",
-    "fetched_at": "2026-12-04T07:45:49+00:00"
+    "fetched_at": "2026-12-04T08:45:55+00:00"
+   },
+   {
+    "id": "IDW21033",
+    "title": "Severe Thunderstorm Warning",
+    "issued": "",
+    "severity": "high",
+    "ptype": [
+     "flood",
+     "severe_thunderstorm",
+     "wind"
+    ],
+    "headline": "IDW21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS For people in parts of Gascoyne, Goldfields and South Interior districts. Issued at 3:56 pm Friday, 4 December 2026. Damaging winds with thunderstorms inland Weather Situation: Gusty thunderstorms have developed throughout the inland and will continue into the ea",
+    "fetched_at": "2026-12-04T08:45:56+00:00"
    },
    {
     "id": "IDW30000",
@@ -1314,7 +1315,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the North Midlands fire weather district. Issued at 3:54 am WST on Friday 4 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and www.bo",
-    "fetched_at": "2026-12-04T07:45:49+00:00"
+    "fetched_at": "2026-12-04T08:45:56+00:00"
    },
    {
     "id": "IDW30100",
@@ -1325,7 +1326,7 @@
      "fire"
     ],
     "headline": "IDW30100 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Watheroo, Lockwood, Mortlock and Avon fire weather districts. Issued at 2:05 pm WST on Friday 4 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emerge",
-    "fetched_at": "2026-12-04T07:45:50+00:00"
+    "fetched_at": "2026-12-04T08:45:57+00:00"
    },
    {
     "id": "IDY21030",
@@ -1337,7 +1338,7 @@
      "marine"
     ],
     "headline": "IDY21030 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0536UTC 4 December 2026 GALE WIND WARNING 4 FOR WESTERN, SOUTHEASTERN AND SOUTHERN AREAS SITUATION AT 040600UTC Vigorous flow associated with low 949hPa near 58S145E. Forecast low 952hPa near 58S146E at 041200UTC, low 954hPa near 58S149E at 041800UTC,",
-    "fetched_at": "2026-12-04T07:45:51+00:00"
+    "fetched_at": "2026-12-04T08:45:57+00:00"
    },
    {
     "id": "IDY28000",
@@ -1346,11 +1347,16 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:26 pm EDT Friday on 04 December 2026 A trough crossing the New South Wales state is bringing with it a southerly change and convective activity. Mid to high level cloud can be seen through central Western Australia associated with a heat trough. A high pressure ridge",
-    "fetched_at": "2026-12-04T07:45:51+00:00"
+    "fetched_at": "2026-12-04T08:45:58+00:00"
    }
   ]
  },
  "iaea": [
+  {
+   "title": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
+   "link": "http://www.iaea.org/newscenter/pressreleases/iaea-completes-international-physical-protection-advisory-service-mission-in-thailand",
+   "pubDate": "Fri, 04 Dec 26 11:00:00 +0100"
+  },
   {
    "title": "IAEA Mission says Italy is Committed to Improving Regulatory Framework for Nuclear and Radiation Safety",
    "link": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-says-italy-is-committed-to-improving-regulatory-framework-for-nuclear-and-radiation-safety",
@@ -1405,11 +1411,6 @@
    "title": "IAEA and Urenco Renew Partnership on Workforce Development, with Total Contributions Exceeding \u20ac1 Million",
    "link": "http://www.iaea.org/newscenter/news/iaea-and-urenco-renew-partnership-on-workforce-development-with-total-contributions-exceeding-eur1-million",
    "pubDate": "Tue, 01 Dec 26 06:00:00 +0100"
-  },
-  {
-   "title": "IAEA and Urenco Renew Partnership on Workforce Development, with Total Contributions Exceeding \u20ac1 Million",
-   "link": "http://www.iaea.org/newscenter/news/iaea-and-urenco-renew-partnership-on-workforce-development-with-total-contributions-exceeding-eur1-million",
-   "pubDate": "Tue, 01 Dec 26 06:00:00 +0100"
   }
  ],
  "humanitarian_watch": {
@@ -1450,6 +1451,11 @@
     "title": "World News in Brief: T\u00fcrk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
     "pubDate": "Mon, 30 Nov 2026 12:00:00 +0000",
     "source": "UN News"
+   },
+   {
+    "title": "World Vision New Zealand: To Stay or Move With Dignity - Mapping Protections for Pacific Peoples Displaced by Disasters Across Borders (May 2026)",
+    "pubDate": "Fri, 04 Dec 2026 06:35:22 +0000",
+    "source": "ReliefWeb"
    }
   ],
   "errors": []

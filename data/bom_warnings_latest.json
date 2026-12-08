@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-08T10:46:03+00:00",
+ "generated": "2026-12-08T11:46:00+00:00",
  "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
- "count": 25,
+ "count": 24,
  "errors": 0,
  "warnings": [
   {
@@ -13,8 +13,8 @@
     "wind",
     "marine"
    ],
-   "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 4:56 pm EDT on Tuesday 8 December 2026 for the period until midnight EDT Wednesday 9 December 2026. Wind Warnings for Tuesday 8 December Strong Wind Warning for the following areas: Hunter Coast, Sydney Coast, Illawarra Coast and Batemans Coast Wind Warnings for Wednesday ",
-   "fetched_at": "2026-12-08T10:45:47+00:00"
+   "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 10:00 pm EDT on Tuesday 8 December 2026 for the period until midnight EDT Wednesday 9 December 2026. Wind Warnings for Tuesday 8 December Strong Wind Warning for the following areas: Hunter Coast, Sydney Coast, Illawarra Coast and Batemans Coast Wind Warnings for Wednesday",
+   "fetched_at": "2026-12-08T11:45:46+00:00"
   },
   {
    "id": "IDN22000",
@@ -25,7 +25,7 @@
     "fire"
    ],
    "headline": "IDN22000 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Greater Sydney Region and Illawarra/Shoalhaven fire weather districts. Issued at 3:55 pm EDT on Tuesday 8 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au an",
-   "fetched_at": "2026-12-08T10:45:48+00:00"
+   "fetched_at": "2026-12-08T11:45:46+00:00"
   },
   {
    "id": "IDN28522",
@@ -36,7 +36,7 @@
     "marine"
    ],
    "headline": "IDN28522 Australian Government Bureau of Meteorology New South Wales Cancellation of Hazardous Surf Warning for New South Wales Issued at 4:55 pm EDT on Tuesday 8 December 2026 for the period until midnight EDT Tuesday 8 December 2026. Hazardous surf conditions have now eased. Tuesday 8 December Cancellation for: Hunter Coast No further warnings will be issued for this event, but the situation wil",
-   "fetched_at": "2026-12-08T10:45:49+00:00"
+   "fetched_at": "2026-12-08T11:45:47+00:00"
   },
   {
    "id": "IDN36632",
@@ -47,19 +47,18 @@
     "flood"
    ],
    "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing Issued at 1:29 pm Australian Eastern Daylight Time on Monday 7 December 2026 Flood Warning Number: 8 MINOR FLOODING OCCURRING AT WILLARA CROSSING Flood waters along the Paroo River in Queensland continue to extend into New South Wales. A flood peak has observed along the upstream ",
-   "fetched_at": "2026-12-08T10:45:49+00:00"
+   "fetched_at": "2026-12-08T11:45:47+00:00"
   },
   {
    "id": "IDQ20085",
    "title": "Queensland",
    "issued": "",
-   "severity": "low",
+   "severity": "info",
    "ptype": [
-    "wind",
     "marine"
    ],
-   "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Updated Marine Wind Warning Summary for Queensland Issued at 3:00 pm EST on Tuesday 8 December 2026 for the period until midnight EST Tuesday 8 December 2026. Wind Warnings for Tuesday 8 December Strong Wind Warning for the following areas: K'gari Coast, Sunshine Coast Waters and Gold Coast Waters Cancellation for the following areas:",
-   "fetched_at": "2026-12-08T10:45:50+00:00"
+   "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 9:00 pm EST on Tuesday 8 December 2026 for the period until midnight EST Tuesday 8 December 2026. Wind Warnings for Tuesday 8 December Cancellation for the following areas: K'gari Coast, Sunshine Coast Waters and Gold Coast Waters The next Marine Wind Warning Summary will be issued ",
+   "fetched_at": "2026-12-08T11:45:48+00:00"
   },
   {
    "id": "IDQ20831",
@@ -70,7 +69,7 @@
     "flood"
    ],
    "headline": "IDQ20831 Australian Government Bureau of Meteorology Minor Flood Warning for the Upper Balonne River Issued at 11:48 am AEST on Tuesday 8 December 2026 Flood Warning Number: 6 MINOR FLOODING EASING AT SURAT Minor flooding is easing along the Balonne River at Surat, following a minor flood peak on Sunday morning. Downstream, the flood peak has passed through Weribone and is now approaching Warroo. ",
-   "fetched_at": "2026-12-08T10:45:50+00:00"
+   "fetched_at": "2026-12-08T11:45:49+00:00"
   },
   {
    "id": "IDQ20840",
@@ -81,7 +80,7 @@
     "flood"
    ],
    "headline": "IDQ20840 Australian Government Bureau of Meteorology Minor Flood Warning for the Moonie River Issued at 8:01 am AEST on Tuesday 8 December 2026 Flood Warning Number: 5 MINOR FLOODING OCCURRING AT NINDIGULLY The flood peak along the Moonie River is around Nindigully, where minor flooding is occurring. Moonie River downstream of Flinton: Minor flooding is occurring at Nindigully. The Moonie River at",
-   "fetched_at": "2026-12-08T10:45:51+00:00"
+   "fetched_at": "2026-12-08T11:45:49+00:00"
   },
   {
    "id": "IDQ20850",
@@ -92,7 +91,7 @@
     "flood"
    ],
    "headline": "IDQ20850 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (QLD) Issued at 10:43 am AEST on Monday 7 December 2026 Flood Warning Number: 9 MINOR FLOODING OCCURRING AT HUNGERFORD Minor flooding is slowly easing along the Paroo River at Hungerford, following a minor flood peak during Saturday. The river levels at Hungerford may remain above the minor flood level ove",
-   "fetched_at": "2026-12-08T10:45:51+00:00"
+   "fetched_at": "2026-12-08T11:45:50+00:00"
   },
   {
    "id": "IDQ20855",
@@ -103,7 +102,7 @@
     "flood"
    ],
    "headline": "IDQ20855 Australian Government Bureau of Meteorology Final Flood Warning for the Bulloo River Issued at 3:14 pm AEST on Monday 7 December 2026 Flood Warning Number: 11 Warning issue numbers may be out of sequence as a result of system changes, this is warning 12 for this event. FLOODING EASED AT THARGOMINDAH The Bulloo River at Thargomindah fell below the minor flood level on Monday morning. Furth",
-   "fetched_at": "2026-12-08T10:45:52+00:00"
+   "fetched_at": "2026-12-08T11:45:50+00:00"
   },
   {
    "id": "IDQ21033",
@@ -115,7 +114,7 @@
     "severe_thunderstorm"
    ],
    "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Central Highlands and Coalfields and Maranoa and Warrego Forecast Districts. Issued at 8:33 pm Tuesday, 8 December 2026. Thunderstorms have weakened in the southern interior. Weather Situation: A trough positioned over central to southern Queensland is",
-   "fetched_at": "2026-12-08T10:45:53+00:00"
+   "fetched_at": "2026-12-08T11:45:51+00:00"
   },
   {
    "id": "IDS20201",
@@ -126,8 +125,8 @@
     "wind",
     "marine"
    ],
-   "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 3:30 pm CDT on Tuesday 8 December 2026 for the period until midnight CDT Wednesday 9 December 2026. Wind Warnings for Wednesday 9 December Strong Wind Warning for the following areas: Spencer Gulf and Lower South East Coast The next marine wind warning summary will be issu",
-   "fetched_at": "2026-12-08T10:45:53+00:00"
+   "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 9:30 pm CDT on Tuesday 8 December 2026 for the period until midnight CDT Wednesday 9 December 2026. Wind Warnings for Wednesday 9 December Strong Wind Warning for the following areas: Spencer Gulf and Lower South East Coast The next marine wind warning summary will be issu",
+   "fetched_at": "2026-12-08T11:45:52+00:00"
   },
   {
    "id": "IDT20100",
@@ -138,8 +137,8 @@
     "wind",
     "marine"
    ],
-   "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Tuesday 8 December 2026 for the period until midnight EDT Wednesday 9 December 2026. Wind Warnings for Tuesday 8 December Strong Wind Warning for the following areas: Frederick Henry Bay and Norfolk Bay, Storm Bay, Channel, Far North West Coast, Central North Coas",
-   "fetched_at": "2026-12-08T10:45:54+00:00"
+   "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Tuesday 8 December 2026 for the period until midnight EDT Wednesday 9 December 2026. Wind Warnings for Tuesday 8 December Strong Wind Warning for the following areas: Far North West Coast, Central North Coast, Banks Strait and Franklin Sound, East of Flinders Isl",
+   "fetched_at": "2026-12-08T11:45:52+00:00"
   },
   {
    "id": "IDT21037",
@@ -150,8 +149,8 @@
     "severe_weather",
     "wind"
    ],
-   "headline": "IDT21037 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Weather Warning for DAMAGING WINDS For people in Furneaux Islands and parts of Western, Upper Derwent Valley, South East, North West Coast, Central North, Central Plateau and Midlands Forecast Districts. Issued at 4:34 pm Tuesday, 8 December 2026. Damaging winds about central and southern parts of the ",
-   "fetched_at": "2026-12-08T10:45:54+00:00"
+   "headline": "IDT21037 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Weather Warning for DAMAGING WINDS For people in Furneaux Islands and parts of Western, Upper Derwent Valley, South East, North West Coast, Central North, Central Plateau and Midlands Forecast Districts. Issued at 10:10 pm Tuesday, 8 December 2026. Damaging winds about central and southern parts of the",
+   "fetched_at": "2026-12-08T11:45:53+00:00"
   },
   {
    "id": "IDT29000",
@@ -159,8 +158,8 @@
    "issued": "",
    "severity": "medium",
    "ptype": [],
-   "headline": "IDT29000 Australian Government Bureau of Meteorology Tasmania Warning to Sheep Graziers for the Upper Derwent Valley and South East forecast districts. Issued at 4:45 pm EDT on Tuesday 8 December 2026. Sheep graziers are warned that cold temperatures, showers and westerly winds are expected during Wednesday. Areas likely to be affected include parts of the Upper Derwent Valley and South East forec",
-   "fetched_at": "2026-12-08T10:45:55+00:00"
+   "headline": "IDT29000 Australian Government Bureau of Meteorology Tasmania Warning to Sheep Graziers for the Upper Derwent Valley and South East forecast districts. Issued at 10:07 pm EDT on Tuesday 8 December 2026. Sheep graziers are warned that cold temperatures, showers and westerly winds are expected during Wednesday. Areas likely to be affected include parts of the Upper Derwent Valley and South East fore",
+   "fetched_at": "2026-12-08T11:45:53+00:00"
   },
   {
    "id": "IDV20600",
@@ -171,8 +170,8 @@
     "wind",
     "marine"
    ],
-   "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 4:15 pm EDT on Tuesday 8 December 2026 for the period until midnight EDT Wednesday 9 December 2026. Wind Warnings for Tuesday 8 December Strong Wind Warning for the following areas: Central Coast, Central Gippsland Coast and East Gippsland Coast Wind Warnings for Wednesday 9 Dec",
-   "fetched_at": "2026-12-08T10:45:56+00:00"
+   "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 10:00 pm EDT on Tuesday 8 December 2026 for the period until midnight EDT Wednesday 9 December 2026. Wind Warnings for Tuesday 8 December Strong Wind Warning for the following areas: Central Gippsland Coast and East Gippsland Coast Cancellation for the following area: Central Co",
+   "fetched_at": "2026-12-08T11:45:54+00:00"
   },
   {
    "id": "IDV36810",
@@ -183,7 +182,7 @@
     "flood"
    ],
    "headline": "IDV36810 Australian Government Bureau of Meteorology Minor Flood Warning for the Loddon River Issued at 2:45 pm Australian Eastern Daylight Time on Tuesday 8 December 2026 Flood Warning Number: 13 Warning issue numbers may be out of sequence as a result of system changes, this is warning 14 for this event. MINOR FLOODING OCCURRING AT APPIN SOUTH Minor flooding is occurring along the Loddon River a",
-   "fetched_at": "2026-12-08T10:45:56+00:00"
+   "fetched_at": "2026-12-08T11:45:55+00:00"
   },
   {
    "id": "IDW20100",
@@ -194,8 +193,8 @@
     "wind",
     "marine"
    ],
-   "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 1:01 pm WST on Tuesday 8 December 2026 for the period until midnight WST Wednesday 9 December 2026. Wind Warnings for Wednesday 9 December Strong Wind Warning for the following area: Pilbara Coast West The next marine wind warning summary will be issued by 7:01 pm WST ",
-   "fetched_at": "2026-12-08T10:45:57+00:00"
+   "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Tuesday 8 December 2026 for the period until midnight WST Wednesday 9 December 2026. Wind Warnings for Wednesday 9 December Strong Wind Warning for the following area: Pilbara Coast West The next marine wind warning summary will be issued by 1:01 am WST ",
+   "fetched_at": "2026-12-08T11:45:55+00:00"
   },
   {
    "id": "IDW21033",
@@ -207,7 +206,7 @@
     "severe_thunderstorm"
    ],
    "headline": "IDW21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY RAINFALL For people in South Coastal and parts of South West and Great Southern districts. Issued at 6:38 pm Tuesday, 8 December 2026. Severe thunderstorms in parts of the south west. Weather Situation: Severe thunderstorms are developing in a hot unstable airmass on an i",
-   "fetched_at": "2026-12-08T10:45:57+00:00"
+   "fetched_at": "2026-12-08T11:45:56+00:00"
   },
   {
    "id": "IDW30000",
@@ -218,7 +217,7 @@
     "fire"
    ],
    "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Ashburton Coast and Exmouth Gulf Coast fire weather districts. Issued at 3:15 pm WST on Tuesday 8 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emer",
-   "fetched_at": "2026-12-08T10:45:58+00:00"
+   "fetched_at": "2026-12-08T11:45:56+00:00"
   },
   {
    "id": "IDY21070",
@@ -230,19 +229,7 @@
     "marine"
    ],
    "headline": "IDY21070 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0526UTC 8 December 2026 GALE WARNING 8 FOR WESTERN, SOUTHEASTERN AND SOUTHERN AREAS SITUATION AT 080600UTC Vigorous westerly flow. AREA AFFECTED Bounded by 52S125E 51S138E 46S137E 48S130E 52S125E. FORECAST Westerly quarter winds 30/40 knots. Winds eas",
-   "fetched_at": "2026-12-08T10:45:59+00:00"
-  },
-  {
-   "id": "IDY21080",
-   "title": "High Seas Weather Warning for METAREA 10",
-   "issued": "",
-   "severity": "medium",
-   "ptype": [
-    "wind",
-    "marine"
-   ],
-   "headline": "IDY21080 40:2:1:04:55S125E35050:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2306UTC 7 December 2026 FINAL GALE WARNING 9 FOR SOUTHEASTERN AREA SITUATION AT 080000UTC Vigorous westerly flow. AREA AFFECTED Bounded by 43.5S146E 45S146E 45S150E 43.5S150E 43.5S146E. FORECAST Westerly quarter winds 30/40 knots. Winds easing below 3",
-   "fetched_at": "2026-12-08T10:46:00+00:00"
+   "fetched_at": "2026-12-08T11:45:57+00:00"
   },
   {
    "id": "IDY21090",
@@ -254,7 +241,7 @@
     "marine"
    ],
    "headline": "IDY21090 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0520UTC 8 December 2026 GALE WARNING 10 FOR SOUTHERN AREA SITUATION AT 080600UTC Vigorous flow associated with a low 963hPa near 60S144E. Forecast low 961hPa near 59S145E at 081200UTC, low 960hPa near 58S146E at 081800UTC, low 960hPa near 57S148E at 0",
-   "fetched_at": "2026-12-08T10:46:00+00:00"
+   "fetched_at": "2026-12-08T11:45:58+00:00"
   },
   {
    "id": "IDY21091",
@@ -266,7 +253,7 @@
     "marine"
    ],
    "headline": "IDY21091 40:2:1:04:55S125E35050:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0511UTC 8 December 2026 GALE WARNING 11 FOR SOUTHEASTERN AREA SITUATION AT 080600UTC Vigorous westerly flow developing. AREA AFFECTED Bounded by 39S147E 41S146E 41S152E 38S151E 39S147E. FORECAST Westerly quarter winds 30/40 knots developing by 090300U",
-   "fetched_at": "2026-12-08T10:46:01+00:00"
+   "fetched_at": "2026-12-08T11:45:58+00:00"
   },
   {
    "id": "IDY21092",
@@ -278,7 +265,7 @@
     "marine"
    ],
    "headline": "IDY21092 40:2:1:04:55S125E35050:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0514UTC 8 December 2026 GALE WARNING 12 FOR SOUTHEASTERN AREA SITUATION AT 080600UTC Vigorous westerly flow developing. AREA AFFECTED Bounded by 43.5S146E 45S148E 45S151E 43S150E 43.5S146E. FORECAST Westerly quarter winds 30/40 knots developing by 090",
-   "fetched_at": "2026-12-08T10:46:02+00:00"
+   "fetched_at": "2026-12-08T11:45:59+00:00"
   },
   {
    "id": "IDY28000",
@@ -287,7 +274,7 @@
    "severity": "low",
    "ptype": [],
    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:45 pm EDT Tuesday on 08 December 2026 A heat trough along the west coast of Western Australia extends north before turning into the interior of that state. Another heat trough extends from northern New South Wales into the Northern Territory. Associated thunderstorms",
-   "fetched_at": "2026-12-08T10:46:02+00:00"
+   "fetched_at": "2026-12-08T11:45:59+00:00"
   }
  ]
 }

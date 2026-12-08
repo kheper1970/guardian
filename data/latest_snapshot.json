@@ -1,6 +1,14 @@
 {
- "collected_utc": "2026-12-08T01:45:01.873499+00:00",
+ "collected_utc": "2026-12-08T02:45:02.086302+00:00",
  "earthquakes": [
+  {
+   "mag": 5,
+   "place": "180 km SE of Hihifo, Tonga",
+   "time": 1796693331251,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx6",
+   "type": "earthquake"
+  },
   {
    "mag": 5,
    "place": "18 km NNE of Labuan Lombok, Indonesia",
@@ -117,6 +125,11 @@
   "alerts_recent": [
    {
     "id": "K04W",
+    "issued": "2026-11-10 03:02:27.917",
+    "message": "Space Weather Message Code: WARK04\r\nSerial Number: 5453\r\nIssue Time: 2026 Nov 10 0302 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5452\nValid From: 2026 Nov 09 0556 UTC\nNow Valid Until: 2026 Nov 10 1200 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impact"
+   },
+   {
+    "id": "K04W",
     "issued": "2026-11-09 17:55:46.807",
     "message": "Space Weather Message Code: WARK04\r\nSerial Number: 5452\r\nIssue Time: 2026 Nov 09 1755 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5451\nValid From: 2026 Nov 09 0556 UTC\nNow Valid Until: 2026 Nov 10 0600 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impact"
    },
@@ -134,11 +147,6 @@
     "id": "EF3A",
     "issued": "2026-11-08 23:24:59.403",
     "message": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3769\r\nIssue Time: 2026 Nov 08 2324 UTC\r\n\r\nALERT: Electron 2MeV Integral Flux exceeded 1,000pfu \nThreshold Reached: 2026 Nov 08 2245 UTC\nStation: GOES-19\nComment: "
-   },
-   {
-    "id": "K05A",
-    "issued": "2026-11-08 02:03:49.380",
-    "message": "Space Weather Message Code: ALTK05\r\nSerial Number: 2062\r\nIssue Time: 2026 Nov 08 0203 UTC\r\n\r\nALERT: Geomagnetic K-index of 5 \nThreshold Reached: 2026 Nov 08 0203 UTC\nSynoptic Period: 0000-0300\nActive Warning: YES\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area o"
    }
   ]
  },
@@ -211,7 +219,7 @@
     "time_uncertainty": "< 00:01"
    }
   ],
-  "upcoming_count": 19,
+  "upcoming_count": 20,
   "upcoming": [
    {
     "name": "(2026 XO2)",
@@ -342,6 +350,19 @@
     "velocity_kph": 15478,
     "h": 27.72,
     "time_uncertainty": "< 00:01"
+   },
+   {
+    "name": "(2026 XS2)",
+    "designation": "2026 XS2",
+    "approach_utc": "2026-Dec-12 17:09",
+    "diameter_min_m": 10,
+    "diameter_max_m": 23,
+    "hazardous": false,
+    "miss_km": 2513384,
+    "miss_au": 0.0168009327675265,
+    "velocity_kph": 31263,
+    "h": 27.06,
+    "time_uncertainty": "00:05"
    },
    {
     "name": "(2025 XN6)",
@@ -566,137 +587,9 @@
   "total_us_volcanoes": 161
  },
  "gvp_weekly": {
-  "volcanoes": [
-   {
-    "volcano": "Ioto (Japan)",
-    "week": "19 November-25 November 2026",
-    "status": "New Eruptive Activity"
-   },
-   {
-    "volcano": "Pelorus Reef (Tonga)",
-    "week": "19 November-25 November 2026",
-    "status": "New Eruptive Activity"
-   },
-   {
-    "volcano": "Ahyi (United States)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Aira (Japan)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Ambrym (Vanuatu)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Dukono (Indonesia)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Great Sitkin (United States)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Ibu (Indonesia)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Kanlaon (Philippines)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Karangetang (Indonesia)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "K\u012blauea (United States)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Krakatau (Indonesia)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Krasheninnikov (Russia)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Lewotolok (Indonesia)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Mayon (Philippines)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Merapi (Indonesia)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Nevados de Chill\u00e1n (Chile)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Nyamulagira (DR Congo)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Popocat\u00e9petl (Mexico)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Purac\u00e9 (Colombia)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Sabancaya (Peru)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Semeru (Indonesia)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Sheveluch (Russia)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Suwanosejima (Japan)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Telica (Nicaragua)",
-    "week": "19 November-25 November 2026",
-    "status": "Continuing Eruptive Activity"
-   }
-  ],
-  "report_week": "19 November-25 November 2026",
-  "snapshot_utc": "2026-12-02T21:58:08+00:00",
-  "count": 25,
-  "new_activity_count": 2
+  "volcanoes": [],
+  "report_week": null,
+  "error": "no wayback snapshot available"
  },
  "reliefweb": {
   "disasters": [
@@ -779,121 +672,7 @@
  },
  "nhc_storms": [],
  "eonet": {
-  "open_total": 24,
-  "tracked": [
-   {
-    "title": "Tropical Cyclone Xavier",
-    "categories": [
-     "Severe Storms"
-    ],
-    "date": "2026-12-05T00:00:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868"
-   },
-   {
-    "title": "Tropical Cyclone Bertrand",
-    "categories": [
-     "Severe Storms"
-    ],
-    "date": "2026-12-07T18:00:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869"
-   },
-   {
-    "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-12-02T08:15:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866"
-   },
-   {
-    "title": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-12-01T10:16:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26865"
-   },
-   {
-    "title": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-12-01T08:58:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26867"
-   },
-   {
-    "title": "Wildfire Dugger, Cleburne, Alabama",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-11-25T10:43:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791"
-   },
-   {
-    "title": "Wildfire Bagley, Lafayette, Mississippi",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-11-24T10:44:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792"
-   },
-   {
-    "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-11-24T08:15:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793"
-   },
-   {
-    "title": "Wildfire Little Ridge, Highland, Virginia",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-11-21T23:15:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661"
-   },
-   {
-    "title": "Wildfire White Oak Flat, Alleghany, Virginia",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-11-20T13:16:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662"
-   },
-   {
-    "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-11-18T14:11:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568"
-   },
-   {
-    "title": "Prescribed Fire 2027 TXTMR HFR RX, Matagorda, Texas",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-11-18T09:44:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26569"
-   },
-   {
-    "title": "Prescribed Fire OAK Compartment 29 RX, Bibb, Alabama",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-11-18T09:18:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26571"
-   },
-   {
-    "title": "Prescribed Fire rx-Lapham Good Oak 2026, Waukesha, Wisconsin",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-11-18T08:47:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26572"
-   }
-  ]
+  "error": "TimeoutError: The read operation timed out"
  },
  "nuclear_news": [
   {
@@ -966,11 +745,27 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Driver charged over fatal crash into Launceston food court",
+    "pubDate": "Tue, 08 Dec 2026 02:21:09 +0000"
+   },
+   {
+    "title": "How to watch and follow Test cricket this summer with all the start times",
+    "pubDate": "Tue, 08 Dec 2026 02:10:26 +0000"
+   },
+   {
+    "title": "I'm learning that healing from cancer is a journey in itself",
+    "pubDate": "Tue, 08 Dec 2026 02:00:29 +0000"
+   },
+   {
+    "title": "Takashi Murakami combines manga with traditional techniques in new show",
+    "pubDate": "Tue, 08 Dec 2026 01:52:55 +0000"
+   },
+   {
     "title": "Man remanded in custody over alleged DV murder in Brisbane CBD",
     "pubDate": "Tue, 08 Dec 2026 01:24:47 +0000"
    },
    {
-    "title": "Breaking: Murderer Robert Crawford appeals his conviction",
+    "title": "Former RAAF pilot appeals conviction for staging murder as a lawnmower accident",
     "pubDate": "Tue, 08 Dec 2026 01:23:14 +0000"
    },
    {
@@ -986,24 +781,8 @@
     "pubDate": "Tue, 08 Dec 2026 00:49:33 +0000"
    },
    {
-    "title": "Man charged after allegedly hiring private eye as part of Chinese spy plot",
+    "title": "Man to be charged after allegedly hiring private eye as part of Chinese spy plot",
     "pubDate": "Tue, 08 Dec 2026 00:46:12 +0000"
-   },
-   {
-    "title": "Breaking: Dezi Freeman's wife expected to give evidence at coronial inquest",
-    "pubDate": "Tue, 08 Dec 2026 00:38:25 +0000"
-   },
-   {
-    "title": "Japanese residents suing over data centre built 11m from their home",
-    "pubDate": "Tue, 08 Dec 2026 00:36:33 +0000"
-   },
-   {
-    "title": "Home approval spike near Olympic sites could push out low-income locals",
-    "pubDate": "Tue, 08 Dec 2026 00:01:27 +0000"
-   },
-   {
-    "title": "New Banksy graffiti pays tribute to Michael Caine",
-    "pubDate": "Mon, 07 Dec 2026 23:57:49 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -1013,6 +792,10 @@
    },
    {
     "title": "AYRES RD, CLIFDEN",
+    "category": "Advice"
+   },
+   {
+    "title": "BALDERSLEIGH RD, BALDERSLEIGH NSW",
     "category": "Advice"
    },
    {
@@ -1033,6 +816,10 @@
    },
    {
     "title": "GOOLMA RD, BODANGORA",
+    "category": "Advice"
+   },
+   {
+    "title": "NEWELL HWY, BUNDURE",
     "category": "Advice"
    },
    {
@@ -1060,31 +847,23 @@
     "category": "Advice"
    },
    {
-    "title": "THORNTON RD, CATHUNDRAL",
-    "category": "Advice"
+    "title": "ANNANGROVE RD, KENTHURST",
+    "category": "Not Applicable"
    },
    {
     "title": "BALLENGARA BRANSDON RD, TELEGRAPH POINT",
     "category": "Not Applicable"
    },
    {
+    "title": "BELMORE FALLS RD, ROBERTSON",
+    "category": "Not Applicable"
+   },
+   {
+    "title": "COWELL ST, DORA CREEK",
+    "category": "Not Applicable"
+   },
+   {
     "title": "CULTOWA LANE, CANOWINDRA",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "GUMBLE RD, GUMBLE",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "NEW ENGLAND HWY, DUNDEE",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "OCONNELL RD, KELSO",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "OLD COAST RD, KUNDABUNG",
     "category": "Not Applicable"
    }
   ],
@@ -1126,12 +905,12 @@
     "pubDate": "Mon, 07 Dec 2026 01:00:48 GMT"
    },
    {
-    "title": "Be prepared for natural disasters and emergencies - Diabetes Australia",
-    "pubDate": "Mon, 07 Dec 2026 03:32:50 GMT"
+    "title": "Ring\u2019s AI bushfire alert tool hits Australia after inventor\u2019s California wildfire near-miss - The Australian",
+    "pubDate": "Mon, 07 Dec 2026 19:33:04 GMT"
    },
    {
-    "title": "Ring\u2019s AI bushfire alert tool hits Australia after inventor\u2019s California wildfire near-miss - The Australian",
-    "pubDate": "Mon, 07 Dec 2026 19:03:04 GMT"
+    "title": "Be prepared for natural disasters and emergencies - Diabetes Australia",
+    "pubDate": "Mon, 07 Dec 2026 03:32:50 GMT"
    },
    {
     "title": "Human Rights Must Guide Disaster Recovery, National Report Warns - Northern Rivers Times",
@@ -1164,28 +943,28 @@
     "pubDate": "Mon, 07 Dec 2026 19:00:00 GMT"
    },
    {
-    "title": "REDARC begins production of Redback IFV electronics - Australian Defence Magazine",
-    "pubDate": "Tue, 08 Dec 2026 00:21:14 GMT"
+    "title": "Kongsberg Australia milestones - Australian Defence Magazine",
+    "pubDate": "Tue, 08 Dec 2026 02:01:41 GMT"
+   },
+   {
+    "title": "From the skies to the crowd - Defence News",
+    "pubDate": "Mon, 07 Dec 2026 23:40:14 GMT"
+   },
+   {
+    "title": "Australia boosts security funding as report warns of racist extremism against Indigenous people - Politico",
+    "pubDate": "Tue, 08 Dec 2026 02:30:00 GMT"
+   },
+   {
+    "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders - The Guardian",
+    "pubDate": "Tue, 08 Dec 2026 00:33:00 GMT"
    },
    {
     "title": "Drones give Australia a stronger hand in AUKUS - Lowy Institute",
     "pubDate": "Mon, 07 Dec 2026 16:00:00 GMT"
    },
    {
-    "title": "Darwin is the natural hub for Australia\u2019s northern defence - The Strategist | ASPI's analysis and commentary site",
-    "pubDate": "Mon, 07 Dec 2026 19:06:29 GMT"
-   },
-   {
-    "title": "Jakarta dampens alliance optimism - The Australian",
-    "pubDate": "Mon, 07 Dec 2026 19:08:16 GMT"
-   },
-   {
-    "title": "Man charged after allegedly hiring private eye as part of Chinese spy plot - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Tue, 08 Dec 2026 01:01:38 GMT"
-   },
-   {
-    "title": "ASD Essentials: Enterprise IT, Cloud &amp; OT Security - wiz.io",
-    "pubDate": "Mon, 07 Dec 2026 19:27:53 GMT"
+    "title": "Australian citizen to be charged with spying for China - AFR",
+    "pubDate": "Tue, 08 Dec 2026 01:46:00 GMT"
    }
   ],
   "au_health_news": [
@@ -1222,9 +1001,9 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-08T01:46:03+00:00",
+  "generated": "2026-12-08T02:46:16+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 20,
+  "count": 19,
   "errors": 0,
   "warnings": [
    {
@@ -1237,7 +1016,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 10:00 am EDT on Tuesday 8 December 2026 for the period until midnight EDT Wednesday 9 December 2026. Wind Warnings for Tuesday 8 December Strong Wind Warning for the following areas: Hunter Coast, Sydney Coast, Illawarra Coast and Batemans Coast Cancellation for th",
-    "fetched_at": "2026-12-08T01:45:51+00:00"
+    "fetched_at": "2026-12-08T02:46:05+00:00"
    },
    {
     "id": "IDN28522",
@@ -1248,7 +1027,7 @@
      "marine"
     ],
     "headline": "IDN28522 Australian Government Bureau of Meteorology New South Wales Hazardous Surf Warning for New South Wales Issued at 4:39 am EDT on Tuesday 8 December 2026 for the period until midnight EDT Tuesday 8 December 2026. Surf and swell conditions are expected to be hazardous for coastal activities such as rock fishing, boating, and swimming in the following areas. Tuesday 8 December Hazardous Surf ",
-    "fetched_at": "2026-12-08T01:45:52+00:00"
+    "fetched_at": "2026-12-08T02:46:05+00:00"
    },
    {
     "id": "IDN36632",
@@ -1259,7 +1038,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing Issued at 1:29 pm Australian Eastern Daylight Time on Monday 7 December 2026 Flood Warning Number: 8 MINOR FLOODING OCCURRING AT WILLARA CROSSING Flood waters along the Paroo River in Queensland continue to extend into New South Wales. A flood peak has observed along the upstream ",
-    "fetched_at": "2026-12-08T01:45:52+00:00"
+    "fetched_at": "2026-12-08T02:46:06+00:00"
    },
    {
     "id": "IDQ20085",
@@ -1271,7 +1050,7 @@
      "marine"
     ],
     "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 9:32 am EST on Tuesday 8 December 2026 for the period until midnight EST Tuesday 8 December 2026. Wind Warnings for Tuesday 8 December Strong Wind Warning for the following areas: Capricornia Coast, Hervey Bay, K'gari Coast, Sunshine Coast Waters, Moreton Bay and Gold Coast Waters T",
-    "fetched_at": "2026-12-08T01:45:53+00:00"
+    "fetched_at": "2026-12-08T02:46:06+00:00"
    },
    {
     "id": "IDQ20831",
@@ -1281,8 +1060,8 @@
     "ptype": [
      "flood"
     ],
-    "headline": "IDQ20831 Australian Government Bureau of Meteorology Minor Flood Warning for the Upper Balonne River Issued at 10:06 am AEST on Monday 7 December 2026 Flood Warning Number: 5 MINOR FLOODING EASING AT SURAT The main flood peak along the Balonne River passed through Surat Sunday morning and is approaching Weribone. Balonne River to Surat: Minor flooding is easing along the Balonne River at Surat. No",
-    "fetched_at": "2026-12-08T01:45:54+00:00"
+    "headline": "IDQ20831 Australian Government Bureau of Meteorology Minor Flood Warning for the Upper Balonne River Issued at 11:48 am AEST on Tuesday 8 December 2026 Flood Warning Number: 6 MINOR FLOODING EASING AT SURAT Minor flooding is easing along the Balonne River at Surat, following a minor flood peak on Sunday morning. Downstream, the flood peak has passed through Weribone and is now approaching Warroo. ",
+    "fetched_at": "2026-12-08T02:46:07+00:00"
    },
    {
     "id": "IDQ20840",
@@ -1293,7 +1072,7 @@
      "flood"
     ],
     "headline": "IDQ20840 Australian Government Bureau of Meteorology Minor Flood Warning for the Moonie River Issued at 8:01 am AEST on Tuesday 8 December 2026 Flood Warning Number: 5 MINOR FLOODING OCCURRING AT NINDIGULLY The flood peak along the Moonie River is around Nindigully, where minor flooding is occurring. Moonie River downstream of Flinton: Minor flooding is occurring at Nindigully. The Moonie River at",
-    "fetched_at": "2026-12-08T01:45:54+00:00"
+    "fetched_at": "2026-12-08T02:46:08+00:00"
    },
    {
     "id": "IDQ20850",
@@ -1304,7 +1083,7 @@
      "flood"
     ],
     "headline": "IDQ20850 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (QLD) Issued at 10:43 am AEST on Monday 7 December 2026 Flood Warning Number: 9 MINOR FLOODING OCCURRING AT HUNGERFORD Minor flooding is slowly easing along the Paroo River at Hungerford, following a minor flood peak during Saturday. The river levels at Hungerford may remain above the minor flood level ove",
-    "fetched_at": "2026-12-08T01:45:55+00:00"
+    "fetched_at": "2026-12-08T02:46:08+00:00"
    },
    {
     "id": "IDQ20855",
@@ -1315,7 +1094,7 @@
      "flood"
     ],
     "headline": "IDQ20855 Australian Government Bureau of Meteorology Final Flood Warning for the Bulloo River Issued at 3:14 pm AEST on Monday 7 December 2026 Flood Warning Number: 11 Warning issue numbers may be out of sequence as a result of system changes, this is warning 12 for this event. FLOODING EASED AT THARGOMINDAH The Bulloo River at Thargomindah fell below the minor flood level on Monday morning. Furth",
-    "fetched_at": "2026-12-08T01:45:55+00:00"
+    "fetched_at": "2026-12-08T02:46:09+00:00"
    },
    {
     "id": "IDS20201",
@@ -1327,7 +1106,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 9:30 am CDT on Tuesday 8 December 2026 for the period until midnight CDT Wednesday 9 December 2026. Wind Warnings for Wednesday 9 December Strong Wind Warning for the following areas: Spencer Gulf and Lower South East Coast The next marine wind warning summary will be issu",
-    "fetched_at": "2026-12-08T01:45:56+00:00"
+    "fetched_at": "2026-12-08T02:46:09+00:00"
    },
    {
     "id": "IDT20100",
@@ -1339,7 +1118,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:00 am EDT on Tuesday 8 December 2026 for the period until midnight EDT Wednesday 9 December 2026. Wind Warnings for Tuesday 8 December Gale Warning for the following areas: South East Coast and South West Coast Strong Wind Warning for the following areas: Frederick Henry Bay ",
-    "fetched_at": "2026-12-08T01:45:56+00:00"
+    "fetched_at": "2026-12-08T02:46:10+00:00"
    },
    {
     "id": "IDT21037",
@@ -1351,7 +1130,7 @@
      "wind"
     ],
     "headline": "IDT21037 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Weather Warning for DAMAGING WINDS For people in Furneaux Islands and parts of Western, Upper Derwent Valley, South East, North West Coast, Central North, Central Plateau and Midlands Forecast Districts. Issued at 10:58 am Tuesday, 8 December 2026. Damaging winds about central and southern parts of the",
-    "fetched_at": "2026-12-08T01:45:57+00:00"
+    "fetched_at": "2026-12-08T02:46:11+00:00"
    },
    {
     "id": "IDT29000",
@@ -1360,7 +1139,7 @@
     "severity": "medium",
     "ptype": [],
     "headline": "IDT29000 Australian Government Bureau of Meteorology Tasmania Warning to Sheep Graziers for the South East forecast district. Issued at 10:54 am EDT on Tuesday 8 December 2026. Sheep graziers are warned that cold temperatures, showers and strong westerly winds are expected during Wednesday. Areas likely to be affected include parts of the South East forecast district. There is a risk of losses of ",
-    "fetched_at": "2026-12-08T01:45:58+00:00"
+    "fetched_at": "2026-12-08T02:46:11+00:00"
    },
    {
     "id": "IDV20600",
@@ -1372,7 +1151,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 10:00 am EDT on Tuesday 8 December 2026 for the period until midnight EDT Wednesday 9 December 2026. Wind Warnings for Tuesday 8 December Strong Wind Warning for the following areas: Central Coast, Central Gippsland Coast and East Gippsland Coast Wind Warnings for Wednesday 9 De",
-    "fetched_at": "2026-12-08T01:45:58+00:00"
+    "fetched_at": "2026-12-08T02:46:12+00:00"
    },
    {
     "id": "IDV36810",
@@ -1383,7 +1162,7 @@
      "flood"
     ],
     "headline": "IDV36810 Australian Government Bureau of Meteorology Minor Flood Warning for the Loddon River Issued at 2:35 pm Australian Eastern Daylight Time on Monday 7 December 2026 Flood Warning Number: 12 Warning issue numbers may be out of sequence as a result of system changes, this is warning 13 for this event. MINOR FLOODING OCCURRING AT APPIN SOUTH Minor flooding is occurring along the Loddon River at",
-    "fetched_at": "2026-12-08T01:45:59+00:00"
+    "fetched_at": "2026-12-08T02:46:12+00:00"
    },
    {
     "id": "IDW30000",
@@ -1394,19 +1173,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Ashburton Coast fire weather district. Issued at 1:53 am WST on Tuesday 8 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and www.",
-    "fetched_at": "2026-12-08T01:45:59+00:00"
-   },
-   {
-    "id": "IDY21040",
-    "title": "High Seas Weather Warning for METAREA 10",
-    "issued": "",
-    "severity": "medium",
-    "ptype": [
-     "wind",
-     "marine"
-    ],
-    "headline": "IDY21040 40:2:1:04:55S125E35050:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1407UTC 7 December 2026 FINAL GALE WARNING 5 FOR SOUTHEASTERN AREA SITUATION AT 071200UTC Vigorous flow associated with cold front 28S153E 28S155E 30S156E. Forecast 26S153E 26S154E 28S156E at 071800UTC, then weakening thereafter. AREA AFFECTED Bounded",
-    "fetched_at": "2026-12-08T01:46:00+00:00"
+    "fetched_at": "2026-12-08T02:46:13+00:00"
    },
    {
     "id": "IDY21070",
@@ -1418,7 +1185,7 @@
      "marine"
     ],
     "headline": "IDY21070 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2309UTC 7 December 2026 GALE WARNING 8 FOR WESTERN, SOUTHEASTERN AND SOUTHERN AREAS SITUATION AT 080000UTC Vigorous westerly flow. AREA AFFECTED Bounded by 52S125E 54S137E 53S141E 46S137E 48S130E 52S125E. FORECAST Westerly quarter winds 30/40 knots. W",
-    "fetched_at": "2026-12-08T01:46:01+00:00"
+    "fetched_at": "2026-12-08T02:46:14+00:00"
    },
    {
     "id": "IDY21080",
@@ -1430,7 +1197,7 @@
      "marine"
     ],
     "headline": "IDY21080 40:2:1:04:55S125E35050:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2306UTC 7 December 2026 FINAL GALE WARNING 9 FOR SOUTHEASTERN AREA SITUATION AT 080000UTC Vigorous westerly flow. AREA AFFECTED Bounded by 43.5S146E 45S146E 45S150E 43.5S150E 43.5S146E. FORECAST Westerly quarter winds 30/40 knots. Winds easing below 3",
-    "fetched_at": "2026-12-08T01:46:01+00:00"
+    "fetched_at": "2026-12-08T02:46:14+00:00"
    },
    {
     "id": "IDY21090",
@@ -1442,7 +1209,7 @@
      "marine"
     ],
     "headline": "IDY21090 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2308UTC 7 December 2026 GALE WARNING 10 FOR SOUTHERN AREA SITUATION AT 080000UTC Vigorous flow associated with a low 967hPa near 60S142E. Forecast low 963hPa near 60S144E at 080600UTC, low 961hPa near 59S145E at 081200UTC, low 960hPa near 58S146E at 0",
-    "fetched_at": "2026-12-08T01:46:02+00:00"
+    "fetched_at": "2026-12-08T02:46:15+00:00"
    },
    {
     "id": "IDY28000",
@@ -1450,8 +1217,8 @@
     "issued": "",
     "severity": "low",
     "ptype": [],
-    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1800UTC Chart Issued at 6:15 am EDT Tuesday on 08 December 2026 A heat trough off the west coast of Western Australia extends up into the centre of the country and over southern Queensland. Thunderstorm activity is seen across much of northern Western Australia and the Northern Territory. A c",
-    "fetched_at": "2026-12-08T01:46:02+00:00"
+    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 1:10 pm EDT Tuesday on 08 December 2026 A heat trough along the west coast of Western Australia extends up into the Kimberley, with another heat trough extending from the northern parts of New South Wales into the Northern Territory. Associated thunderstorm activity ce",
+    "fetched_at": "2026-12-08T02:46:15+00:00"
    }
   ]
  },
@@ -1520,17 +1287,22 @@
  "humanitarian_watch": {
   "famine": [
    {
-    "title": "Ukraine: 2026\u20132027 Winter Response Snapshot (October 2026)",
-    "pubDate": "Mon, 07 Dec 2026 15:45:09 +0000",
-    "source": "ReliefWeb"
+    "title": "Horn of Africa: &#039;Famine is never inevitable,&#039; Guterres warns, calling for swift action",
+    "pubDate": "Wed, 02 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
    },
    {
-    "title": "Ukraine - Key Message Update: Continued attacks and market disruptions sustain Crisis outcomes ahead of winter, November 2026 - May 2027",
-    "pubDate": "Mon, 07 Dec 2026 11:34:31 +0000",
+    "title": "Ukraine: 2026\u20132027 Winter Response Snapshot (October 2026)",
+    "pubDate": "Mon, 07 Dec 2026 15:45:09 +0000",
     "source": "ReliefWeb"
    }
   ],
   "conflict": [
+   {
+    "title": "Live: Myanmar crisis in the spotlight",
+    "pubDate": "Mon, 07 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
    {
     "title": "Colombia Humanitarian Fund - Second Reserve Allocation 2026 (As of 01 December 2026)",
     "pubDate": "Mon, 07 Dec 2026 14:29:38 +0000",

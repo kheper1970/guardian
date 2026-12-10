@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-10T18:45:01.266002+00:00",
+ "collected_utc": "2026-12-10T19:45:01.473593+00:00",
  "earthquakes": [
   {
    "mag": 4.7,
@@ -143,7 +143,7 @@
   ]
  },
  "neo": {
-  "count": 4,
+  "count": 5,
   "events": [
    {
     "name": "(2026 XL2)",
@@ -170,6 +170,19 @@
     "velocity_kph": 65567,
     "h": 27.656,
     "time_uncertainty": "< 00:01"
+   },
+   {
+    "name": "(2026 XR4)",
+    "designation": "2026 XR4",
+    "approach_utc": "2026-Dec-10 02:29",
+    "diameter_min_m": 14,
+    "diameter_max_m": 32,
+    "hazardous": false,
+    "miss_km": 1607290,
+    "miss_au": 0.0107440723146737,
+    "velocity_kph": 43329,
+    "h": 26.331,
+    "time_uncertainty": "00:04"
    },
    {
     "name": "(2026 XP)",
@@ -904,44 +917,44 @@
  "australia": {
   "abc_news": [
    {
-    "title": "See how much of your personal information is available online",
-    "pubDate": "Thu, 10 Dec 2026 18:30:45 +0000"
+    "title": "Upper Murrumbidgee River in 'abysmal' health, independent review finds",
+    "pubDate": "Thu, 10 Dec 2026 19:38:48 +0000"
    },
    {
-    "title": "These three charts show how hard it is to be an Australian artist",
-    "pubDate": "Thu, 10 Dec 2026 18:30:00 +0000"
+    "title": "Woman critical after being hit by allegedly stolen motorcycle",
+    "pubDate": "Thu, 10 Dec 2026 19:34:58 +0000"
    },
    {
-    "title": "Friday news quiz: Hacks, boos, LOLs and a spot of revenge",
-    "pubDate": "Thu, 10 Dec 2026 18:30:00 +0000"
+    "title": "Company drops appeal to work near Cape York Aboriginal cultural heritage sites",
+    "pubDate": "Thu, 10 Dec 2026 19:34:29 +0000"
    },
    {
-    "title": "Heatwave sweeps back across south-east as temperatures soar",
-    "pubDate": "Thu, 10 Dec 2026 18:09:22 +0000"
+    "title": "Thousands of elderly stranded in hospital as doctors struggle to stay afloat",
+    "pubDate": "Thu, 10 Dec 2026 19:25:16 +0000"
    },
    {
-    "title": "One in three 5yos has decaying baby teeth. Dentists say it has to change",
-    "pubDate": "Thu, 10 Dec 2026 18:00:00 +0000"
+    "title": "High Country radio station broadcasts Neo-Nazi messages",
+    "pubDate": "Thu, 10 Dec 2026 19:24:39 +0000"
    },
    {
-    "title": "After years of failure, Indigenous policy desperately needs a reset",
-    "pubDate": "Thu, 10 Dec 2026 18:00:00 +0000"
+    "title": "Triumphalism toned down for Whyalla steelworks 3.0 reveal",
+    "pubDate": "Thu, 10 Dec 2026 19:16:02 +0000"
    },
    {
-    "title": "The parents' guide to healthy kids' snacks",
-    "pubDate": "Thu, 10 Dec 2026 17:55:00 +0000"
+    "title": "Ex-patient of banned psychiatrist calls out regulator action",
+    "pubDate": "Thu, 10 Dec 2026 19:02:41 +0000"
    },
    {
-    "title": "Judge rejects Mangione's double jeopardy claims, allowing state murder trial",
-    "pubDate": "Thu, 10 Dec 2026 15:59:36 +0000"
+    "title": "Mozzies like you more if you drink beer and party hard, study suggests",
+    "pubDate": "Thu, 10 Dec 2026 19:00:00 +0000"
    },
    {
-    "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
-    "pubDate": "Thu, 10 Dec 2026 15:44:45 +0000"
+    "title": "Parents reflect on quick-fire labour that led to surprise home birth",
+    "pubDate": "Thu, 10 Dec 2026 18:54:54 +0000"
    },
    {
-    "title": "Putin says he will bolster military assets on Russia's border with Europe",
-    "pubDate": "Thu, 10 Dec 2026 14:04:35 +0000"
+    "title": "Dean Winter's made another big gamble \u2014 will it pay off this time?",
+    "pubDate": "Thu, 10 Dec 2026 18:53:17 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -975,6 +988,10 @@
    },
    {
     "title": "MITCHELL HWY, MARYVALE",
+    "category": "Advice"
+   },
+   {
+    "title": "Moira Park Rd, Morisset",
     "category": "Advice"
    },
    {
@@ -1020,10 +1037,6 @@
    {
     "title": "GALLANS RD, BALLINA",
     "category": "Not Applicable"
-   },
-   {
-    "title": "GLEN MARTIN RD, GLEN MARTIN",
-    "category": "Not Applicable"
    }
   ],
   "au_quakes": [
@@ -1054,12 +1067,12 @@
   ],
   "au_emergency_news": [
    {
-    "title": "Residents told it's too late to leave as bushfire burns in Sydney's south-west - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Wed, 09 Dec 2026 05:53:28 GMT"
+    "title": "Water bombers sent in over Sydney - News.com.au",
+    "pubDate": "Thu, 10 Dec 2026 11:46:17 GMT"
    },
    {
-    "title": "Water bombers sent in over Sydney - Yahoo News Australia",
-    "pubDate": "Thu, 10 Dec 2026 10:30:25 GMT"
+    "title": "Residents told it's too late to leave as bushfire burns in Sydney's south-west - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Wed, 09 Dec 2026 05:53:28 GMT"
    },
    {
     "title": "\u2018Too late to leave\u2019: Urgent fire warning - The Australian",
@@ -1074,30 +1087,34 @@
     "pubDate": "Wed, 09 Dec 2026 04:55:58 GMT"
    },
    {
+    "title": "Australia responds to calls for an emergency plan as world urged to 'act now' over growing threats - Yahoo News Australia",
+    "pubDate": "Thu, 10 Dec 2026 02:40:27 GMT"
+   },
+   {
     "title": "Emergency warning issued for bushfire at St Helens Park and watch-and-act blaze at Wilton in Sydney's south-west - The Southern Wire",
     "pubDate": "Wed, 09 Dec 2026 05:00:00 GMT"
    },
    {
     "title": "Fears of a volatile bushfire season after Sydney 'wake-up call' - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
     "pubDate": "Wed, 09 Dec 2026 23:27:07 GMT"
-   },
-   {
-    "title": "Sydney bushfire puts resilience ratings in focus - Insurance Business",
-    "pubDate": "Wed, 09 Dec 2026 17:51:53 GMT"
    }
   ],
   "au_security_news": [
-   {
-    "title": "Newly minted officers mark milestone year - Defence News",
-    "pubDate": "Thu, 10 Dec 2026 06:22:33 GMT"
-   },
    {
     "title": "The potential cyber security price of Australia's offshoring boom - SBS",
     "pubDate": "Thu, 10 Dec 2026 18:32:12 GMT"
    },
    {
+    "title": "Newly minted officers mark milestone year - Defence News",
+    "pubDate": "Thu, 10 Dec 2026 06:22:33 GMT"
+   },
+   {
     "title": "Turning up: Australia at the Colombo Security Conclave - Lowy Institute",
     "pubDate": "Wed, 09 Dec 2026 23:00:00 GMT"
+   },
+   {
+    "title": "We\u2019re in the thick of a cyber security crisis with no plan at all - The Australian",
+    "pubDate": "Thu, 10 Dec 2026 16:52:30 GMT"
    },
    {
     "title": "ASA highlights progress across Australia\u2019s future submarine enterprise - Australian Submarine Agency",
@@ -1112,12 +1129,8 @@
     "pubDate": "Wed, 09 Dec 2026 19:00:00 GMT"
    },
    {
-    "title": "Rear Admiral Brett Sonter: Building Australia\u2019s Security Clusters - Defense.info",
-    "pubDate": "Thu, 10 Dec 2026 04:51:26 GMT"
-   },
-   {
-    "title": "Some of Australia's biggest companies hit by major cyberattacks - Human Resources Director",
-    "pubDate": "Thu, 10 Dec 2026 06:07:02 GMT"
+    "title": "As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? - The Guardian",
+    "pubDate": "Thu, 10 Dec 2026 08:25:00 GMT"
    }
   ],
   "au_health_news": [
@@ -1154,7 +1167,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-10T18:45:55+00:00",
+  "generated": "2026-12-10T19:45:56+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 13,
   "errors": 0,
@@ -1168,7 +1181,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing Issued at 12:48 pm Australian Eastern Daylight Time on Wednesday 9 December 2026 Flood Warning Number: 9 MINOR FLOODING OCCURRING AT WILLARA CROSSING Flood waters from the Paroo River in Queensland have caused river level rises and minor flooding at Willara Crossing, where a minor",
-    "fetched_at": "2026-12-10T18:45:48+00:00"
+    "fetched_at": "2026-12-10T19:45:48+00:00"
    },
    {
     "id": "IDQ20829",
@@ -1179,7 +1192,7 @@
      "flood"
     ],
     "headline": "IDQ20829 Australian Government Bureau of Meteorology Initial Minor Flood Warning for the Lower Condamine River Issued at 7:33 am AEST on Thursday 10 December 2026 Flood Warning Number: 1 MINOR FLOODING LIKELY AT LOUDOUN BRIDGE FROM LATE THURSDAY MORNING Rainfall since Monday evening has resulted in river level rises in the Upper Condamine River catchment. Flows from the Upper Condamine River are m",
-    "fetched_at": "2026-12-10T18:45:48+00:00"
+    "fetched_at": "2026-12-10T19:45:49+00:00"
    },
    {
     "id": "IDQ20831",
@@ -1190,7 +1203,7 @@
      "flood"
     ],
     "headline": "IDQ20831 Australian Government Bureau of Meteorology Final Flood Warning for the Upper Balonne River Issued at 8:36 am AEST on Wednesday 9 December 2026 Flood Warning Number: 7 MINOR FLOODING NO LONGER OCCURRING AT SURAT The river level at Surat is estimated to have fallen below the minor flood level during Tuesday evening. Downstream, the flood peak has passed through Weribone during Monday and i",
-    "fetched_at": "2026-12-10T18:45:49+00:00"
+    "fetched_at": "2026-12-10T19:45:49+00:00"
    },
    {
     "id": "IDQ20840",
@@ -1201,7 +1214,7 @@
      "flood"
     ],
     "headline": "IDQ20840 Australian Government Bureau of Meteorology Final Flood Warning for the Moonie River Issued at 7:53 am AEST on Thursday 10 December 2026 Flood Warning Number: 7 NO FURTHER FLOODING EXPECTED AT NINDIGULLY The Moonie River at Nindigully has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Moonie River downstream of Nindigully, how",
-    "fetched_at": "2026-12-10T18:45:50+00:00"
+    "fetched_at": "2026-12-10T19:45:50+00:00"
    },
    {
     "id": "IDQ20850",
@@ -1212,7 +1225,7 @@
      "flood"
     ],
     "headline": "IDQ20850 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (QLD) Issued at 9:52 am AEST on Wednesday 9 December 2026 Flood Warning Number: 10 FLOODING NO LONGER OCCURRING AT HUNGERFORD River levels along the Paroo River at Hungerford fell below the minor flood level during Tuesday. A Minor Flood Warning is current for the Paroo River in NSW. Paroo River downstream",
-    "fetched_at": "2026-12-10T18:45:50+00:00"
+    "fetched_at": "2026-12-10T19:45:51+00:00"
    },
    {
     "id": "IDT20100",
@@ -1224,7 +1237,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:00 am EDT on Friday 11 December 2026 for the period until midnight EDT Friday 11 December 2026. Wind Warnings for Friday 11 December Strong Wind Warning for the following areas: Banks Strait and Franklin Sound, Lower East Coast, South East Coast and South West Coast Cancellati",
-    "fetched_at": "2026-12-10T18:45:51+00:00"
+    "fetched_at": "2026-12-10T19:45:51+00:00"
    },
    {
     "id": "IDT20616",
@@ -1235,7 +1248,7 @@
      "flood"
     ],
     "headline": "IDT20616 Australian Government Bureau of Meteorology Final Flood Warning for the Huon River Issued at 8:31 am Australian Eastern Daylight Time on Thursday 10 December 2026 Flood Warning Number: 2 FLOODING NO LONGER EXPECTED ALONG THE HUON RIVER The Huon River at Tahune Bridge peaked below the minor flood level (4.0 m) early Thursday morning. Minor flooding is no longer expected along the Huon Rive",
-    "fetched_at": "2026-12-10T18:45:51+00:00"
+    "fetched_at": "2026-12-10T19:45:52+00:00"
    },
    {
     "id": "IDV36810",
@@ -1246,7 +1259,7 @@
      "flood"
     ],
     "headline": "IDV36810 Australian Government Bureau of Meteorology Final Flood Warning for the Loddon River Issued at 4:28 pm Australian Eastern Daylight Time on Thursday 10 December 2026 Flood Warning Number: 16 Warning issue numbers may be out of sequence as a result of system changes, this is warning 17 for this event. NO FURTHER FLOODING EXPECTED ALONG THE LODDON RIVER Minor flooding along the Loddon River ",
-    "fetched_at": "2026-12-10T18:45:52+00:00"
+    "fetched_at": "2026-12-10T19:45:52+00:00"
    },
    {
     "id": "IDY21000",
@@ -1258,7 +1271,7 @@
      "marine"
     ],
     "headline": "IDY21000 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1751UTC 10 December 2026 GALE WARNING 1 FOR WESTERN AREA SITUATION AT 101800UTC Vigorous flow associated with low 987hPa near 46S097E. Forecast low 989hPa near 46S101E at 110000UTC, 990hPa near 46S105E at 110600UTC, and 990hPa near 46S108E at 111200UT",
-    "fetched_at": "2026-12-10T18:45:53+00:00"
+    "fetched_at": "2026-12-10T19:45:53+00:00"
    },
    {
     "id": "IDY21010",
@@ -1270,7 +1283,7 @@
      "marine"
     ],
     "headline": "IDY21010 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1750UTC 10 December 2026 GALE WARNING 2 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 101800UTC Vigorous flow associated with low 955hPa near 58S158E. Forecast low 958hPa near 56S156E at 110000UTC, 967hPa near 53S159E at 110600UTC, 977hPa near 50S1",
-    "fetched_at": "2026-12-10T18:45:53+00:00"
+    "fetched_at": "2026-12-10T19:45:53+00:00"
    },
    {
     "id": "IDY21020",
@@ -1282,7 +1295,7 @@
      "marine"
     ],
     "headline": "IDY21020 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1751UTC 10 December 2026 GALE WARNING 3 FOR WESTERN AREA SITUATION AT 101800UTC Vigorous flow developing with cold front forecast 40S075E 45S078E at 111200UTC, and 39S079E 47S082E at 111800UTC. AREA AFFECTED Bounded by 38S080E 42S084E 47S084E 47S080E ",
-    "fetched_at": "2026-12-10T18:45:54+00:00"
+    "fetched_at": "2026-12-10T19:45:54+00:00"
    },
    {
     "id": "IDY21092",
@@ -1294,7 +1307,7 @@
      "marine"
     ],
     "headline": "IDY21092 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1750UTC 10 December 2026 FINAL GALE WARNING 12 FOR SOUTHEASTERN AREA SITUATION AT 101800UTC Vigorous westerly quarter flow easing. AREA AFFECTED Bounded by 45S155E 46S160E 44S161E 45S155E . FORECAST Westerly quarter winds 30/40 knots initially through",
-    "fetched_at": "2026-12-10T18:45:54+00:00"
+    "fetched_at": "2026-12-10T19:45:55+00:00"
    },
    {
     "id": "IDY28000",
@@ -1302,12 +1315,17 @@
     "issued": "",
     "severity": "low",
     "ptype": [],
-    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 12:42 am EDT Friday on 11 December 2026 A heat trough extends accros the country the country from southern Queensland through central Northern Territory to a heat low in eastern Western Australia. Mid to high level cloud and associated thunderstorm activity is visible ",
-    "fetched_at": "2026-12-10T18:45:55+00:00"
+    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1800UTC Chart Issued at 6:25 am EDT Friday on 11 December 2026 A heat trough extends across the country from southern Queensland through central Northern Territory to a heat low in eastern Western Australia. Mid to high level cloud and associated thunderstorm activity is visible on the northe",
+    "fetched_at": "2026-12-10T19:45:55+00:00"
    }
   ]
  },
  "iaea": [
+  {
+   "title": "Update 379 \u2013 IAEA Director General Statement on Situation in Ukraine",
+   "link": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
+   "pubDate": "Thu, 10 Dec 26 17:59:10 +0100"
+  },
   {
    "title": "Partnership for Nuclear Security: IAEA and EU Train Experts",
    "link": "http://www.iaea.org/newscenter/news/partnership-for-nuclear-security-iaea-and-eu-train-experts",
@@ -1362,11 +1380,6 @@
    "title": "Women in Nuclear: China Hosts IAEA Lise Meitner Programme",
    "link": "http://www.iaea.org/newscenter/news/women-in-nuclear-china-hosts-iaea-lise-meitner-programme",
    "pubDate": "Wed, 02 Dec 26 13:30:00 +0100"
-  },
-  {
-   "title": "Young Professionals Gain Hands-On Experience through Intercontinental Nuclear Institute",
-   "link": "http://www.iaea.org/newscenter/news/young-professionals-gain-hands-on-experience-through-intercontinental-nuclear-institute",
-   "pubDate": "Wed, 02 Dec 26 13:07:20 +0100"
   }
  ],
  "humanitarian_watch": {
@@ -1375,19 +1388,15 @@
     "title": "DR Congo: Compte Rendu : Reunion mensuelle du mois de novembre 2026",
     "pubDate": "Thu, 10 Dec 2026 15:38:27 +0000",
     "source": "ReliefWeb"
-   },
+   }
+  ],
+  "conflict": [
    {
-    "title": "World: Record-breaking El Ni\u00f1o set to continue until at least March 2027",
-    "pubDate": "Thu, 10 Dec 2026 13:03:21 +0000",
-    "source": "ReliefWeb"
-   },
-   {
-    "title": "World: State of the climate in 2026 gives new meaning to phrase \u201coff the charts\u201d",
-    "pubDate": "Thu, 10 Dec 2026 13:03:19 +0000",
+    "title": "Colombia Flash update drones - November 2026 - English",
+    "pubDate": "Thu, 10 Dec 2026 19:19:35 +0000",
     "source": "ReliefWeb"
    }
   ],
-  "conflict": [],
   "errors": []
  },
  "doomsday_clock": {

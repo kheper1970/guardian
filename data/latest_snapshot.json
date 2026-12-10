@@ -1,6 +1,22 @@
 {
- "collected_utc": "2026-12-09T23:45:01.245562+00:00",
+ "collected_utc": "2026-12-10T00:45:01.239298+00:00",
  "earthquakes": [
+  {
+   "mag": 4.5,
+   "place": "12 km SE of K\u00edssamos, Greece",
+   "time": 1796861843110,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdn",
+   "type": "earthquake"
+  },
+  {
+   "mag": 5,
+   "place": "Kermadec Islands, New Zealand",
+   "time": 1796859949493,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdh",
+   "type": "earthquake"
+  },
   {
    "mag": 5.1,
    "place": "37 km S of Kimbe, Papua New Guinea",
@@ -124,9 +140,9 @@
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2026-12-09T18:00:00",
-   "Kp": 2.67,
-   "a_running": 12,
+   "time_tag": "2026-12-09T21:00:00",
+   "Kp": 2.33,
+   "a_running": 9,
    "station_count": 8
   },
   "kp_max_24h": 2.67,
@@ -159,102 +175,8 @@
   ]
  },
  "neo": {
-  "count": 7,
+  "count": 3,
   "events": [
-   {
-    "name": "(2026 XZ2)",
-    "designation": "2026 XZ2",
-    "approach_utc": "2026-Dec-09 23:51",
-    "diameter_min_m": 3,
-    "diameter_max_m": 7,
-    "hazardous": false,
-    "miss_km": 270745,
-    "miss_au": 0.00180981854621543,
-    "velocity_kph": 39096,
-    "h": 29.59,
-    "time_uncertainty": "< 00:01"
-   },
-   {
-    "name": "(2026 XY3)",
-    "designation": "2026 XY3",
-    "approach_utc": "2026-Dec-09 19:38",
-    "diameter_min_m": 11,
-    "diameter_max_m": 25,
-    "hazardous": false,
-    "miss_km": 727720,
-    "miss_au": 0.00486450518175453,
-    "velocity_kph": 37024,
-    "h": 26.876,
-    "time_uncertainty": "00:06"
-   },
-   {
-    "name": "(2026 XZ3)",
-    "designation": "2026 XZ3",
-    "approach_utc": "2026-Dec-09 10:03",
-    "diameter_min_m": 9,
-    "diameter_max_m": 20,
-    "hazardous": false,
-    "miss_km": 731575,
-    "miss_au": 0.00489028011209705,
-    "velocity_kph": 53210,
-    "h": 27.393,
-    "time_uncertainty": "< 00:01"
-   },
-   {
-    "name": "(2026 XO2)",
-    "designation": "2026 XO2",
-    "approach_utc": "2026-Dec-09 09:20",
-    "diameter_min_m": 13,
-    "diameter_max_m": 29,
-    "hazardous": false,
-    "miss_km": 1650878,
-    "miss_au": 0.0110354408011686,
-    "velocity_kph": 46972,
-    "h": 26.525,
-    "time_uncertainty": "< 00:01"
-   },
-   {
-    "name": "(2026 XF2)",
-    "designation": "2026 XF2",
-    "approach_utc": "2026-Dec-09 09:33",
-    "diameter_min_m": 9,
-    "diameter_max_m": 20,
-    "hazardous": false,
-    "miss_km": 2928213,
-    "miss_au": 0.0195738977124569,
-    "velocity_kph": 26303,
-    "h": 27.358,
-    "time_uncertainty": "< 00:01"
-   },
-   {
-    "name": "(2026 XG2)",
-    "designation": "2026 XG2",
-    "approach_utc": "2026-Dec-09 11:19",
-    "diameter_min_m": 17,
-    "diameter_max_m": 39,
-    "hazardous": false,
-    "miss_km": 3422078,
-    "miss_au": 0.0228751776308602,
-    "velocity_kph": 24181,
-    "h": 25.924,
-    "time_uncertainty": "00:02"
-   },
-   {
-    "name": "(2026 XT1)",
-    "designation": "2026 XT1",
-    "approach_utc": "2026-Dec-09 02:57",
-    "diameter_min_m": 32,
-    "diameter_max_m": 71,
-    "hazardous": false,
-    "miss_km": 5713008,
-    "miss_au": 0.0381891020273084,
-    "velocity_kph": 53419,
-    "h": 24.625,
-    "time_uncertainty": "< 00:01"
-   }
-  ],
-  "upcoming_count": 18,
-  "upcoming": [
    {
     "name": "(2026 XL2)",
     "designation": "2026 XL2",
@@ -293,7 +215,10 @@
     "velocity_kph": 50035,
     "h": 24.959,
     "time_uncertainty": "< 00:01"
-   },
+   }
+  ],
+  "upcoming_count": 15,
+  "upcoming": [
    {
     "name": "(2026 WB4)",
     "designation": "2026 WB4",
@@ -492,8 +417,8 @@
   ],
   "source": "JPL CAD",
   "window_utc": [
-   "2026-12-09",
-   "2026-12-17"
+   "2026-12-10",
+   "2026-12-18"
   ]
  },
  "who_news": [
@@ -805,7 +730,7 @@
     "categories": [
      "Severe Storms"
     ],
-    "date": "2026-12-09T12:00:00Z",
+    "date": "2026-12-09T18:00:00Z",
     "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968"
    },
    {
@@ -821,7 +746,7 @@
     "categories": [
      "Severe Storms"
     ],
-    "date": "2026-12-09T12:00:00Z",
+    "date": "2026-12-09T18:00:00Z",
     "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869"
    },
    {
@@ -961,11 +886,35 @@
  "australia": {
   "abc_news": [
    {
-    "title": "Volatile bushfire season warning after Sydney 'wake-up call'",
+    "title": "The Australian teen taking figure skating by storm",
+    "pubDate": "Thu, 10 Dec 2026 00:26:27 +0000"
+   },
+   {
+    "title": "Adrian Basham loses appeal over murder of Samantha Fraser",
+    "pubDate": "Thu, 10 Dec 2026 00:22:29 +0000"
+   },
+   {
+    "title": "Police charge 17yo alleged gunman with murder over Sydney pub shooting",
+    "pubDate": "Thu, 10 Dec 2026 00:21:31 +0000"
+   },
+   {
+    "title": "'Constant' cyber attacks now a part of life, home affairs minister says",
+    "pubDate": "Thu, 10 Dec 2026 00:17:57 +0000"
+   },
+   {
+    "title": "The ABC visited an alleged spy's office in Singapore. No-one was there",
+    "pubDate": "Thu, 10 Dec 2026 00:03:20 +0000"
+   },
+   {
+    "title": "Cyber team turnover and reform preceded Woolworths attack",
+    "pubDate": "Wed, 09 Dec 2026 23:55:52 +0000"
+   },
+   {
+    "title": "Fears of a volatile bushfire season after Sydney 'wake-up call'",
     "pubDate": "Wed, 09 Dec 2026 23:27:07 +0000"
    },
    {
-    "title": "Breaking: Spirit of Tasmania II sold to Egyptian ferry operator",
+    "title": "Spirit of Tasmania II sold to Egyptian ferry operator",
     "pubDate": "Wed, 09 Dec 2026 23:16:37 +0000"
    },
    {
@@ -975,30 +924,6 @@
    {
     "title": "Danger signs for New Zealand as paceman Henry left sore",
     "pubDate": "Wed, 09 Dec 2026 22:37:02 +0000"
-   },
-   {
-    "title": "Posties join fight to stop march of fire ants",
-    "pubDate": "Wed, 09 Dec 2026 22:30:07 +0000"
-   },
-   {
-    "title": "FBI agents wearing cyber taskforce uniforms raid house in Victoria's east",
-    "pubDate": "Wed, 09 Dec 2026 22:25:38 +0000"
-   },
-   {
-    "title": "Storm great Munster to leave at end of 2027, headed for Rabbitohs",
-    "pubDate": "Wed, 09 Dec 2026 22:11:54 +0000"
-   },
-   {
-    "title": "Marine park changes force dozens of commercial fishers to leave industry",
-    "pubDate": "Wed, 09 Dec 2026 22:01:30 +0000"
-   },
-   {
-    "title": "Wildlife groups call on Gympie to leave its bats alone",
-    "pubDate": "Wed, 09 Dec 2026 21:32:07 +0000"
-   },
-   {
-    "title": "Premier League confirms VAR errors against Man City in Arsenal draw",
-    "pubDate": "Wed, 09 Dec 2026 21:25:04 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -1027,10 +952,6 @@
     "category": "Advice"
    },
    {
-    "title": "Hastings River Dr, Port Macquarie",
-    "category": "Advice"
-   },
-   {
     "title": "JAKES WAY, WILTON",
     "category": "Advice"
    },
@@ -1055,6 +976,10 @@
     "category": "Advice"
    },
    {
+    "title": "ACACIA ST, KATOOMBA",
+    "category": "Not Applicable"
+   },
+   {
     "title": "BEAURY ST",
     "category": "Not Applicable"
    },
@@ -1067,19 +992,19 @@
     "category": "Not Applicable"
    },
    {
+    "title": "BROKEN HEAD RD, NEWRYBAR",
+    "category": "Not Applicable"
+   },
+   {
+    "title": "CANOLA ST, ORAN PARK",
+    "category": "Not Applicable"
+   },
+   {
     "title": "COWPER ST, PORT KEMBLA",
     "category": "Not Applicable"
    },
    {
     "title": "CULTOWA LANE, CANOWINDRA",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "GULPA ISLAND GULPA ISLAND",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "GUMBLE RD, GUMBLE",
     "category": "Not Applicable"
    }
   ],
@@ -1117,8 +1042,8 @@
   ],
   "au_emergency_news": [
    {
-    "title": "Residents told it's too late to leave as bushfire burns in Sydney's south-west - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Wed, 09 Dec 2026 05:53:28 GMT"
+    "title": "Volatile bushfire season warning after Sydney 'wake-up call' - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Wed, 09 Dec 2026 23:27:07 GMT"
    },
    {
     "title": "\u2018Chaos\u2019 as bushfire threatens homes - News24",
@@ -1137,34 +1062,34 @@
     "pubDate": "Wed, 09 Dec 2026 03:57:22 GMT"
    },
    {
+    "title": "Residents told it's too late to leave as bushfire burns in Sydney's south-west - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Wed, 09 Dec 2026 05:53:28 GMT"
+   },
+   {
     "title": "Emergency warning issued for bushfire at St Helens Park and watch-and-act blaze at Wilton in Sydney's south-west - The Southern Wire",
     "pubDate": "Wed, 09 Dec 2026 05:00:00 GMT"
    },
    {
-    "title": "Is the St Helens Park fire under control? Not yet, though the warning is down to Advice - Nacionale",
-    "pubDate": "Wed, 09 Dec 2026 05:29:14 GMT"
-   },
-   {
-    "title": "St Helens Park: Bushfire comes within 50 metres of homes on Sydney\u2019s outskirts - Nine.com.au",
-    "pubDate": "Wed, 09 Dec 2026 09:20:47 GMT"
+    "title": "St Helens Park fire: NSW fire service issues emergency warning as out of control bushfire threatens homes - 7NEWS",
+    "pubDate": "Wed, 09 Dec 2026 09:27:00 GMT"
    }
   ],
   "au_security_news": [
-   {
-    "title": "Northern Australia: A national defence testing capability - Australian Strategic Policy Institute",
-    "pubDate": "Wed, 09 Dec 2026 19:00:00 GMT"
-   },
    {
     "title": "Australian Department of Defence proposes rare cost-cutting measures - Politico",
     "pubDate": "Wed, 09 Dec 2026 18:30:00 GMT"
    },
    {
-    "title": "The Commonwealth Military Journal and Australian Military Journal - Australian Army Research Centre",
-    "pubDate": "Wed, 09 Dec 2026 18:00:00 GMT"
+    "title": "Northern Australia: A national defence testing capability - Australian Strategic Policy Institute",
+    "pubDate": "Wed, 09 Dec 2026 19:00:00 GMT"
    },
    {
     "title": "Turning up: Australia at the Colombo Security Conclave - Lowy Institute",
     "pubDate": "Wed, 09 Dec 2026 23:00:00 GMT"
+   },
+   {
+    "title": "The Commonwealth Military Journal and Australian Military Journal - Australian Army Research Centre",
+    "pubDate": "Wed, 09 Dec 2026 18:00:00 GMT"
    },
    {
     "title": "A decisive advantage? \u2013 Navy\u2019s uncrewed vessels - Australian Defence Magazine",
@@ -1175,15 +1100,18 @@
     "pubDate": "Wed, 09 Dec 2026 21:26:31 GMT"
    },
    {
-    "title": "Australia Post hack exposes data of 5 million Australians - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Tue, 08 Dec 2026 08:34:02 GMT"
-   },
-   {
     "title": "Australians in \u2018new era\u2019 of cyber-attacks as Woolworths online shopping outage enters third day - The Guardian",
     "pubDate": "Wed, 09 Dec 2026 21:27:00 GMT"
+   },
+   {
+    "title": "Australia Post hack exposes data of 5 million Australians - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Tue, 08 Dec 2026 08:34:02 GMT"
    }
   ],
   "au_health_news": [
+   {
+    "title": "Overseas travellers urged to check measles vaccination status"
+   },
    {
     "title": "Interim Commissioner Update \u2013 November 2026"
    },
@@ -1210,16 +1138,13 @@
    },
    {
     "title": "Phase 3 of STI campaign launches"
-   },
-   {
-    "title": "Disability-led research for safer and more inclusive communities"
    }
   ]
  },
  "bom": {
-  "generated": "2026-12-09T23:45:59+00:00",
+  "generated": "2026-12-10T00:46:07+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 19,
+  "count": 18,
   "errors": 0,
   "warnings": [
    {
@@ -1232,7 +1157,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 10:19 am EDT on Thursday 10 December 2026 for the period until midnight EDT Thursday 10 December 2026. Wind Warnings for Thursday 10 December Strong Wind Warning for the following area: Eden Coast The next marine wind warning summary will be issued by 4:05 pm EDT Thursday.",
-    "fetched_at": "2026-12-09T23:45:46+00:00"
+    "fetched_at": "2026-12-10T00:45:57+00:00"
    },
    {
     "id": "IDN36632",
@@ -1243,7 +1168,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing Issued at 12:48 pm Australian Eastern Daylight Time on Wednesday 9 December 2026 Flood Warning Number: 9 MINOR FLOODING OCCURRING AT WILLARA CROSSING Flood waters from the Paroo River in Queensland have caused river level rises and minor flooding at Willara Crossing, where a minor",
-    "fetched_at": "2026-12-09T23:45:47+00:00"
+    "fetched_at": "2026-12-10T00:45:58+00:00"
    },
    {
     "id": "IDQ20829",
@@ -1254,7 +1179,7 @@
      "flood"
     ],
     "headline": "IDQ20829 Australian Government Bureau of Meteorology Initial Minor Flood Warning for the Lower Condamine River Issued at 7:33 am AEST on Thursday 10 December 2026 Flood Warning Number: 1 MINOR FLOODING LIKELY AT LOUDOUN BRIDGE FROM LATE THURSDAY MORNING Rainfall since Monday evening has resulted in river level rises in the Upper Condamine River catchment. Flows from the Upper Condamine River are m",
-    "fetched_at": "2026-12-09T23:45:47+00:00"
+    "fetched_at": "2026-12-10T00:45:58+00:00"
    },
    {
     "id": "IDQ20831",
@@ -1265,7 +1190,7 @@
      "flood"
     ],
     "headline": "IDQ20831 Australian Government Bureau of Meteorology Final Flood Warning for the Upper Balonne River Issued at 8:36 am AEST on Wednesday 9 December 2026 Flood Warning Number: 7 MINOR FLOODING NO LONGER OCCURRING AT SURAT The river level at Surat is estimated to have fallen below the minor flood level during Tuesday evening. Downstream, the flood peak has passed through Weribone during Monday and i",
-    "fetched_at": "2026-12-09T23:45:48+00:00"
+    "fetched_at": "2026-12-10T00:45:59+00:00"
    },
    {
     "id": "IDQ20840",
@@ -1276,7 +1201,7 @@
      "flood"
     ],
     "headline": "IDQ20840 Australian Government Bureau of Meteorology Final Flood Warning for the Moonie River Issued at 7:53 am AEST on Thursday 10 December 2026 Flood Warning Number: 7 NO FURTHER FLOODING EXPECTED AT NINDIGULLY The Moonie River at Nindigully has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Moonie River downstream of Nindigully, how",
-    "fetched_at": "2026-12-09T23:45:49+00:00"
+    "fetched_at": "2026-12-10T00:45:59+00:00"
    },
    {
     "id": "IDQ20850",
@@ -1287,7 +1212,7 @@
      "flood"
     ],
     "headline": "IDQ20850 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (QLD) Issued at 9:52 am AEST on Wednesday 9 December 2026 Flood Warning Number: 10 FLOODING NO LONGER OCCURRING AT HUNGERFORD River levels along the Paroo River at Hungerford fell below the minor flood level during Tuesday. A Minor Flood Warning is current for the Paroo River in NSW. Paroo River downstream",
-    "fetched_at": "2026-12-09T23:45:49+00:00"
+    "fetched_at": "2026-12-10T00:46:00+00:00"
    },
    {
     "id": "IDQ20855",
@@ -1298,7 +1223,7 @@
      "flood"
     ],
     "headline": "IDQ20855 Australian Government Bureau of Meteorology Final Flood Warning for the Bulloo River Issued at 3:14 pm AEST on Monday 7 December 2026 Flood Warning Number: 11 Warning issue numbers may be out of sequence as a result of system changes, this is warning 12 for this event. FLOODING EASED AT THARGOMINDAH The Bulloo River at Thargomindah fell below the minor flood level on Monday morning. Furth",
-    "fetched_at": "2026-12-09T23:45:50+00:00"
+    "fetched_at": "2026-12-10T00:46:01+00:00"
    },
    {
     "id": "IDT20100",
@@ -1310,7 +1235,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:00 am EDT on Thursday 10 December 2026 for the period until midnight EDT Friday 11 December 2026. Wind Warnings for Thursday 10 December Gale Warning for the following areas: South East Coast and South West Coast Strong Wind Warning for the following areas: Derwent Estuary, F",
-    "fetched_at": "2026-12-09T23:45:51+00:00"
+    "fetched_at": "2026-12-10T00:46:01+00:00"
    },
    {
     "id": "IDT20616",
@@ -1321,7 +1246,7 @@
      "flood"
     ],
     "headline": "IDT20616 Australian Government Bureau of Meteorology Final Flood Warning for the Huon River Issued at 8:31 am Australian Eastern Daylight Time on Thursday 10 December 2026 Flood Warning Number: 2 FLOODING NO LONGER EXPECTED ALONG THE HUON RIVER The Huon River at Tahune Bridge peaked below the minor flood level (4.0 m) early Thursday morning. Minor flooding is no longer expected along the Huon Rive",
-    "fetched_at": "2026-12-09T23:45:52+00:00"
+    "fetched_at": "2026-12-10T00:46:02+00:00"
    },
    {
     "id": "IDV20600",
@@ -1333,7 +1258,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 10:00 am EDT on Thursday 10 December 2026 for the period until midnight EDT Friday 11 December 2026. Wind Warnings for Thursday 10 December Strong Wind Warning for the following areas: Central Gippsland Coast and East Gippsland Coast Cancellation for the following area: Central ",
-    "fetched_at": "2026-12-09T23:45:52+00:00"
+    "fetched_at": "2026-12-10T00:46:02+00:00"
    },
    {
     "id": "IDV36810",
@@ -1344,7 +1269,7 @@
      "flood"
     ],
     "headline": "IDV36810 Australian Government Bureau of Meteorology Minor Flood Warning for the Loddon River Issued at 2:31 pm Australian Eastern Daylight Time on Wednesday 9 December 2026 Flood Warning Number: 14 Warning issue numbers may be out of sequence as a result of system changes, this is warning 15 for this event. MINOR FLOODING OCCURRING AT APPIN SOUTH Minor flooding is occurring along the Loddon River",
-    "fetched_at": "2026-12-09T23:45:53+00:00"
+    "fetched_at": "2026-12-10T00:46:03+00:00"
    },
    {
     "id": "IDW20100",
@@ -1356,7 +1281,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:19 am WST on Thursday 10 December 2026 for the period until midnight WST Thursday 10 December 2026. Wind Warnings for Thursday 10 December Strong Wind Warning for the following areas: Pilbara Coast West, Ningaloo Coast, Leeuwin Coast, Esperance Coast and Eucla Coast ",
-    "fetched_at": "2026-12-09T23:45:54+00:00"
+    "fetched_at": "2026-12-10T00:46:03+00:00"
    },
    {
     "id": "IDW30000",
@@ -1367,7 +1292,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Ashburton Coast and Exmouth Gulf Coast fire weather districts. Issued at 1:56 am WST on Thursday 10 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.em",
-    "fetched_at": "2026-12-09T23:45:54+00:00"
+    "fetched_at": "2026-12-10T00:46:04+00:00"
    },
    {
     "id": "IDY21000",
@@ -1378,8 +1303,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21000 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1757UTC 9 December 2026 GALE WARNING 1 FOR WESTERN AREA SITUATION AT 091800UTC Vigorous flow associated with low 988hPa near 40S081E. Forecast low 988hPa near 40S085E at 100000UTC, low 987hPa near 45S091E at 100600UTC, low 987hPa near 46S094E at 10120",
-    "fetched_at": "2026-12-09T23:45:55+00:00"
+    "headline": "IDY21000 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2358UTC 9 December 2026 GALE WARNING 1 FOR WESTERN AREA SITUATION AT 100000UTC Vigorous flow associated with low 991hPa near 40S086E. Forecast low 987hPa near 47S092E at 100600UTC, low 987hPa near 47S094E at 101200UTC, low 987hPa near 47S097E at 10180",
+    "fetched_at": "2026-12-10T00:46:05+00:00"
    },
    {
     "id": "IDY21010",
@@ -1390,8 +1315,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21010 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1758UTC 9 December 2026 GALE WARNING 2 FOR SOUTHERN AREA SITUATION AT 091800UTC Vigorous flow forecast to develop associated with low 958hPa near 59S161E at 101200UTC, and low 955hPa near 58S158E at 101800UTC. AREA AFFECTED Bounded by 54S160E 50S154E ",
-    "fetched_at": "2026-12-09T23:45:56+00:00"
+    "headline": "IDY21010 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2358UTC 9 December 2026 GALE WARNING 2 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 100000UTC Vigorous flow forecast to develop associated with low 955hPa near 58S164E at 101200UTC, low 952hPa near 58S161E at 101800UTC, and low 954hPa near 56S160E",
+    "fetched_at": "2026-12-10T00:46:05+00:00"
    },
    {
     "id": "IDY21090",
@@ -1402,20 +1327,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21090 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1758UTC 9 December 2026 GALE WARNING 10 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 091800UTC Vigorous flow associated with a low 966hPa near 54S155E. Forecast low 966hPa near 54S158E at 100000UTC, low 968hPa near 53S163E at 100600UTC, and low 97",
-    "fetched_at": "2026-12-09T23:45:57+00:00"
-   },
-   {
-    "id": "IDY21091",
-    "title": "High Seas Weather Warning for METAREA 10",
-    "issued": "",
-    "severity": "medium",
-    "ptype": [
-     "wind",
-     "marine"
-    ],
-    "headline": "IDY21091 40:2:1:04:55S125E35050:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1158UTC 9 December 2026 FINAL GALE WARNING 11 FOR SOUTHEASTERN AREA SITUATION AT 091200UTC Vigorous westerly flow easing. AREA AFFECTED Bounded by 38S149E 41S149E 40S153E 38S152E 38S149E. FORECAST Westerly quarter winds 30/40 knots. Wind easing below ",
-    "fetched_at": "2026-12-09T23:45:58+00:00"
+    "headline": "IDY21090 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2357UTC 9 December 2026 GALE WARNING 10 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 100000UTC Vigorous flow associated with a low 967hPa near 54S158E. Forecast low 966hPa near 53S163E at 100600UTC, and weakening thereafter. AREA AFFECTED Bounded ",
+    "fetched_at": "2026-12-10T00:46:06+00:00"
    },
    {
     "id": "IDY21092",
@@ -1426,8 +1339,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21092 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1758UTC 9 December 2026 GALE WARNING 12 FOR SOUTHEASTERN AREA SITUATION AT 091800UTC Vigorous westerly quarter flow. AREA AFFECTED Bounded by 43S147E 46S144E 48S144E 46S158E 43S158E 42S152E 43S147E. FORECAST Westerly quarter winds 30/40 knots initiall",
-    "fetched_at": "2026-12-09T23:45:58+00:00"
+    "headline": "IDY21092 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2357UTC 9 December 2026 GALE WARNING 12 FOR SOUTHEASTERN AREA SITUATION AT 100000UTC Vigorous westerly quarter flow. AREA AFFECTED Bounded by 43S147E 46S144E 48S144E 46S158E 43S158E 42S152E 43S147E. FORECAST Westerly quarter winds 30/40 knots initiall",
+    "fetched_at": "2026-12-10T00:46:06+00:00"
    },
    {
     "id": "IDY28000",
@@ -1436,7 +1349,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1800UTC Chart Issued at 6:35 am EDT Thursday on 10 December 2026 A heat low located in the northwest is extending a trough down through Western Australia and across most of the north of the country. Scattered thunderstorms with low to high level cloud are visible in the region of the trough. ",
-    "fetched_at": "2026-12-09T23:45:59+00:00"
+    "fetched_at": "2026-12-10T00:46:07+00:00"
    }
   ]
  },
@@ -1506,13 +1419,13 @@
   "famine": [],
   "conflict": [
    {
-    "title": "Lebanon Weekly Report (2 to 8 December 2026)",
-    "pubDate": "Wed, 09 Dec 2026 14:22:20 +0000",
-    "source": "ReliefWeb"
+    "title": "Live: Myanmar crisis in the spotlight",
+    "pubDate": "Mon, 07 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
    },
    {
-    "title": "Lebanon Weekly Report (2 to 8 December 2026)",
-    "pubDate": "Wed, 09 Dec 2026 14:19:08 +0000",
+    "title": "oPt: Childhood in Gaza is being erased, warns new Islamic Relief report as 350+ children killed since ceasefire",
+    "pubDate": "Thu, 10 Dec 2026 00:02:00 +0000",
     "source": "ReliefWeb"
    }
   ],

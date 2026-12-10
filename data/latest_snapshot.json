@@ -1,6 +1,14 @@
 {
- "collected_utc": "2026-12-10T16:45:01.871541+00:00",
+ "collected_utc": "2026-12-10T17:45:02.058132+00:00",
  "earthquakes": [
+  {
+   "mag": 4.7,
+   "place": "44 km WNW of San Antonio de los Cobres, Argentina",
+   "time": 1796921807800,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhs",
+   "type": "earthquake"
+  },
   {
    "mag": 5.1,
    "place": "Pulau Pulau Tanimbar, Indonesia",
@@ -103,22 +111,6 @@
    "time": 1796839016409,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb2",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.6,
-   "place": "79 km SE of Phek, India",
-   "time": 1796837520651,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhau",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.5,
-   "place": "southeast of the Loyalty Islands",
-   "time": 1796834846248,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhaa",
    "type": "earthquake"
   }
  ],
@@ -733,23 +725,55 @@
  },
  "nhc_storms": [],
  "eonet": {
-  "open_total": 18,
+  "open_total": 22,
   "tracked": [
+   {
+    "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-08T12:38:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005"
+   },
    {
     "title": "Tropical Cyclone Kaani",
     "categories": [
      "Severe Storms"
     ],
-    "date": "2026-12-10T06:00:00Z",
+    "date": "2026-12-10T12:00:00Z",
     "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968"
+   },
+   {
+    "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-07T09:39:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27006"
+   },
+   {
+    "title": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-03T12:56:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27008"
    },
    {
     "title": "Tropical Cyclone Bertrand",
     "categories": [
      "Severe Storms"
     ],
-    "date": "2026-12-10T06:00:00Z",
+    "date": "2026-12-10T12:00:00Z",
     "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869"
+   },
+   {
+    "title": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-02T16:21:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27009"
    },
    {
     "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
@@ -865,12 +889,12 @@
    "pubDate": "Wed, 09 Dec 2026 23:07:02 GMT"
   },
   {
-   "title": "Action Against Hunger Receives $20 Million from USDA to Deliver Emergency Food and Nutrition Assistance in Haiti - Action Against Hunger",
-   "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
-  },
-  {
    "title": "Global Emergency and Resilience Appeal 2027 - Food and Agriculture Organization",
    "pubDate": "Fri, 04 Dec 2026 12:20:50 GMT"
+  },
+  {
+   "title": "Action Against Hunger Receives $20 Million from USDA to Deliver Emergency Food and Nutrition Assistance in Haiti - Action Against Hunger",
+   "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "Conflict and disease outbreaks deepen DR Congo\u2019s hunger crisis as record numbers are projected to face acute food insecurity - World Health Organization (WHO)",
@@ -934,10 +958,6 @@
     "category": "Advice"
    },
    {
-    "title": "Beaumont St, Hamilton South",
-    "category": "Advice"
-   },
-   {
     "title": "BOUTCHERS DR, YASS RIVER",
     "category": "Advice"
    },
@@ -982,10 +1002,6 @@
     "category": "Advice"
    },
    {
-    "title": "RESOLUTION AV, WILLMOT",
-    "category": "Advice"
-   },
-   {
     "title": "SYMONDS RD, BLUE KNOB",
     "category": "Advice"
    },
@@ -998,6 +1014,10 @@
     "category": "Advice"
    },
    {
+    "title": "Willandra Rd, Cromer",
+    "category": "Advice"
+   },
+   {
     "title": "COMBOYNE RD, WINGHAM",
     "category": "Not Applicable"
    },
@@ -1007,6 +1027,10 @@
    },
    {
     "title": "CULTOWA LANE, CANOWINDRA",
+    "category": "Not Applicable"
+   },
+   {
+    "title": "GALLANS RD, BALLINA",
     "category": "Not Applicable"
    }
   ],
@@ -1038,36 +1062,36 @@
   ],
   "au_emergency_news": [
    {
-    "title": "Fears of a volatile bushfire season after Sydney 'wake-up call' - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Wed, 09 Dec 2026 23:27:07 GMT"
+    "title": "Residents told it's too late to leave as bushfire burns in Sydney's south-west - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Wed, 09 Dec 2026 05:53:28 GMT"
    },
    {
     "title": "Water bombers sent in over Sydney - Yahoo News Australia",
     "pubDate": "Thu, 10 Dec 2026 10:30:25 GMT"
    },
    {
+    "title": "\u2018Too late to leave\u2019: Urgent fire warning - The Australian",
+    "pubDate": "Wed, 09 Dec 2026 03:57:22 GMT"
+   },
+   {
     "title": "\u2018Chaos\u2019 as bushfire threatens homes - News24",
     "pubDate": "Wed, 09 Dec 2026 18:32:05 GMT"
    },
    {
-    "title": "\u2018Too late to leave\u2019: Urgent fire warning - The Australian",
-    "pubDate": "Wed, 09 Dec 2026 03:57:22 GMT"
+    "title": "\u2018Too late to leave\u2019: Emergency warning issued for Sydney bushfire - The New Daily",
+    "pubDate": "Wed, 09 Dec 2026 04:55:58 GMT"
    },
    {
     "title": "Emergency warning issued for bushfire at St Helens Park and watch-and-act blaze at Wilton in Sydney's south-west - The Southern Wire",
     "pubDate": "Wed, 09 Dec 2026 05:00:00 GMT"
    },
    {
-    "title": "Residents told it's too late to leave as bushfire burns in Sydney's south-west - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Wed, 09 Dec 2026 05:53:28 GMT"
+    "title": "Fears of a volatile bushfire season after Sydney 'wake-up call' - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Wed, 09 Dec 2026 23:27:07 GMT"
    },
    {
-    "title": "Is the St Helens Park fire under control? Not yet, but it is now being controlled - Nacionale",
-    "pubDate": "Wed, 09 Dec 2026 05:29:14 GMT"
-   },
-   {
-    "title": "St Helens Park: Bushfire comes within 50 metres of homes on Sydney\u2019s outskirts - Nine.com.au",
-    "pubDate": "Wed, 09 Dec 2026 09:20:47 GMT"
+    "title": "Sydney bushfire puts resilience ratings in focus - Insurance Business",
+    "pubDate": "Wed, 09 Dec 2026 17:51:53 GMT"
    }
   ],
   "au_security_news": [
@@ -1084,6 +1108,10 @@
     "pubDate": "Thu, 10 Dec 2026 03:27:11 GMT"
    },
    {
+    "title": "Banks, super funds given three weeks to come up with AI hack plans - AFR",
+    "pubDate": "Thu, 10 Dec 2026 07:32:00 GMT"
+   },
+   {
     "title": "Northern Australia: A national defence testing capability - Australian Strategic Policy Institute",
     "pubDate": "Wed, 09 Dec 2026 19:00:00 GMT"
    },
@@ -1092,16 +1120,12 @@
     "pubDate": "Wed, 09 Dec 2026 18:30:00 GMT"
    },
    {
-    "title": "Banks, super funds given three weeks to come up with AI hack plans - AFR",
-    "pubDate": "Thu, 10 Dec 2026 07:32:00 GMT"
+    "title": "Rear Admiral Brett Sonter: Building Australia\u2019s Security Clusters - Defense.info",
+    "pubDate": "Thu, 10 Dec 2026 04:51:26 GMT"
    },
    {
     "title": "As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? - The Guardian",
     "pubDate": "Thu, 10 Dec 2026 08:25:00 GMT"
-   },
-   {
-    "title": "Rear Admiral Brett Sonter: Building Australia\u2019s Security Clusters - Defense.info",
-    "pubDate": "Thu, 10 Dec 2026 04:51:26 GMT"
    }
   ],
   "au_health_news": [
@@ -1138,9 +1162,9 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-10T16:46:05+00:00",
+  "generated": "2026-12-10T17:46:06+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 17,
+  "count": 16,
   "errors": 0,
   "warnings": [
    {
@@ -1152,7 +1176,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 10:00 pm EDT on Thursday 10 December 2026 for the period until midnight EDT Thursday 10 December 2026. Wind Warnings for Thursday 10 December Cancellation for the following area: Eden Coast The next Marine Wind Warning Summary will be issued when required. ================",
-    "fetched_at": "2026-12-10T16:45:55+00:00"
+    "fetched_at": "2026-12-10T17:45:57+00:00"
    },
    {
     "id": "IDN36632",
@@ -1163,7 +1187,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing Issued at 12:48 pm Australian Eastern Daylight Time on Wednesday 9 December 2026 Flood Warning Number: 9 MINOR FLOODING OCCURRING AT WILLARA CROSSING Flood waters from the Paroo River in Queensland have caused river level rises and minor flooding at Willara Crossing, where a minor",
-    "fetched_at": "2026-12-10T16:45:56+00:00"
+    "fetched_at": "2026-12-10T17:45:57+00:00"
    },
    {
     "id": "IDQ20829",
@@ -1174,7 +1198,7 @@
      "flood"
     ],
     "headline": "IDQ20829 Australian Government Bureau of Meteorology Initial Minor Flood Warning for the Lower Condamine River Issued at 7:33 am AEST on Thursday 10 December 2026 Flood Warning Number: 1 MINOR FLOODING LIKELY AT LOUDOUN BRIDGE FROM LATE THURSDAY MORNING Rainfall since Monday evening has resulted in river level rises in the Upper Condamine River catchment. Flows from the Upper Condamine River are m",
-    "fetched_at": "2026-12-10T16:45:56+00:00"
+    "fetched_at": "2026-12-10T17:45:58+00:00"
    },
    {
     "id": "IDQ20831",
@@ -1185,7 +1209,7 @@
      "flood"
     ],
     "headline": "IDQ20831 Australian Government Bureau of Meteorology Final Flood Warning for the Upper Balonne River Issued at 8:36 am AEST on Wednesday 9 December 2026 Flood Warning Number: 7 MINOR FLOODING NO LONGER OCCURRING AT SURAT The river level at Surat is estimated to have fallen below the minor flood level during Tuesday evening. Downstream, the flood peak has passed through Weribone during Monday and i",
-    "fetched_at": "2026-12-10T16:45:57+00:00"
+    "fetched_at": "2026-12-10T17:45:59+00:00"
    },
    {
     "id": "IDQ20840",
@@ -1196,7 +1220,7 @@
      "flood"
     ],
     "headline": "IDQ20840 Australian Government Bureau of Meteorology Final Flood Warning for the Moonie River Issued at 7:53 am AEST on Thursday 10 December 2026 Flood Warning Number: 7 NO FURTHER FLOODING EXPECTED AT NINDIGULLY The Moonie River at Nindigully has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Moonie River downstream of Nindigully, how",
-    "fetched_at": "2026-12-10T16:45:57+00:00"
+    "fetched_at": "2026-12-10T17:45:59+00:00"
    },
    {
     "id": "IDQ20850",
@@ -1207,19 +1231,19 @@
      "flood"
     ],
     "headline": "IDQ20850 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (QLD) Issued at 9:52 am AEST on Wednesday 9 December 2026 Flood Warning Number: 10 FLOODING NO LONGER OCCURRING AT HUNGERFORD River levels along the Paroo River at Hungerford fell below the minor flood level during Tuesday. A Minor Flood Warning is current for the Paroo River in NSW. Paroo River downstream",
-    "fetched_at": "2026-12-10T16:45:58+00:00"
+    "fetched_at": "2026-12-10T17:46:00+00:00"
    },
    {
     "id": "IDT20100",
     "title": "Updated Marine Wind Warning Summary for Tasmania",
     "issued": "",
-    "severity": "medium",
+    "severity": "low",
     "ptype": [
      "wind",
      "marine"
     ],
-    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Thursday 10 December 2026 for the period until midnight EDT Friday 11 December 2026. Wind Warnings for Thursday 10 December Gale Warning for the following areas: South East Coast and South West Coast Strong Wind Warning for the following areas: Derwent Estuary, S",
-    "fetched_at": "2026-12-10T16:45:58+00:00"
+    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:00 am EDT on Friday 11 December 2026 for the period until midnight EDT Friday 11 December 2026. Wind Warnings for Friday 11 December Strong Wind Warning for the following areas: Banks Strait and Franklin Sound, Lower East Coast, South East Coast and South West Coast Cancellati",
+    "fetched_at": "2026-12-10T17:46:00+00:00"
    },
    {
     "id": "IDT20616",
@@ -1230,7 +1254,7 @@
      "flood"
     ],
     "headline": "IDT20616 Australian Government Bureau of Meteorology Final Flood Warning for the Huon River Issued at 8:31 am Australian Eastern Daylight Time on Thursday 10 December 2026 Flood Warning Number: 2 FLOODING NO LONGER EXPECTED ALONG THE HUON RIVER The Huon River at Tahune Bridge peaked below the minor flood level (4.0 m) early Thursday morning. Minor flooding is no longer expected along the Huon Rive",
-    "fetched_at": "2026-12-10T16:45:59+00:00"
+    "fetched_at": "2026-12-10T17:46:01+00:00"
    },
    {
     "id": "IDV20600",
@@ -1242,7 +1266,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 10:00 pm EDT on Thursday 10 December 2026 for the period until midnight EDT Thursday 10 December 2026. Wind Warnings for Thursday 10 December Strong Wind Warning for the following area: East Gippsland Coast Cancellation for the following area: Central Gippsland Coast The next Ma",
-    "fetched_at": "2026-12-10T16:46:00+00:00"
+    "fetched_at": "2026-12-10T17:46:02+00:00"
    },
    {
     "id": "IDV36810",
@@ -1253,7 +1277,7 @@
      "flood"
     ],
     "headline": "IDV36810 Australian Government Bureau of Meteorology Final Flood Warning for the Loddon River Issued at 4:28 pm Australian Eastern Daylight Time on Thursday 10 December 2026 Flood Warning Number: 16 Warning issue numbers may be out of sequence as a result of system changes, this is warning 17 for this event. NO FURTHER FLOODING EXPECTED ALONG THE LODDON RIVER Minor flooding along the Loddon River ",
-    "fetched_at": "2026-12-10T16:46:00+00:00"
+    "fetched_at": "2026-12-10T17:46:02+00:00"
    },
    {
     "id": "IDW20100",
@@ -1265,19 +1289,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Thursday 10 December 2026 for the period until midnight WST Thursday 10 December 2026. Wind Warnings for Thursday 10 December Strong Wind Warning for the following areas: Pilbara Coast West, Ningaloo Coast, Leeuwin Coast, Esperance Coast and Eucla Coast ",
-    "fetched_at": "2026-12-10T16:46:01+00:00"
-   },
-   {
-    "id": "IDW21033",
-    "title": "Cancellation of Severe Thunderstorm Warning",
-    "issued": "",
-    "severity": "info",
-    "ptype": [
-     "flood",
-     "severe_thunderstorm"
-    ],
-    "headline": "IDW21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Gascoyne, Goldfields, South Interior, South East Coastal and Great Southern districts. Issued at 8:22 pm Thursday, 10 December 2026. Severe thunderstorms have eased across parts of the South East Coastal, Goldfields and adjacent Gascoyne this evening. ",
-    "fetched_at": "2026-12-10T16:46:02+00:00"
+    "fetched_at": "2026-12-10T17:46:03+00:00"
    },
    {
     "id": "IDY21000",
@@ -1289,7 +1301,7 @@
      "marine"
     ],
     "headline": "IDY21000 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1147UTC 10 December 2026 GALE WARNING 1 FOR WESTERN AREA SITUATION AT 101200UTC Vigorous flow associated with low 987hPa near 46S095E. Forecast low 987hPa near 46S097E at 101800UTC, 989hPa near 46S101E at 110000UTC, 990hPa near 46S105E at 110600UTC, a",
-    "fetched_at": "2026-12-10T16:46:02+00:00"
+    "fetched_at": "2026-12-10T17:46:03+00:00"
    },
    {
     "id": "IDY21010",
@@ -1301,7 +1313,7 @@
      "marine"
     ],
     "headline": "IDY21010 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1148UTC 10 December 2026 GALE WARNING 2 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 101200UTC Vigorous flow associated with low 957hPa near 59S161E. Forecast low 955hPa near 58S158E at 101800UTC, 958hPa near 56S156E at 110000UTC, 967hPa near 53S1",
-    "fetched_at": "2026-12-10T16:46:03+00:00"
+    "fetched_at": "2026-12-10T17:46:04+00:00"
    },
    {
     "id": "IDY21090",
@@ -1313,7 +1325,7 @@
      "marine"
     ],
     "headline": "IDY21090 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0546UTC 10 December 2026 FINAL GALE WARNING 10 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 100600UTC Vigorous flow associated with a low 966hPa near 53S163E, weakening thereafter. AREA AFFECTED Bounded by 48S154E 49S160E 54S160E 54S155E 48S154E. ",
-    "fetched_at": "2026-12-10T16:46:03+00:00"
+    "fetched_at": "2026-12-10T17:46:04+00:00"
    },
    {
     "id": "IDY21092",
@@ -1325,7 +1337,7 @@
      "marine"
     ],
     "headline": "IDY21092 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1147UTC 10 December 2026 GALE WARNING 12 FOR SOUTHEASTERN AREA SITUATION AT 101200UTC Vigorous westerly quarter flow. AREA AFFECTED Bounded by 43S147E 45S146E 47S152E 46S160E 43S162E 43S147E. FORECAST Westerly quarter winds 30/40 knots initially throu",
-    "fetched_at": "2026-12-10T16:46:04+00:00"
+    "fetched_at": "2026-12-10T17:46:05+00:00"
    },
    {
     "id": "IDY28000",
@@ -1334,11 +1346,16 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 12:42 am EDT Friday on 11 December 2026 A heat trough extends accros the country the country from southern Queensland through central Northern Territory to a heat low in eastern Western Australia. Mid to high level cloud and associated thunderstorm activity is visible ",
-    "fetched_at": "2026-12-10T16:46:05+00:00"
+    "fetched_at": "2026-12-10T17:46:06+00:00"
    }
   ]
  },
  "iaea": [
+  {
+   "title": "Partnership for Nuclear Security: IAEA and EU Train Experts",
+   "link": "http://www.iaea.org/newscenter/news/partnership-for-nuclear-security-iaea-and-eu-train-experts",
+   "pubDate": "Thu, 10 Dec 26 16:34:28 +0100"
+  },
   {
    "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
    "link": "http://www.iaea.org/newscenter/news/young-people-talk-nuclear-careers-with-the-iaea-at-un-youth-townhall",
@@ -1393,11 +1410,6 @@
    "title": "Young Professionals Gain Hands-On Experience through Intercontinental Nuclear Institute",
    "link": "http://www.iaea.org/newscenter/news/young-professionals-gain-hands-on-experience-through-intercontinental-nuclear-institute",
    "pubDate": "Wed, 02 Dec 26 13:07:20 +0100"
-  },
-  {
-   "title": "IAEA Nuclear and Radiological Safety Leadership School Held at Nuclear Plant in China",
-   "link": "http://www.iaea.org/newscenter/news/iaea-nuclear-and-radiological-safety-leadership-school-held-at-nuclear-plant-in-china",
-   "pubDate": "Wed, 02 Dec 26 11:21:59 +0100"
   }
  ],
  "humanitarian_watch": {
@@ -1418,13 +1430,7 @@
     "source": "ReliefWeb"
    }
   ],
-  "conflict": [
-   {
-    "title": "Live: Myanmar crisis in the spotlight",
-    "pubDate": "Mon, 07 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   }
-  ],
+  "conflict": [],
   "errors": []
  },
  "doomsday_clock": {

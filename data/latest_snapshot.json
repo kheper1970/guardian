@@ -1,6 +1,22 @@
 {
- "collected_utc": "2026-12-11T12:45:01.540987+00:00",
+ "collected_utc": "2026-12-11T13:45:01.369425+00:00",
  "earthquakes": [
+  {
+   "mag": 5.1,
+   "place": "238 km W of Adak, Alaska",
+   "time": 1796995200264,
+   "tsunami": true,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
+   "type": "earthquake"
+  },
+  {
+   "mag": 5,
+   "place": "77 km ENE of Mutsu, Japan",
+   "time": 1796993902665,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld",
+   "type": "earthquake"
+  },
   {
    "mag": 4.8,
    "place": "53 km E of Onagawa Ch\u014d, Japan",
@@ -80,14 +96,6 @@
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj",
    "type": "earthquake"
-  },
-  {
-   "mag": 4.9,
-   "place": "110 km E of Gualaquiza, Ecuador",
-   "time": 1796908591602,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgr",
-   "type": "earthquake"
   }
  ],
  "space_weather": {
@@ -133,26 +141,26 @@
     "name": "(2026 XE4)",
     "designation": "2026 XE4",
     "approach_utc": "2026-Dec-11 12:14",
-    "diameter_min_m": 5,
-    "diameter_max_m": 12,
+    "diameter_min_m": 6,
+    "diameter_max_m": 13,
     "hazardous": false,
-    "miss_km": 366111,
-    "miss_au": 0.0024473011838213,
-    "velocity_kph": 70051,
-    "h": 28.489,
-    "time_uncertainty": "00:04"
+    "miss_km": 366138,
+    "miss_au": 0.00244748286467516,
+    "velocity_kph": 70042,
+    "h": 28.364,
+    "time_uncertainty": "< 00:01"
    },
    {
     "name": "(2026 XX4)",
     "designation": "2026 XX4",
     "approach_utc": "2026-Dec-11 03:03",
-    "diameter_min_m": 10,
-    "diameter_max_m": 22,
+    "diameter_min_m": 11,
+    "diameter_max_m": 26,
     "hazardous": false,
-    "miss_km": 1557369,
-    "miss_au": 0.0104103690775482,
-    "velocity_kph": 63356,
-    "h": 27.136,
+    "miss_km": 1553894,
+    "miss_au": 0.0103871393751194,
+    "velocity_kph": 63223,
+    "h": 26.829,
     "time_uncertainty": "< 00:01"
    },
    {
@@ -189,12 +197,12 @@
     "designation": "2026 XH2",
     "approach_utc": "2026-Dec-12 06:50",
     "diameter_min_m": 14,
-    "diameter_max_m": 32,
+    "diameter_max_m": 31,
     "hazardous": false,
-    "miss_km": 1569255,
-    "miss_au": 0.0104898228268502,
-    "velocity_kph": 26715,
-    "h": 26.365,
+    "miss_km": 1569056,
+    "miss_au": 0.0104884918512827,
+    "velocity_kph": 26712,
+    "h": 26.393,
     "time_uncertainty": "< 00:01"
    },
    {
@@ -243,10 +251,10 @@
     "diameter_min_m": 22,
     "diameter_max_m": 49,
     "hazardous": false,
-    "miss_km": 3010095,
-    "miss_au": 0.0201212406612288,
-    "velocity_kph": 50514,
-    "h": 25.423,
+    "miss_km": 3008054,
+    "miss_au": 0.020107597954706,
+    "velocity_kph": 50484,
+    "h": 25.41,
     "time_uncertainty": "< 00:01"
    },
    {
@@ -282,11 +290,11 @@
     "diameter_min_m": 12,
     "diameter_max_m": 27,
     "hazardous": false,
-    "miss_km": 4993383,
-    "miss_au": 0.0333787012668527,
-    "velocity_kph": 20459,
-    "h": 26.681,
-    "time_uncertainty": "00:07"
+    "miss_km": 4993948,
+    "miss_au": 0.0333824785047215,
+    "velocity_kph": 20465,
+    "h": 26.697,
+    "time_uncertainty": "00:01"
    },
    {
     "name": "(2026 XT4)",
@@ -306,12 +314,12 @@
     "designation": "2026 WD5",
     "approach_utc": "2026-Dec-14 10:40",
     "diameter_min_m": 12,
-    "diameter_max_m": 26,
+    "diameter_max_m": 27,
     "hazardous": false,
-    "miss_km": 1493131,
-    "miss_au": 0.00998096640877416,
+    "miss_km": 1493201,
+    "miss_au": 0.00998143411642316,
     "velocity_kph": 11554,
-    "h": 26.755,
+    "h": 26.708,
     "time_uncertainty": "00:01"
    },
    {
@@ -321,10 +329,10 @@
     "diameter_min_m": 25,
     "diameter_max_m": 57,
     "hazardous": false,
-    "miss_km": 2651265,
-    "miss_au": 0.017722614352274,
-    "velocity_kph": 33932,
-    "h": 25.092,
+    "miss_km": 2651712,
+    "miss_au": 0.0177256013308179,
+    "velocity_kph": 33939,
+    "h": 25.094,
     "time_uncertainty": "< 00:01"
    },
    {
@@ -446,8 +454,8 @@
   "latest_product": "Tsunami Information Statement Number 1",
   "entries": [
    {
-    "event": "60 miles SE of Buldir I., Alaska",
-    "updated": "2026-12-08T22:21:59Z",
+    "event": "45 miles E of Amchitka, Alaska",
+    "updated": "2026-12-11T13:24:22Z",
     "category": "Information"
    }
   ],
@@ -823,6 +831,10 @@
    "pubDate": "Fri, 04 Dec 2026 11:17:11 GMT"
   },
   {
+   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
+   "pubDate": "Fri, 04 Dec 2026 19:12:49 GMT"
+  },
+  {
    "title": "IAEA Reviews Bangladesh\u2019s Nuclear and Radiological Emergency Preparedness and Response - International Atomic Energy Agency",
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
@@ -831,16 +843,12 @@
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
-   "pubDate": "Fri, 04 Dec 2026 19:12:49 GMT"
+   "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
+   "pubDate": "Fri, 10 Jul 2026 12:44:51 GMT"
   },
   {
-   "title": "UN nuclear agency chief \u2018deeply concerned\u2019 by reports of latest attack on Iran power plant - UN News",
-   "pubDate": "Sat, 04 Apr 2026 07:00:00 GMT"
-  },
-  {
-   "title": "Radiation Levels Normal After Barakah Nuclear Plant Drone Attack, Says IAEA - NucNet",
-   "pubDate": "Mon, 18 May 2026 07:00:00 GMT"
+   "title": "As Rooppur begins trial operation, are we prepared for an emergency? - The Daily Star",
+   "pubDate": "Sun, 22 Nov 2026 08:00:00 GMT"
   }
  ],
  "famine_news": [
@@ -880,6 +888,10 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Prince Harry's and Meghan's passports leaked in data breach",
+    "pubDate": "Fri, 11 Dec 2026 13:25:17 +0000"
+   },
+   {
     "title": "New Zealand edges ahead in Perth with the energy and intent Australia lacks",
     "pubDate": "Fri, 11 Dec 2026 10:45:50 +0000"
    },
@@ -914,10 +926,6 @@
    {
     "title": "Liberals claim Essendon and Ivanhoe as final Victorian lower house results roll in",
     "pubDate": "Fri, 11 Dec 2026 07:32:47 +0000"
-   },
-   {
-    "title": "Adelaide beach fights prompt additional police powers",
-    "pubDate": "Fri, 11 Dec 2026 07:31:27 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -951,10 +959,6 @@
    },
    {
     "title": "MORISSET PARK RD, MORISSET PARK",
-    "category": "Advice"
-   },
-   {
-    "title": "MULGARA PL, ST HELENS PARK",
     "category": "Advice"
    },
    {
@@ -1000,6 +1004,10 @@
    {
     "title": "CULTOWA LANE, CANOWINDRA",
     "category": "Not Applicable"
+   },
+   {
+    "title": "DARBYS FALLS RD, DARBYS FALLS",
+    "category": "Not Applicable"
    }
   ],
   "au_quakes": [
@@ -1030,36 +1038,36 @@
   ],
   "au_emergency_news": [
    {
+    "title": "Red Centre, Barkly on bushfire watch as Fire Danger Period declared - NT News",
+    "pubDate": "Fri, 11 Dec 2026 11:52:26 GMT"
+   },
+   {
     "title": "Cliffside home collapses in Sydney blaze - News.com.au",
     "pubDate": "Fri, 11 Dec 2026 03:30:06 GMT"
-   },
-   {
-    "title": "Fears of a volatile bushfire season after Sydney 'wake-up call' - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Wed, 09 Dec 2026 23:27:07 GMT"
-   },
-   {
-    "title": "\u2018Chaos\u2019 as bushfire threatens homes - News24",
-    "pubDate": "Wed, 09 Dec 2026 18:32:05 GMT"
-   },
-   {
-    "title": "Drinking water warning to Aussies after UK government\u2019s household bleach advice - Yahoo News Australia",
-    "pubDate": "Thu, 10 Dec 2026 00:16:00 GMT"
-   },
-   {
-    "title": "Bushfire Map Spotlight: Wedderburn Road Bushfire, New South Wales, Australia - IQAir",
-    "pubDate": "Wed, 09 Dec 2026 13:17:23 GMT"
-   },
-   {
-    "title": "Holidaymakers in Maldives warned as Cyclone Kaani approaches tourism hotspot - The Independent",
-    "pubDate": "Thu, 10 Dec 2026 08:58:00 GMT"
    },
    {
     "title": "Other countries are preparing for the worst. What's Australia's plan? - SBS",
     "pubDate": "Thu, 10 Dec 2026 18:32:00 GMT"
    },
    {
-    "title": "Red Centre, Barkly on bushfire watch as Fire Danger Period declared - NT News",
-    "pubDate": "Fri, 11 Dec 2026 11:52:26 GMT"
+    "title": "Fears of a volatile bushfire season after Sydney 'wake-up call' - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Wed, 09 Dec 2026 23:27:07 GMT"
+   },
+   {
+    "title": "Aussies brace for 40C scorcher as heatwave sweeps country - News24",
+    "pubDate": "Fri, 11 Dec 2026 07:01:24 GMT"
+   },
+   {
+    "title": "\u2018Insane\u2019: unusually close \u2018twin\u2019 tropical storms straddle equator, sending cyclone experts into a spin | Australia news - The Guardian",
+    "pubDate": "Thu, 10 Dec 2026 17:41:00 GMT"
+   },
+   {
+    "title": "Sydney bushfire puts resilience ratings in focus - Insurance Business",
+    "pubDate": "Wed, 09 Dec 2026 17:51:53 GMT"
+   },
+   {
+    "title": "Ring Fire Watch (Unlisted): How Will AI Doorbell Cameras Help Spot Bushfires in Australia? - Kalkine",
+    "pubDate": "Fri, 11 Dec 2026 06:39:00 GMT"
    }
   ],
   "au_security_news": [
@@ -1084,16 +1092,16 @@
     "pubDate": "Thu, 10 Dec 2026 23:36:48 GMT"
    },
    {
-    "title": "What to know about the hacks on Australian businesses - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Fri, 11 Dec 2026 05:58:05 GMT"
-   },
-   {
     "title": "As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? - The Guardian",
     "pubDate": "Fri, 11 Dec 2026 00:58:00 GMT"
    },
    {
     "title": "The Australian Government\u2019s 14 Step Cyber Security Playbook: A Guide for the Perplexed - Strategic Analysis Australia",
     "pubDate": "Fri, 11 Dec 2026 06:58:34 GMT"
+   },
+   {
+    "title": "A year after Bondi, Australia still has three hard lessons to learn - The Strategist | ASPI's analysis and commentary site",
+    "pubDate": "Fri, 11 Dec 2026 04:09:03 GMT"
    }
   ],
   "au_health_news": [
@@ -1130,9 +1138,9 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-11T12:46:02+00:00",
+  "generated": "2026-12-11T13:45:59+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 12,
+  "count": 11,
   "errors": 0,
   "warnings": [
    {
@@ -1146,7 +1154,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDD21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Gregory district. Issued at 10:13 pm Friday, 11 December 2026. Severe storms in the Gregory have eased. This warning is now cancelled. Buntine Highway (Armstrong River) recorded 90mm in the 2 hours to 7pm Tindal RAAF recorded at 91 km/h wind gust 6:18p",
-    "fetched_at": "2026-12-11T12:45:55+00:00"
+    "fetched_at": "2026-12-11T13:45:53+00:00"
    },
    {
     "id": "IDN36632",
@@ -1157,7 +1165,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:18 pm Australian Eastern Daylight Time on Friday 11 December 2026 Flood Warning Number: 10 MINOR FLOODING OCCURRING AT WILLARA CROSSING MINOR FLOODING POSSIBLE AT WANAARING OVER THE WEEKEND Minor flooding continues along the Paroo River at Willara Crossin",
-    "fetched_at": "2026-12-11T12:45:55+00:00"
+    "fetched_at": "2026-12-11T13:45:53+00:00"
    },
    {
     "id": "IDQ20829",
@@ -1168,7 +1176,7 @@
      "flood"
     ],
     "headline": "IDQ20829 Australian Government Bureau of Meteorology Final Flood Warning for the Lower Condamine River Issued at 2:14 pm AEST on Friday 11 December 2026 Flood Warning Number: 3 NO FURTHER FLOODING EXPECTED AT LOUDOUN BRIDGE The Condamine River at Loudoun Bridge has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Condamine River downstre",
-    "fetched_at": "2026-12-11T12:45:56+00:00"
+    "fetched_at": "2026-12-11T13:45:54+00:00"
    },
    {
     "id": "IDQ20831",
@@ -1179,7 +1187,7 @@
      "flood"
     ],
     "headline": "IDQ20831 Australian Government Bureau of Meteorology Final Flood Warning for the Upper Balonne River Issued at 8:36 am AEST on Wednesday 9 December 2026 Flood Warning Number: 7 MINOR FLOODING NO LONGER OCCURRING AT SURAT The river level at Surat is estimated to have fallen below the minor flood level during Tuesday evening. Downstream, the flood peak has passed through Weribone during Monday and i",
-    "fetched_at": "2026-12-11T12:45:57+00:00"
+    "fetched_at": "2026-12-11T13:45:54+00:00"
    },
    {
     "id": "IDQ20840",
@@ -1190,7 +1198,7 @@
      "flood"
     ],
     "headline": "IDQ20840 Australian Government Bureau of Meteorology Final Flood Warning for the Moonie River Issued at 7:53 am AEST on Thursday 10 December 2026 Flood Warning Number: 7 NO FURTHER FLOODING EXPECTED AT NINDIGULLY The Moonie River at Nindigully has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Moonie River downstream of Nindigully, how",
-    "fetched_at": "2026-12-11T12:45:57+00:00"
+    "fetched_at": "2026-12-11T13:45:55+00:00"
    },
    {
     "id": "IDQ20850",
@@ -1201,19 +1209,7 @@
      "flood"
     ],
     "headline": "IDQ20850 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (QLD) Issued at 9:52 am AEST on Wednesday 9 December 2026 Flood Warning Number: 10 FLOODING NO LONGER OCCURRING AT HUNGERFORD River levels along the Paroo River at Hungerford fell below the minor flood level during Tuesday. A Minor Flood Warning is current for the Paroo River in NSW. Paroo River downstream",
-    "fetched_at": "2026-12-11T12:45:58+00:00"
-   },
-   {
-    "id": "IDQ21033",
-    "title": "Cancellation of Severe Thunderstorm Warning",
-    "issued": "",
-    "severity": "info",
-    "ptype": [
-     "flood",
-     "severe_thunderstorm"
-    ],
-    "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Northern Goldfields and Upper Flinders, Herbert and Lower Burdekin, Central Coast and Whitsundays, Central Highlands and Coalfields and Capricornia Forecast Districts. Issued at 7:11 pm Friday, 11 December 2026. Severe thunderstorms have eased. This wa",
-    "fetched_at": "2026-12-11T12:45:58+00:00"
+    "fetched_at": "2026-12-11T13:45:56+00:00"
    },
    {
     "id": "IDT20100",
@@ -1224,7 +1220,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Friday 11 December 2026 for the period until midnight EDT Friday 11 December 2026. Wind Warnings for Friday 11 December Cancellation for the following areas: Lower East Coast and South East Coast The next Marine Wind Warning Summary will be issued when required. ========",
-    "fetched_at": "2026-12-11T12:45:59+00:00"
+    "fetched_at": "2026-12-11T13:45:56+00:00"
    },
    {
     "id": "IDY21000",
@@ -1236,7 +1232,7 @@
      "marine"
     ],
     "headline": "IDY21000 40:2:1:04:55S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1151UTC 11 December 2026 FINAL GALE WARNING 1 FOR WESTERN AREA SITUATION AT 111200UTC Vigorous westerly flow easing. AREA AFFECTED Bounded by 40S101E 42S108E 43S100E 40S101E. FORECAST Westerly quarter winds 30/40 knots. Winds easing below 34 knots by ",
-    "fetched_at": "2026-12-11T12:45:59+00:00"
+    "fetched_at": "2026-12-11T13:45:57+00:00"
    },
    {
     "id": "IDY21010",
@@ -1248,7 +1244,7 @@
      "marine"
     ],
     "headline": "IDY21010 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1151UTC 11 December 2026 FINAL GALE WARNING 2 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 111200UTC Vigorous southwesterly quarter flow easing. AREA AFFECTED Bounded by 43S161E 47S152E 59S160E 43S161E. FORECAST Southwesterly quarter winds tending",
-    "fetched_at": "2026-12-11T12:46:00+00:00"
+    "fetched_at": "2026-12-11T13:45:57+00:00"
    },
    {
     "id": "IDY21020",
@@ -1260,7 +1256,7 @@
      "marine"
     ],
     "headline": "IDY21020 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1150UTC 11 December 2026 GALE WARNING 3 FOR WESTERN AREA SITUATION AT 111200UTC Vigorous flow developing with cold front forecast 40S075E 45S078E at 111200UTC, 38S079E 47S082E at 111800UTC, 41S084E 47S086E at 120000UTC, and 42S088E 47S089E at 120600UT",
-    "fetched_at": "2026-12-11T12:46:01+00:00"
+    "fetched_at": "2026-12-11T13:45:58+00:00"
    },
    {
     "id": "IDY28000",
@@ -1269,11 +1265,16 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:50 pm EDT Friday on 11 December 2026 A heat low in Northern Territory extends a trough across the country through inland central Queensland. Mid to high level cloud and associated thunderstorm activity is visible across northern parts of the country. A high level clo",
-    "fetched_at": "2026-12-11T12:46:01+00:00"
+    "fetched_at": "2026-12-11T13:45:59+00:00"
    }
   ]
  },
  "iaea": [
+  {
+   "title": "IAEA Mission to Indonesia Finds Sustained Commitment to Strengthening Nuclear Security",
+   "link": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-security",
+   "pubDate": "Fri, 11 Dec 26 13:19:43 +0100"
+  },
   {
    "title": "Update 379 \u2013 IAEA Director General Statement on Situation in Ukraine",
    "link": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
@@ -1328,11 +1329,6 @@
    "title": "New IAEA Agreement with Copenhagen Atomics Aims to Strengthen Knowledge on Molten Salt Reactor Technology",
    "link": "http://www.iaea.org/newscenter/news/new-iaea-agreement-with-copenhagen-atomics-aims-to-strengthen-knowledge-on-molten-salt-reactor-technology",
    "pubDate": "Wed, 02 Dec 26 14:36:24 +0100"
-  },
-  {
-   "title": "Women in Nuclear: China Hosts IAEA Lise Meitner Programme",
-   "link": "http://www.iaea.org/newscenter/news/women-in-nuclear-china-hosts-iaea-lise-meitner-programme",
-   "pubDate": "Wed, 02 Dec 26 13:30:00 +0100"
   }
  ],
  "humanitarian_watch": {
@@ -1392,11 +1388,6 @@
    {
     "title": "oPt: First death of newborn infant from hypothermia reported by Nasser Hospital in Gaza",
     "pubDate": "Fri, 11 Dec 2026 04:54:09 +0000",
-    "source": "ReliefWeb"
-   },
-   {
-    "title": "oPt: Gaza Quarterly Protection Monitoring and Analysis Report (July - September 2026): Trapped in a Cycle of Violence: From Recurrent Harm to Protracted Protection Crisis",
-    "pubDate": "Fri, 11 Dec 2026 04:23:26 +0000",
     "source": "ReliefWeb"
    }
   ],

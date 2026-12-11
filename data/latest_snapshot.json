@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-11T03:45:01.432849+00:00",
+ "collected_utc": "2026-12-11T04:45:01.897052+00:00",
  "earthquakes": [
   {
    "mag": 4.6,
@@ -127,7 +127,7 @@
   ]
  },
  "neo": {
-  "count": 3,
+  "count": 4,
   "events": [
    {
     "name": "(2026 XE4)",
@@ -141,6 +141,19 @@
     "velocity_kph": 70051,
     "h": 28.489,
     "time_uncertainty": "00:04"
+   },
+   {
+    "name": "(2026 XX4)",
+    "designation": "2026 XX4",
+    "approach_utc": "2026-Dec-11 03:03",
+    "diameter_min_m": 10,
+    "diameter_max_m": 22,
+    "hazardous": false,
+    "miss_km": 1557369,
+    "miss_au": 0.0104103690775482,
+    "velocity_kph": 63356,
+    "h": 27.136,
+    "time_uncertainty": "< 00:01"
    },
    {
     "name": "(2026 WB4)",
@@ -472,9 +485,117 @@
   "total_us_volcanoes": 161
  },
  "gvp_weekly": {
-  "volcanoes": [],
-  "report_week": null,
-  "error": "no wayback snapshot available"
+  "volcanoes": [
+   {
+    "volcano": "Gamkonora (Indonesia)",
+    "week": "5 November-11 November 2026",
+    "status": "New Unrest"
+   },
+   {
+    "volcano": "Mayon (Philippines)",
+    "week": "5 November-11 November 2026",
+    "status": "New Eruptive Activity"
+   },
+   {
+    "volcano": "Nevados de Chill\u00e1n (Chile)",
+    "week": "5 November-11 November 2026",
+    "status": "New Eruptive Activity"
+   },
+   {
+    "volcano": "Tengger Caldera (Indonesia)",
+    "week": "5 November-11 November 2026",
+    "status": "New Eruptive Activity"
+   },
+   {
+    "volcano": "Aira (Japan)",
+    "week": "5 November-11 November 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Akan (Japan)",
+    "week": "5 November-11 November 2026",
+    "status": "Continuing Unrest"
+   },
+   {
+    "volcano": "Great Sitkin (United States)",
+    "week": "5 November-11 November 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Ibu (Indonesia)",
+    "week": "5 November-11 November 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Karangetang (Indonesia)",
+    "week": "5 November-11 November 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "K\u012blauea (United States)",
+    "week": "5 November-11 November 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Lewotolok (Indonesia)",
+    "week": "5 November-11 November 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Marapi (Indonesia)",
+    "week": "5 November-11 November 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Merapi (Indonesia)",
+    "week": "5 November-11 November 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Purac\u00e9 (Colombia)",
+    "week": "5 November-11 November 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Reventador (Ecuador)",
+    "week": "5 November-11 November 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Rinc\u00f3n de la Vieja (Costa Rica)",
+    "week": "5 November-11 November 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sabancaya (Peru)",
+    "week": "5 November-11 November 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sangay (Ecuador)",
+    "week": "5 November-11 November 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Semeru (Indonesia)",
+    "week": "5 November-11 November 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sheveluch (Russia)",
+    "week": "5 November-11 November 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Suwanosejima (Japan)",
+    "week": "5 November-11 November 2026",
+    "status": "Continuing Eruptive Activity"
+   }
+  ],
+  "report_week": "5 November-11 November 2026",
+  "snapshot_utc": "2026-12-10T00:34:15+00:00",
+  "count": 21,
+  "new_activity_count": 4
  },
  "reliefweb": {
   "disasters": [
@@ -717,12 +838,12 @@
    "pubDate": "Thu, 10 Dec 2026 12:24:23 GMT"
   },
   {
-   "title": "Global Emergency and Resilience Appeal 2027 - Food and Agriculture Organization",
-   "pubDate": "Fri, 04 Dec 2026 12:20:50 GMT"
-  },
-  {
    "title": "Action Against Hunger Receives $20 Million from USDA to Deliver Emergency Food and Nutrition Assistance in Haiti - Action Against Hunger",
    "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
+  },
+  {
+   "title": "Global Emergency and Resilience Appeal 2027 - Food and Agriculture Organization",
+   "pubDate": "Fri, 04 Dec 2026 12:20:50 GMT"
   },
   {
    "title": "Conflict and disease outbreaks deepen DR Congo\u2019s hunger crisis as record numbers are projected to face acute food insecurity - World Health Organization (WHO)",
@@ -736,44 +857,44 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Paine keen for sandpaper forum after public slings get no closer to truth",
+    "pubDate": "Fri, 11 Dec 2026 04:30:28 +0000"
+   },
+   {
+    "title": "What to know about the hacks on Australian businesses",
+    "pubDate": "Fri, 11 Dec 2026 04:29:14 +0000"
+   },
+   {
+    "title": "Police prosecutor jailed for making ex-wife feel like 'prisoner in her own life'",
+    "pubDate": "Fri, 11 Dec 2026 04:13:38 +0000"
+   },
+   {
+    "title": "SA government 'can\u2019t be na\u00efve' to possibility of Port Pirie smelter closing",
+    "pubDate": "Fri, 11 Dec 2026 04:13:37 +0000"
+   },
+   {
+    "title": "Breaking: Jacinta Nampijinpa Price ordered to pay $500k in defamation costs",
+    "pubDate": "Fri, 11 Dec 2026 04:09:03 +0000"
+   },
+   {
+    "title": "Ryan Bayldon-Lumsden's arresting officer 'can't answer' question on intent",
+    "pubDate": "Fri, 11 Dec 2026 04:07:49 +0000"
+   },
+   {
+    "title": "By making the mid-year budget a big deal, Jim Chalmers set himself up to fail",
+    "pubDate": "Fri, 11 Dec 2026 04:03:34 +0000"
+   },
+   {
     "title": "Government backbencher breaks ranks over NT Women's Studies ban",
     "pubDate": "Fri, 11 Dec 2026 03:25:57 +0000"
    },
    {
-    "title": "Discounts or data? The hidden cost of joining a rewards club",
+    "title": "Shoppers rethink loyalty cards as consumer advocates push for law reform",
     "pubDate": "Fri, 11 Dec 2026 03:15:09 +0000"
    },
    {
     "title": "Former athlete's complaint against Jones 'quite improbable', trial told",
     "pubDate": "Fri, 11 Dec 2026 03:04:30 +0000"
-   },
-   {
-    "title": "Teens recount terrifying two-hour encounter with shark off WA beach",
-    "pubDate": "Fri, 11 Dec 2026 02:53:52 +0000"
-   },
-   {
-    "title": "Motives behind cyber attacks are more than just data",
-    "pubDate": "Fri, 11 Dec 2026 02:51:55 +0000"
-   },
-   {
-    "title": "Former SA MP dishonestly claimed $21k in travel allowances, court told",
-    "pubDate": "Fri, 11 Dec 2026 02:27:29 +0000"
-   },
-   {
-    "title": "Indonesia's new VP likened to 'spare tyre' in Subianto government",
-    "pubDate": "Fri, 11 Dec 2026 01:58:48 +0000"
-   },
-   {
-    "title": "Catholic school counsellors devastated to be sacked days before Christmas",
-    "pubDate": "Fri, 11 Dec 2026 01:54:46 +0000"
-   },
-   {
-    "title": "Live: Boland strikes after nightwatchman frustrates Aussie bowlers",
-    "pubDate": "Fri, 11 Dec 2026 01:53:57 +0000"
-   },
-   {
-    "title": "NDIS cuts condemned by peak disability group, social service council",
-    "pubDate": "Fri, 11 Dec 2026 01:52:02 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -794,11 +915,15 @@
     "category": "Advice"
    },
    {
-    "title": "Gallop St, Warwick Farm",
+    "title": "BUTTS LANE, DIRNASEER",
     "category": "Advice"
    },
    {
     "title": "JAKES WAY, WILTON",
+    "category": "Advice"
+   },
+   {
+    "title": "Mazamet Rd, Goulburn",
     "category": "Advice"
    },
    {
@@ -826,10 +951,6 @@
     "category": "Advice"
    },
    {
-    "title": "BUTTS LANE, DIRNASEER",
-    "category": "Not Applicable"
-   },
-   {
     "title": "CULTOWA LANE, CANOWINDRA",
     "category": "Not Applicable"
    },
@@ -838,15 +959,7 @@
     "category": "Not Applicable"
    },
    {
-    "title": "GULPA ISLAND GULPA ISLAND",
-    "category": "Not Applicable"
-   },
-   {
     "title": "HOWLONG BALLDALE RD, BALLDALE",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "KALLAROO RD, TERREY HILLS",
     "category": "Not Applicable"
    },
    {
@@ -855,6 +968,14 @@
    },
    {
     "title": "MID WESTERN HWY, WOODSTOCK",
+    "category": "Not Applicable"
+   },
+   {
+    "title": "NEW ENGLAND HWY, DUNDEE",
+    "category": "Not Applicable"
+   },
+   {
+    "title": "NILLO ST, LORN",
     "category": "Not Applicable"
    }
   ],
@@ -890,31 +1011,31 @@
     "pubDate": "Wed, 09 Dec 2026 05:53:28 GMT"
    },
    {
-    "title": "\u2018Too late to leave\u2019: Urgent fire warning - The Australian",
-    "pubDate": "Wed, 09 Dec 2026 03:57:22 GMT"
+    "title": "Water bombers sent in over Sydney - News.com.au",
+    "pubDate": "Thu, 10 Dec 2026 11:46:17 GMT"
    },
    {
     "title": "\u2018Chaos\u2019 as bushfire threatens homes - News24",
     "pubDate": "Wed, 09 Dec 2026 18:32:05 GMT"
    },
    {
-    "title": "Water bombers sent in over Sydney - Yahoo News Australia",
-    "pubDate": "Thu, 10 Dec 2026 10:30:25 GMT"
+    "title": "\u2018Too late to leave\u2019: Emergency warning issued for Sydney bushfire - The New Daily",
+    "pubDate": "Wed, 09 Dec 2026 04:55:58 GMT"
    },
    {
     "title": "Emergency warning issued for bushfire at St Helens Park and watch-and-act blaze at Wilton in Sydney's south-west - The Southern Wire",
     "pubDate": "Wed, 09 Dec 2026 05:00:00 GMT"
    },
    {
+    "title": "Sydney bushfire puts resilience ratings in focus - Insurance Business",
+    "pubDate": "Wed, 09 Dec 2026 17:51:53 GMT"
+   },
+   {
     "title": "Is the St Helens Park fire under control? Not yet, but it is now being controlled - Nacionale",
     "pubDate": "Wed, 09 Dec 2026 05:29:14 GMT"
    },
    {
-    "title": "St Helens Park: Bushfire comes within 50 metres of homes on Sydney\u2019s outskirts - Nine.com.au",
-    "pubDate": "Wed, 09 Dec 2026 09:20:47 GMT"
-   },
-   {
-    "title": "Emergency warning issued as bushfire threatens communities near Sydney - Today.Az",
+    "title": "Emergency warning issued as bushfire threatens communities near Sydney - AzerNews",
     "pubDate": "Wed, 09 Dec 2026 07:22:00 GMT"
    }
   ],
@@ -925,34 +1046,37 @@
    },
    {
     "title": "Defence hit by $2bn secret cut - The Australian",
-    "pubDate": "Fri, 11 Dec 2026 03:11:15 GMT"
+    "pubDate": "Fri, 11 Dec 2026 03:16:00 GMT"
+   },
+   {
+    "title": "Patrol groups unite as one - Defence News",
+    "pubDate": "Fri, 11 Dec 2026 04:08:14 GMT"
    },
    {
     "title": "P-8 Poseidons complete deployment to Malaysia - Australian Defence Magazine",
     "pubDate": "Thu, 10 Dec 2026 23:36:48 GMT"
    },
    {
-    "title": "Newly minted officers mark milestone year - Defence News",
-    "pubDate": "Thu, 10 Dec 2026 06:22:33 GMT"
+    "title": "As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? - The Guardian",
+    "pubDate": "Fri, 11 Dec 2026 00:58:00 GMT"
    },
    {
-    "title": "Attorney-General\u2019s Department Confirms Cyber Breach of Family Dispute Resolution Register - Australian Cyber Security Magazine",
-    "pubDate": "Fri, 11 Dec 2026 01:37:21 GMT"
-   },
-   {
-    "title": "AUKUS consuming other defence spending - The Australian Naval Institute",
-    "pubDate": "Thu, 10 Dec 2026 22:25:24 GMT"
+    "title": "A year after Bondi, Australia still has three hard lessons to learn - The Strategist | ASPI's analysis and commentary site",
+    "pubDate": "Fri, 11 Dec 2026 04:09:03 GMT"
    },
    {
     "title": "Mind Australia confirms cyber investigation underway in wake of ransomware claims - Cyber Daily",
     "pubDate": "Thu, 10 Dec 2026 23:44:48 GMT"
    },
    {
-    "title": "Anyone with a laptop can now hack your bank, power and water supply - AFR",
-    "pubDate": "Thu, 10 Dec 2026 23:50:00 GMT"
+    "title": "Sydney News | Albanese Responds To Australia\u2019s Cyber Security Crisis | 10 News - 10 News First",
+    "pubDate": "Fri, 11 Dec 2026 03:38:22 GMT"
    }
   ],
   "au_health_news": [
+   {
+    "title": "Have your say on the National Medicines Record"
+   },
    {
     "title": "Overseas travellers urged to check measles vaccination status"
    },
@@ -979,16 +1103,13 @@
    },
    {
     "title": "Medicare Mental Health Check In webinar recordings now available"
-   },
-   {
-    "title": "Phase 3 of STI campaign launches"
    }
   ]
  },
  "bom": {
-  "generated": "2026-12-11T03:45:58+00:00",
+  "generated": "2026-12-11T04:46:07+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 13,
+  "count": 14,
   "errors": 0,
   "warnings": [
    {
@@ -1000,18 +1121,18 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:18 pm Australian Eastern Daylight Time on Friday 11 December 2026 Flood Warning Number: 10 MINOR FLOODING OCCURRING AT WILLARA CROSSING MINOR FLOODING POSSIBLE AT WANAARING OVER THE WEEKEND Minor flooding continues along the Paroo River at Willara Crossin",
-    "fetched_at": "2026-12-11T03:45:50+00:00"
+    "fetched_at": "2026-12-11T04:46:00+00:00"
    },
    {
     "id": "IDQ20829",
-    "title": "Minor Flood Warning for the Lower Condamine River",
+    "title": "Final Flood Warning for the Lower Condamine River",
     "issued": "",
     "severity": "medium",
     "ptype": [
      "flood"
     ],
-    "headline": "IDQ20829 Australian Government Bureau of Meteorology Minor Flood Warning for the Lower Condamine River Issued at 9:19 am AEST on Friday 11 December 2026 Flood Warning Number: 2 MINOR FLOODING EASING AT LOUDOUN BRIDGE River levels along the Lower Condamine River at Loudoun Bridge are expected to fall below the minor flood level Friday afternoon. Condamine River downstream of Oakey Creek to Cotswold",
-    "fetched_at": "2026-12-11T03:45:51+00:00"
+    "headline": "IDQ20829 Australian Government Bureau of Meteorology Final Flood Warning for the Lower Condamine River Issued at 2:14 pm AEST on Friday 11 December 2026 Flood Warning Number: 3 NO FURTHER FLOODING EXPECTED AT LOUDOUN BRIDGE The Condamine River at Loudoun Bridge has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Condamine River downstre",
+    "fetched_at": "2026-12-11T04:46:00+00:00"
    },
    {
     "id": "IDQ20831",
@@ -1022,7 +1143,7 @@
      "flood"
     ],
     "headline": "IDQ20831 Australian Government Bureau of Meteorology Final Flood Warning for the Upper Balonne River Issued at 8:36 am AEST on Wednesday 9 December 2026 Flood Warning Number: 7 MINOR FLOODING NO LONGER OCCURRING AT SURAT The river level at Surat is estimated to have fallen below the minor flood level during Tuesday evening. Downstream, the flood peak has passed through Weribone during Monday and i",
-    "fetched_at": "2026-12-11T03:45:52+00:00"
+    "fetched_at": "2026-12-11T04:46:01+00:00"
    },
    {
     "id": "IDQ20840",
@@ -1033,7 +1154,7 @@
      "flood"
     ],
     "headline": "IDQ20840 Australian Government Bureau of Meteorology Final Flood Warning for the Moonie River Issued at 7:53 am AEST on Thursday 10 December 2026 Flood Warning Number: 7 NO FURTHER FLOODING EXPECTED AT NINDIGULLY The Moonie River at Nindigully has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Moonie River downstream of Nindigully, how",
-    "fetched_at": "2026-12-11T03:45:52+00:00"
+    "fetched_at": "2026-12-11T04:46:01+00:00"
    },
    {
     "id": "IDQ20850",
@@ -1044,7 +1165,20 @@
      "flood"
     ],
     "headline": "IDQ20850 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (QLD) Issued at 9:52 am AEST on Wednesday 9 December 2026 Flood Warning Number: 10 FLOODING NO LONGER OCCURRING AT HUNGERFORD River levels along the Paroo River at Hungerford fell below the minor flood level during Tuesday. A Minor Flood Warning is current for the Paroo River in NSW. Paroo River downstream",
-    "fetched_at": "2026-12-11T03:45:53+00:00"
+    "fetched_at": "2026-12-11T04:46:02+00:00"
+   },
+   {
+    "id": "IDQ21033",
+    "title": "Severe Thunderstorm Warning",
+    "issued": "",
+    "severity": "high",
+    "ptype": [
+     "flood",
+     "severe_thunderstorm",
+     "wind"
+    ],
+    "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS and HEAVY RAINFALL For people in parts of Central Coast and Whitsundays and Central Highlands and Coalfields Forecast Districts. Issued at 2:00 pm Friday, 11 December 2026. Isolated severe thunderstorms about the inland Central Coast. Weather Situation: Isolated ",
+    "fetched_at": "2026-12-11T04:46:03+00:00"
    },
    {
     "id": "IDT20100",
@@ -1056,7 +1190,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:00 am EDT on Friday 11 December 2026 for the period until midnight EDT Friday 11 December 2026. Wind Warnings for Friday 11 December Strong Wind Warning for the following areas: Banks Strait and Franklin Sound, Lower East Coast and South East Coast Cancellation for the follow",
-    "fetched_at": "2026-12-11T03:45:53+00:00"
+    "fetched_at": "2026-12-11T04:46:03+00:00"
    },
    {
     "id": "IDV36810",
@@ -1067,7 +1201,7 @@
      "flood"
     ],
     "headline": "IDV36810 Australian Government Bureau of Meteorology Final Flood Warning for the Loddon River Issued at 4:28 pm Australian Eastern Daylight Time on Thursday 10 December 2026 Flood Warning Number: 16 Warning issue numbers may be out of sequence as a result of system changes, this is warning 17 for this event. NO FURTHER FLOODING EXPECTED ALONG THE LODDON RIVER Minor flooding along the Loddon River ",
-    "fetched_at": "2026-12-11T03:45:54+00:00"
+    "fetched_at": "2026-12-11T04:46:04+00:00"
    },
    {
     "id": "IDW20100",
@@ -1078,7 +1212,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:23 am WST on Friday 11 December 2026 for the period until midnight WST Saturday 12 December 2026. Wind Warnings for Saturday 12 December Cancellation for the following area: Gascoyne Coast The next Marine Wind Warning Summary will be issued when required. ===========",
-    "fetched_at": "2026-12-11T03:45:55+00:00"
+    "fetched_at": "2026-12-11T04:46:04+00:00"
    },
    {
     "id": "IDY21000",
@@ -1090,7 +1224,7 @@
      "marine"
     ],
     "headline": "IDY21000 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2357UTC 10 December 2026 GALE WARNING 1 FOR WESTERN AREA SITUATION AT 110000UTC Vigorous flow associated with low 989hPa near 48S100E. Forecast low 990hPa near 46S104E at 110600UTC, 989hPa near 45S108E at 111200UTC, and 988hPa near 45S111E at 111800UT",
-    "fetched_at": "2026-12-11T03:45:55+00:00"
+    "fetched_at": "2026-12-11T04:46:05+00:00"
    },
    {
     "id": "IDY21010",
@@ -1102,7 +1236,7 @@
      "marine"
     ],
     "headline": "IDY21010 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2358UTC 10 December 2026 GALE WARNING 2 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 110000UTC Vigorous flow associated with low 961hPa near 56S157E. Forecast low 968hPa near 53S159E at 110600UTC, 977hPa near 51S163E at 111200UTC, 979hPa near 50S1",
-    "fetched_at": "2026-12-11T03:45:56+00:00"
+    "fetched_at": "2026-12-11T04:46:05+00:00"
    },
    {
     "id": "IDY21020",
@@ -1114,7 +1248,7 @@
      "marine"
     ],
     "headline": "IDY21020 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2357UTC 10 December 2026 GALE WARNING 3 FOR WESTERN AREA SITUATION AT 110000UTC Vigorous flow developing with cold front forecast 40S075E 45S078E at 111200UTC, 39S079E 47S082E at 111800UTC and 39S084E 47S086E at 120000UTC. AREA AFFECTED Bounded by 36S",
-    "fetched_at": "2026-12-11T03:45:56+00:00"
+    "fetched_at": "2026-12-11T04:46:06+00:00"
    },
    {
     "id": "IDY21092",
@@ -1126,7 +1260,7 @@
      "marine"
     ],
     "headline": "IDY21092 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1750UTC 10 December 2026 FINAL GALE WARNING 12 FOR SOUTHEASTERN AREA SITUATION AT 101800UTC Vigorous westerly quarter flow easing. AREA AFFECTED Bounded by 45S155E 46S160E 44S161E 45S155E . FORECAST Westerly quarter winds 30/40 knots initially through",
-    "fetched_at": "2026-12-11T03:45:57+00:00"
+    "fetched_at": "2026-12-11T04:46:07+00:00"
    },
    {
     "id": "IDY28000",
@@ -1135,7 +1269,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 12:42 pm EDT Friday on 11 December 2026 A heat low in eastern Western Australia extends a trough across the country through central Northern Territory to southern Queensland. Mid to high level cloud and associated thunderstorm activity is visible on the northern side o",
-    "fetched_at": "2026-12-11T03:45:58+00:00"
+    "fetched_at": "2026-12-11T04:46:07+00:00"
    }
   ]
  },
@@ -1204,16 +1338,6 @@
  "humanitarian_watch": {
   "famine": [
    {
-    "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
-    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
     "title": "World: Fast facts: UNICEF marks 80 years of transforming children\u2019s lives, yet millions remain vulnerable to conflict, poverty, climate hazards, and inequality",
     "pubDate": "Fri, 11 Dec 2026 00:33:05 +0000",
     "source": "ReliefWeb"
@@ -1225,16 +1349,6 @@
    }
   ],
   "conflict": [
-   {
-    "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "Live: Myanmar crisis in the spotlight",
-    "pubDate": "Mon, 07 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
    {
     "title": "World: Fast facts: UNICEF marks 80 years of transforming children\u2019s lives, yet millions remain vulnerable to conflict, poverty, climate hazards, and inequality",
     "pubDate": "Fri, 11 Dec 2026 00:33:05 +0000",
@@ -1251,7 +1365,7 @@
     "source": "ReliefWeb"
    },
    {
-    "title": "Colombia Flash update drones - November 2026 - English",
+    "title": "UNMAS Flash Update: Uncrewed Aircraft System (UAS) Attacks carrying Explosive Ordnance in Colombia, 2026: More Than One Attack per Day, with Nearly 40% Civilian Casualties (1 January - 30 November 2026)",
     "pubDate": "Thu, 10 Dec 2026 19:19:35 +0000",
     "source": "ReliefWeb"
    }

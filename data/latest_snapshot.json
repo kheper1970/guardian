@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-11T09:45:01.730416+00:00",
+ "collected_utc": "2026-12-11T10:45:01.554904+00:00",
  "earthquakes": [
   {
    "mag": 4.8,
@@ -506,9 +506,127 @@
   "total_us_volcanoes": 161
  },
  "gvp_weekly": {
-  "volcanoes": [],
-  "report_week": null,
-  "error": "no wayback snapshot available"
+  "volcanoes": [
+   {
+    "volcano": "Pelorus Reef (Tonga)",
+    "week": "26 November-2 December 2026",
+    "status": "New Eruptive Activity"
+   },
+   {
+    "volcano": "Aira (Japan)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Ambae (Vanuatu)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Ambrym (Vanuatu)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Great Sitkin (United States)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Ibu (Indonesia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Kanlaon (Philippines)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Karangetang (Indonesia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "K\u012blauea (United States)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Krakatau (Indonesia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Lewotolok (Indonesia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Marapi (Indonesia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Mayon (Philippines)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Merapi (Indonesia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Nevados de Chill\u00e1n (Chile)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Purac\u00e9 (Colombia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Reventador (Ecuador)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sabancaya (Peru)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sangay (Ecuador)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Semeru (Indonesia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sheveluch (Russia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Stromboli (Italy)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Yasur (Vanuatu)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   }
+  ],
+  "report_week": "26 November-2 December 2026",
+  "snapshot_utc": "2026-12-10T00:34:15+00:00",
+  "count": 23,
+  "new_activity_count": 1
  },
  "reliefweb": {
   "disasters": [
@@ -713,6 +831,10 @@
    "pubDate": "Fri, 04 Dec 2026 11:17:11 GMT"
   },
   {
+   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
+   "pubDate": "Fri, 04 Dec 2026 19:12:49 GMT"
+  },
+  {
    "title": "IAEA Reviews Bangladesh\u2019s Nuclear and Radiological Emergency Preparedness and Response - International Atomic Energy Agency",
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
@@ -721,16 +843,12 @@
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
-   "pubDate": "Fri, 04 Dec 2026 19:12:49 GMT"
+   "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
+   "pubDate": "Fri, 10 Jul 2026 12:44:51 GMT"
   },
   {
-   "title": "UN nuclear agency chief \u2018deeply concerned\u2019 by reports of latest attack on Iran power plant - UN News",
-   "pubDate": "Sat, 04 Apr 2026 07:00:00 GMT"
-  },
-  {
-   "title": "Radiation Levels Normal After Barakah Nuclear Plant Drone Attack, Says IAEA - NucNet",
-   "pubDate": "Mon, 18 May 2026 07:00:00 GMT"
+   "title": "As Rooppur begins trial operation, are we prepared for an emergency? - The Daily Star",
+   "pubDate": "Sun, 22 Nov 2026 08:00:00 GMT"
   }
  ],
  "famine_news": [
@@ -770,6 +888,18 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Documents reveal 'workplace challenges' in Canberra cardiology department",
+    "pubDate": "Fri, 11 Dec 2026 10:33:56 +0000"
+   },
+   {
+    "title": "Punch the abandoned baby monkey dies, Japanese zoo says",
+    "pubDate": "Fri, 11 Dec 2026 10:24:47 +0000"
+   },
+   {
+    "title": "Quick hits: Starc clips Cornes over 'unfit' claim as Cummins nabs screamer",
+    "pubDate": "Fri, 11 Dec 2026 10:19:47 +0000"
+   },
+   {
     "title": "Indonesia elects Andi Amran Sulaiman as new vice-president",
     "pubDate": "Fri, 11 Dec 2026 08:59:47 +0000"
    },
@@ -796,18 +926,6 @@
    {
     "title": "Aussie sports legends immortalised in portraits",
     "pubDate": "Fri, 11 Dec 2026 06:39:02 +0000"
-   },
-   {
-    "title": "Bystanders disarm knife-wielding man on busy Melbourne street",
-    "pubDate": "Fri, 11 Dec 2026 06:10:08 +0000"
-   },
-   {
-    "title": "Former Kiwi cop sacked from NT land council CEO role after 10 months",
-    "pubDate": "Fri, 11 Dec 2026 06:08:36 +0000"
-   },
-   {
-    "title": "An 11-year old ate lunch alone for eight weeks. Her parents were never told",
-    "pubDate": "Fri, 11 Dec 2026 06:01:23 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -844,10 +962,6 @@
     "category": "Advice"
    },
    {
-    "title": "Nyngan St, Nyngan",
-    "category": "Advice"
-   },
-   {
     "title": "OLD MAITLAND RD, CESSNOCK",
     "category": "Advice"
    },
@@ -880,15 +994,19 @@
     "category": "Advice"
    },
    {
-    "title": "Tumbulgum Rd, Murwillumbah",
-    "category": "Advice"
-   },
-   {
     "title": "WEDDERBURN RD, ST HELENS PARK",
     "category": "Advice"
    },
    {
-    "title": "ABERCROMBIE FIRETRAIL, PALING YARDS",
+    "title": "CROSSING ST, BELLBIRD",
+    "category": "Not Applicable"
+   },
+   {
+    "title": "CULTOWA LANE, CANOWINDRA",
+    "category": "Not Applicable"
+   },
+   {
+    "title": "DARBYS FALLS RD, DARBYS FALLS",
     "category": "Not Applicable"
    }
   ],
@@ -924,10 +1042,6 @@
     "pubDate": "Fri, 11 Dec 2026 03:30:06 GMT"
    },
    {
-    "title": "Australian National Weather Forecast - Nine.com.au",
-    "pubDate": "Fri, 11 Dec 2026 00:35:09 GMT"
-   },
-   {
     "title": "Fears of a volatile bushfire season after Sydney 'wake-up call' - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
     "pubDate": "Wed, 09 Dec 2026 23:27:07 GMT"
    },
@@ -938,6 +1052,10 @@
    {
     "title": "Drinking water warning to Aussies after UK government\u2019s household bleach advice - Yahoo News Australia",
     "pubDate": "Thu, 10 Dec 2026 00:16:00 GMT"
+   },
+   {
+    "title": "Bushfire Map Spotlight: Wedderburn Road Bushfire, New South Wales, Australia - IQAir",
+    "pubDate": "Wed, 09 Dec 2026 13:17:23 GMT"
    },
    {
     "title": "Out-of-Control Bushfire Threatens St Helens Park Near Sydney - The Avenue Mail",
@@ -970,10 +1088,6 @@
     "pubDate": "Fri, 11 Dec 2026 04:08:14 GMT"
    },
    {
-    "title": "No time to read the mid-year budget's 322 pages? Here's the short version - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Fri, 11 Dec 2026 05:29:11 GMT"
-   },
-   {
     "title": "P-8 Poseidons complete deployment to Malaysia - Australian Defence Magazine",
     "pubDate": "Thu, 10 Dec 2026 23:36:48 GMT"
    },
@@ -984,6 +1098,10 @@
    {
     "title": "The Australian Government\u2019s 14 Step Cyber Security Playbook: A Guide for the Perplexed - Strategic Analysis Australia",
     "pubDate": "Fri, 11 Dec 2026 06:58:34 GMT"
+   },
+   {
+    "title": "Mind Australia confirms cyber investigation underway in wake of ransomware claims - Cyber Daily",
+    "pubDate": "Thu, 10 Dec 2026 23:44:48 GMT"
    }
   ],
   "au_health_news": [
@@ -1020,7 +1138,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-11T09:45:56+00:00",
+  "generated": "2026-12-11T10:45:57+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 12,
   "errors": 0,
@@ -1036,8 +1154,8 @@
      "severe_thunderstorm",
      "wind"
     ],
-    "headline": "IDD21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS For people in parts of Daly, Arnhem, Carpentaria and Gregory districts. Issued at 6:28 pm Friday, 11 December 2026. Gusty storms near Katherine and into the Gregory this evening Weather Situation: Severe thunderstorms are likely to produce damaging winds in the w",
-    "fetched_at": "2026-12-11T09:45:49+00:00"
+    "headline": "IDD21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS and HEAVY RAINFALL For people in parts of Daly, Gregory, Arnhem and Carpentaria districts. Issued at 8:04 pm Friday, 11 December 2026. Severe storms west of Katherine and into the Gregory this evening Severe thunderstorms are likely to produce damaging winds and ",
+    "fetched_at": "2026-12-11T10:45:51+00:00"
    },
    {
     "id": "IDN36632",
@@ -1048,7 +1166,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:18 pm Australian Eastern Daylight Time on Friday 11 December 2026 Flood Warning Number: 10 MINOR FLOODING OCCURRING AT WILLARA CROSSING MINOR FLOODING POSSIBLE AT WANAARING OVER THE WEEKEND Minor flooding continues along the Paroo River at Willara Crossin",
-    "fetched_at": "2026-12-11T09:45:49+00:00"
+    "fetched_at": "2026-12-11T10:45:51+00:00"
    },
    {
     "id": "IDQ20829",
@@ -1059,7 +1177,7 @@
      "flood"
     ],
     "headline": "IDQ20829 Australian Government Bureau of Meteorology Final Flood Warning for the Lower Condamine River Issued at 2:14 pm AEST on Friday 11 December 2026 Flood Warning Number: 3 NO FURTHER FLOODING EXPECTED AT LOUDOUN BRIDGE The Condamine River at Loudoun Bridge has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Condamine River downstre",
-    "fetched_at": "2026-12-11T09:45:50+00:00"
+    "fetched_at": "2026-12-11T10:45:52+00:00"
    },
    {
     "id": "IDQ20831",
@@ -1070,7 +1188,7 @@
      "flood"
     ],
     "headline": "IDQ20831 Australian Government Bureau of Meteorology Final Flood Warning for the Upper Balonne River Issued at 8:36 am AEST on Wednesday 9 December 2026 Flood Warning Number: 7 MINOR FLOODING NO LONGER OCCURRING AT SURAT The river level at Surat is estimated to have fallen below the minor flood level during Tuesday evening. Downstream, the flood peak has passed through Weribone during Monday and i",
-    "fetched_at": "2026-12-11T09:45:51+00:00"
+    "fetched_at": "2026-12-11T10:45:52+00:00"
    },
    {
     "id": "IDQ20840",
@@ -1081,7 +1199,7 @@
      "flood"
     ],
     "headline": "IDQ20840 Australian Government Bureau of Meteorology Final Flood Warning for the Moonie River Issued at 7:53 am AEST on Thursday 10 December 2026 Flood Warning Number: 7 NO FURTHER FLOODING EXPECTED AT NINDIGULLY The Moonie River at Nindigully has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Moonie River downstream of Nindigully, how",
-    "fetched_at": "2026-12-11T09:45:51+00:00"
+    "fetched_at": "2026-12-11T10:45:53+00:00"
    },
    {
     "id": "IDQ20850",
@@ -1092,7 +1210,7 @@
      "flood"
     ],
     "headline": "IDQ20850 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (QLD) Issued at 9:52 am AEST on Wednesday 9 December 2026 Flood Warning Number: 10 FLOODING NO LONGER OCCURRING AT HUNGERFORD River levels along the Paroo River at Hungerford fell below the minor flood level during Tuesday. A Minor Flood Warning is current for the Paroo River in NSW. Paroo River downstream",
-    "fetched_at": "2026-12-11T09:45:52+00:00"
+    "fetched_at": "2026-12-11T10:45:54+00:00"
    },
    {
     "id": "IDQ21033",
@@ -1104,7 +1222,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Northern Goldfields and Upper Flinders, Herbert and Lower Burdekin, Central Coast and Whitsundays, Central Highlands and Coalfields and Capricornia Forecast Districts. Issued at 7:11 pm Friday, 11 December 2026. Severe thunderstorms have eased. This wa",
-    "fetched_at": "2026-12-11T09:45:52+00:00"
+    "fetched_at": "2026-12-11T10:45:54+00:00"
    },
    {
     "id": "IDT20100",
@@ -1116,7 +1234,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Friday 11 December 2026 for the period until midnight EDT Friday 11 December 2026. Wind Warnings for Friday 11 December Strong Wind Warning for the following areas: Lower East Coast and South East Coast Cancellation for the following area: Banks Strait and Frankli",
-    "fetched_at": "2026-12-11T09:45:53+00:00"
+    "fetched_at": "2026-12-11T10:45:55+00:00"
    },
    {
     "id": "IDY21000",
@@ -1128,7 +1246,7 @@
      "marine"
     ],
     "headline": "IDY21000 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0552UTC 11 December 2026 GALE WARNING 1 FOR WESTERN AREA SITUATION AT 110600UTC Vigorous flow associated with low 990hPa near 46S104E. Forecast low 989hPa near 45S108E at 111200UTC, 988hPa near 45S111E at 111800UTC and weakening thereafter. AREA AFFEC",
-    "fetched_at": "2026-12-11T09:45:54+00:00"
+    "fetched_at": "2026-12-11T10:45:55+00:00"
    },
    {
     "id": "IDY21010",
@@ -1140,7 +1258,7 @@
      "marine"
     ],
     "headline": "IDY21010 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0551UTC 11 December 2026 GALE WARNING 2 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 110600UTC Vigorous flow associated with low 968hPa near 53S159E. Forecast low 977hPa near 51S163E at 111200UTC, 979hPa near 50S169E at 111800UTC and east of regio",
-    "fetched_at": "2026-12-11T09:45:54+00:00"
+    "fetched_at": "2026-12-11T10:45:56+00:00"
    },
    {
     "id": "IDY21020",
@@ -1152,7 +1270,7 @@
      "marine"
     ],
     "headline": "IDY21020 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0551UTC 11 December 2026 GALE WARNING 3 FOR WESTERN AREA SITUATION AT 110600UTC Vigorous flow developing with cold front forecast 40S075E 45S078E at 111200UTC, 39S079E 47S082E at 111800UTC, 39S084E 47S086E at 120000UTC and 39S088E 47S089E at 120600UTC",
-    "fetched_at": "2026-12-11T09:45:55+00:00"
+    "fetched_at": "2026-12-11T10:45:57+00:00"
    },
    {
     "id": "IDY28000",
@@ -1161,18 +1279,76 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:50 pm EDT Friday on 11 December 2026 A heat low in Northern Territory extends a trough across the country through inland central Queensland. Mid to high level cloud and associated thunderstorm activity is visible across northern parts of the country. A high level clo",
-    "fetched_at": "2026-12-11T09:45:55+00:00"
+    "fetched_at": "2026-12-11T10:45:57+00:00"
    }
   ]
  },
- "iaea": {
-  "error": "TimeoutError: The read operation timed out",
-  "trace": "1\")\n               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/socket.py\", line 725, in readinto\n    return self._sock.recv_into(b)\n           ~~~~~~~~~~~~~~~~~~~~^^^\n  File \"/usr/lib/python3.14/ssl.py\", line 1304, in recv_into\n    return self.read(nbytes, buffer)\n           ~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/ssl.py\", line 1138, in read\n    return self._sslobj.read(len, buffer)\n           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTimeoutError: The read operation timed out\n"
- },
+ "iaea": [
+  {
+   "title": "Update 379 \u2013 IAEA Director General Statement on Situation in Ukraine",
+   "link": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
+   "pubDate": "Thu, 10 Dec 26 17:59:10 +0100"
+  },
+  {
+   "title": "Partnership for Nuclear Security: IAEA and EU Train Experts",
+   "link": "http://www.iaea.org/newscenter/news/partnership-for-nuclear-security-iaea-and-eu-train-experts",
+   "pubDate": "Thu, 10 Dec 26 16:34:28 +0100"
+  },
+  {
+   "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
+   "link": "http://www.iaea.org/newscenter/news/young-people-talk-nuclear-careers-with-the-iaea-at-un-youth-townhall",
+   "pubDate": "Thu, 10 Dec 26 14:59:53 +0100"
+  },
+  {
+   "title": "IAEA Concludes Operational Safety Review at France\u2019s Saint-Laurent Nuclear Power Plant",
+   "link": "http://www.iaea.org/newscenter/pressreleases/iaea-concludes-operational-safety-review-at-frances-saint-laurent-nuclear-power-plant",
+   "pubDate": "Thu, 10 Dec 26 14:08:45 +0100"
+  },
+  {
+   "title": "Nuclear Science Supports Safer Food and Trade Across Africa",
+   "link": "http://www.iaea.org/newscenter/news/nuclear-science-supports-safer-food-and-trade-across-africa",
+   "pubDate": "Thu, 10 Dec 26 11:24:55 +0100"
+  },
+  {
+   "title": "IAEA Reviews Progress in Nuclear Safety Culture in Spain",
+   "link": "http://www.iaea.org/newscenter/news/iaea-reviews-progress-in-nuclear-safety-culture-in-spain",
+   "pubDate": "Tue, 08 Dec 26 08:22:40 +0100"
+  },
+  {
+   "title": "Update 378 \u2013 IAEA Director General Statement on Situation in Ukraine",
+   "link": "http://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine",
+   "pubDate": "Sat, 05 Dec 26 07:57:21 +0100"
+  },
+  {
+   "title": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
+   "link": "http://www.iaea.org/newscenter/pressreleases/iaea-completes-international-physical-protection-advisory-service-mission-in-thailand",
+   "pubDate": "Fri, 04 Dec 26 11:00:00 +0100"
+  },
+  {
+   "title": "IAEA Course Advances Lung and Prostate Cancer Care",
+   "link": "http://www.iaea.org/newscenter/news/iaea-course-advances-lung-and-prostate-cancer-care",
+   "pubDate": "Fri, 04 Dec 26 09:02:46 +0100"
+  },
+  {
+   "title": "IAEA Mission says Italy is Committed to Improving Regulatory Framework for Nuclear and Radiation Safety",
+   "link": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-says-italy-is-committed-to-improving-regulatory-framework-for-nuclear-and-radiation-safety",
+   "pubDate": "Thu, 03 Dec 26 06:55:18 +0100"
+  },
+  {
+   "title": "New IAEA Agreement with Copenhagen Atomics Aims to Strengthen Knowledge on Molten Salt Reactor Technology",
+   "link": "http://www.iaea.org/newscenter/news/new-iaea-agreement-with-copenhagen-atomics-aims-to-strengthen-knowledge-on-molten-salt-reactor-technology",
+   "pubDate": "Wed, 02 Dec 26 14:36:24 +0100"
+  },
+  {
+   "title": "Women in Nuclear: China Hosts IAEA Lise Meitner Programme",
+   "link": "http://www.iaea.org/newscenter/news/women-in-nuclear-china-hosts-iaea-lise-meitner-programme",
+   "pubDate": "Wed, 02 Dec 26 13:30:00 +0100"
+  }
+ ],
  "humanitarian_watch": {
   "famine": [
    {
-    "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+    "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
     "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
     "source": "UN News"
    },
@@ -1236,11 +1412,6 @@
    {
     "title": "Iraqi Kurdistan: Hemophilia Patients at Risk Due to Medicine Shortage",
     "pubDate": "Fri, 11 Dec 2026 03:49:09 +0000",
-    "source": "ReliefWeb"
-   },
-   {
-    "title": "Myanmar: Mu Traw District Interview: Political and human rights situation in Lu Thaw Township (July 2026)",
-    "pubDate": "Fri, 11 Dec 2026 03:33:08 +0000",
     "source": "ReliefWeb"
    }
   ],

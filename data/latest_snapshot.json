@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-11T14:45:01.200061+00:00",
+ "collected_utc": "2026-12-11T15:45:01.393784+00:00",
  "earthquakes": [
   {
    "mag": 5.1,
@@ -100,9 +100,9 @@
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2026-12-11T09:00:00",
-   "Kp": 1.33,
-   "a_running": 5,
+   "time_tag": "2026-12-11T12:00:00",
+   "Kp": 2.33,
+   "a_running": 9,
    "station_count": 8
   },
   "kp_max_24h": 3.0,
@@ -843,12 +843,12 @@
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
-   "pubDate": "Fri, 04 Dec 2026 19:12:49 GMT"
-  },
-  {
    "title": "European nuclear regulators warn of escalating accident risks in Ukraine this winter - Bellona Foundation",
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
+  },
+  {
+   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
+   "pubDate": "Fri, 04 Dec 2026 19:12:49 GMT"
   },
   {
    "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
@@ -1006,15 +1006,15 @@
     "category": "Advice"
    },
    {
-    "title": "BURNT BRIDGE RD, BURNT BRIDGE",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "CAMERON ST, WAUCHOPE",
-    "category": "Not Applicable"
-   },
-   {
     "title": "CROSSING ST, BELLBIRD",
+    "category": "Not Applicable"
+   },
+   {
+    "title": "CULTOWA LANE, CANOWINDRA",
+    "category": "Not Applicable"
+   },
+   {
+    "title": "DARBYS FALLS RD, DARBYS FALLS",
     "category": "Not Applicable"
    }
   ],
@@ -1066,16 +1066,16 @@
     "pubDate": "Wed, 09 Dec 2026 18:32:05 GMT"
    },
    {
+    "title": "\u2018Insane\u2019: unusually close \u2018twin\u2019 tropical storms straddle equator, sending cyclone experts into a spin | Australia news - The Guardian",
+    "pubDate": "Thu, 10 Dec 2026 17:41:00 GMT"
+   },
+   {
     "title": "Sydney bushfire puts resilience ratings in focus - Insurance Business",
     "pubDate": "Wed, 09 Dec 2026 17:51:53 GMT"
    },
    {
-    "title": "Drinking water warning to Aussies after UK government\u2019s household bleach advice - Yahoo News Australia",
-    "pubDate": "Thu, 10 Dec 2026 00:16:00 GMT"
-   },
-   {
-    "title": "Maldives travel alert: Cyclone Kaani approaches island nation after battering Sri Lanka; flights may be disrupted - Karryon",
-    "pubDate": "Thu, 10 Dec 2026 01:41:31 GMT"
+    "title": "Ring Fire Watch (Unlisted): How Will AI Doorbell Cameras Help Spot Bushfires in Australia? - Kalkine",
+    "pubDate": "Fri, 11 Dec 2026 06:39:00 GMT"
    }
   ],
   "au_security_news": [
@@ -1146,7 +1146,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-11T14:45:52+00:00",
+  "generated": "2026-12-11T15:45:51+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 11,
   "errors": 0,
@@ -1162,7 +1162,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDD21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Gregory district. Issued at 10:13 pm Friday, 11 December 2026. Severe storms in the Gregory have eased. This warning is now cancelled. Buntine Highway (Armstrong River) recorded 90mm in the 2 hours to 7pm Tindal RAAF recorded at 91 km/h wind gust 6:18p",
-    "fetched_at": "2026-12-11T14:45:46+00:00"
+    "fetched_at": "2026-12-11T15:45:45+00:00"
    },
    {
     "id": "IDN36632",
@@ -1173,7 +1173,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:18 pm Australian Eastern Daylight Time on Friday 11 December 2026 Flood Warning Number: 10 MINOR FLOODING OCCURRING AT WILLARA CROSSING MINOR FLOODING POSSIBLE AT WANAARING OVER THE WEEKEND Minor flooding continues along the Paroo River at Willara Crossin",
-    "fetched_at": "2026-12-11T14:45:47+00:00"
+    "fetched_at": "2026-12-11T15:45:46+00:00"
    },
    {
     "id": "IDQ20829",
@@ -1184,7 +1184,7 @@
      "flood"
     ],
     "headline": "IDQ20829 Australian Government Bureau of Meteorology Final Flood Warning for the Lower Condamine River Issued at 2:14 pm AEST on Friday 11 December 2026 Flood Warning Number: 3 NO FURTHER FLOODING EXPECTED AT LOUDOUN BRIDGE The Condamine River at Loudoun Bridge has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Condamine River downstre",
-    "fetched_at": "2026-12-11T14:45:47+00:00"
+    "fetched_at": "2026-12-11T15:45:46+00:00"
    },
    {
     "id": "IDQ20831",
@@ -1195,7 +1195,7 @@
      "flood"
     ],
     "headline": "IDQ20831 Australian Government Bureau of Meteorology Final Flood Warning for the Upper Balonne River Issued at 8:36 am AEST on Wednesday 9 December 2026 Flood Warning Number: 7 MINOR FLOODING NO LONGER OCCURRING AT SURAT The river level at Surat is estimated to have fallen below the minor flood level during Tuesday evening. Downstream, the flood peak has passed through Weribone during Monday and i",
-    "fetched_at": "2026-12-11T14:45:48+00:00"
+    "fetched_at": "2026-12-11T15:45:47+00:00"
    },
    {
     "id": "IDQ20840",
@@ -1206,7 +1206,7 @@
      "flood"
     ],
     "headline": "IDQ20840 Australian Government Bureau of Meteorology Final Flood Warning for the Moonie River Issued at 7:53 am AEST on Thursday 10 December 2026 Flood Warning Number: 7 NO FURTHER FLOODING EXPECTED AT NINDIGULLY The Moonie River at Nindigully has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Moonie River downstream of Nindigully, how",
-    "fetched_at": "2026-12-11T14:45:49+00:00"
+    "fetched_at": "2026-12-11T15:45:47+00:00"
    },
    {
     "id": "IDQ20850",
@@ -1217,7 +1217,7 @@
      "flood"
     ],
     "headline": "IDQ20850 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (QLD) Issued at 9:52 am AEST on Wednesday 9 December 2026 Flood Warning Number: 10 FLOODING NO LONGER OCCURRING AT HUNGERFORD River levels along the Paroo River at Hungerford fell below the minor flood level during Tuesday. A Minor Flood Warning is current for the Paroo River in NSW. Paroo River downstream",
-    "fetched_at": "2026-12-11T14:45:49+00:00"
+    "fetched_at": "2026-12-11T15:45:48+00:00"
    },
    {
     "id": "IDT20100",
@@ -1228,7 +1228,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Friday 11 December 2026 for the period until midnight EDT Friday 11 December 2026. Wind Warnings for Friday 11 December Cancellation for the following areas: Lower East Coast and South East Coast The next Marine Wind Warning Summary will be issued when required. ========",
-    "fetched_at": "2026-12-11T14:45:50+00:00"
+    "fetched_at": "2026-12-11T15:45:48+00:00"
    },
    {
     "id": "IDY21000",
@@ -1240,7 +1240,7 @@
      "marine"
     ],
     "headline": "IDY21000 40:2:1:04:55S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1151UTC 11 December 2026 FINAL GALE WARNING 1 FOR WESTERN AREA SITUATION AT 111200UTC Vigorous westerly flow easing. AREA AFFECTED Bounded by 40S101E 42S108E 43S100E 40S101E. FORECAST Westerly quarter winds 30/40 knots. Winds easing below 34 knots by ",
-    "fetched_at": "2026-12-11T14:45:50+00:00"
+    "fetched_at": "2026-12-11T15:45:49+00:00"
    },
    {
     "id": "IDY21010",
@@ -1252,7 +1252,7 @@
      "marine"
     ],
     "headline": "IDY21010 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1151UTC 11 December 2026 FINAL GALE WARNING 2 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 111200UTC Vigorous southwesterly quarter flow easing. AREA AFFECTED Bounded by 43S161E 47S152E 59S160E 43S161E. FORECAST Southwesterly quarter winds tending",
-    "fetched_at": "2026-12-11T14:45:51+00:00"
+    "fetched_at": "2026-12-11T15:45:50+00:00"
    },
    {
     "id": "IDY21020",
@@ -1264,7 +1264,7 @@
      "marine"
     ],
     "headline": "IDY21020 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1150UTC 11 December 2026 GALE WARNING 3 FOR WESTERN AREA SITUATION AT 111200UTC Vigorous flow developing with cold front forecast 40S075E 45S078E at 111200UTC, 38S079E 47S082E at 111800UTC, 41S084E 47S086E at 120000UTC, and 42S088E 47S089E at 120600UT",
-    "fetched_at": "2026-12-11T14:45:52+00:00"
+    "fetched_at": "2026-12-11T15:45:50+00:00"
    },
    {
     "id": "IDY28000",
@@ -1273,7 +1273,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 1:16 am EDT Saturday on 12 December 2026 A heat low along the Northern Territory and South Australian border extends a trough through inland Northern Territory, and central and southern Queensland. Mid to high level cloud and associated thunderstorm activity is visible",
-    "fetched_at": "2026-12-11T14:45:52+00:00"
+    "fetched_at": "2026-12-11T15:45:51+00:00"
    }
   ]
  },
@@ -1342,12 +1342,32 @@
  "humanitarian_watch": {
   "famine": [
    {
+    "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
+    "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
     "title": "Mozambique: Humanitarian Snapshot, as of November 2026 [EN/PT]",
     "pubDate": "Fri, 11 Dec 2026 09:19:52 +0000",
     "source": "ReliefWeb"
    }
   ],
   "conflict": [
+   {
+    "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
+    "title": "Live: Myanmar crisis in the spotlight",
+    "pubDate": "Mon, 07 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
    {
     "title": "How the Yemen Red Crescent Society and ICRC are partnering to strengthen emergency response across the country [EN/AR]",
     "pubDate": "Fri, 11 Dec 2026 06:22:14 +0000",

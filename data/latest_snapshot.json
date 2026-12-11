@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-11T07:45:01.384827+00:00",
+ "collected_utc": "2026-12-11T08:45:01.816583+00:00",
  "earthquakes": [
   {
    "mag": 4.8,
@@ -485,9 +485,127 @@
   "total_us_volcanoes": 161
  },
  "gvp_weekly": {
-  "volcanoes": [],
-  "report_week": null,
-  "error": "no wayback snapshot available"
+  "volcanoes": [
+   {
+    "volcano": "Pelorus Reef (Tonga)",
+    "week": "26 November-2 December 2026",
+    "status": "New Eruptive Activity"
+   },
+   {
+    "volcano": "Aira (Japan)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Ambae (Vanuatu)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Ambrym (Vanuatu)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Great Sitkin (United States)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Ibu (Indonesia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Kanlaon (Philippines)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Karangetang (Indonesia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "K\u012blauea (United States)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Krakatau (Indonesia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Lewotolok (Indonesia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Marapi (Indonesia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Mayon (Philippines)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Merapi (Indonesia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Nevados de Chill\u00e1n (Chile)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Purac\u00e9 (Colombia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Reventador (Ecuador)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sabancaya (Peru)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sangay (Ecuador)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Semeru (Indonesia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sheveluch (Russia)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Stromboli (Italy)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Yasur (Vanuatu)",
+    "week": "26 November-2 December 2026",
+    "status": "Continuing Eruptive Activity"
+   }
+  ],
+  "report_week": "26 November-2 December 2026",
+  "snapshot_utc": "2026-12-10T00:34:15+00:00",
+  "count": 23,
+  "new_activity_count": 1
  },
  "reliefweb": {
   "disasters": [
@@ -749,6 +867,18 @@
  "australia": {
   "abc_news": [
    {
+    "title": "'Astronomical' number of emu chicks sighted trailing an adult male in WA",
+    "pubDate": "Fri, 11 Dec 2026 08:09:19 +0000"
+   },
+   {
+    "title": "Former CFMEU boss warned he may have perjured himself at royal commission",
+    "pubDate": "Fri, 11 Dec 2026 07:58:54 +0000"
+   },
+   {
+    "title": "Residents given unsuitable lifejackets in fatal flood evacuation, inquest told",
+    "pubDate": "Fri, 11 Dec 2026 07:53:58 +0000"
+   },
+   {
     "title": "Liberals claim Ivanhoe as final Victorian lower house results roll in",
     "pubDate": "Fri, 11 Dec 2026 07:32:47 +0000"
    },
@@ -775,18 +905,6 @@
    {
     "title": "Remote Qld rescue helicopter faces uncertain future despite funding boost",
     "pubDate": "Fri, 11 Dec 2026 05:55:00 +0000"
-   },
-   {
-    "title": "Police release vision of alleged machete chase through Westfield Carousel",
-    "pubDate": "Fri, 11 Dec 2026 05:53:24 +0000"
-   },
-   {
-    "title": "AFL to bring back Indigenous All-Star game",
-    "pubDate": "Fri, 11 Dec 2026 05:43:31 +0000"
-   },
-   {
-    "title": "No time to read the mid-year budget's 322 pages? Here's the short version",
-    "pubDate": "Fri, 11 Dec 2026 05:26:35 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -807,10 +925,6 @@
     "category": "Advice"
    },
    {
-    "title": "CARTERS RD, CURRICABARK",
-    "category": "Advice"
-   },
-   {
     "title": "JAKES WAY, WILTON",
     "category": "Advice"
    },
@@ -820,6 +934,10 @@
    },
    {
     "title": "LANDA ST, BOWENFELS",
+    "category": "Advice"
+   },
+   {
+    "title": "LORD ST, LAURIETON",
     "category": "Advice"
    },
    {
@@ -836,6 +954,10 @@
    },
    {
     "title": "PIGEON BOX",
+    "category": "Advice"
+   },
+   {
+    "title": "PIGNA BARNEY TRL, GLEN WARD",
     "category": "Advice"
    },
    {
@@ -859,15 +981,11 @@
     "category": "Advice"
    },
    {
-    "title": "ALBATROSS RD, NOWRA HILL",
+    "title": "ABERCROMBIE FIRETRAIL, PALING YARDS",
     "category": "Not Applicable"
    },
    {
-    "title": "BRAIDWOOD RD, TIRRANNAVILLE",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "COACH RD, CULCAIRN",
+    "title": "ARINA RD, BARGO",
     "category": "Not Applicable"
    }
   ],
@@ -953,12 +1071,12 @@
     "pubDate": "Thu, 10 Dec 2026 23:36:48 GMT"
    },
    {
-    "title": "The Australian Government\u2019s 14 Step Cyber Security Playbook: A Guide for the Perplexed - Strategic Analysis Australia",
-    "pubDate": "Fri, 11 Dec 2026 06:58:34 GMT"
-   },
-   {
     "title": "A year after Bondi, Australia still has three hard lessons to learn - The Strategist | ASPI's analysis and commentary site",
     "pubDate": "Fri, 11 Dec 2026 04:09:03 GMT"
+   },
+   {
+    "title": "The Australian Government\u2019s 14 Step Cyber Security Playbook: A Guide for the Perplexed - Strategic Analysis Australia",
+    "pubDate": "Fri, 11 Dec 2026 06:58:34 GMT"
    },
    {
     "title": "Attorney-General\u2019s Department Confirms Cyber Breach of Family Dispute Resolution Register - Australian Cyber Security Magazine",
@@ -999,7 +1117,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-11T07:45:51+00:00",
+  "generated": "2026-12-11T08:46:01+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 12,
   "errors": 0,
@@ -1013,7 +1131,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:18 pm Australian Eastern Daylight Time on Friday 11 December 2026 Flood Warning Number: 10 MINOR FLOODING OCCURRING AT WILLARA CROSSING MINOR FLOODING POSSIBLE AT WANAARING OVER THE WEEKEND Minor flooding continues along the Paroo River at Willara Crossin",
-    "fetched_at": "2026-12-11T07:45:45+00:00"
+    "fetched_at": "2026-12-11T08:45:53+00:00"
    },
    {
     "id": "IDQ20829",
@@ -1024,7 +1142,7 @@
      "flood"
     ],
     "headline": "IDQ20829 Australian Government Bureau of Meteorology Final Flood Warning for the Lower Condamine River Issued at 2:14 pm AEST on Friday 11 December 2026 Flood Warning Number: 3 NO FURTHER FLOODING EXPECTED AT LOUDOUN BRIDGE The Condamine River at Loudoun Bridge has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Condamine River downstre",
-    "fetched_at": "2026-12-11T07:45:45+00:00"
+    "fetched_at": "2026-12-11T08:45:54+00:00"
    },
    {
     "id": "IDQ20831",
@@ -1035,7 +1153,7 @@
      "flood"
     ],
     "headline": "IDQ20831 Australian Government Bureau of Meteorology Final Flood Warning for the Upper Balonne River Issued at 8:36 am AEST on Wednesday 9 December 2026 Flood Warning Number: 7 MINOR FLOODING NO LONGER OCCURRING AT SURAT The river level at Surat is estimated to have fallen below the minor flood level during Tuesday evening. Downstream, the flood peak has passed through Weribone during Monday and i",
-    "fetched_at": "2026-12-11T07:45:46+00:00"
+    "fetched_at": "2026-12-11T08:45:55+00:00"
    },
    {
     "id": "IDQ20840",
@@ -1046,7 +1164,7 @@
      "flood"
     ],
     "headline": "IDQ20840 Australian Government Bureau of Meteorology Final Flood Warning for the Moonie River Issued at 7:53 am AEST on Thursday 10 December 2026 Flood Warning Number: 7 NO FURTHER FLOODING EXPECTED AT NINDIGULLY The Moonie River at Nindigully has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Moonie River downstream of Nindigully, how",
-    "fetched_at": "2026-12-11T07:45:46+00:00"
+    "fetched_at": "2026-12-11T08:45:55+00:00"
    },
    {
     "id": "IDQ20850",
@@ -1057,7 +1175,7 @@
      "flood"
     ],
     "headline": "IDQ20850 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (QLD) Issued at 9:52 am AEST on Wednesday 9 December 2026 Flood Warning Number: 10 FLOODING NO LONGER OCCURRING AT HUNGERFORD River levels along the Paroo River at Hungerford fell below the minor flood level during Tuesday. A Minor Flood Warning is current for the Paroo River in NSW. Paroo River downstream",
-    "fetched_at": "2026-12-11T07:45:47+00:00"
+    "fetched_at": "2026-12-11T08:45:56+00:00"
    },
    {
     "id": "IDQ21033",
@@ -1070,7 +1188,7 @@
      "wind"
     ],
     "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY RAINFALL and DAMAGING WINDS For people in parts of Herbert and Lower Burdekin, Central Coast and Whitsundays, Central Highlands and Coalfields, Capricornia and Northern Goldfields and Upper Flinders Forecast Districts. Issued at 5:38 pm Friday, 11 December 2026. Isolated ",
-    "fetched_at": "2026-12-11T07:45:48+00:00"
+    "fetched_at": "2026-12-11T08:45:57+00:00"
    },
    {
     "id": "IDT20100",
@@ -1082,7 +1200,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Friday 11 December 2026 for the period until midnight EDT Friday 11 December 2026. Wind Warnings for Friday 11 December Strong Wind Warning for the following areas: Lower East Coast and South East Coast Cancellation for the following area: Banks Strait and Frankli",
-    "fetched_at": "2026-12-11T07:45:48+00:00"
+    "fetched_at": "2026-12-11T08:45:58+00:00"
    },
    {
     "id": "IDV36810",
@@ -1093,7 +1211,7 @@
      "flood"
     ],
     "headline": "IDV36810 Australian Government Bureau of Meteorology Final Flood Warning for the Loddon River Issued at 4:28 pm Australian Eastern Daylight Time on Thursday 10 December 2026 Flood Warning Number: 16 Warning issue numbers may be out of sequence as a result of system changes, this is warning 17 for this event. NO FURTHER FLOODING EXPECTED ALONG THE LODDON RIVER Minor flooding along the Loddon River ",
-    "fetched_at": "2026-12-11T07:45:49+00:00"
+    "fetched_at": "2026-12-11T08:45:58+00:00"
    },
    {
     "id": "IDY21000",
@@ -1105,7 +1223,7 @@
      "marine"
     ],
     "headline": "IDY21000 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0552UTC 11 December 2026 GALE WARNING 1 FOR WESTERN AREA SITUATION AT 110600UTC Vigorous flow associated with low 990hPa near 46S104E. Forecast low 989hPa near 45S108E at 111200UTC, 988hPa near 45S111E at 111800UTC and weakening thereafter. AREA AFFEC",
-    "fetched_at": "2026-12-11T07:45:49+00:00"
+    "fetched_at": "2026-12-11T08:45:59+00:00"
    },
    {
     "id": "IDY21010",
@@ -1117,7 +1235,7 @@
      "marine"
     ],
     "headline": "IDY21010 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0551UTC 11 December 2026 GALE WARNING 2 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 110600UTC Vigorous flow associated with low 968hPa near 53S159E. Forecast low 977hPa near 51S163E at 111200UTC, 979hPa near 50S169E at 111800UTC and east of regio",
-    "fetched_at": "2026-12-11T07:45:50+00:00"
+    "fetched_at": "2026-12-11T08:46:00+00:00"
    },
    {
     "id": "IDY21020",
@@ -1129,7 +1247,7 @@
      "marine"
     ],
     "headline": "IDY21020 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0551UTC 11 December 2026 GALE WARNING 3 FOR WESTERN AREA SITUATION AT 110600UTC Vigorous flow developing with cold front forecast 40S075E 45S078E at 111200UTC, 39S079E 47S082E at 111800UTC, 39S084E 47S086E at 120000UTC and 39S088E 47S089E at 120600UTC",
-    "fetched_at": "2026-12-11T07:45:50+00:00"
+    "fetched_at": "2026-12-11T08:46:00+00:00"
    },
    {
     "id": "IDY28000",
@@ -1137,8 +1255,8 @@
     "issued": "",
     "severity": "low",
     "ptype": [],
-    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 12:42 pm EDT Friday on 11 December 2026 A heat low in eastern Western Australia extends a trough across the country through central Northern Territory to southern Queensland. Mid to high level cloud and associated thunderstorm activity is visible on the northern side o",
-    "fetched_at": "2026-12-11T07:45:51+00:00"
+    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:50 pm EDT Friday on 11 December 2026 A heat low in Northern Territory extends a trough across the country through inland central Queensland. Mid to high level cloud and associated thunderstorm activity is visible across northern parts of the country. A high level clo",
+    "fetched_at": "2026-12-11T08:46:01+00:00"
    }
   ]
  },

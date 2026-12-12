@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-12T14:45:01.319208+00:00",
+ "collected_utc": "2026-12-12T15:45:01.754330+00:00",
  "earthquakes": [
   {
    "mag": 5.1,
@@ -100,9 +100,9 @@
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2026-12-12T09:00:00",
-   "Kp": 1.67,
-   "a_running": 6,
+   "time_tag": "2026-12-12T12:00:00",
+   "Kp": 0.33,
+   "a_running": 2,
    "station_count": 8
   },
   "kp_max_24h": 3.67,
@@ -467,9 +467,117 @@
   "total_us_volcanoes": 161
  },
  "gvp_weekly": {
-  "volcanoes": [],
-  "report_week": null,
-  "error": "The read operation timed out"
+  "volcanoes": [
+   {
+    "volcano": "Awu (Indonesia)",
+    "week": "3 December-9 December 2026",
+    "status": "New Eruptive Activity"
+   },
+   {
+    "volcano": "Aira (Japan)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Dukono (Indonesia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Fuego (Guatemala)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Great Sitkin (United States)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Ibu (Indonesia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Kanlaon (Philippines)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Karangetang (Indonesia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "K\u012blauea (United States)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Krasheninnikov (Russia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Lewotolok (Indonesia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Marapi (Indonesia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Mayon (Philippines)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Merapi (Indonesia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Nevados de Chill\u00e1n (Chile)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Purac\u00e9 (Colombia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sabancaya (Peru)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Santa Mar\u00eda (Guatemala)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Semeru (Indonesia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sheveluch (Russia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Suwanosejima (Japan)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   }
+  ],
+  "report_week": "3 December-9 December 2026",
+  "snapshot_utc": "2026-12-12T01:50:56+00:00",
+  "count": 21,
+  "new_activity_count": 1
  },
  "reliefweb": {
   "disasters": [
@@ -552,7 +660,7 @@
  },
  "nhc_storms": [],
  "eonet": {
-  "open_total": 23,
+  "open_total": 25,
   "tracked": [
    {
     "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
@@ -698,16 +806,16 @@
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "UN nuclear agency chief \u2018deeply concerned\u2019 by reports of latest attack on Iran power plant - UN News",
-   "pubDate": "Sat, 04 Apr 2026 07:00:00 GMT"
-  },
-  {
    "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
    "pubDate": "Fri, 04 Dec 2026 19:12:49 GMT"
   },
   {
-   "title": "Radiation Levels Normal After Barakah Nuclear Plant Drone Attack, Says IAEA - NucNet",
-   "pubDate": "Mon, 18 May 2026 07:00:00 GMT"
+   "title": "UN nuclear agency chief \u2018deeply concerned\u2019 by reports of latest attack on Iran power plant - UN News",
+   "pubDate": "Sat, 04 Apr 2026 07:00:00 GMT"
+  },
+  {
+   "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
+   "pubDate": "Fri, 10 Jul 2026 12:44:51 GMT"
   }
  ],
  "famine_news": [
@@ -755,7 +863,7 @@
     "pubDate": "Sat, 12 Dec 2026 13:29:03 +0000"
    },
    {
-    "title": "Liberal candidate wins Sunbury in Victorian election",
+    "title": "Two more wins for the Liberals in Victorian election",
     "pubDate": "Sat, 12 Dec 2026 11:35:35 +0000"
    },
    {
@@ -825,10 +933,6 @@
     "category": "Advice"
    },
    {
-    "title": "Middleton St, South Kempsey",
-    "category": "Advice"
-   },
-   {
     "title": "MITCHELL HWY, MARYVALE",
     "category": "Advice"
    },
@@ -838,10 +942,6 @@
    },
    {
     "title": "NEW ENGLAND HWY, ABERDEEN",
-    "category": "Advice"
-   },
-   {
-    "title": "NEW ENGLAND HWY, SEGENHOE",
     "category": "Advice"
    },
    {
@@ -866,6 +966,14 @@
    },
    {
     "title": "RUTLEDGES RD, UPPER MONGOGARIE",
+    "category": "Advice"
+   },
+   {
+    "title": "SUMMERLAND WAY, WHIPORIE",
+    "category": "Advice"
+   },
+   {
+    "title": "Sydney Av, Umina Beach",
     "category": "Advice"
    }
   ],
@@ -909,12 +1017,12 @@
     "pubDate": "Sat, 12 Dec 2026 08:29:49 GMT"
    },
    {
-    "title": "The New York Times. . A wave of recent cyberattacks in Australia targeted everything from banks and hardware stores to government departments. Officials said the attacks were occurring every six minutes. https://nytimes.",
-    "pubDate": "Fri, 11 Dec 2026 22:10:02 GMT"
-   },
-   {
     "title": "Cliffside home collapses in Sydney blaze - News.com.au",
     "pubDate": "Fri, 11 Dec 2026 03:30:06 GMT"
+   },
+   {
+    "title": "The New York Times. . A wave of recent cyberattacks in Australia targeted everything from banks and hardware stores to government departments. Officials said the attacks were occurring every six minutes. https://nytimes.",
+    "pubDate": "Fri, 11 Dec 2026 22:10:02 GMT"
    },
    {
     "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks - The Guardian",
@@ -931,12 +1039,16 @@
   ],
   "au_security_news": [
    {
-    "title": "Cyber security chaos akin to an \u2018attack on Australia\u2019 - The Australian",
-    "pubDate": "Sat, 12 Dec 2026 08:31:44 GMT"
+    "title": "Australia, Japan deepen partnership on defense networks, interoperability - Indo-Pacific Defense FORUM",
+    "pubDate": "Sat, 12 Dec 2026 14:00:24 GMT"
    },
    {
     "title": "The potential cyber security price of Australia's offshoring boom - SBS",
     "pubDate": "Thu, 10 Dec 2026 18:32:12 GMT"
+   },
+   {
+    "title": "Cyber security chaos akin to an \u2018attack on Australia\u2019 - The Australian",
+    "pubDate": "Sat, 12 Dec 2026 08:31:44 GMT"
    },
    {
     "title": "The $7 billion search for answers to Defence's drone problem - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
@@ -947,16 +1059,12 @@
     "pubDate": "Sat, 12 Dec 2026 14:02:29 GMT"
    },
    {
-    "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks - The Guardian",
-    "pubDate": "Fri, 11 Dec 2026 23:54:00 GMT"
-   },
-   {
     "title": "Turning up: Australia at the Colombo Security Conclave - Australia India Institute - Australia India Institute",
     "pubDate": "Thu, 10 Dec 2026 23:16:02 GMT"
    },
    {
-    "title": "West Aussies make plea for businesses to strengthen security - The West Australian",
-    "pubDate": "Sat, 12 Dec 2026 09:56:00 GMT"
+    "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks - The Guardian",
+    "pubDate": "Fri, 11 Dec 2026 23:54:00 GMT"
    },
    {
     "title": "Anyone with a laptop can now hack your bank, power and water supply - AFR",
@@ -997,9 +1105,9 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-12T14:46:12+00:00",
+  "generated": "2026-12-12T15:46:03+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 12,
+  "count": 11,
   "errors": 0,
   "warnings": [
    {
@@ -1012,7 +1120,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 10:00 pm EDT on Saturday 12 December 2026 for the period until midnight EDT Sunday 13 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: Coffs Coast The next marine wind warning summary will be issued by 4:00 am EDT Sunday. ====",
-    "fetched_at": "2026-12-12T14:46:06+00:00"
+    "fetched_at": "2026-12-12T15:45:57+00:00"
    },
    {
     "id": "IDN21033",
@@ -1024,7 +1132,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Northern Rivers and Northern Tablelands Forecast Districts. Issued at 12:38 am Sunday, 13 December 2026. Isolated thunderstorms in the state's far NE have eased. Weather Situation: Humid and unstable conditions about a surface trough lying near the NSW",
-    "fetched_at": "2026-12-12T14:46:06+00:00"
+    "fetched_at": "2026-12-12T15:45:58+00:00"
    },
    {
     "id": "IDN36632",
@@ -1035,7 +1143,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:18 pm Australian Eastern Daylight Time on Friday 11 December 2026 Flood Warning Number: 10 MINOR FLOODING OCCURRING AT WILLARA CROSSING MINOR FLOODING POSSIBLE AT WANAARING OVER THE WEEKEND Minor flooding continues along the Paroo River at Willara Crossin",
-    "fetched_at": "2026-12-12T14:46:07+00:00"
+    "fetched_at": "2026-12-12T15:45:58+00:00"
    },
    {
     "id": "IDQ20829",
@@ -1046,7 +1154,7 @@
      "flood"
     ],
     "headline": "IDQ20829 Australian Government Bureau of Meteorology Final Flood Warning for the Lower Condamine River Issued at 2:14 pm AEST on Friday 11 December 2026 Flood Warning Number: 3 NO FURTHER FLOODING EXPECTED AT LOUDOUN BRIDGE The Condamine River at Loudoun Bridge has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Condamine River downstre",
-    "fetched_at": "2026-12-12T14:46:07+00:00"
+    "fetched_at": "2026-12-12T15:45:59+00:00"
    },
    {
     "id": "IDQ20840",
@@ -1057,7 +1165,7 @@
      "flood"
     ],
     "headline": "IDQ20840 Australian Government Bureau of Meteorology Final Flood Warning for the Moonie River Issued at 7:53 am AEST on Thursday 10 December 2026 Flood Warning Number: 7 NO FURTHER FLOODING EXPECTED AT NINDIGULLY The Moonie River at Nindigully has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Moonie River downstream of Nindigully, how",
-    "fetched_at": "2026-12-12T14:46:08+00:00"
+    "fetched_at": "2026-12-12T15:45:59+00:00"
    },
    {
     "id": "IDQ21033",
@@ -1069,7 +1177,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Darling Downs and Granite Belt and Southeast Coast Forecast Districts. Issued at 12:02 am Sunday, 13 December 2026. Isolated thunderstorms in the Darling Downs have eased. Weather Situation: Humid and unstable conditions about a surface trough lying ne",
-    "fetched_at": "2026-12-12T14:46:09+00:00"
+    "fetched_at": "2026-12-12T15:46:00+00:00"
    },
    {
     "id": "IDS20290",
@@ -1080,7 +1188,7 @@
      "fire"
     ],
     "headline": "IDS20290 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the Riverland fire weather district. Issued at 4:10 pm CDT on Saturday 12 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, and www.bom.gov.au. - Call 000 (Triple Z",
-    "fetched_at": "2026-12-12T14:46:09+00:00"
+    "fetched_at": "2026-12-12T15:46:00+00:00"
    },
    {
     "id": "IDT20100",
@@ -1092,7 +1200,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Saturday 12 December 2026 for the period until midnight EDT Sunday 13 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: South East Coast The next marine wind warning summary will be issued by 4:00 am EDT Sunday. =============",
-    "fetched_at": "2026-12-12T14:46:10+00:00"
+    "fetched_at": "2026-12-12T15:46:01+00:00"
    },
    {
     "id": "IDW20100",
@@ -1104,20 +1212,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Saturday 12 December 2026 for the period until midnight WST Sunday 13 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: Gascoyne Coast The next marine wind warning summary will be issued by 1:01 am WST Sunday",
-    "fetched_at": "2026-12-12T14:46:10+00:00"
-   },
-   {
-    "id": "IDW21033",
-    "title": "Cancellation of Severe Thunderstorm Warning",
-    "issued": "",
-    "severity": "info",
-    "ptype": [
-     "flood",
-     "severe_thunderstorm",
-     "wind"
-    ],
-    "headline": "IDW21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Goldfields, Eucla and South Interior districts. Issued at 6:54 pm Saturday, 12 December 2026. The risk of severe thunderstorms with heavy rainfall and damaging wind gusts over the South Interior and Eucla has now eased. The situation continues to be mo",
-    "fetched_at": "2026-12-12T14:46:11+00:00"
+    "fetched_at": "2026-12-12T15:46:02+00:00"
    },
    {
     "id": "IDY21030",
@@ -1129,7 +1224,7 @@
      "marine"
     ],
     "headline": "IDY21030 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1146UTC 12 December 2026 GALE WIND WARNING 4 FOR WESTERN AREA SITUATION AT 121200UTC Vigorous westerly flow developing. AREA AFFECTED Bounded by 41S080E 41S083E 46S083E 46S080E 41S080E. FORECAST Westerly quarter winds 30/40 knots developing from 13030",
-    "fetched_at": "2026-12-12T14:46:11+00:00"
+    "fetched_at": "2026-12-12T15:46:02+00:00"
    },
    {
     "id": "IDY28000",
@@ -1138,7 +1233,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 12:00 am EDT Sunday on 13 December 2026 A heat low on the Northern Territory extends a trough through inland Northern Territory, then curves back into southern Queensland. Another heat trough cuts through Western Australia from the northeast to southwest and into South",
-    "fetched_at": "2026-12-12T14:46:12+00:00"
+    "fetched_at": "2026-12-12T15:46:03+00:00"
    }
   ]
  },

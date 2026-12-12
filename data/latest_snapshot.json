@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-12T01:45:01.175736+00:00",
+ "collected_utc": "2026-12-12T02:45:01.619385+00:00",
  "earthquakes": [
   {
    "mag": 5,
@@ -79,22 +79,6 @@
    "time": 1796958680345,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5im",
-   "type": "earthquake"
-  },
-  {
-   "mag": 5,
-   "place": "81 km S of Panguna, Papua New Guinea",
-   "time": 1796955427302,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ic",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.5,
-   "place": "Kuril Islands",
-   "time": 1796953472297,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5i7",
    "type": "earthquake"
   }
  ],
@@ -820,12 +804,12 @@
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
-   "pubDate": "Fri, 04 Dec 2026 19:12:49 GMT"
-  },
-  {
    "title": "European nuclear regulators warn of escalating accident risks in Ukraine this winter - Bellona Foundation",
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
+  },
+  {
+   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
+   "pubDate": "Fri, 04 Dec 2026 19:12:49 GMT"
   },
   {
    "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
@@ -873,6 +857,14 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Canberra doctors speak out as report finds allegations 'unsubstantiated'",
+    "pubDate": "Sat, 12 Dec 2026 02:22:06 +0000"
+   },
+   {
+    "title": "Live: Aussies desperate for wickets as Black Caps build lead on day four",
+    "pubDate": "Sat, 12 Dec 2026 01:53:13 +0000"
+   },
+   {
     "title": "Gotye sues Doechii for $15m over sample of hit song",
     "pubDate": "Sat, 12 Dec 2026 00:59:27 +0000"
    },
@@ -885,7 +877,7 @@
     "pubDate": "Sat, 12 Dec 2026 00:39:02 +0000"
    },
    {
-    "title": "Forgotten independence war on Australia's doorstep a ticking 'time bomb'",
+    "title": "The 'ticking time bomb' on Australia\u2019s doorstep",
     "pubDate": "Sat, 12 Dec 2026 00:13:02 +0000"
    },
    {
@@ -897,29 +889,17 @@
     "pubDate": "Fri, 11 Dec 2026 22:58:26 +0000"
    },
    {
-    "title": "Live: Anthony Joshua and Tyson Fury finally in the ring after years of build-up",
+    "title": "Live: Welsh crowd jeers as Anthony Joshua-Tyson Fury fight doesn't live up to hype",
     "pubDate": "Fri, 11 Dec 2026 22:56:01 +0000"
    },
    {
     "title": "Ex-nun says she left cult-like monastery with no bank account or support",
     "pubDate": "Fri, 11 Dec 2026 22:38:39 +0000"
-   },
-   {
-    "title": "Two rafters rescued from Mersey River in Tasmania's north",
-    "pubDate": "Fri, 11 Dec 2026 22:32:29 +0000"
-   },
-   {
-    "title": "Seven years after Black Summer, a main street emerges from the ashes",
-    "pubDate": "Fri, 11 Dec 2026 21:54:41 +0000"
    }
   ],
   "nsw_rfs_incidents": [
    {
     "title": "AYRES RD, CLIFDEN",
-    "category": "Advice"
-   },
-   {
-    "title": "BALLDALE RD, HOPEFIELD",
     "category": "Advice"
    },
    {
@@ -939,7 +919,7 @@
     "category": "Advice"
    },
    {
-    "title": "COXONS RD, BERRIGAN",
+    "title": "EAST ALBURY",
     "category": "Advice"
    },
    {
@@ -983,16 +963,20 @@
     "category": "Advice"
    },
    {
-    "title": "THIRTEENTH ST, WARRAGAMBA",
-    "category": "Advice"
-   },
-   {
     "title": "TUBBUL RD, MEMAGONG",
     "category": "Advice"
    },
    {
     "title": "WEDDERBURN RD, ST HELENS PARK",
     "category": "Advice"
+   },
+   {
+    "title": "BRAIDWOOD RD, LAKE BATHURST",
+    "category": "Not Applicable"
+   },
+   {
+    "title": "BRIDGE ST, NORTH HAVEN",
+    "category": "Not Applicable"
    }
   ],
   "au_quakes": [
@@ -1123,9 +1107,9 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-12T01:45:52+00:00",
+  "generated": "2026-12-12T02:45:50+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 9,
+  "count": 8,
   "errors": 0,
   "warnings": [
    {
@@ -1138,7 +1122,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 12:13 pm EDT on Saturday 12 December 2026 for the period until midnight EDT Sunday 13 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: Coffs Coast The next marine wind warning summary will be issued by 4:05 pm EDT Saturday. ==",
-    "fetched_at": "2026-12-12T01:45:47+00:00"
+    "fetched_at": "2026-12-12T02:45:46+00:00"
    },
    {
     "id": "IDN36632",
@@ -1149,7 +1133,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:18 pm Australian Eastern Daylight Time on Friday 11 December 2026 Flood Warning Number: 10 MINOR FLOODING OCCURRING AT WILLARA CROSSING MINOR FLOODING POSSIBLE AT WANAARING OVER THE WEEKEND Minor flooding continues along the Paroo River at Willara Crossin",
-    "fetched_at": "2026-12-12T01:45:48+00:00"
+    "fetched_at": "2026-12-12T02:45:46+00:00"
    },
    {
     "id": "IDQ20829",
@@ -1160,18 +1144,7 @@
      "flood"
     ],
     "headline": "IDQ20829 Australian Government Bureau of Meteorology Final Flood Warning for the Lower Condamine River Issued at 2:14 pm AEST on Friday 11 December 2026 Flood Warning Number: 3 NO FURTHER FLOODING EXPECTED AT LOUDOUN BRIDGE The Condamine River at Loudoun Bridge has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Condamine River downstre",
-    "fetched_at": "2026-12-12T01:45:48+00:00"
-   },
-   {
-    "id": "IDQ20831",
-    "title": "Final Flood Warning for the Upper Balonne River",
-    "issued": "",
-    "severity": "medium",
-    "ptype": [
-     "flood"
-    ],
-    "headline": "IDQ20831 Australian Government Bureau of Meteorology Final Flood Warning for the Upper Balonne River Issued at 8:36 am AEST on Wednesday 9 December 2026 Flood Warning Number: 7 MINOR FLOODING NO LONGER OCCURRING AT SURAT The river level at Surat is estimated to have fallen below the minor flood level during Tuesday evening. Downstream, the flood peak has passed through Weribone during Monday and i",
-    "fetched_at": "2026-12-12T01:45:49+00:00"
+    "fetched_at": "2026-12-12T02:45:47+00:00"
    },
    {
     "id": "IDQ20840",
@@ -1182,7 +1155,7 @@
      "flood"
     ],
     "headline": "IDQ20840 Australian Government Bureau of Meteorology Final Flood Warning for the Moonie River Issued at 7:53 am AEST on Thursday 10 December 2026 Flood Warning Number: 7 NO FURTHER FLOODING EXPECTED AT NINDIGULLY The Moonie River at Nindigully has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Moonie River downstream of Nindigully, how",
-    "fetched_at": "2026-12-12T01:45:49+00:00"
+    "fetched_at": "2026-12-12T02:45:47+00:00"
    },
    {
     "id": "IDQ20850",
@@ -1193,7 +1166,7 @@
      "flood"
     ],
     "headline": "IDQ20850 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (QLD) Issued at 9:52 am AEST on Wednesday 9 December 2026 Flood Warning Number: 10 FLOODING NO LONGER OCCURRING AT HUNGERFORD River levels along the Paroo River at Hungerford fell below the minor flood level during Tuesday. A Minor Flood Warning is current for the Paroo River in NSW. Paroo River downstream",
-    "fetched_at": "2026-12-12T01:45:50+00:00"
+    "fetched_at": "2026-12-12T02:45:48+00:00"
    },
    {
     "id": "IDW20100",
@@ -1205,7 +1178,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 9:13 am WST on Saturday 12 December 2026 for the period until midnight WST Sunday 13 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: Gascoyne Coast The next marine wind warning summary will be issued by 1:01 pm WST Saturd",
-    "fetched_at": "2026-12-12T01:45:50+00:00"
+    "fetched_at": "2026-12-12T02:45:48+00:00"
    },
    {
     "id": "IDY21020",
@@ -1217,7 +1190,7 @@
      "marine"
     ],
     "headline": "IDY21020 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0014UTC 12 December 2026 FINAL GALE WARNING 3 FOR WESTERN AREA SITUATION AT 120000UTC Vigorous flow with cold front 38S084E 47S086E, and weakening thereafter. AREA AFFECTED Bounded by 38S083E 40S086E 47S087E 47S085E 38S083E. FORECAST Northerly quarter",
-    "fetched_at": "2026-12-12T01:45:51+00:00"
+    "fetched_at": "2026-12-12T02:45:49+00:00"
    },
    {
     "id": "IDY28000",
@@ -1226,7 +1199,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 12:41 pm EDT Saturday on 12 December 2026 A heat low along the Northern Territory and South Australian border extends a trough through inland Northern Territory, and southwestern Queensland. Mid to high level cloud is visible across central parts of the country. Mid to",
-    "fetched_at": "2026-12-12T01:45:52+00:00"
+    "fetched_at": "2026-12-12T02:45:50+00:00"
    }
   ]
  },

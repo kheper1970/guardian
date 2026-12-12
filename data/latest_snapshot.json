@@ -1,6 +1,22 @@
 {
- "collected_utc": "2026-12-12T10:45:01.248937+00:00",
+ "collected_utc": "2026-12-12T11:45:01.328674+00:00",
  "earthquakes": [
+  {
+   "mag": 5.4,
+   "place": "199 km NW of Tobelo, Indonesia",
+   "time": 1797074440920,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua",
+   "type": "earthquake"
+  },
+  {
+   "mag": 5.2,
+   "place": "129 km ENE of Moc\u00edmboa, Mozambique",
+   "time": 1797074240823,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9",
+   "type": "earthquake"
+  },
   {
    "mag": 4.9,
    "place": "12 km ESE of Bukid, Philippines",
@@ -812,12 +828,12 @@
    "pubDate": "Fri, 04 Dec 2026 19:12:49 GMT"
   },
   {
-   "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
-   "pubDate": "Fri, 10 Jul 2026 12:44:51 GMT"
+   "title": "Risk Of Nuclear Accident In Ukraine Increasing This Winter, Say Safety Groups - NucNet",
+   "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "As Rooppur begins trial operation, are we prepared for an emergency? - The Daily Star",
-   "pubDate": "Sun, 22 Nov 2026 08:00:00 GMT"
+   "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
+   "pubDate": "Fri, 10 Jul 2026 12:44:51 GMT"
   }
  ],
  "famine_news": [
@@ -857,6 +873,10 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Liberal candidate wins Sunbury in Victorian election",
+    "pubDate": "Sat, 12 Dec 2026 11:35:35 +0000"
+   },
+   {
     "title": "Quick hits: Injury added to insult for Rocc, Cummins notches unwanted first",
     "pubDate": "Sat, 12 Dec 2026 10:40:18 +0000"
    },
@@ -891,10 +911,6 @@
    {
     "title": "Victims, witnesses confidential information accessed in Qld cyber incident",
     "pubDate": "Sat, 12 Dec 2026 06:20:38 +0000"
-   },
-   {
-    "title": "Lifeguard panicked when young boy drowned at local pool",
-    "pubDate": "Sat, 12 Dec 2026 06:05:17 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -919,7 +935,7 @@
     "category": "Advice"
    },
    {
-    "title": "Bullecourt Rd, Corowa",
+    "title": "BULLECOURT RD, COROWA",
     "category": "Advice"
    },
    {
@@ -928,14 +944,6 @@
    },
    {
     "title": "CATHUNDRAL-BOGAN RD, TRANGIE",
-    "category": "Advice"
-   },
-   {
-    "title": "Dovers Dr, Port Kembla",
-    "category": "Advice"
-   },
-   {
-    "title": "Fisher St, Gulgong",
     "category": "Advice"
    },
    {
@@ -975,7 +983,15 @@
     "category": "Advice"
    },
    {
-    "title": "Richmond Rd, Doonside",
+    "title": "SUMMERLAND WAY, WHIPORIE",
+    "category": "Advice"
+   },
+   {
+    "title": "Sydney Av, Umina Beach",
+    "category": "Advice"
+   },
+   {
+    "title": "SYMONDS RD, BLUE KNOB",
     "category": "Advice"
    }
   ],
@@ -1057,20 +1073,20 @@
     "pubDate": "Fri, 11 Dec 2026 23:54:00 GMT"
    },
    {
+    "title": "West Aussies make plea for businesses to strengthen security - The West Australian",
+    "pubDate": "Sat, 12 Dec 2026 09:56:00 GMT"
+   },
+   {
+    "title": "Turning up: Australia at the Colombo Security Conclave - Australia India Institute - Australia India Institute",
+    "pubDate": "Thu, 10 Dec 2026 23:16:02 GMT"
+   },
+   {
     "title": "Anyone with a laptop can now hack your bank, power and water supply - AFR",
     "pubDate": "Thu, 10 Dec 2026 23:50:00 GMT"
    },
    {
     "title": "The New York Times. . A wave of recent cyberattacks in Australia targeted everything from banks and hardware stores to government departments. Officials said the attacks were occurring every six minutes. https://nytimes.",
     "pubDate": "Fri, 11 Dec 2026 22:10:02 GMT"
-   },
-   {
-    "title": "P-8 Poseidons complete deployment to Malaysia - Australian Defence Magazine",
-    "pubDate": "Thu, 10 Dec 2026 23:36:48 GMT"
-   },
-   {
-    "title": "\u2018Going old school\u2019: Family\u2019s extreme measure amid cyber security chaos - News24",
-    "pubDate": "Sat, 12 Dec 2026 00:56:03 GMT"
    }
   ],
   "au_health_news": [
@@ -1107,25 +1123,11 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-12T10:45:52+00:00",
+  "generated": "2026-12-12T11:45:52+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 13,
+  "count": 11,
   "errors": 0,
   "warnings": [
-   {
-    "id": "IDD21033",
-    "title": "Cancellation of Severe Thunderstorm Warning",
-    "issued": "",
-    "severity": "info",
-    "ptype": [
-     "flood",
-     "cyclone",
-     "severe_thunderstorm",
-     "wind"
-    ],
-    "headline": "IDD21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Lasseter district. Issued at 4:39 pm Saturday, 12 December 2026. An earlier severe thunderstorm with damaging wind gusts and heavy rainfall over Lasseter has now weakened. Weather Situation: A hot and unstable environment combines with above average at",
-    "fetched_at": "2026-12-12T10:45:45+00:00"
-   },
    {
     "id": "IDN20400",
     "title": "New South Wales",
@@ -1135,20 +1137,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 4:05 pm EDT on Saturday 12 December 2026 for the period until midnight EDT Sunday 13 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: Coffs Coast The next marine wind warning summary will be issued by 10:00 pm EDT Saturday. ==",
-    "fetched_at": "2026-12-12T10:45:46+00:00"
-   },
-   {
-    "id": "IDN21033",
-    "title": "Cancellation of Severe Thunderstorm Warning",
-    "issued": "",
-    "severity": "info",
-    "ptype": [
-     "flood",
-     "severe_thunderstorm"
-    ],
-    "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Northern Rivers Forecast District. Issued at 6:12 pm Saturday, 12 December 2026. Thunderstorms continue to develop in the northeast, however they are no longer severe Weather Situation: Convergence over the Great Dividing Range combining with an unstab",
-    "fetched_at": "2026-12-12T10:45:46+00:00"
+    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 10:00 pm EDT on Saturday 12 December 2026 for the period until midnight EDT Sunday 13 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: Coffs Coast The next marine wind warning summary will be issued by 4:00 am EDT Sunday. ====",
+    "fetched_at": "2026-12-12T11:45:45+00:00"
    },
    {
     "id": "IDN36632",
@@ -1159,7 +1149,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:18 pm Australian Eastern Daylight Time on Friday 11 December 2026 Flood Warning Number: 10 MINOR FLOODING OCCURRING AT WILLARA CROSSING MINOR FLOODING POSSIBLE AT WANAARING OVER THE WEEKEND Minor flooding continues along the Paroo River at Willara Crossin",
-    "fetched_at": "2026-12-12T10:45:47+00:00"
+    "fetched_at": "2026-12-12T11:45:46+00:00"
    },
    {
     "id": "IDQ20829",
@@ -1170,7 +1160,7 @@
      "flood"
     ],
     "headline": "IDQ20829 Australian Government Bureau of Meteorology Final Flood Warning for the Lower Condamine River Issued at 2:14 pm AEST on Friday 11 December 2026 Flood Warning Number: 3 NO FURTHER FLOODING EXPECTED AT LOUDOUN BRIDGE The Condamine River at Loudoun Bridge has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Condamine River downstre",
-    "fetched_at": "2026-12-12T10:45:48+00:00"
+    "fetched_at": "2026-12-12T11:45:47+00:00"
    },
    {
     "id": "IDQ20840",
@@ -1181,7 +1171,7 @@
      "flood"
     ],
     "headline": "IDQ20840 Australian Government Bureau of Meteorology Final Flood Warning for the Moonie River Issued at 7:53 am AEST on Thursday 10 December 2026 Flood Warning Number: 7 NO FURTHER FLOODING EXPECTED AT NINDIGULLY The Moonie River at Nindigully has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Moonie River downstream of Nindigully, how",
-    "fetched_at": "2026-12-12T10:45:48+00:00"
+    "fetched_at": "2026-12-12T11:45:47+00:00"
    },
    {
     "id": "IDS20290",
@@ -1192,7 +1182,7 @@
      "fire"
     ],
     "headline": "IDS20290 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the Riverland fire weather district. Issued at 4:10 pm CDT on Saturday 12 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, and www.bom.gov.au. - Call 000 (Triple Z",
-    "fetched_at": "2026-12-12T10:45:49+00:00"
+    "fetched_at": "2026-12-12T11:45:48+00:00"
    },
    {
     "id": "IDT20100",
@@ -1203,8 +1193,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Saturday 12 December 2026 for the period until midnight EDT Sunday 13 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: South East Coast The next marine wind warning summary will be issued by 10:00 pm EDT Saturday. ===========",
-    "fetched_at": "2026-12-12T10:45:49+00:00"
+    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Saturday 12 December 2026 for the period until midnight EDT Sunday 13 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: South East Coast The next marine wind warning summary will be issued by 4:00 am EDT Sunday. =============",
+    "fetched_at": "2026-12-12T11:45:48+00:00"
    },
    {
     "id": "IDW20100",
@@ -1215,21 +1205,21 @@
      "wind",
      "marine"
     ],
-    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 2:34 pm WST on Saturday 12 December 2026 for the period until midnight WST Sunday 13 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: Gascoyne Coast The next marine wind warning summary will be issued by 7:01 pm WST Saturd",
-    "fetched_at": "2026-12-12T10:45:50+00:00"
+    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Saturday 12 December 2026 for the period until midnight WST Sunday 13 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: Gascoyne Coast The next marine wind warning summary will be issued by 1:01 am WST Sunday",
+    "fetched_at": "2026-12-12T11:45:49+00:00"
    },
    {
     "id": "IDW21033",
-    "title": "Severe Thunderstorm Warning",
+    "title": "Cancellation of Severe Thunderstorm Warning",
     "issued": "",
-    "severity": "high",
+    "severity": "info",
     "ptype": [
      "flood",
      "severe_thunderstorm",
      "wind"
     ],
-    "headline": "IDW21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY RAINFALL and DAMAGING WINDS For people in parts of Eucla, South Interior and Goldfields districts. Issued at 5:30 pm Saturday, 12 December 2026. Severe thunderstorms with heavy rainfall and damaging wind gusts over the South Interior and Eucla. Weather Situation: A hot an",
-    "fetched_at": "2026-12-12T10:45:50+00:00"
+    "headline": "IDW21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Goldfields, Eucla and South Interior districts. Issued at 6:54 pm Saturday, 12 December 2026. The risk of severe thunderstorms with heavy rainfall and damaging wind gusts over the South Interior and Eucla has now eased. The situation continues to be mo",
+    "fetched_at": "2026-12-12T11:45:49+00:00"
    },
    {
     "id": "IDY21020",
@@ -1241,7 +1231,7 @@
      "marine"
     ],
     "headline": "IDY21020 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0014UTC 12 December 2026 FINAL GALE WARNING 3 FOR WESTERN AREA SITUATION AT 120000UTC Vigorous flow with cold front 38S084E 47S086E, and weakening thereafter. AREA AFFECTED Bounded by 38S083E 40S086E 47S087E 47S085E 38S083E. FORECAST Northerly quarter",
-    "fetched_at": "2026-12-12T10:45:51+00:00"
+    "fetched_at": "2026-12-12T11:45:50+00:00"
    },
    {
     "id": "IDY21030",
@@ -1253,7 +1243,7 @@
      "marine"
     ],
     "headline": "IDY21030 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0557UTC 12 December 2026 GALE WIND WARNING 4 FOR WESTERN AREA SITUATION AT 120600UTC Vigorous westerly flow developing. AREA AFFECTED Bounded by 41S080E 41S083E 46S083E 46S080E 41S080E . FORECAST Westerly quarter winds 30/40 knots developing from 1303",
-    "fetched_at": "2026-12-12T10:45:52+00:00"
+    "fetched_at": "2026-12-12T11:45:51+00:00"
    },
    {
     "id": "IDY28000",
@@ -1262,7 +1252,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:44 pm EDT Saturday on 12 December 2026 A heat low on the Northern Territory and South Australian border extends a trough through inland Northern Territory, then curves back into southern Queensland. Another heat trough cuts through Western Australia from the northeas",
-    "fetched_at": "2026-12-12T10:45:52+00:00"
+    "fetched_at": "2026-12-12T11:45:51+00:00"
    }
   ]
  },
@@ -1331,16 +1321,6 @@
  "humanitarian_watch": {
   "famine": [
    {
-    "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
     "title": "Mozambique: Humanitarian Snapshot, as of November 2026 [EN/PT]",
     "pubDate": "Fri, 11 Dec 2026 09:19:52 +0000",
     "source": "ReliefWeb"
@@ -1352,11 +1332,6 @@
    }
   ],
   "conflict": [
-   {
-    "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
    {
     "title": "Somalia Protection Analysis Update December 2026 - Climate and conflict shocks drive protection risks across the country",
     "pubDate": "Fri, 11 Dec 2026 11:33:07 +0000",

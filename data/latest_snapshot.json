@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-11T23:45:01.443348+00:00",
+ "collected_utc": "2026-12-12T00:45:01.515418+00:00",
  "earthquakes": [
   {
    "mag": 4.7,
@@ -92,9 +92,9 @@
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2026-12-11T18:00:00",
-   "Kp": 1.33,
-   "a_running": 5,
+   "time_tag": "2026-12-11T21:00:00",
+   "Kp": 2.33,
+   "a_running": 9,
    "station_count": 8
   },
   "kp_max_24h": 3.0,
@@ -127,63 +127,8 @@
   ]
  },
  "neo": {
-  "count": 4,
+  "count": 5,
   "events": [
-   {
-    "name": "(2026 XE4)",
-    "designation": "2026 XE4",
-    "approach_utc": "2026-Dec-11 12:14",
-    "diameter_min_m": 6,
-    "diameter_max_m": 13,
-    "hazardous": false,
-    "miss_km": 366138,
-    "miss_au": 0.00244748286467516,
-    "velocity_kph": 70042,
-    "h": 28.364,
-    "time_uncertainty": "< 00:01"
-   },
-   {
-    "name": "(2026 XX4)",
-    "designation": "2026 XX4",
-    "approach_utc": "2026-Dec-11 03:03",
-    "diameter_min_m": 11,
-    "diameter_max_m": 26,
-    "hazardous": false,
-    "miss_km": 1553894,
-    "miss_au": 0.0103871393751194,
-    "velocity_kph": 63223,
-    "h": 26.829,
-    "time_uncertainty": "< 00:01"
-   },
-   {
-    "name": "(2026 WB4)",
-    "designation": "2026 WB4",
-    "approach_utc": "2026-Dec-11 16:02",
-    "diameter_min_m": 12,
-    "diameter_max_m": 27,
-    "hazardous": false,
-    "miss_km": 2856675,
-    "miss_au": 0.0190956900999781,
-    "velocity_kph": 11156,
-    "h": 26.724,
-    "time_uncertainty": "00:01"
-   },
-   {
-    "name": "(2026 XM3)",
-    "designation": "2026 XM3",
-    "approach_utc": "2026-Dec-11 06:45",
-    "diameter_min_m": 10,
-    "diameter_max_m": 23,
-    "hazardous": false,
-    "miss_km": 3710380,
-    "miss_au": 0.0248023557202396,
-    "velocity_kph": 40668,
-    "h": 27.075,
-    "time_uncertainty": "< 00:01"
-   }
-  ],
-  "upcoming_count": 16,
-  "upcoming": [
    {
     "name": "(2026 XH2)",
     "designation": "2026 XH2",
@@ -248,7 +193,10 @@
     "velocity_kph": 50484,
     "h": 25.41,
     "time_uncertainty": "< 00:01"
-   },
+   }
+  ],
+  "upcoming_count": 12,
+  "upcoming": [
    {
     "name": "(2026 QQ8)",
     "designation": "2026 QQ8",
@@ -391,12 +339,25 @@
     "velocity_kph": 47196,
     "h": 26.16,
     "time_uncertainty": "1_08:56"
+   },
+   {
+    "name": "(2018 FQ4)",
+    "designation": "2018 FQ4",
+    "approach_utc": "2026-Dec-19 00:36",
+    "diameter_min_m": 10,
+    "diameter_max_m": 23,
+    "hazardous": false,
+    "miss_km": 6411953,
+    "miss_au": 0.0428612578924717,
+    "velocity_kph": 37490,
+    "h": 27.08,
+    "time_uncertainty": "00:02"
    }
   ],
   "source": "JPL CAD",
   "window_utc": [
-   "2026-12-11",
-   "2026-12-19"
+   "2026-12-12",
+   "2026-12-20"
   ]
  },
  "who_news": [
@@ -748,7 +709,7 @@
     "categories": [
      "Severe Storms"
     ],
-    "date": "2026-12-11T12:00:00Z",
+    "date": "2026-12-11T18:00:00Z",
     "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869"
    },
    {
@@ -904,11 +865,23 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Cyclist killed in Canberra crash honoured with memorial bike ride",
+    "pubDate": "Sat, 12 Dec 2026 00:39:02 +0000"
+   },
+   {
+    "title": "Forgotten independence war on Australia's doorstep a ticking 'time bomb'",
+    "pubDate": "Sat, 12 Dec 2026 00:13:02 +0000"
+   },
+   {
+    "title": "Fisherman recounts seeing crocodile 'eye to eye' after being bitten",
+    "pubDate": "Fri, 11 Dec 2026 23:43:38 +0000"
+   },
+   {
     "title": "WA shire considers raising speed limits after road safety trial backlash",
     "pubDate": "Fri, 11 Dec 2026 22:58:26 +0000"
    },
    {
-    "title": "Live: Heavyweight icons face off in long-awaited boxing showdown",
+    "title": "Live: Anthony Joshua and Tyson Fury face off in long-awaited boxing showdown",
     "pubDate": "Fri, 11 Dec 2026 22:56:01 +0000"
    },
    {
@@ -924,24 +897,12 @@
     "pubDate": "Fri, 11 Dec 2026 21:54:41 +0000"
    },
    {
-    "title": "Two dead, including suspected attacker, after shooting at US Islamic centre",
+    "title": "Swastika-clad attacker kills one at US Islamic centre",
     "pubDate": "Fri, 11 Dec 2026 21:50:17 +0000"
    },
    {
-    "title": "Fears job cuts will hurt 'nationally significant' cultural asset",
+    "title": "Jobs set to go at Launceston cultural asset dismays historians, artists",
     "pubDate": "Fri, 11 Dec 2026 21:33:20 +0000"
-   },
-   {
-    "title": "The extraordinary allegations aired at Queensland's CFMEU inquiry to date",
-    "pubDate": "Fri, 11 Dec 2026 21:19:32 +0000"
-   },
-   {
-    "title": "Mixed response to Winter's 'principled' stand over Hobart stadium rising cost",
-    "pubDate": "Fri, 11 Dec 2026 21:15:03 +0000"
-   },
-   {
-    "title": "Australian teen makes history with figure skating gold in China",
-    "pubDate": "Fri, 11 Dec 2026 21:13:09 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -962,7 +923,15 @@
     "category": "Advice"
    },
    {
+    "title": "COXONS RD, BERRIGAN",
+    "category": "Advice"
+   },
+   {
     "title": "Grobs Gully Fire",
+    "category": "Advice"
+   },
+   {
+    "title": "Hope St, Bathurst",
     "category": "Advice"
    },
    {
@@ -975,6 +944,10 @@
    },
    {
     "title": "MITCHELL HWY, MARYVALE",
+    "category": "Advice"
+   },
+   {
+    "title": "Pangee St, Nyngan",
     "category": "Advice"
    },
    {
@@ -994,10 +967,6 @@
     "category": "Advice"
    },
    {
-    "title": "SPRING GLEN RD",
-    "category": "Advice"
-   },
-   {
     "title": "SYMONDS RD, BLUE KNOB",
     "category": "Advice"
    },
@@ -1010,19 +979,11 @@
     "category": "Advice"
    },
    {
+    "title": "BALLDALE RD, HOPEFIELD",
+    "category": "Not Applicable"
+   },
+   {
     "title": "BURLEY GRIFFIN WAY, BILBUL",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "CROSSING ST, BELLBIRD",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "CULTOWA LANE, CANOWINDRA",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "DARBYS FALLS RD, DARBYS FALLS",
     "category": "Not Applicable"
    }
   ],
@@ -1054,10 +1015,6 @@
   ],
   "au_emergency_news": [
    {
-    "title": "Cliffside home collapses in Sydney blaze - News24",
-    "pubDate": "Fri, 11 Dec 2026 22:02:48 GMT"
-   },
-   {
     "title": "Red Centre, Barkly on bushfire watch as Fire Danger Period declared - NT News",
     "pubDate": "Fri, 11 Dec 2026 17:52:27 GMT"
    },
@@ -1066,58 +1023,62 @@
     "pubDate": "Thu, 10 Dec 2026 18:32:00 GMT"
    },
    {
-    "title": "\u2018Insane\u2019: unusually close \u2018twin\u2019 tropical storms straddle equator, sending cyclone experts into a spin | Australia news - The Guardian",
-    "pubDate": "Thu, 10 Dec 2026 17:41:00 GMT"
+    "title": "Cliffside home collapses in Sydney blaze - News.com.au",
+    "pubDate": "Fri, 11 Dec 2026 03:30:06 GMT"
    },
    {
-    "title": "Ring Fire Watch (Unlisted): How Will AI Doorbell Cameras Help Spot Bushfires in Australia? - Kalkine",
-    "pubDate": "Fri, 11 Dec 2026 06:39:00 GMT"
+    "title": "Aussies brace for 40C scorcher as heatwave sweeps country - News24",
+    "pubDate": "Fri, 11 Dec 2026 07:01:24 GMT"
    },
    {
-    "title": "The New York Times. . A wave of recent cyberattacks in Australia targeted everything from banks and hardware stores to government departments. Officials said the attacks were occurring every six minutes. https://nytimes.",
-    "pubDate": "Fri, 11 Dec 2026 22:10:02 GMT"
+    "title": "\u2018Lost control\u2019: Crisis talks as businesses warned to upgrade tech defences - The Daily Telegraph",
+    "pubDate": "Thu, 10 Dec 2026 13:29:14 GMT"
    },
    {
-    "title": "Twin cyclones near the equator could soak Perth\u2019s Christmas - PerthNow",
-    "pubDate": "Thu, 10 Dec 2026 04:11:00 GMT"
+    "title": "Australia cyber attacks as it happened: Woolworths, Australia Post, Bunnings, NAB all hacked in same week; banks, financial companies called to emergency cyber risk roundtable - WAtoday",
+    "pubDate": "Thu, 10 Dec 2026 09:59:20 GMT"
    },
    {
-    "title": "Drinking water warning to Aussies after UK government\u2019s household bleach advice - Yahoo News Australia",
-    "pubDate": "Thu, 10 Dec 2026 00:16:00 GMT"
+    "title": "Maldives travel alert: Cyclone Kaani approaches island nation after battering Sri Lanka; flights may be disrupted - Karryon",
+    "pubDate": "Thu, 10 Dec 2026 01:41:31 GMT"
+   },
+   {
+    "title": "Is my super safe after this week's cyber attacks? What to check and why bank guarantees don't apply - Nacionale",
+    "pubDate": "Thu, 10 Dec 2026 06:58:30 GMT"
    }
   ],
   "au_security_news": [
    {
+    "title": "The $7 billion search for answers to Defence's drone problem - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Fri, 11 Dec 2026 19:03:11 GMT"
+   },
+   {
     "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks - The Guardian",
-    "pubDate": "Fri, 11 Dec 2026 23:05:00 GMT"
+    "pubDate": "Fri, 11 Dec 2026 23:54:00 GMT"
    },
    {
     "title": "The potential cyber security price of Australia's offshoring boom - SBS",
     "pubDate": "Thu, 10 Dec 2026 18:32:12 GMT"
    },
    {
-    "title": "The $7 billion search for answers to Defence's drone problem - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Fri, 11 Dec 2026 19:03:11 GMT"
+    "title": "Defence hit by $2bn secret cut - The Australian",
+    "pubDate": "Fri, 11 Dec 2026 08:10:38 GMT"
    },
    {
     "title": "The New York Times. . A wave of recent cyberattacks in Australia targeted everything from banks and hardware stores to government departments. Officials said the attacks were occurring every six minutes. https://nytimes.",
     "pubDate": "Fri, 11 Dec 2026 22:10:02 GMT"
    },
    {
-    "title": "Defence hit by $2bn secret cut - The Australian",
-    "pubDate": "Fri, 11 Dec 2026 08:10:38 GMT"
+    "title": "Can Australia Deliver on Its Regional Leadership Ambitions? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+    "pubDate": "Fri, 11 Dec 2026 18:10:51 GMT"
+   },
+   {
+    "title": "Newly minted officers mark milestone year - Defence News",
+    "pubDate": "Thu, 10 Dec 2026 06:22:33 GMT"
    },
    {
     "title": "Turning up: Australia at the Colombo Security Conclave - Australia India Institute - Australia India Institute",
     "pubDate": "Thu, 10 Dec 2026 23:16:02 GMT"
-   },
-   {
-    "title": "Attorney-General\u2019s Department Confirms Cyber Breach of Family Dispute Resolution Register - Australian Cyber Security Magazine",
-    "pubDate": "Fri, 11 Dec 2026 01:37:21 GMT"
-   },
-   {
-    "title": "Can Australia Deliver on Its Regional Leadership Ambitions? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
-    "pubDate": "Fri, 11 Dec 2026 18:10:51 GMT"
    }
   ],
   "au_health_news": [
@@ -1154,9 +1115,9 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-11T23:45:52+00:00",
+  "generated": "2026-12-12T00:45:53+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 12,
+  "count": 9,
   "errors": 0,
   "warnings": [
    {
@@ -1169,7 +1130,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 10:00 am EDT on Saturday 12 December 2026 for the period until midnight EDT Sunday 13 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: Coffs Coast The next marine wind warning summary will be issued by 4:05 pm EDT Saturday. ==",
-    "fetched_at": "2026-12-11T23:45:45+00:00"
+    "fetched_at": "2026-12-12T00:45:48+00:00"
    },
    {
     "id": "IDN36632",
@@ -1180,7 +1141,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:18 pm Australian Eastern Daylight Time on Friday 11 December 2026 Flood Warning Number: 10 MINOR FLOODING OCCURRING AT WILLARA CROSSING MINOR FLOODING POSSIBLE AT WANAARING OVER THE WEEKEND Minor flooding continues along the Paroo River at Willara Crossin",
-    "fetched_at": "2026-12-11T23:45:46+00:00"
+    "fetched_at": "2026-12-12T00:45:49+00:00"
    },
    {
     "id": "IDQ20829",
@@ -1191,7 +1152,7 @@
      "flood"
     ],
     "headline": "IDQ20829 Australian Government Bureau of Meteorology Final Flood Warning for the Lower Condamine River Issued at 2:14 pm AEST on Friday 11 December 2026 Flood Warning Number: 3 NO FURTHER FLOODING EXPECTED AT LOUDOUN BRIDGE The Condamine River at Loudoun Bridge has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Condamine River downstre",
-    "fetched_at": "2026-12-11T23:45:46+00:00"
+    "fetched_at": "2026-12-12T00:45:49+00:00"
    },
    {
     "id": "IDQ20831",
@@ -1202,7 +1163,7 @@
      "flood"
     ],
     "headline": "IDQ20831 Australian Government Bureau of Meteorology Final Flood Warning for the Upper Balonne River Issued at 8:36 am AEST on Wednesday 9 December 2026 Flood Warning Number: 7 MINOR FLOODING NO LONGER OCCURRING AT SURAT The river level at Surat is estimated to have fallen below the minor flood level during Tuesday evening. Downstream, the flood peak has passed through Weribone during Monday and i",
-    "fetched_at": "2026-12-11T23:45:47+00:00"
+    "fetched_at": "2026-12-12T00:45:50+00:00"
    },
    {
     "id": "IDQ20840",
@@ -1213,7 +1174,7 @@
      "flood"
     ],
     "headline": "IDQ20840 Australian Government Bureau of Meteorology Final Flood Warning for the Moonie River Issued at 7:53 am AEST on Thursday 10 December 2026 Flood Warning Number: 7 NO FURTHER FLOODING EXPECTED AT NINDIGULLY The Moonie River at Nindigully has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Moonie River downstream of Nindigully, how",
-    "fetched_at": "2026-12-11T23:45:47+00:00"
+    "fetched_at": "2026-12-12T00:45:51+00:00"
    },
    {
     "id": "IDQ20850",
@@ -1224,19 +1185,7 @@
      "flood"
     ],
     "headline": "IDQ20850 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (QLD) Issued at 9:52 am AEST on Wednesday 9 December 2026 Flood Warning Number: 10 FLOODING NO LONGER OCCURRING AT HUNGERFORD River levels along the Paroo River at Hungerford fell below the minor flood level during Tuesday. A Minor Flood Warning is current for the Paroo River in NSW. Paroo River downstream",
-    "fetched_at": "2026-12-11T23:45:48+00:00"
-   },
-   {
-    "id": "IDQ21033",
-    "title": "Cancellation of Severe Thunderstorm Warning",
-    "issued": "",
-    "severity": "info",
-    "ptype": [
-     "flood",
-     "severe_thunderstorm"
-    ],
-    "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Peninsula, Gulf Country and Northern Goldfields and Upper Flinders Forecast Districts. Issued at 5:41 am Saturday, 12 December 2026. Severe thunderstorms in the far north have eased. Weather Situation: Thunderstorms in north Queensland are still active",
-    "fetched_at": "2026-12-11T23:45:48+00:00"
+    "fetched_at": "2026-12-12T00:45:51+00:00"
    },
    {
     "id": "IDW20100",
@@ -1248,31 +1197,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:01 am WST on Saturday 12 December 2026 for the period until midnight WST Sunday 13 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: Gascoyne Coast The next marine wind warning summary will be issued by 1:01 pm WST Saturd",
-    "fetched_at": "2026-12-11T23:45:49+00:00"
-   },
-   {
-    "id": "IDY21000",
-    "title": "High Seas Weather Warning for METAREA 10",
-    "issued": "",
-    "severity": "medium",
-    "ptype": [
-     "wind",
-     "marine"
-    ],
-    "headline": "IDY21000 40:2:1:04:55S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1151UTC 11 December 2026 FINAL GALE WARNING 1 FOR WESTERN AREA SITUATION AT 111200UTC Vigorous westerly flow easing. AREA AFFECTED Bounded by 40S101E 42S108E 43S100E 40S101E. FORECAST Westerly quarter winds 30/40 knots. Winds easing below 34 knots by ",
-    "fetched_at": "2026-12-11T23:45:50+00:00"
-   },
-   {
-    "id": "IDY21010",
-    "title": "High Seas Weather Warning for METAREA 10",
-    "issued": "",
-    "severity": "medium",
-    "ptype": [
-     "wind",
-     "marine"
-    ],
-    "headline": "IDY21010 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1151UTC 11 December 2026 FINAL GALE WARNING 2 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 111200UTC Vigorous southwesterly quarter flow easing. AREA AFFECTED Bounded by 43S161E 47S152E 59S160E 43S161E. FORECAST Southwesterly quarter winds tending",
-    "fetched_at": "2026-12-11T23:45:50+00:00"
+    "fetched_at": "2026-12-12T00:45:52+00:00"
    },
    {
     "id": "IDY21020",
@@ -1283,8 +1208,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21020 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1751UTC 11 December 2026 GALE WARNING 3 FOR WESTERN AREA SITUATION AT 111800UTC Vigorous flow with cold front 38S079E 47S082E. Forecast cold front 41S084E 47S086E at 120000UTC, and 42S088E 47S089E at 120600UTC, and weakening thereafter. AREA AFFECTED ",
-    "fetched_at": "2026-12-11T23:45:51+00:00"
+    "headline": "IDY21020 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0014UTC 12 December 2026 FINAL GALE WARNING 3 FOR WESTERN AREA SITUATION AT 120000UTC Vigorous flow with cold front 38S084E 47S086E, and weakening thereafter. AREA AFFECTED Bounded by 38S083E 40S086E 47S087E 47S085E 38S083E. FORECAST Northerly quarter",
+    "fetched_at": "2026-12-12T00:45:52+00:00"
    },
    {
     "id": "IDY28000",
@@ -1293,7 +1218,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1800UTC Chart Issued at 6:39 am EDT Saturday on 12 December 2026 A heat low along the Northern Territory and South Australian border extends a trough through inland Northern Territory, and central and southern Queensland. Mid to high level cloud and associated thunderstorm activity is visible",
-    "fetched_at": "2026-12-11T23:45:51+00:00"
+    "fetched_at": "2026-12-12T00:45:53+00:00"
    }
   ]
  },
@@ -1362,12 +1287,27 @@
  "humanitarian_watch": {
   "famine": [
    {
+    "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
+    "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
     "title": "Mozambique: Humanitarian Snapshot, as of November 2026 [EN/PT]",
     "pubDate": "Fri, 11 Dec 2026 09:19:52 +0000",
     "source": "ReliefWeb"
    }
   ],
   "conflict": [
+   {
+    "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
    {
     "title": "How the Yemen Red Crescent Society and ICRC are partnering to strengthen emergency response across the country [EN/AR]",
     "pubDate": "Fri, 11 Dec 2026 06:22:14 +0000",

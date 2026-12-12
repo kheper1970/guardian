@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-12T06:45:01.887315+00:00",
+ "collected_utc": "2026-12-12T07:45:01.866804+00:00",
  "earthquakes": [
   {
    "mag": 4.6,
@@ -55,14 +55,6 @@
    "time": 1796993902665,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.8,
-   "place": "53 km E of Onagawa Ch\u014d, Japan",
-   "time": 1796974824492,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5k4",
    "type": "earthquake"
   }
  ],
@@ -638,7 +630,7 @@
  },
  "nhc_storms": [],
  "eonet": {
-  "open_total": 24,
+  "open_total": 23,
   "tracked": [
    {
     "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
@@ -685,7 +677,7 @@
     "categories": [
      "Severe Storms"
     ],
-    "date": "2026-12-11T18:00:00Z",
+    "date": "2026-12-12T00:00:00Z",
     "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869"
    },
    {
@@ -759,14 +751,6 @@
     ],
     "date": "2026-11-24T08:15:00Z",
     "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793"
-   },
-   {
-    "title": "Wildfire Little Ridge, Highland, Virginia",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-11-21T23:15:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661"
    }
   ]
  },
@@ -796,12 +780,12 @@
    "pubDate": "Fri, 04 Dec 2026 19:12:49 GMT"
   },
   {
-   "title": "Risk Of Nuclear Accident In Ukraine Increasing This Winter, Say Safety Groups - NucNet",
-   "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
-  },
-  {
    "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
    "pubDate": "Fri, 10 Jul 2026 12:44:51 GMT"
+  },
+  {
+   "title": "As Rooppur begins trial operation, are we prepared for an emergency? - The Daily Star",
+   "pubDate": "Sun, 22 Nov 2026 08:00:00 GMT"
   }
  ],
  "famine_news": [
@@ -841,6 +825,18 @@
  "australia": {
   "abc_news": [
    {
+    "title": "'Personal data not compromised' in Tasmanian government cyber attack",
+    "pubDate": "Sat, 12 Dec 2026 07:29:24 +0000"
+   },
+   {
+    "title": "Breaking: Mass casualties feared as huge blast rips through Serbian explosives factory",
+    "pubDate": "Sat, 12 Dec 2026 07:25:47 +0000"
+   },
+   {
+    "title": "Woolworths hit by supply shortages as reward points return, pork deliveries slashed",
+    "pubDate": "Sat, 12 Dec 2026 07:09:26 +0000"
+   },
+   {
     "title": "Parkland trees gone but protesters vow to continue fight",
     "pubDate": "Sat, 12 Dec 2026 06:41:00 +0000"
    },
@@ -867,18 +863,6 @@
    {
     "title": "Korean 'corpse skin' beauty controversy ill-informed, dermatologist says",
     "pubDate": "Sat, 12 Dec 2026 04:02:06 +0000"
-   },
-   {
-    "title": "What Australia can learn from data protection laws overseas",
-    "pubDate": "Sat, 12 Dec 2026 03:51:47 +0000"
-   },
-   {
-    "title": "One Nation lands second seat in Victorian Parliament with win in Eureka",
-    "pubDate": "Sat, 12 Dec 2026 03:39:04 +0000"
-   },
-   {
-    "title": "NSW MP told to find a way forward for respite centre without business case",
-    "pubDate": "Sat, 12 Dec 2026 02:57:24 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -887,11 +871,19 @@
     "category": "Advice"
    },
    {
+    "title": "BOM BOM",
+    "category": "Advice"
+   },
+   {
     "title": "BOX FOREST FIRE",
     "category": "Advice"
    },
    {
     "title": "BRIDGE ST, NORTH HAVEN",
+    "category": "Advice"
+   },
+   {
+    "title": "BRUXNER HWY, DRAKE",
     "category": "Advice"
    },
    {
@@ -916,10 +908,6 @@
    },
    {
     "title": "JAKES WAY, WILTON",
-    "category": "Advice"
-   },
-   {
-    "title": "Kamira Rd, Lilli Pilli",
     "category": "Advice"
    },
    {
@@ -951,15 +939,11 @@
     "category": "Advice"
    },
    {
+    "title": "Princes Hwy, Blakehurst",
+    "category": "Advice"
+   },
+   {
     "title": "PUTTY VALLEY RD, PUTTY",
-    "category": "Advice"
-   },
-   {
-    "title": "Sydney Av, Umina Beach",
-    "category": "Advice"
-   },
-   {
-    "title": "SYMONDS RD, BLUE KNOB",
     "category": "Advice"
    }
   ],
@@ -1019,8 +1003,8 @@
     "pubDate": "Thu, 10 Dec 2026 08:49:55 GMT"
    },
    {
-    "title": "Aussies brace for 40C scorcher as heatwave sweeps country - News24",
-    "pubDate": "Fri, 11 Dec 2026 07:01:24 GMT"
+    "title": "Australia's south sweats in heatwave, elevates bushfire risk - The Star",
+    "pubDate": "Sat, 12 Dec 2026 04:35:00 GMT"
    }
   ],
   "au_security_news": [
@@ -1037,20 +1021,20 @@
     "pubDate": "Fri, 11 Dec 2026 23:54:00 GMT"
    },
    {
-    "title": "The New York Times. . A wave of recent cyberattacks in Australia targeted everything from banks and hardware stores to government departments. Officials said the attacks were occurring every six minutes. https://nytimes.",
-    "pubDate": "Fri, 11 Dec 2026 22:10:02 GMT"
+    "title": "Cyber attacks every six minutes: Albanese urges Australians to strengthen online security as AI boosts criminal capabilities - The Australia Today",
+    "pubDate": "Sat, 12 Dec 2026 02:38:00 GMT"
    },
    {
-    "title": "Defence hit by $2bn secret cut - The Australian",
-    "pubDate": "Fri, 11 Dec 2026 08:10:38 GMT"
+    "title": "The New York Times. . A wave of recent cyberattacks in Australia targeted everything from banks and hardware stores to government departments. Officials said the attacks were occurring every six minutes. https://nytimes.",
+    "pubDate": "Fri, 11 Dec 2026 22:10:02 GMT"
    },
    {
     "title": "Anyone with a laptop can now hack your bank, power and water supply - AFR",
     "pubDate": "Thu, 10 Dec 2026 23:50:00 GMT"
    },
    {
-    "title": "\u2018Going old school\u2019: Family\u2019s extreme measure amid cyber security chaos - News24",
-    "pubDate": "Sat, 12 Dec 2026 00:56:03 GMT"
+    "title": "Defence hit by $2bn secret cut - The Australian",
+    "pubDate": "Fri, 11 Dec 2026 08:10:38 GMT"
    },
    {
     "title": "Can Australia Deliver on Its Regional Leadership Ambitions? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
@@ -1091,24 +1075,24 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-12T06:45:55+00:00",
+  "generated": "2026-12-12T07:45:54+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 12,
   "errors": 0,
   "warnings": [
    {
     "id": "IDD21033",
-    "title": "Severe Thunderstorm Warning",
+    "title": "Cancellation of Severe Thunderstorm Warning",
     "issued": "",
-    "severity": "high",
+    "severity": "info",
     "ptype": [
      "flood",
      "cyclone",
      "severe_thunderstorm",
      "wind"
     ],
-    "headline": "IDD21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS and HEAVY RAINFALL For people in parts of Lasseter district. Issued at 3:52 pm Saturday, 12 December 2026. Severe thunderstorm with damaging wind gusts and heavy rainfall over Lasseter moving west-southwest towards Kaltukatjara. Weather Situation: A hot and unsta",
-    "fetched_at": "2026-12-12T06:45:48+00:00"
+    "headline": "IDD21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Lasseter district. Issued at 4:39 pm Saturday, 12 December 2026. An earlier severe thunderstorm with damaging wind gusts and heavy rainfall over Lasseter has now weakened. Weather Situation: A hot and unstable environment combines with above average at",
+    "fetched_at": "2026-12-12T07:45:47+00:00"
    },
    {
     "id": "IDN20400",
@@ -1120,20 +1104,19 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 4:05 pm EDT on Saturday 12 December 2026 for the period until midnight EDT Sunday 13 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: Coffs Coast The next marine wind warning summary will be issued by 10:00 pm EDT Saturday. ==",
-    "fetched_at": "2026-12-12T06:45:49+00:00"
+    "fetched_at": "2026-12-12T07:45:48+00:00"
    },
    {
     "id": "IDN21033",
-    "title": "Severe Thunderstorm Warning",
+    "title": "Cancellation of Severe Thunderstorm Warning",
     "issued": "",
-    "severity": "high",
+    "severity": "info",
     "ptype": [
      "flood",
-     "severe_thunderstorm",
-     "wind"
+     "severe_thunderstorm"
     ],
-    "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS, HEAVY RAINFALL and LARGE HAILSTONES For people in parts of Northern Rivers Forecast District. Issued at 5:23 pm Saturday, 12 December 2026. Severe thunderstorms developing over the northeast Weather Situation: Convergence over the Great Dividing Range combining ",
-    "fetched_at": "2026-12-12T06:45:49+00:00"
+    "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Northern Rivers Forecast District. Issued at 6:12 pm Saturday, 12 December 2026. Thunderstorms continue to develop in the northeast, however they are no longer severe Weather Situation: Convergence over the Great Dividing Range combining with an unstab",
+    "fetched_at": "2026-12-12T07:45:48+00:00"
    },
    {
     "id": "IDN36632",
@@ -1144,7 +1127,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:18 pm Australian Eastern Daylight Time on Friday 11 December 2026 Flood Warning Number: 10 MINOR FLOODING OCCURRING AT WILLARA CROSSING MINOR FLOODING POSSIBLE AT WANAARING OVER THE WEEKEND Minor flooding continues along the Paroo River at Willara Crossin",
-    "fetched_at": "2026-12-12T06:45:50+00:00"
+    "fetched_at": "2026-12-12T07:45:49+00:00"
    },
    {
     "id": "IDQ20829",
@@ -1155,7 +1138,7 @@
      "flood"
     ],
     "headline": "IDQ20829 Australian Government Bureau of Meteorology Final Flood Warning for the Lower Condamine River Issued at 2:14 pm AEST on Friday 11 December 2026 Flood Warning Number: 3 NO FURTHER FLOODING EXPECTED AT LOUDOUN BRIDGE The Condamine River at Loudoun Bridge has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Condamine River downstre",
-    "fetched_at": "2026-12-12T06:45:51+00:00"
+    "fetched_at": "2026-12-12T07:45:49+00:00"
    },
    {
     "id": "IDQ20840",
@@ -1166,7 +1149,7 @@
      "flood"
     ],
     "headline": "IDQ20840 Australian Government Bureau of Meteorology Final Flood Warning for the Moonie River Issued at 7:53 am AEST on Thursday 10 December 2026 Flood Warning Number: 7 NO FURTHER FLOODING EXPECTED AT NINDIGULLY The Moonie River at Nindigully has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Moonie River downstream of Nindigully, how",
-    "fetched_at": "2026-12-12T06:45:51+00:00"
+    "fetched_at": "2026-12-12T07:45:50+00:00"
    },
    {
     "id": "IDS20290",
@@ -1177,7 +1160,7 @@
      "fire"
     ],
     "headline": "IDS20290 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the Riverland fire weather district. Issued at 4:10 pm CDT on Saturday 12 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, and www.bom.gov.au. - Call 000 (Triple Z",
-    "fetched_at": "2026-12-12T06:45:52+00:00"
+    "fetched_at": "2026-12-12T07:45:51+00:00"
    },
    {
     "id": "IDT20100",
@@ -1189,7 +1172,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Saturday 12 December 2026 for the period until midnight EDT Sunday 13 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: South East Coast The next marine wind warning summary will be issued by 10:00 pm EDT Saturday. ===========",
-    "fetched_at": "2026-12-12T06:45:52+00:00"
+    "fetched_at": "2026-12-12T07:45:51+00:00"
    },
    {
     "id": "IDW20100",
@@ -1201,7 +1184,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 2:34 pm WST on Saturday 12 December 2026 for the period until midnight WST Sunday 13 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: Gascoyne Coast The next marine wind warning summary will be issued by 7:01 pm WST Saturd",
-    "fetched_at": "2026-12-12T06:45:53+00:00"
+    "fetched_at": "2026-12-12T07:45:52+00:00"
    },
    {
     "id": "IDY21020",
@@ -1213,7 +1196,7 @@
      "marine"
     ],
     "headline": "IDY21020 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0014UTC 12 December 2026 FINAL GALE WARNING 3 FOR WESTERN AREA SITUATION AT 120000UTC Vigorous flow with cold front 38S084E 47S086E, and weakening thereafter. AREA AFFECTED Bounded by 38S083E 40S086E 47S087E 47S085E 38S083E. FORECAST Northerly quarter",
-    "fetched_at": "2026-12-12T06:45:54+00:00"
+    "fetched_at": "2026-12-12T07:45:52+00:00"
    },
    {
     "id": "IDY21030",
@@ -1225,7 +1208,7 @@
      "marine"
     ],
     "headline": "IDY21030 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0557UTC 12 December 2026 GALE WIND WARNING 4 FOR WESTERN AREA SITUATION AT 120600UTC Vigorous westerly flow developing. AREA AFFECTED Bounded by 41S080E 41S083E 46S083E 46S080E 41S080E . FORECAST Westerly quarter winds 30/40 knots developing from 1303",
-    "fetched_at": "2026-12-12T06:45:54+00:00"
+    "fetched_at": "2026-12-12T07:45:53+00:00"
    },
    {
     "id": "IDY28000",
@@ -1233,8 +1216,8 @@
     "issued": "",
     "severity": "low",
     "ptype": [],
-    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 12:41 pm EDT Saturday on 12 December 2026 A heat low along the Northern Territory and South Australian border extends a trough through inland Northern Territory, and southwestern Queensland. Mid to high level cloud is visible across central parts of the country. Mid to",
-    "fetched_at": "2026-12-12T06:45:55+00:00"
+    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:44 pm EDT Saturday on 12 December 2026 A heat low on the Northern Territory and South Australian border extends a trough through inland Northern Territory, then curves back into southern Queensland. Another heat trough cuts through Western Australia from the northeas",
+    "fetched_at": "2026-12-12T07:45:54+00:00"
    }
   ]
  },
@@ -1325,23 +1308,13 @@
     "source": "UN News"
    },
    {
+    "title": "Somalia Protection Analysis Update December 2026 - Climate and conflict shocks drive protection risks across the country",
+    "pubDate": "Fri, 11 Dec 2026 11:33:07 +0000",
+    "source": "ReliefWeb"
+   },
+   {
     "title": "How the Yemen Red Crescent Society and ICRC are partnering to strengthen emergency response across the country [EN/AR]",
     "pubDate": "Fri, 11 Dec 2026 06:22:14 +0000",
-    "source": "ReliefWeb"
-   },
-   {
-    "title": "From isolation to hope: survivors of sexual violence rebuild their lives in northeast Nigeria",
-    "pubDate": "Fri, 11 Dec 2026 06:01:25 +0000",
-    "source": "ReliefWeb"
-   },
-   {
-    "title": "oPt: \u201cAid is a double-edged sword.\u201d Community views on an accountable, dignified and sustainable transition in the Gaza Strip - Brief | August 2026",
-    "pubDate": "Fri, 11 Dec 2026 05:54:02 +0000",
-    "source": "ReliefWeb"
-   },
-   {
-    "title": "oPt: A people-driven blueprint for recovery in Palestine. Community perceptions on agency, aid and rebuilding in the West Bank and the Gaza Strip - October 2026 [EN/AR]",
-    "pubDate": "Fri, 11 Dec 2026 05:49:17 +0000",
     "source": "ReliefWeb"
    }
   ],

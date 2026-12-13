@@ -1,6 +1,14 @@
 {
- "collected_utc": "2026-12-13T17:45:01.977644+00:00",
+ "collected_utc": "2026-12-13T18:45:01.314746+00:00",
  "earthquakes": [
+  {
+   "mag": 5.1,
+   "place": "144 km ESE of Kimbe, Papua New Guinea",
+   "time": 1797185712991,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616",
+   "type": "earthquake"
+  },
   {
    "mag": 4.8,
    "place": "150 km W of Houma, Tonga",
@@ -140,9 +148,9 @@
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2026-12-13T12:00:00",
-   "Kp": 0.0,
-   "a_running": 0,
+   "time_tag": "2026-12-13T15:00:00",
+   "Kp": 0.67,
+   "a_running": 3,
    "station_count": 8
   },
   "kp_max_24h": 1.67,
@@ -455,9 +463,117 @@
   "total_us_volcanoes": 161
  },
  "gvp_weekly": {
-  "volcanoes": [],
-  "report_week": null,
-  "error": "no wayback snapshot available"
+  "volcanoes": [
+   {
+    "volcano": "Awu (Indonesia)",
+    "week": "3 December-9 December 2026",
+    "status": "New Eruptive Activity"
+   },
+   {
+    "volcano": "Aira (Japan)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Dukono (Indonesia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Fuego (Guatemala)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Great Sitkin (United States)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Ibu (Indonesia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Kanlaon (Philippines)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Karangetang (Indonesia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "K\u012blauea (United States)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Krasheninnikov (Russia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Lewotolok (Indonesia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Marapi (Indonesia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Mayon (Philippines)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Merapi (Indonesia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Nevados de Chill\u00e1n (Chile)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Purac\u00e9 (Colombia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sabancaya (Peru)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Santa Mar\u00eda (Guatemala)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Semeru (Indonesia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sheveluch (Russia)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Suwanosejima (Japan)",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   }
+  ],
+  "report_week": "3 December-9 December 2026",
+  "snapshot_utc": "2026-12-12T01:50:56+00:00",
+  "count": 21,
+  "new_activity_count": 1
  },
  "reliefweb": {
   "disasters": [
@@ -587,7 +703,7 @@
     "categories": [
      "Severe Storms"
     ],
-    "date": "2026-12-13T00:00:00Z",
+    "date": "2026-12-13T12:00:00Z",
     "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869"
    },
    {
@@ -682,20 +798,20 @@
    "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT"
   },
   {
-   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
-   "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
-  },
-  {
    "title": "European nuclear regulators warn of escalating accident risks in Ukraine this winter - Bellona Foundation",
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
+  },
+  {
+   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
+   "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "UN nuclear agency chief \u2018deeply concerned\u2019 by reports of latest attack on Iran power plant - UN News",
    "pubDate": "Sat, 04 Apr 2026 07:00:00 GMT"
   },
   {
-   "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
-   "pubDate": "Fri, 10 Jul 2026 12:44:51 GMT"
+   "title": "IAEA\u2019s Grossi Says Iran Nuclear Plant Strike Risks Crossing \u2018Reddest Line\u2019 - NucNet",
+   "pubDate": "Thu, 19 Mar 2026 07:00:00 GMT"
   }
  ],
  "famine_news": [
@@ -735,44 +851,44 @@
  "australia": {
   "abc_news": [
    {
+    "title": "The fight to stop defamation laws silencing women",
+    "pubDate": "Sun, 13 Dec 2026 18:30:00 +0000"
+   },
+   {
+    "title": "Absurdly funny, this twisty-turny time-loop movie will have you in stitches",
+    "pubDate": "Sun, 13 Dec 2026 18:30:00 +0000"
+   },
+   {
+    "title": "Friction-maxxing makes life harder. Here's why people are adopting it",
+    "pubDate": "Sun, 13 Dec 2026 18:30:00 +0000"
+   },
+   {
+    "title": "Charging queues forecast as EV uptake collides with holiday season",
+    "pubDate": "Sun, 13 Dec 2026 18:30:00 +0000"
+   },
+   {
+    "title": "Jetting off on your summer holiday? Here's how to stay healthy",
+    "pubDate": "Sun, 13 Dec 2026 18:30:00 +0000"
+   },
+   {
+    "title": "Hundreds of Tasmanian nurses miss out on graduate jobs",
+    "pubDate": "Sun, 13 Dec 2026 18:23:04 +0000"
+   },
+   {
+    "title": "Albanese contemplates a political reset as new poll paints stark picture",
+    "pubDate": "Sun, 13 Dec 2026 18:00:00 +0000"
+   },
+   {
+    "title": "Are higher interest rates really a bad thing?",
+    "pubDate": "Sun, 13 Dec 2026 18:00:00 +0000"
+   },
+   {
+    "title": "Live: Australia marks one-year anniversary of Bondi Beach terror attack",
+    "pubDate": "Sun, 13 Dec 2026 17:56:29 +0000"
+   },
+   {
     "title": "'Human suffering is not a weapon': Israel's new foreign minsiter wants a reset",
     "pubDate": "Sun, 13 Dec 2026 14:30:05 +0000"
-   },
-   {
-    "title": "US rallies honour Chinese chef killed in NYC subway attack",
-    "pubDate": "Sun, 13 Dec 2026 09:26:21 +0000"
-   },
-   {
-    "title": "Spinner Rocchiccioli's Test summer ends in injury heartbreak",
-    "pubDate": "Sun, 13 Dec 2026 09:11:48 +0000"
-   },
-   {
-    "title": "Quick hits: Carey's exploding bat and Cummins's 150",
-    "pubDate": "Sun, 13 Dec 2026 09:02:04 +0000"
-   },
-   {
-    "title": "Australia and New Zealand emerge from Perth bruised but unbeaten",
-    "pubDate": "Sun, 13 Dec 2026 08:55:15 +0000"
-   },
-   {
-    "title": "Governor-general posts first photos of Helen Haines since alleged attack",
-    "pubDate": "Sun, 13 Dec 2026 08:41:23 +0000"
-   },
-   {
-    "title": "Melbourne's Jewish community looks for a brighter future after Bondi",
-    "pubDate": "Sun, 13 Dec 2026 07:48:36 +0000"
-   },
-   {
-    "title": "Israelis hold rival rallies over Eisenkot\u2019s government, 30 arrested in Tel Aviv",
-    "pubDate": "Sun, 13 Dec 2026 06:57:15 +0000"
-   },
-   {
-    "title": "'We belong': Australia's youngest MP promises to be a voice for youth",
-    "pubDate": "Sun, 13 Dec 2026 04:34:02 +0000"
-   },
-   {
-    "title": "Escaped tiger from Indian zoo caught after massive search",
-    "pubDate": "Sun, 13 Dec 2026 04:30:37 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -806,6 +922,10 @@
    },
    {
     "title": "CATHUNDRAL-BOGAN RD, TRANGIE",
+    "category": "Advice"
+   },
+   {
+    "title": "Cawley St, Bellambi",
     "category": "Advice"
    },
    {
@@ -845,15 +965,11 @@
     "category": "Advice"
    },
    {
+    "title": "Morgan Pl, Bellambi",
+    "category": "Advice"
+   },
+   {
     "title": "MORISSET PARK RD, MORISSET PARK",
-    "category": "Advice"
-   },
-   {
-    "title": "MOUNT LINDESAY RD, LINDESAY",
-    "category": "Advice"
-   },
-   {
-    "title": "MYOLA RD, MYOLA",
     "category": "Advice"
    }
   ],
@@ -902,7 +1018,7 @@
    },
    {
     "title": "Red Centre, Barkly on bushfire watch as Fire Danger Period declared - NT News",
-    "pubDate": "Fri, 11 Dec 2026 17:52:27 GMT"
+    "pubDate": "Sat, 12 Dec 2026 00:50:00 GMT"
    },
    {
     "title": "Aussie parents warned of popular Christmas gift causing 'serious harm' - Yahoo News Australia",
@@ -923,12 +1039,12 @@
     "pubDate": "Sun, 13 Dec 2026 09:17:38 GMT"
    },
    {
-    "title": "Diggers for hire: Ex-ADF chasing $3000-a-day foreign combat jobs - The Courier Mail",
-    "pubDate": "Sun, 13 Dec 2026 14:03:55 GMT"
-   },
-   {
     "title": "Why North Korea is now a more dangerous threat on Australia\u2019s doorstep - SMH.com.au",
     "pubDate": "Sun, 13 Dec 2026 17:00:00 GMT"
+   },
+   {
+    "title": "Diggers for hire: Ex-ADF chasing $3000-a-day foreign combat jobs - The Courier Mail",
+    "pubDate": "Sun, 13 Dec 2026 14:03:55 GMT"
    },
    {
     "title": "Australia Faces Growing Cyber Threats as AI Gives Criminals More Powerful Tools - Desi Australia",
@@ -947,8 +1063,8 @@
     "pubDate": "Fri, 11 Dec 2026 19:03:11 GMT"
    },
    {
-    "title": "Australia Pits Lasers, Machine Guns Against Swarming Drones - The Defense Post",
-    "pubDate": "Sun, 13 Dec 2026 11:13:02 GMT"
+    "title": "Major General warns North Korea \u2018dangerous\u2019 with AI warfare - The Nightly",
+    "pubDate": "Sun, 13 Dec 2026 13:45:09 GMT"
    }
   ],
   "au_health_news": [
@@ -985,9 +1101,9 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-13T17:45:58+00:00",
+  "generated": "2026-12-13T18:45:55+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 11,
+  "count": 10,
   "errors": 0,
   "warnings": [
    {
@@ -1000,19 +1116,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 4:00 am EDT on Monday 14 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following areas: Coffs Coast, Macquarie Coast and Eden Coast The next marine wind warning summary will be issu",
-    "fetched_at": "2026-12-13T17:45:52+00:00"
-   },
-   {
-    "id": "IDN21033",
-    "title": "Cancellation of Severe Thunderstorm Warning",
-    "issued": "",
-    "severity": "info",
-    "ptype": [
-     "flood",
-     "severe_thunderstorm"
-    ],
-    "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in North West Slopes and Plains, Central West Slopes and Plains and Northern Tablelands Forecast Districts. Issued at 1:06 am Monday, 14 December 2026. Slow moving thunderstorms over inland northern NSW have eased. Weather Situation: A humid unstable air ",
-    "fetched_at": "2026-12-13T17:45:53+00:00"
+    "fetched_at": "2026-12-13T18:45:49+00:00"
    },
    {
     "id": "IDN36632",
@@ -1023,7 +1127,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:18 pm Australian Eastern Daylight Time on Friday 11 December 2026 Flood Warning Number: 10 MINOR FLOODING OCCURRING AT WILLARA CROSSING MINOR FLOODING POSSIBLE AT WANAARING OVER THE WEEKEND Minor flooding continues along the Paroo River at Willara Crossin",
-    "fetched_at": "2026-12-13T17:45:53+00:00"
+    "fetched_at": "2026-12-13T18:45:50+00:00"
    },
    {
     "id": "IDQ20829",
@@ -1034,7 +1138,7 @@
      "flood"
     ],
     "headline": "IDQ20829 Australian Government Bureau of Meteorology Final Flood Warning for the Lower Condamine River Issued at 2:14 pm AEST on Friday 11 December 2026 Flood Warning Number: 3 NO FURTHER FLOODING EXPECTED AT LOUDOUN BRIDGE The Condamine River at Loudoun Bridge has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Condamine River downstre",
-    "fetched_at": "2026-12-13T17:45:54+00:00"
+    "fetched_at": "2026-12-13T18:45:51+00:00"
    },
    {
     "id": "IDT20100",
@@ -1046,7 +1150,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 4:00 am EDT on Monday 14 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following areas: Central North Coast, Banks Strait and Franklin Sound, East of Flinders Island, Lower East Coast, South East",
-    "fetched_at": "2026-12-13T17:45:54+00:00"
+    "fetched_at": "2026-12-13T18:45:51+00:00"
    },
    {
     "id": "IDV20600",
@@ -1058,7 +1162,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Marine Wind Warning Summary for Victoria Issued at 4:10 am EDT on Monday 14 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following area: East Gippsland Coast The next marine wind warning summary will be issued by 10:00 am EDT Monday. ===========",
-    "fetched_at": "2026-12-13T17:45:55+00:00"
+    "fetched_at": "2026-12-13T18:45:52+00:00"
    },
    {
     "id": "IDW20100",
@@ -1070,7 +1174,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 1:01 am WST on Monday 14 December 2026 for the period until midnight WST Tuesday 15 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following area: Gascoyne Coast Wind Warnings for Tuesday 15 December Strong Wind Warning for the followin",
-    "fetched_at": "2026-12-13T17:45:56+00:00"
+    "fetched_at": "2026-12-13T18:45:52+00:00"
    },
    {
     "id": "IDW30000",
@@ -1081,19 +1185,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Burrup fire weather district. Issued at 2:51 pm WST on Sunday 13 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and www.bom.gov.a",
-    "fetched_at": "2026-12-13T17:45:56+00:00"
-   },
-   {
-    "id": "IDY21030",
-    "title": "High Seas Weather Warning for METAREA 10",
-    "issued": "",
-    "severity": "medium",
-    "ptype": [
-     "wind",
-     "marine"
-    ],
-    "headline": "IDY21030 40:2:1:04:30S085E25045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0526UTC 13 December 2026 FINAL GALE WARNING 4 FOR WESTERN AREA SITUATION AT 130600UTC Vigorous westerly flow. AREA AFFECTED Bounded by 42S080E 42S082E 45S082E 45S080E 42S080E. FORECAST Westerly quarter winds 30/40 knots. Winds easing below 34 knots by",
-    "fetched_at": "2026-12-13T17:45:57+00:00"
+    "fetched_at": "2026-12-13T18:45:53+00:00"
    },
    {
     "id": "IDY21040",
@@ -1104,8 +1196,20 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21040 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1143UTC 13 December 2026 GALE WARNING 5 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 131200UTC Vigorous westerly flow developing. AREA AFFECTED Bounded by 46S080E 49S090E 53S095E 54S080E 46S080E. FORECAST Westerly quarter winds 30/40 knots initially we",
-    "fetched_at": "2026-12-13T17:45:57+00:00"
+    "headline": "IDY21040 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1807UTC 13 December 2026 GALE WARNING 5 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 131800UTC Vigorous westerly flow developing. AREA AFFECTED Bounded by 47S080E 48S092E 53S095E 55S080E 47S080E. FORECAST Westerly quarter winds 30/40 knots initially we",
+    "fetched_at": "2026-12-13T18:45:53+00:00"
+   },
+   {
+    "id": "IDY21050",
+    "title": "High Seas Weather Warning for METAREA 10",
+    "issued": "",
+    "severity": "medium",
+    "ptype": [
+     "wind",
+     "marine"
+    ],
+    "headline": "IDY21050 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1815UTC 13 December 2026 GALE WARNING 6 FOR SOUTHERN SITUATION AT 131800UTC Vigorous clockwise flow developing associated with forecast low 966hPa near 59S154E at 141200UTC, and low 965hPa near 60S154E at 141800UTC. AREA AFFECTED Bounded by 58S160E 65",
+    "fetched_at": "2026-12-13T18:45:54+00:00"
    },
    {
     "id": "IDY28000",
@@ -1114,7 +1218,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 12:31 am EDT Monday on 14 December 2026 Heat troughs extend over large parts of the inland with significant associated thunderstorm development to their east, bringing mid to high cloud to much of the central parts of the country. Further thunderstorm activity in inlan",
-    "fetched_at": "2026-12-13T17:45:58+00:00"
+    "fetched_at": "2026-12-13T18:45:55+00:00"
    }
   ]
  },
@@ -1183,6 +1287,16 @@
  "humanitarian_watch": {
   "famine": [
    {
+    "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
+    "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
     "title": "Yemen Humanitarian Fund 2026 First Standard and Reserve Allocations and CERF Rapid Response (December 2026)",
     "pubDate": "Sat, 12 Dec 2026 18:41:43 +0000",
     "source": "ReliefWeb"
@@ -1194,6 +1308,11 @@
    }
   ],
   "conflict": [
+   {
+    "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
    {
     "title": "Somalia Protection Analysis Update December 2026 - Climate and conflict shocks drive protection risks across the country",
     "pubDate": "Fri, 11 Dec 2026 11:33:07 +0000",

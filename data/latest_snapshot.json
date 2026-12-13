@@ -1,6 +1,30 @@
 {
- "collected_utc": "2026-12-13T12:45:01.478199+00:00",
+ "collected_utc": "2026-12-13T13:45:01.895406+00:00",
  "earthquakes": [
+  {
+   "mag": 4.7,
+   "place": "43 km NNW of Malfa, Italy",
+   "time": 1797168432235,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60k",
+   "type": "earthquake"
+  },
+  {
+   "mag": 4.5,
+   "place": "253 km NNE of Lospalos, Timor Leste",
+   "time": 1797167186617,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60h",
+   "type": "earthquake"
+  },
+  {
+   "mag": 4.6,
+   "place": "24 km WSW of Ovalle, Chile",
+   "time": 1797165671745,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u609",
+   "type": "earthquake"
+  },
   {
    "mag": 4.5,
    "place": "110 km SW of Brisas Barra de Suchiate, Mexico",
@@ -135,22 +159,6 @@
    "time": 1797084155758,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v3",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.8,
-   "place": "Reykjanes Ridge",
-   "time": 1797083060909,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5uz",
-   "type": "earthquake"
-  },
-  {
-   "mag": 5.1,
-   "place": "Reykjanes Ridge",
-   "time": 1797080949689,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur",
    "type": "earthquake"
   }
  ],
@@ -840,6 +848,10 @@
    "pubDate": "Thu, 10 Dec 2026 16:57:20 GMT"
   },
   {
+   "title": "Action Against Hunger Receives $20 Million from USDA to Deliver Emergency Food and Nutrition Assistance in Haiti - Action Against Hunger",
+   "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
+  },
+  {
    "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement - UN News",
    "pubDate": "Mon, 30 Nov 2026 13:04:39 GMT"
   },
@@ -850,10 +862,6 @@
   {
    "title": "Sudanese coalition launches urgent appeal for humanitarian truce to tackle famine - Sudan Tribune",
    "pubDate": "Sat, 12 Dec 2026 22:52:57 GMT"
-  },
-  {
-   "title": "Conflict and disease outbreaks deepen DR Congo\u2019s hunger crisis as record numbers are projected to face acute food insecurity - World Health Organization (WHO)",
-   "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT"
   }
  ],
  "australia": {
@@ -1014,7 +1022,7 @@
    },
    {
     "title": "Six homes saved after fire tears through Wilton, police reveal cause - Illawarra Mercury",
-    "pubDate": "Sun, 13 Dec 2026 09:57:03 GMT"
+    "pubDate": "Sun, 13 Dec 2026 08:56:37 GMT"
    },
    {
     "title": "Watch 9News Latest Stories - Season 2026 - National heatwave warning as temperatures reach up to 40 degrees - 9Now",
@@ -1025,16 +1033,16 @@
     "pubDate": "Sun, 13 Dec 2026 05:08:26 GMT"
    },
    {
+    "title": "Red Centre, Barkly on bushfire watch as Fire Danger Period declared - NT News",
+    "pubDate": "Fri, 11 Dec 2026 17:52:27 GMT"
+   },
+   {
     "title": "Aussie parents warned of popular Christmas gift causing 'serious harm' - Yahoo News Australia",
     "pubDate": "Sun, 13 Dec 2026 04:09:00 GMT"
    },
    {
     "title": "\u2018Completely ridiculous\u2019: Andy Burnham blasted over emergency dog food and bottled water warning - The Australian",
     "pubDate": "Sun, 13 Dec 2026 04:13:06 GMT"
-   },
-   {
-    "title": "Red Centre, Barkly on bushfire watch as Fire Danger Period declared - NT News",
-    "pubDate": "Fri, 11 Dec 2026 17:52:27 GMT"
    },
    {
     "title": "\u2018Completely ridiculous\u2019: Andy Burnham blasted over emergency dog food and bottled water warning - News24",
@@ -1051,8 +1059,12 @@
     "pubDate": "Sat, 12 Dec 2026 18:34:59 GMT"
    },
    {
-    "title": "Cyber security teams \u2018are at breaking point\u2019 - The Australian",
-    "pubDate": "Sun, 13 Dec 2026 10:54:35 GMT"
+    "title": "Australia urged to learn from overseas as energy security risks mount - The Australian",
+    "pubDate": "Sun, 13 Dec 2026 09:17:38 GMT"
+   },
+   {
+    "title": "Australia Pits Lasers, Machine Guns Against Swarming Drones - The Defense Post",
+    "pubDate": "Sun, 13 Dec 2026 11:13:02 GMT"
    },
    {
     "title": "\u2018Best thing ever\u2019: Secrets of a shopping centre Santa Claus - 7NEWS",
@@ -1069,10 +1081,6 @@
    {
     "title": "Port Macquarie (PQQ) (YPMQ) arrivals, departures, routes and reviews - Flightradar24",
     "pubDate": "Sun, 13 Dec 2026 05:35:05 GMT"
-   },
-   {
-    "title": "ADF Joins Operation Christmas Drop 26 in Guam - Mirage News",
-    "pubDate": "Sun, 13 Dec 2026 01:06:00 GMT"
    }
   ],
   "au_health_news": [
@@ -1109,9 +1117,9 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-13T12:45:53+00:00",
+  "generated": "2026-12-13T13:46:04+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 12,
+  "count": 11,
   "errors": 0,
   "warnings": [
    {
@@ -1124,7 +1132,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 10:00 pm EDT on Sunday 13 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following areas: Coffs Coast, Macquarie Coast and Eden Coast The next marine wind warning summary will be iss",
-    "fetched_at": "2026-12-13T12:45:47+00:00"
+    "fetched_at": "2026-12-13T13:45:54+00:00"
    },
    {
     "id": "IDN21033",
@@ -1136,7 +1144,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY RAINFALL For people in parts of North West Slopes and Plains, Central West Slopes and Plains and Northern Tablelands Forecast Districts. Issued at 11:40 pm Sunday, 13 December 2026. Slow moving thunderstorms in Northern NSW may cause local heavy falls. Weather Situation: ",
-    "fetched_at": "2026-12-13T12:45:47+00:00"
+    "fetched_at": "2026-12-13T13:45:55+00:00"
    },
    {
     "id": "IDN36632",
@@ -1147,7 +1155,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:18 pm Australian Eastern Daylight Time on Friday 11 December 2026 Flood Warning Number: 10 MINOR FLOODING OCCURRING AT WILLARA CROSSING MINOR FLOODING POSSIBLE AT WANAARING OVER THE WEEKEND Minor flooding continues along the Paroo River at Willara Crossin",
-    "fetched_at": "2026-12-13T12:45:48+00:00"
+    "fetched_at": "2026-12-13T13:45:55+00:00"
    },
    {
     "id": "IDQ20829",
@@ -1158,18 +1166,7 @@
      "flood"
     ],
     "headline": "IDQ20829 Australian Government Bureau of Meteorology Final Flood Warning for the Lower Condamine River Issued at 2:14 pm AEST on Friday 11 December 2026 Flood Warning Number: 3 NO FURTHER FLOODING EXPECTED AT LOUDOUN BRIDGE The Condamine River at Loudoun Bridge has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Condamine River downstre",
-    "fetched_at": "2026-12-13T12:45:48+00:00"
-   },
-   {
-    "id": "IDS20290",
-    "title": "South Australia",
-    "issued": "",
-    "severity": "medium",
-    "ptype": [
-     "fire"
-    ],
-    "headline": "IDS20290 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the Riverland fire weather district. Issued at 4:05 am CDT on Sunday 13 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, and www.bom.gov.au. - Call 000 (Triple Zer",
-    "fetched_at": "2026-12-13T12:45:49+00:00"
+    "fetched_at": "2026-12-13T13:45:56+00:00"
    },
    {
     "id": "IDT20100",
@@ -1181,7 +1178,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Sunday 13 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: South East Coast Wind Warnings for Monday 14 December Strong Wind Warning for the following areas: Central ",
-    "fetched_at": "2026-12-13T12:45:50+00:00"
+    "fetched_at": "2026-12-13T13:45:57+00:00"
    },
    {
     "id": "IDV20600",
@@ -1193,7 +1190,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Marine Wind Warning Summary for Victoria Issued at 10:00 pm EDT on Sunday 13 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following area: East Gippsland Coast The next marine wind warning summary will be issued by 4:10 am EDT Monday. ===========",
-    "fetched_at": "2026-12-13T12:45:50+00:00"
+    "fetched_at": "2026-12-13T13:45:59+00:00"
    },
    {
     "id": "IDW20100",
@@ -1205,7 +1202,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Sunday 13 December 2026 for the period until midnight WST Monday 14 December 2026. Wind Warnings for Sunday 13 December Strong Wind Warning for the following area: Gascoyne Coast Wind Warnings for Monday 14 December Strong Wind Warning for the following ",
-    "fetched_at": "2026-12-13T12:45:51+00:00"
+    "fetched_at": "2026-12-13T13:46:00+00:00"
    },
    {
     "id": "IDW30000",
@@ -1216,7 +1213,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Burrup fire weather district. Issued at 2:51 pm WST on Sunday 13 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and www.bom.gov.a",
-    "fetched_at": "2026-12-13T12:45:51+00:00"
+    "fetched_at": "2026-12-13T13:46:01+00:00"
    },
    {
     "id": "IDY21030",
@@ -1228,7 +1225,7 @@
      "marine"
     ],
     "headline": "IDY21030 40:2:1:04:30S085E25045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0526UTC 13 December 2026 FINAL GALE WARNING 4 FOR WESTERN AREA SITUATION AT 130600UTC Vigorous westerly flow. AREA AFFECTED Bounded by 42S080E 42S082E 45S082E 45S080E 42S080E. FORECAST Westerly quarter winds 30/40 knots. Winds easing below 34 knots by",
-    "fetched_at": "2026-12-13T12:45:52+00:00"
+    "fetched_at": "2026-12-13T13:46:02+00:00"
    },
    {
     "id": "IDY21040",
@@ -1240,7 +1237,7 @@
      "marine"
     ],
     "headline": "IDY21040 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1143UTC 13 December 2026 GALE WARNING 5 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 131200UTC Vigorous westerly flow developing. AREA AFFECTED Bounded by 46S080E 49S090E 53S095E 54S080E 46S080E. FORECAST Westerly quarter winds 30/40 knots initially we",
-    "fetched_at": "2026-12-13T12:45:53+00:00"
+    "fetched_at": "2026-12-13T13:46:03+00:00"
    },
    {
     "id": "IDY28000",
@@ -1248,8 +1245,8 @@
     "issued": "",
     "severity": "low",
     "ptype": [],
-    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:35 pm EDT Sunday on 13 December 2026 Heat troughs extend over large parts of the inland with significant associated thunderstorm development to their east, bringing mid to high cloud to much of the central parts of the country. Further thunderstorm activity in inland",
-    "fetched_at": "2026-12-13T12:45:53+00:00"
+    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 12:31 am EDT Monday on 14 December 2026 Heat troughs extend over large parts of the inland with significant associated thunderstorm development to their east, bringing mid to high cloud to much of the central parts of the country. Further thunderstorm activity in inlan",
+    "fetched_at": "2026-12-13T13:46:04+00:00"
    }
   ]
  },
@@ -1318,12 +1315,27 @@
  "humanitarian_watch": {
   "famine": [
    {
+    "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
+    "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
     "title": "Mozambique: Humanitarian Snapshot, as of November 2026 [EN/PT]",
     "pubDate": "Fri, 11 Dec 2026 09:19:52 +0000",
     "source": "ReliefWeb"
    }
   ],
   "conflict": [
+   {
+    "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
    {
     "title": "Somalia Protection Analysis Update December 2026 - Climate and conflict shocks drive protection risks across the country",
     "pubDate": "Fri, 11 Dec 2026 11:33:07 +0000",

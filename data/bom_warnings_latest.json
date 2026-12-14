@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-14T04:45:54+00:00",
+ "generated": "2026-12-14T05:45:58+00:00",
  "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
- "count": 12,
+ "count": 13,
  "errors": 0,
  "warnings": [
   {
@@ -13,8 +13,8 @@
     "wind",
     "marine"
    ],
-   "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 11:09 am EDT on Monday 14 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following areas: Byron Coast, Coffs Coast and Eden Coast Cancellation for the following area: Macquar",
-   "fetched_at": "2026-12-14T04:45:47+00:00"
+   "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 4:05 pm EDT on Monday 14 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following areas: Byron Coast, Coffs Coast and Eden Coast The next marine wind warning summary will be issued b",
+   "fetched_at": "2026-12-14T05:45:51+00:00"
   },
   {
    "id": "IDN21033",
@@ -26,8 +26,8 @@
     "severe_thunderstorm",
     "wind"
    ],
-   "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS, HEAVY RAINFALL and LARGE HAILSTONES For people in parts of Mid North Coast, Hunter, Metropolitan, Central Tablelands and Central West Slopes and Plains Forecast Districts. Issued at 2:48 pm Monday, 14 December 2026. Severe thunderstorms in the east. Weather Situ",
-   "fetched_at": "2026-12-14T04:45:48+00:00"
+   "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS, HEAVY RAINFALL and LARGE HAILSTONES For people in parts of Hunter, Metropolitan, Central Tablelands and Central West Slopes and Plains Forecast Districts. Issued at 4:19 pm Monday, 14 December 2026. Severe thunderstorms in the east. Weather Situation: Convergenc",
+   "fetched_at": "2026-12-14T05:45:52+00:00"
   },
   {
    "id": "IDN21035",
@@ -39,8 +39,19 @@
     "severe_thunderstorm",
     "wind"
    ],
-   "headline": "IDN21035 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Detailed Severe Thunderstorm Warning for LARGE HAILSTONES, DAMAGING WINDS and HEAVY RAINFALL For people in parts of Maitland/Cessnock, Greater Newcastle, Gosford/Wyong and Blue Mountains/Hawkesbury areas. Issued at 3:31 pm Monday, 14 December 2026. Severe thunderstorms developing about the Central Coast. The ",
-   "fetched_at": "2026-12-14T04:45:48+00:00"
+   "headline": "IDN21035 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Detailed Severe Thunderstorm Warning for DAMAGING WINDS, LARGE HAILSTONES and HEAVY RAINFALL For people in parts of Greater Newcastle, Sydney and Maitland/Cessnock areas. Issued at 4:43 pm Monday, 14 December 2026. The Bureau of Meteorology warns that, at 4:40 pm, severe thunderstorms likely to produce damagi",
+   "fetched_at": "2026-12-14T05:45:52+00:00"
+  },
+  {
+   "id": "IDN22000",
+   "title": "New South Wales",
+   "issued": "",
+   "severity": "medium",
+   "ptype": [
+    "fire"
+   ],
+   "headline": "IDN22000 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Southern Slopes fire weather district. Issued at 4:20 pm EDT on Monday 14 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au and www.bom.gov.au. - Call 000 (Tr",
+   "fetched_at": "2026-12-14T05:45:53+00:00"
   },
   {
    "id": "IDN36632",
@@ -51,7 +62,7 @@
     "flood"
    ],
    "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 3:08 pm Australian Eastern Daylight Time on Monday 14 December 2026 Flood Warning Number: 12 Reissued to include the latest available data for Wanaaring MINOR FLOODING OCCURRING AT WILLARA CROSSING MINOR FLOODING OCCURRING AT WANAARING Minor flooding contin",
-   "fetched_at": "2026-12-14T04:45:49+00:00"
+   "fetched_at": "2026-12-14T05:45:53+00:00"
   },
   {
    "id": "IDQ20829",
@@ -62,7 +73,7 @@
     "flood"
    ],
    "headline": "IDQ20829 Australian Government Bureau of Meteorology Final Flood Warning for the Lower Condamine River Issued at 2:14 pm AEST on Friday 11 December 2026 Flood Warning Number: 3 NO FURTHER FLOODING EXPECTED AT LOUDOUN BRIDGE The Condamine River at Loudoun Bridge has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Condamine River downstre",
-   "fetched_at": "2026-12-14T04:45:49+00:00"
+   "fetched_at": "2026-12-14T05:45:54+00:00"
   },
   {
    "id": "IDT20100",
@@ -73,8 +84,8 @@
     "wind",
     "marine"
    ],
-   "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 am EDT on Monday 14 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following areas: Central North Coast, Banks Strait and Franklin Sound, East of Flinders Island, Lower East Coast, South Eas",
-   "fetched_at": "2026-12-14T04:45:50+00:00"
+   "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Monday 14 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following areas: Central North Coast, Banks Strait and Franklin Sound, East of Flinders Island, Lower East Coast, South East",
+   "fetched_at": "2026-12-14T05:45:55+00:00"
   },
   {
    "id": "IDV20600",
@@ -85,7 +96,7 @@
     "marine"
    ],
    "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Marine Wind Warning Summary for Victoria Issued at 10:00 am EDT on Monday 14 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Cancellation for the following area: East Gippsland Coast The next Marine Wind Warning Summary will be issued when required. ==========================",
-   "fetched_at": "2026-12-14T04:45:51+00:00"
+   "fetched_at": "2026-12-14T05:45:55+00:00"
   },
   {
    "id": "IDW20100",
@@ -96,8 +107,8 @@
     "wind",
     "marine"
    ],
-   "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 8:10 am WST on Monday 14 December 2026 for the period until midnight WST Tuesday 15 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following area: Gascoyne Coast Wind Warnings for Tuesday 15 December Strong Wind Warning for the followin",
-   "fetched_at": "2026-12-14T04:45:51+00:00"
+   "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 1:01 pm WST on Monday 14 December 2026 for the period until midnight WST Tuesday 15 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following area: Gascoyne Coast Wind Warnings for Tuesday 15 December Strong Wind Warning for the followin",
+   "fetched_at": "2026-12-14T05:45:56+00:00"
   },
   {
    "id": "IDW30000",
@@ -108,7 +119,7 @@
     "fire"
    ],
    "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Burrup fire weather district. Issued at 3:16 am WST on Monday 14 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and www.bom.gov.a",
-   "fetched_at": "2026-12-14T04:45:52+00:00"
+   "fetched_at": "2026-12-14T05:45:56+00:00"
   },
   {
    "id": "IDY21040",
@@ -120,7 +131,7 @@
     "marine"
    ],
    "headline": "IDY21040 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2357UTC 13 December 2026 GALE WARNING 5 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 140000UTC Vigorous westerly flow. AREA AFFECTED Bounded by 49S080E 49S092E 53S095E 56S080E 49S080E. FORECAST Westerly quarter winds 30/40 knots. Rough to very rough se",
-   "fetched_at": "2026-12-14T04:45:52+00:00"
+   "fetched_at": "2026-12-14T05:45:57+00:00"
   },
   {
    "id": "IDY21050",
@@ -132,7 +143,7 @@
     "marine"
    ],
    "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2357UTC 13 December 2026 GALE WARNING 6 FOR SOUTHERN AREA SITUATION AT 140000UTC Vigorous clockwise flow developing associated with forecast low 965hPa near 59S155E at 141200UTC, 963hPa near 59S157E at 141800UTC, and 964hPa near 59S158E at 150000UTC. ",
-   "fetched_at": "2026-12-14T04:45:53+00:00"
+   "fetched_at": "2026-12-14T05:45:57+00:00"
   },
   {
    "id": "IDY28000",
@@ -141,7 +152,7 @@
    "severity": "low",
    "ptype": [],
    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 12:24 pm EDT Monday on 14 December 2026 Heat troughs extend over parts of inland central Western Australia and the Northern Territory, extending down to New South Wales. Mid level thunderstorms are seen through the central deserts, bringing mid to high cloud around the",
-   "fetched_at": "2026-12-14T04:45:54+00:00"
+   "fetched_at": "2026-12-14T05:45:58+00:00"
   }
  ]
 }

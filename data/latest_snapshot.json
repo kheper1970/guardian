@@ -1,6 +1,14 @@
 {
- "collected_utc": "2026-12-14T01:45:01.530252+00:00",
+ "collected_utc": "2026-12-14T02:45:01.349082+00:00",
  "earthquakes": [
+  {
+   "mag": 5.2,
+   "place": "77 km ENE of Hihifo, Tonga",
+   "time": 1797214163581,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
+   "type": "earthquake"
+  },
   {
    "mag": 5.2,
    "place": "5 km ESE of Santa Catarina Roatina, Mexico",
@@ -127,14 +135,6 @@
    "time": 1797135360929,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5y4",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.9,
-   "place": "28 km SSW of Mendi, Papua New Guinea",
-   "time": 1797126715884,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xn",
    "type": "earthquake"
   }
  ],
@@ -739,32 +739,32 @@
    "pubDate": "Wed, 02 Dec 2026 10:21:59 GMT"
   },
   {
-   "title": "Sarov Nuclear Centre Fire: Must Russia Tell the World What Happened? - Diplomacy and Law",
-   "pubDate": "Fri, 04 Dec 2026 11:17:11 GMT"
-  },
-  {
    "title": "Ukraine: Russia-Ukraine War and Nuclear Energy - World Nuclear Association",
    "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT"
   },
   {
-   "title": "IAEA Convenes National Nuclear Emergency Competent Authorities as Early Notification and Assistance Conventions Mark 40 Years - International Atomic Energy Agency",
-   "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT"
-  },
-  {
-   "title": "European nuclear regulators warn of escalating accident risks in Ukraine this winter - Bellona Foundation",
-   "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
+   "title": "Sarov Nuclear Centre Fire: Must Russia Tell the World What Happened? - Diplomacy and Law",
+   "pubDate": "Fri, 04 Dec 2026 11:17:11 GMT"
   },
   {
    "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
   },
   {
+   "title": "IAEA Reviews Bangladesh\u2019s Nuclear and Radiological Emergency Preparedness and Response - International Atomic Energy Agency",
+   "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
+  },
+  {
+   "title": "European nuclear regulators warn of escalating accident risks in Ukraine this winter - Bellona Foundation",
+   "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
+  },
+  {
    "title": "UN nuclear agency chief \u2018deeply concerned\u2019 by reports of latest attack on Iran power plant - UN News",
    "pubDate": "Sat, 04 Apr 2026 07:00:00 GMT"
   },
   {
-   "title": "IAEA\u2019s Grossi Says Iran Nuclear Plant Strike Risks Crossing \u2018Reddest Line\u2019 - NucNet",
-   "pubDate": "Thu, 19 Mar 2026 07:00:00 GMT"
+   "title": "Radiation Levels Normal After Barakah Nuclear Plant Drone Attack, Says IAEA - NucNet",
+   "pubDate": "Mon, 18 May 2026 07:00:00 GMT"
   }
  ],
  "famine_news": [
@@ -804,6 +804,26 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Police seize nearly $50,000 from alleged illegal gambling ring in Toorak",
+    "pubDate": "Mon, 14 Dec 2026 02:37:33 +0000"
+   },
+   {
+    "title": "Man charged with allegedly planning terrorist act, child abuse offences",
+    "pubDate": "Mon, 14 Dec 2026 02:23:07 +0000"
+   },
+   {
+    "title": "AI threat will test G20 as Trump prepares to play host",
+    "pubDate": "Mon, 14 Dec 2026 02:16:14 +0000"
+   },
+   {
+    "title": "PM says advanced AI models 'explicitly' discussed with tech CEOs",
+    "pubDate": "Mon, 14 Dec 2026 02:16:14 +0000"
+   },
+   {
+    "title": "Queensland government considers renaming K'gari to dual name",
+    "pubDate": "Mon, 14 Dec 2026 02:11:54 +0000"
+   },
+   {
     "title": "Stefano Utoikamanu latest player to announce departure from Melbourne Storm",
     "pubDate": "Mon, 14 Dec 2026 01:04:06 +0000"
    },
@@ -822,39 +842,19 @@
    {
     "title": "F1 team ends deal with military drone maker after staff walkout",
     "pubDate": "Sun, 13 Dec 2026 23:01:11 +0000"
-   },
-   {
-    "title": "WA families call for ban to stop power disconnections on 40C days",
-    "pubDate": "Sun, 13 Dec 2026 22:59:14 +0000"
-   },
-   {
-    "title": "Woolworths hack means slashed strawberries and 1,000km grocery run in WA",
-    "pubDate": "Sun, 13 Dec 2026 21:57:25 +0000"
-   },
-   {
-    "title": "Tszyu cleared of brain damage as boxing world split on his future",
-    "pubDate": "Sun, 13 Dec 2026 21:53:26 +0000"
-   },
-   {
-    "title": "A billboard in Katherine backs 'castle law'. What does that actually mean?",
-    "pubDate": "Sun, 13 Dec 2026 21:20:54 +0000"
-   },
-   {
-    "title": "Man United loses to bottom-placed Palace as horror EPL season continues",
-    "pubDate": "Sun, 13 Dec 2026 21:15:37 +0000"
    }
   ],
   "nsw_rfs_incidents": [
-   {
-    "title": "Armoury Rd, Jordan Springs",
-    "category": "Advice"
-   },
    {
     "title": "ATHOL RD, BALALA NSW",
     "category": "Advice"
    },
    {
     "title": "AYRES RD, CLIFDEN",
+    "category": "Advice"
+   },
+   {
+    "title": "BOOROOK RD, SANDY HILL",
     "category": "Advice"
    },
    {
@@ -894,11 +894,19 @@
     "category": "Advice"
    },
    {
+    "title": "Kemps Creek",
+    "category": "Advice"
+   },
+   {
     "title": "KOSCIUSZKO RD, COOTRALANTRA",
     "category": "Advice"
    },
    {
     "title": "LACHLAN VALLEY WAY, KIACATOO",
+    "category": "Advice"
+   },
+   {
+    "title": "Manildra St, Narromine",
     "category": "Advice"
    },
    {
@@ -915,14 +923,6 @@
    },
    {
     "title": "MORISSET PARK RD, MORISSET PARK",
-    "category": "Advice"
-   },
-   {
-    "title": "MOUNT LINDESAY RD, LINDESAY",
-    "category": "Advice"
-   },
-   {
-    "title": "MYOLA RD, MYOLA",
     "category": "Advice"
    }
   ],
@@ -974,16 +974,16 @@
     "pubDate": "Sat, 12 Dec 2026 22:20:38 GMT"
    },
    {
-    "title": "Mortgage aggregator confirms cyber breach - Mortgage Professional America",
-    "pubDate": "Sun, 13 Dec 2026 22:22:28 GMT"
+    "title": "\u2018You Light It. You Own It.\u2019 The stern bushfire warning to Victorians - River 1467",
+    "pubDate": "Sun, 13 Dec 2026 20:41:36 GMT"
    },
    {
     "title": "Aussie parents warned of popular Christmas gift causing 'serious harm' - Yahoo News Australia",
     "pubDate": "Sun, 13 Dec 2026 04:09:00 GMT"
    },
    {
-    "title": "\u2018You Light It. You Own It.\u2019 The stern bushfire warning to Victorians - River 1467",
-    "pubDate": "Sun, 13 Dec 2026 20:41:36 GMT"
+    "title": "Pet Christmas warning: The hidden festive dangers that could land your pet in emergency care - 7NEWS",
+    "pubDate": "Sun, 13 Dec 2026 10:48:00 GMT"
    }
   ],
   "au_security_news": [
@@ -992,35 +992,38 @@
     "pubDate": "Sun, 13 Dec 2026 22:12:04 GMT"
    },
    {
-    "title": "Briefcase: Business snippets from defence manufacturing to global business awards - InDaily South Australia",
-    "pubDate": "Sun, 13 Dec 2026 23:17:51 GMT"
+    "title": "Huawei was banned from 5G but its cars are about to land here - The Australian",
+    "pubDate": "Mon, 14 Dec 2026 01:52:34 GMT"
+   },
+   {
+    "title": "Regional Australia Bank is investigating a cyber security incident and potential data breach - Banking Day",
+    "pubDate": "Mon, 14 Dec 2026 01:05:34 GMT"
    },
    {
     "title": "Defence tests new counter-drone capabilities at Southern Arrow 26 - Australian Aviation",
     "pubDate": "Sun, 13 Dec 2026 22:39:20 GMT"
    },
    {
-    "title": "Australian supermarket Woolworths using \u2018manual procedures\u2019 to get food into stores after cyberattacks - The Register",
-    "pubDate": "Mon, 14 Dec 2026 01:08:39 GMT"
+    "title": "Briefcase: Business snippets from defence manufacturing to global business awards - InDaily South Australia",
+    "pubDate": "Sun, 13 Dec 2026 23:17:51 GMT"
    },
    {
-    "title": "\u2018The minister is now the king\u2019: Constitutional expert warns of dangers of new defence laws - https://thepoint.com.au/",
-    "pubDate": "Mon, 14 Dec 2026 00:35:43 GMT"
+    "title": "Coalition accuses Labor of hiding Victoria Barracks fire sale plans before election - Senator James Paterson",
+    "pubDate": "Mon, 14 Dec 2026 02:15:24 GMT"
    },
    {
-    "title": "Australia urged to learn from overseas as energy security risks mount - News24",
-    "pubDate": "Sun, 13 Dec 2026 09:17:38 GMT"
+    "title": "Rules for an intelligence-led, machine-speed defence program - Cyber Daily",
+    "pubDate": "Mon, 14 Dec 2026 02:42:21 GMT"
    },
    {
-    "title": "Albanese meets tech chiefs, rejects AI retreat as cyber threat grows - The Australian",
-    "pubDate": "Sun, 13 Dec 2026 23:39:33 GMT"
-   },
-   {
-    "title": "Diggers for hire: Ex-ADF chasing $3000-a-day foreign combat jobs - The Courier Mail",
-    "pubDate": "Sun, 13 Dec 2026 14:03:55 GMT"
+    "title": "Australia Post customer data stolen in cyber attack listed for sale on dark web for $23,000 - The West Australian",
+    "pubDate": "Mon, 14 Dec 2026 02:10:00 GMT"
    }
   ],
   "au_health_news": [
+   {
+    "title": "NDIS access consultation: What we heard"
+   },
    {
     "title": "Additional funding to support aged care wage increases"
    },
@@ -1047,16 +1050,13 @@
    },
    {
     "title": "Restorative Care Pathway services take-up deadline"
-   },
-   {
-    "title": "$225 million to advance life-saving research, treatments and therapies"
    }
   ]
  },
  "bom": {
-  "generated": "2026-12-14T01:45:52+00:00",
+  "generated": "2026-12-14T02:45:52+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 10,
+  "count": 12,
   "errors": 0,
   "warnings": [
    {
@@ -1069,7 +1069,33 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 11:09 am EDT on Monday 14 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following areas: Byron Coast, Coffs Coast and Eden Coast Cancellation for the following area: Macquar",
-    "fetched_at": "2026-12-14T01:45:46+00:00"
+    "fetched_at": "2026-12-14T02:45:45+00:00"
+   },
+   {
+    "id": "IDN21033",
+    "title": "Severe Thunderstorm Warning",
+    "issued": "",
+    "severity": "high",
+    "ptype": [
+     "flood",
+     "severe_thunderstorm",
+     "wind"
+    ],
+    "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for LARGE HAILSTONES, DAMAGING WINDS and HEAVY RAINFALL For people in parts of Hunter and Central Tablelands Forecast Districts. Issued at 1:42 pm Monday, 14 December 2026. Severe thunderstorms developing in the east. Weather Situation: Convergence in the east of the state in combi",
+    "fetched_at": "2026-12-14T02:45:45+00:00"
+   },
+   {
+    "id": "IDN21035",
+    "title": "Detailed Severe Thunderstorm Warning",
+    "issued": "",
+    "severity": "high",
+    "ptype": [
+     "flood",
+     "severe_thunderstorm",
+     "wind"
+    ],
+    "headline": "IDN21035 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Detailed Severe Thunderstorm Warning for LARGE HAILSTONES, DAMAGING WINDS and HEAVY RAINFALL For people in parts of Blue Mountains/Hawkesbury, Greater Newcastle, Gosford/Wyong and Maitland/Cessnock areas. Issued at 1:44 pm Monday, 14 December 2026. Severe thunderstorms developing about the Central Coast. The ",
+    "fetched_at": "2026-12-14T02:45:46+00:00"
    },
    {
     "id": "IDN36632",
@@ -1080,7 +1106,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:18 pm Australian Eastern Daylight Time on Friday 11 December 2026 Flood Warning Number: 10 MINOR FLOODING OCCURRING AT WILLARA CROSSING MINOR FLOODING POSSIBLE AT WANAARING OVER THE WEEKEND Minor flooding continues along the Paroo River at Willara Crossin",
-    "fetched_at": "2026-12-14T01:45:47+00:00"
+    "fetched_at": "2026-12-14T02:45:47+00:00"
    },
    {
     "id": "IDQ20829",
@@ -1091,7 +1117,7 @@
      "flood"
     ],
     "headline": "IDQ20829 Australian Government Bureau of Meteorology Final Flood Warning for the Lower Condamine River Issued at 2:14 pm AEST on Friday 11 December 2026 Flood Warning Number: 3 NO FURTHER FLOODING EXPECTED AT LOUDOUN BRIDGE The Condamine River at Loudoun Bridge has fallen below the minor flood level and is expected to continue easing. River levels remain elevated along the Condamine River downstre",
-    "fetched_at": "2026-12-14T01:45:47+00:00"
+    "fetched_at": "2026-12-14T02:45:47+00:00"
    },
    {
     "id": "IDT20100",
@@ -1103,7 +1129,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 am EDT on Monday 14 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following areas: Central North Coast, Banks Strait and Franklin Sound, East of Flinders Island, Lower East Coast, South Eas",
-    "fetched_at": "2026-12-14T01:45:48+00:00"
+    "fetched_at": "2026-12-14T02:45:48+00:00"
    },
    {
     "id": "IDV20600",
@@ -1114,7 +1140,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Marine Wind Warning Summary for Victoria Issued at 10:00 am EDT on Monday 14 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Cancellation for the following area: East Gippsland Coast The next Marine Wind Warning Summary will be issued when required. ==========================",
-    "fetched_at": "2026-12-14T01:45:48+00:00"
+    "fetched_at": "2026-12-14T02:45:48+00:00"
    },
    {
     "id": "IDW20100",
@@ -1126,7 +1152,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 8:10 am WST on Monday 14 December 2026 for the period until midnight WST Tuesday 15 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following area: Gascoyne Coast Wind Warnings for Tuesday 15 December Strong Wind Warning for the followin",
-    "fetched_at": "2026-12-14T01:45:49+00:00"
+    "fetched_at": "2026-12-14T02:45:49+00:00"
    },
    {
     "id": "IDW30000",
@@ -1137,7 +1163,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Burrup fire weather district. Issued at 3:16 am WST on Monday 14 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and www.bom.gov.a",
-    "fetched_at": "2026-12-14T01:45:50+00:00"
+    "fetched_at": "2026-12-14T02:45:50+00:00"
    },
    {
     "id": "IDY21040",
@@ -1149,7 +1175,7 @@
      "marine"
     ],
     "headline": "IDY21040 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2357UTC 13 December 2026 GALE WARNING 5 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 140000UTC Vigorous westerly flow. AREA AFFECTED Bounded by 49S080E 49S092E 53S095E 56S080E 49S080E. FORECAST Westerly quarter winds 30/40 knots. Rough to very rough se",
-    "fetched_at": "2026-12-14T01:45:50+00:00"
+    "fetched_at": "2026-12-14T02:45:50+00:00"
    },
    {
     "id": "IDY21050",
@@ -1161,7 +1187,7 @@
      "marine"
     ],
     "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2357UTC 13 December 2026 GALE WARNING 6 FOR SOUTHERN AREA SITUATION AT 140000UTC Vigorous clockwise flow developing associated with forecast low 965hPa near 59S155E at 141200UTC, 963hPa near 59S157E at 141800UTC, and 964hPa near 59S158E at 150000UTC. ",
-    "fetched_at": "2026-12-14T01:45:51+00:00"
+    "fetched_at": "2026-12-14T02:45:51+00:00"
    },
    {
     "id": "IDY28000",
@@ -1170,7 +1196,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 12:24 pm EDT Monday on 14 December 2026 Heat troughs extend over parts of inland central Western Australia and the Northern Territory, extending down to New South Wales. Mid level thunderstorms are seen through the central deserts, bringing mid to high cloud around the",
-    "fetched_at": "2026-12-14T01:45:52+00:00"
+    "fetched_at": "2026-12-14T02:45:51+00:00"
    }
   ]
  },

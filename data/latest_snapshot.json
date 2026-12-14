@@ -1,6 +1,14 @@
 {
- "collected_utc": "2026-12-14T10:45:02.071358+00:00",
+ "collected_utc": "2026-12-14T11:45:01.155815+00:00",
  "earthquakes": [
+  {
+   "mag": 4.6,
+   "place": "31 km NNW of Bima, Indonesia",
+   "time": 1797246405530,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642",
+   "type": "earthquake"
+  },
   {
    "mag": 5.7,
    "place": "46 km ENE of Ossora, Russia",
@@ -755,12 +763,12 @@
    "pubDate": "Wed, 02 Dec 2026 10:21:59 GMT"
   },
   {
-   "title": "Ukraine: Russia-Ukraine War and Nuclear Energy - World Nuclear Association",
-   "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT"
-  },
-  {
    "title": "Sarov Nuclear Centre Fire: Must Russia Tell the World What Happened? - Diplomacy and Law",
    "pubDate": "Fri, 04 Dec 2026 11:17:11 GMT"
+  },
+  {
+   "title": "Ukraine: Russia-Ukraine War and Nuclear Energy - World Nuclear Association",
+   "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "IAEA Convenes National Nuclear Emergency Competent Authorities as Early Notification and Assistance Conventions Mark 40 Years - International Atomic Energy Agency",
@@ -820,7 +828,7 @@
  "australia": {
   "abc_news": [
    {
-    "title": "Breaking: Ferrari F1 boss Fred Vasseur quits with immediate effect",
+    "title": "Ferrari F1 boss Fred Vasseur quits with immediate effect",
     "pubDate": "Mon, 14 Dec 2026 10:13:55 +0000"
    },
    {
@@ -828,7 +836,7 @@
     "pubDate": "Mon, 14 Dec 2026 09:46:07 +0000"
    },
    {
-    "title": "Nurses and midwives rally as pay negotiations continue with NT government",
+    "title": "'Safe staffing saves lives': NT nurses, midwives rally against pay offer",
     "pubDate": "Mon, 14 Dec 2026 09:28:17 +0000"
    },
    {
@@ -974,8 +982,8 @@
     "pubDate": "Mon, 14 Dec 2026 05:32:47 GMT"
    },
    {
-    "title": "New Sites Added To Victoria's Flood Warning Service - Mirage News",
-    "pubDate": "Mon, 14 Dec 2026 04:04:00 GMT"
+    "title": "New Sites Added To Victoria\u2019s Flood Warning Service - The National Tribune",
+    "pubDate": "Mon, 14 Dec 2026 04:08:28 GMT"
    },
    {
     "title": "Summer of our discontent will be only a taste of what\u2019s fermenting in Australia - https://thepoint.com.au/",
@@ -1008,12 +1016,12 @@
     "pubDate": "Sun, 13 Dec 2026 22:12:04 GMT"
    },
    {
-    "title": "Australia Post acknowledges reports of stolen records advertised on dark web - Australian Cyber Security Magazine",
-    "pubDate": "Mon, 14 Dec 2026 02:51:59 GMT"
-   },
-   {
     "title": "Regional Australia Bank is investigating a cyber security incident and potential data breach - Banking Day",
     "pubDate": "Mon, 14 Dec 2026 01:05:34 GMT"
+   },
+   {
+    "title": "Australia Post acknowledges reports of stolen records advertised on dark web - Australian Cyber Security Magazine",
+    "pubDate": "Mon, 14 Dec 2026 02:51:59 GMT"
    },
    {
     "title": "AtkinsR\u00e9alis appoints new CEO targets larger Defence programs - Australian Defence Magazine",
@@ -1032,8 +1040,8 @@
     "pubDate": "Mon, 14 Dec 2026 03:42:01 GMT"
    },
    {
-    "title": "The latest Aussie organisations hacked - Yahoo News Australia",
-    "pubDate": "Mon, 14 Dec 2026 07:04:00 GMT"
+    "title": "Is Telehealth an Answer to Military Mental Health Stigma? - Psychology Today",
+    "pubDate": "Mon, 14 Dec 2026 11:07:04 GMT"
    }
   ],
   "au_health_news": [
@@ -1070,34 +1078,21 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-14T10:45:56+00:00",
+  "generated": "2026-12-14T11:45:54+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 11,
+  "count": 10,
   "errors": 0,
   "warnings": [
    {
     "id": "IDN20400",
     "title": "New South Wales",
     "issued": "",
-    "severity": "low",
-    "ptype": [
-     "wind",
-     "marine"
-    ],
-    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 4:05 pm EDT on Monday 14 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following areas: Byron Coast, Coffs Coast and Eden Coast The next marine wind warning summary will be issued b",
-    "fetched_at": "2026-12-14T10:45:50+00:00"
-   },
-   {
-    "id": "IDN21033",
-    "title": "Cancellation of Severe Thunderstorm Warning",
-    "issued": "",
     "severity": "info",
     "ptype": [
-     "flood",
-     "severe_thunderstorm"
+     "marine"
     ],
-    "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Hunter, Metropolitan, Central Tablelands and Central West Slopes and Plains Forecast Districts. Issued at 5:33 pm Monday, 14 December 2026. Thunderstorms have weakened. Weather Situation: Thunderstorms are continuing in the east but have weakened. Isol",
-    "fetched_at": "2026-12-14T10:45:51+00:00"
+    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 10:00 pm EDT on Monday 14 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Cancellation for the following areas: Byron Coast, Coffs Coast and Eden Coast The next Marine Wind Warning Summary will be issued when re",
+    "fetched_at": "2026-12-14T11:45:48+00:00"
    },
    {
     "id": "IDN22000",
@@ -1108,7 +1103,7 @@
      "fire"
     ],
     "headline": "IDN22000 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Southern Slopes fire weather district. Issued at 4:20 pm EDT on Monday 14 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au and www.bom.gov.au. - Call 000 (Tr",
-    "fetched_at": "2026-12-14T10:45:51+00:00"
+    "fetched_at": "2026-12-14T11:45:48+00:00"
    },
    {
     "id": "IDN36632",
@@ -1119,19 +1114,19 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 3:08 pm Australian Eastern Daylight Time on Monday 14 December 2026 Flood Warning Number: 12 Reissued to include the latest available data for Wanaaring MINOR FLOODING OCCURRING AT WILLARA CROSSING MINOR FLOODING OCCURRING AT WANAARING Minor flooding contin",
-    "fetched_at": "2026-12-14T10:45:52+00:00"
+    "fetched_at": "2026-12-14T11:45:49+00:00"
    },
    {
     "id": "IDT20100",
-    "title": "for the period until midnight EDT Monday 14 December 2026.",
+    "title": "Updated Marine Wind Warning Summary for Tasmania",
     "issued": "",
     "severity": "low",
     "ptype": [
      "wind",
      "marine"
     ],
-    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Monday 14 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following areas: Central North Coast, Banks Strait and Franklin Sound, East of Flinders Island, Lower East Coast, South East",
-    "fetched_at": "2026-12-14T10:45:53+00:00"
+    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Monday 14 December 2026 for the period until midnight EDT Tuesday 15 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following areas: Central North Coast, Banks Strait and Franklin Sound, East of Flinders Island and South East Coas",
+    "fetched_at": "2026-12-14T11:45:49+00:00"
    },
    {
     "id": "IDW20100",
@@ -1142,8 +1137,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 1:01 pm WST on Monday 14 December 2026 for the period until midnight WST Tuesday 15 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following area: Gascoyne Coast Wind Warnings for Tuesday 15 December Strong Wind Warning for the followin",
-    "fetched_at": "2026-12-14T10:45:53+00:00"
+    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:39 pm WST on Monday 14 December 2026 for the period until midnight WST Tuesday 15 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following area: Gascoyne Coast Wind Warnings for Tuesday 15 December Strong Wind Warning for the followin",
+    "fetched_at": "2026-12-14T11:45:50+00:00"
    },
    {
     "id": "IDW30000",
@@ -1154,7 +1149,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Burrup fire weather district. Issued at 3:16 am WST on Monday 14 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and www.bom.gov.a",
-    "fetched_at": "2026-12-14T10:45:54+00:00"
+    "fetched_at": "2026-12-14T11:45:51+00:00"
    },
    {
     "id": "IDY21040",
@@ -1165,8 +1160,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21040 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0645UTC 14 December 2026 GALE WARNING 5 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 140600UTC Vigorous westerly flow, easing below 34 knots from 150000UTC. AREA AFFECTED Bounded by 49S080E 49S092E 53S095E 56S080E 49S080E. FORECAST Westerly quarter win",
-    "fetched_at": "2026-12-14T10:45:54+00:00"
+    "headline": "IDY21040 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1141UTC 14 December 2026 GALE WARNING 5 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 141200UTC Vigorous westerly flow. AREA AFFECTED Bounded by 50S083E 48S094E 52S096E 55S092E 55S082E 50S083E. FORECAST Westerly quarter winds 30/40 knots, then easing be",
+    "fetched_at": "2026-12-14T11:45:51+00:00"
    },
    {
     "id": "IDY21050",
@@ -1177,8 +1172,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0625UTC 14 December 2026 GALE WARNING 6 FOR SOUTHERN AREA SITUATION AT 140600UTC Vigorous clockwise flow developing associated with forecast low 965hPa near 59S155E at 141200UTC, 963hPa near 59S157E at 141800UTC, 964hPa near 59S158E at 150000UTC, and ",
-    "fetched_at": "2026-12-14T10:45:55+00:00"
+    "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1141UTC 14 December 2026 GALE WARNING 6 FOR SOUTHERN AND SOUTHEASTERN AREA SITUATION AT 141200UTC Vigorous clockwise flow associated with low 964hPa near 59S154E. Forecast 963hPa near 59S155E at 141800UTC, 963hPa near 59S157E at 150000UTC, 965hPa near",
+    "fetched_at": "2026-12-14T11:45:52+00:00"
    },
    {
     "id": "IDY21060",
@@ -1189,8 +1184,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21060 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1039UTC 14 December 2026 GALE WARNING 7 FOR WESTERN AREA SITUATION AT 141200UTC Vigorous flow developing associated with forecast cold front near 40S077E 48S082E at 151200UTC. AREA AFFECTED Bounded by 47S080E 41S080E 47S085E 47S080E. FORECAST Northwes",
-    "fetched_at": "2026-12-14T10:45:56+00:00"
+    "headline": "IDY21060 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1141UTC 14 December 2026 GALE WARNING 7 FOR WESTERN AREA SITUATION AT 141200UTC Vigorous flow developing associated with forecast cold front near 40S077E 48S082E at 151200UTC. AREA AFFECTED Bounded by 47S080E 41S080E 47S085E 47S080E. FORECAST Northwes",
+    "fetched_at": "2026-12-14T11:45:53+00:00"
    },
    {
     "id": "IDY28000",
@@ -1199,7 +1194,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:19 pm EDT Monday on 14 December 2026 Heat troughs extend over parts of inland central Western Australia and the Northern Territory, extending off the central New South Wales coast. Thunderstorms and associated mid to high level cloud is seen through the tropics and i",
-    "fetched_at": "2026-12-14T10:45:56+00:00"
+    "fetched_at": "2026-12-14T11:45:54+00:00"
    }
   ]
  },
@@ -1298,11 +1293,6 @@
     "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
     "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
     "source": "UN News"
-   },
-   {
-    "title": "World: The enduring toll of improvised explosive devices: a decade of civilian harm",
-    "pubDate": "Mon, 14 Dec 2026 06:33:53 +0000",
-    "source": "ReliefWeb"
    }
   ],
   "errors": []

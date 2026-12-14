@@ -1,6 +1,14 @@
 {
- "collected_utc": "2026-12-14T07:45:01.616893+00:00",
+ "collected_utc": "2026-12-14T08:45:01.262325+00:00",
  "earthquakes": [
+  {
+   "mag": 4.5,
+   "place": "98 km NW of Amagi, Japan",
+   "time": 1797231712067,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63h",
+   "type": "earthquake"
+  },
   {
    "mag": 4.9,
    "place": "236 km E of Inhambane, Mozambique",
@@ -127,22 +135,6 @@
    "time": 1797152131659,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zg",
-   "type": "earthquake"
-  },
-  {
-   "mag": 5.1,
-   "place": "15 km SW of Lata, Solomon Islands",
-   "time": 1797151146191,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5za",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.6,
-   "place": "64 km SW of Merizo Village, Guam",
-   "time": 1797148368654,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5z8",
    "type": "earthquake"
   }
  ],
@@ -755,16 +747,16 @@
    "pubDate": "Fri, 04 Dec 2026 11:17:11 GMT"
   },
   {
-   "title": "IAEA Convenes National Nuclear Emergency Competent Authorities as Early Notification and Assistance Conventions Mark 40 Years - International Atomic Energy Agency",
-   "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT"
-  },
-  {
    "title": "European nuclear regulators warn of escalating accident risks in Ukraine this winter - Bellona Foundation",
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
    "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
+  },
+  {
+   "title": "IAEA Convenes National Nuclear Emergency Competent Authorities as Early Notification and Assistance Conventions Mark 40 Years - International Atomic Energy Agency",
+   "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT"
   },
   {
    "title": "UN nuclear agency chief \u2018deeply concerned\u2019 by reports of latest attack on Iran power plant - UN News",
@@ -812,6 +804,34 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Great-grandma's Christmas shopping derailed by carjacking and theft of $2,000",
+    "pubDate": "Mon, 14 Dec 2026 08:30:28 +0000"
+   },
+   {
+    "title": "Parents of overseas worker killed in crash regret letting her come to Australia",
+    "pubDate": "Mon, 14 Dec 2026 08:10:38 +0000"
+   },
+   {
+    "title": "Fruit piles up at Perth's biggest market as Woolworths hack bites",
+    "pubDate": "Mon, 14 Dec 2026 08:08:48 +0000"
+   },
+   {
+    "title": "One Nation candidate refused recount in seat of Melton",
+    "pubDate": "Mon, 14 Dec 2026 08:01:44 +0000"
+   },
+   {
+    "title": "Teenager fighting for life after stolen car crashes in WA's north",
+    "pubDate": "Mon, 14 Dec 2026 07:49:56 +0000"
+   },
+   {
+    "title": "Coroner rules out foul play in island disappearance case",
+    "pubDate": "Mon, 14 Dec 2026 07:46:13 +0000"
+   },
+   {
+    "title": "Woolworths shares tumble as financial fallout of cyber attack mounts",
+    "pubDate": "Mon, 14 Dec 2026 07:46:12 +0000"
+   },
+   {
     "title": "Sacred tribute to Bondi's 16 victims 'a living reminder'",
     "pubDate": "Mon, 14 Dec 2026 07:38:13 +0000"
    },
@@ -822,34 +842,6 @@
    {
     "title": "Lifeguards were unprepared when nine-year-old boy drowned, inquest hears",
     "pubDate": "Mon, 14 Dec 2026 07:30:16 +0000"
-   },
-   {
-    "title": "Breaking: Mine plan rejected for potentially 'irreversible' risks to human health",
-    "pubDate": "Mon, 14 Dec 2026 07:21:36 +0000"
-   },
-   {
-    "title": "$10,000 donated after church break-in leaves Christmas hampers damaged",
-    "pubDate": "Mon, 14 Dec 2026 07:10:21 +0000"
-   },
-   {
-    "title": "At least 50 trapped after Indian mine blast as carbon monoxide blocks rescuers",
-    "pubDate": "Mon, 14 Dec 2026 07:09:20 +0000"
-   },
-   {
-    "title": "'Unpretentious' SA premier Kerin farewelled at state funeral",
-    "pubDate": "Mon, 14 Dec 2026 06:36:39 +0000"
-   },
-   {
-    "title": "McDonald speaks on Aussie Test stars' IPL futures",
-    "pubDate": "Mon, 14 Dec 2026 06:31:57 +0000"
-   },
-   {
-    "title": "Mother of teen who died of drug overdose 'devastated' over festival fatalities",
-    "pubDate": "Mon, 14 Dec 2026 06:28:53 +0000"
-   },
-   {
-    "title": "Canberra man caught drink driving eight times over legal limit",
-    "pubDate": "Mon, 14 Dec 2026 06:21:20 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -867,6 +859,10 @@
    },
    {
     "title": "Bakers Ridge",
+    "category": "Advice"
+   },
+   {
+    "title": "Birds Nest",
     "category": "Advice"
    },
    {
@@ -894,11 +890,11 @@
     "category": "Advice"
    },
    {
-    "title": "Cockie Creek Fire",
+    "title": "CASTLEROCK RD",
     "category": "Advice"
    },
    {
-    "title": "DELUNGRA RD, GRAMAN",
+    "title": "Cockie Creek Fire",
     "category": "Advice"
    },
    {
@@ -907,10 +903,6 @@
    },
    {
     "title": "FORBES RIVER RD, FORBES RIVER",
-    "category": "Advice"
-   },
-   {
-    "title": "GEORGE DOWNES DR, KULNURA",
     "category": "Advice"
    },
    {
@@ -966,8 +958,8 @@
     "pubDate": "Mon, 14 Dec 2026 03:52:07 GMT"
    },
    {
-    "title": "New Sites Added To Victoria's Flood Warning Service - Mirage News",
-    "pubDate": "Mon, 14 Dec 2026 04:04:00 GMT"
+    "title": "New Sites Added To Victoria\u2019s Flood Warning Service - The National Tribune",
+    "pubDate": "Mon, 14 Dec 2026 04:07:39 GMT"
    },
    {
     "title": "Summer of our discontent will be only a taste of what\u2019s fermenting in Australia - https://thepoint.com.au/",
@@ -996,6 +988,10 @@
   ],
   "au_security_news": [
    {
+    "title": "Preparing Australia for regional cable security incidents - The Strategist | ASPI's analysis and commentary site",
+    "pubDate": "Sun, 13 Dec 2026 22:12:04 GMT"
+   },
+   {
     "title": "Australia Post acknowledges reports of stolen records advertised on dark web - Australian Cyber Security Magazine",
     "pubDate": "Mon, 14 Dec 2026 02:51:59 GMT"
    },
@@ -1004,12 +1000,16 @@
     "pubDate": "Mon, 14 Dec 2026 01:05:34 GMT"
    },
    {
-    "title": "Preparing Australia for regional cable security incidents - The Strategist | ASPI's analysis and commentary site",
-    "pubDate": "Sun, 13 Dec 2026 22:12:04 GMT"
+    "title": "Ready now, building tomorrow - news.defence.gov.au",
+    "pubDate": "Mon, 14 Dec 2026 03:00:00 GMT"
    },
    {
     "title": "Huawei was banned from 5G but its cars are about to land here - The Australian",
     "pubDate": "Mon, 14 Dec 2026 05:33:39 GMT"
+   },
+   {
+    "title": "Australia\u2019s Albanese calls for human oversight as AI cyberattacks escalate - Al Jazeera",
+    "pubDate": "Mon, 14 Dec 2026 03:42:01 GMT"
    },
    {
     "title": "Silex and Silicon Quantum Computing accelerate production of quantum silicon - Australian Defence Magazine",
@@ -1017,15 +1017,7 @@
    },
    {
     "title": "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Mon, 14 Dec 2026 02:16:14 GMT"
-   },
-   {
-    "title": "Australian Screen Online shut down after 19 years as NFSA cites security risks - IF Magazine",
-    "pubDate": "Mon, 14 Dec 2026 06:22:28 GMT"
-   },
-   {
-    "title": "Rules for an intelligence-led, machine-speed defence program - Cyber Daily",
-    "pubDate": "Mon, 14 Dec 2026 02:41:57 GMT"
+    "pubDate": "Mon, 14 Dec 2026 02:21:36 GMT"
    }
   ],
   "au_health_news": [
@@ -1062,7 +1054,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-14T07:45:59+00:00",
+  "generated": "2026-12-14T08:45:54+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 11,
   "errors": 0,
@@ -1077,7 +1069,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 4:05 pm EDT on Monday 14 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following areas: Byron Coast, Coffs Coast and Eden Coast The next marine wind warning summary will be issued b",
-    "fetched_at": "2026-12-14T07:45:53+00:00"
+    "fetched_at": "2026-12-14T08:45:48+00:00"
    },
    {
     "id": "IDN21033",
@@ -1089,7 +1081,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Hunter, Metropolitan, Central Tablelands and Central West Slopes and Plains Forecast Districts. Issued at 5:33 pm Monday, 14 December 2026. Thunderstorms have weakened. Weather Situation: Thunderstorms are continuing in the east but have weakened. Isol",
-    "fetched_at": "2026-12-14T07:45:53+00:00"
+    "fetched_at": "2026-12-14T08:45:49+00:00"
    },
    {
     "id": "IDN21035",
@@ -1101,7 +1093,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDN21035 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Detailed Severe Thunderstorm Warning For people in Maitland/Cessnock, Greater Newcastle and Sydney areas. Issued at 5:34 pm Monday, 14 December 2026. Severe thunderstorms are no longer affecting Sydney Newcastle Wollongong and surrounding areas. This warning is now cancelled. 109 km/h wind gus",
-    "fetched_at": "2026-12-14T07:45:54+00:00"
+    "fetched_at": "2026-12-14T08:45:49+00:00"
    },
    {
     "id": "IDN22000",
@@ -1112,7 +1104,7 @@
      "fire"
     ],
     "headline": "IDN22000 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Southern Slopes fire weather district. Issued at 4:20 pm EDT on Monday 14 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au and www.bom.gov.au. - Call 000 (Tr",
-    "fetched_at": "2026-12-14T07:45:54+00:00"
+    "fetched_at": "2026-12-14T08:45:50+00:00"
    },
    {
     "id": "IDN36632",
@@ -1123,7 +1115,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 3:08 pm Australian Eastern Daylight Time on Monday 14 December 2026 Flood Warning Number: 12 Reissued to include the latest available data for Wanaaring MINOR FLOODING OCCURRING AT WILLARA CROSSING MINOR FLOODING OCCURRING AT WANAARING Minor flooding contin",
-    "fetched_at": "2026-12-14T07:45:55+00:00"
+    "fetched_at": "2026-12-14T08:45:51+00:00"
    },
    {
     "id": "IDT20100",
@@ -1135,7 +1127,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Monday 14 December 2026 for the period until midnight EDT Monday 14 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following areas: Central North Coast, Banks Strait and Franklin Sound, East of Flinders Island, Lower East Coast, South East",
-    "fetched_at": "2026-12-14T07:45:56+00:00"
+    "fetched_at": "2026-12-14T08:45:51+00:00"
    },
    {
     "id": "IDW20100",
@@ -1147,7 +1139,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 1:01 pm WST on Monday 14 December 2026 for the period until midnight WST Tuesday 15 December 2026. Wind Warnings for Monday 14 December Strong Wind Warning for the following area: Gascoyne Coast Wind Warnings for Tuesday 15 December Strong Wind Warning for the followin",
-    "fetched_at": "2026-12-14T07:45:56+00:00"
+    "fetched_at": "2026-12-14T08:45:52+00:00"
    },
    {
     "id": "IDW30000",
@@ -1158,7 +1150,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Burrup fire weather district. Issued at 3:16 am WST on Monday 14 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and www.bom.gov.a",
-    "fetched_at": "2026-12-14T07:45:57+00:00"
+    "fetched_at": "2026-12-14T08:45:52+00:00"
    },
    {
     "id": "IDY21040",
@@ -1170,7 +1162,7 @@
      "marine"
     ],
     "headline": "IDY21040 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0645UTC 14 December 2026 GALE WARNING 5 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 140600UTC Vigorous westerly flow, easing below 34 knots from 150000UTC. AREA AFFECTED Bounded by 49S080E 49S092E 53S095E 56S080E 49S080E. FORECAST Westerly quarter win",
-    "fetched_at": "2026-12-14T07:45:57+00:00"
+    "fetched_at": "2026-12-14T08:45:53+00:00"
    },
    {
     "id": "IDY21050",
@@ -1182,7 +1174,7 @@
      "marine"
     ],
     "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0625UTC 14 December 2026 GALE WARNING 6 FOR SOUTHERN AREA SITUATION AT 140600UTC Vigorous clockwise flow developing associated with forecast low 965hPa near 59S155E at 141200UTC, 963hPa near 59S157E at 141800UTC, 964hPa near 59S158E at 150000UTC, and ",
-    "fetched_at": "2026-12-14T07:45:58+00:00"
+    "fetched_at": "2026-12-14T08:45:54+00:00"
    },
    {
     "id": "IDY28000",
@@ -1191,7 +1183,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:19 pm EDT Monday on 14 December 2026 Heat troughs extend over parts of inland central Western Australia and the Northern Territory, extending off the central New South Wales coast. Thunderstorms and associated mid to high level cloud is seen through the tropics and i",
-    "fetched_at": "2026-12-14T07:45:58+00:00"
+    "fetched_at": "2026-12-14T08:45:54+00:00"
    }
   ]
  },
@@ -1260,32 +1252,12 @@
  "humanitarian_watch": {
   "famine": [
    {
-    "title": "Treating malnutrition, one child at a time in central Haiti",
-    "pubDate": "Sun, 13 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
     "title": "oPt: For Palestinians in Israeli Custody - We Are a Lifeline [EN/AR/HE]",
     "pubDate": "Mon, 14 Dec 2026 04:43:03 +0000",
     "source": "ReliefWeb"
    }
   ],
   "conflict": [
-   {
-    "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
    {
     "title": "World: The enduring toll of improvised explosive devices: a decade of civilian harm",
     "pubDate": "Mon, 14 Dec 2026 06:33:53 +0000",

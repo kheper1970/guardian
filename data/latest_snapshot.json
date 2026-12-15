@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-15T11:45:01.303940+00:00",
+ "collected_utc": "2026-12-15T12:45:01.090171+00:00",
  "earthquakes": [
   {
    "mag": 4.8,
@@ -100,12 +100,12 @@
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2026-12-15T06:00:00",
-   "Kp": 3.33,
-   "a_running": 18,
+   "time_tag": "2026-12-15T09:00:00",
+   "Kp": 3.67,
+   "a_running": 22,
    "station_count": 8
   },
-  "kp_max_24h": 3.33,
+  "kp_max_24h": 3.67,
   "alerts_recent": [
    {
     "id": "K04W",
@@ -537,7 +537,7 @@
     "categories": [
      "Severe Storms"
     ],
-    "date": "2026-12-14T18:00:00Z",
+    "date": "2026-12-15T06:00:00Z",
     "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088"
    },
    {
@@ -733,7 +733,15 @@
  "australia": {
   "abc_news": [
    {
-    "title": "Australians hospitalised after IV 'wellness' infusions, prompting investigation",
+    "title": "Australia cannot defend itself without US help, Lowy report warns",
+    "pubDate": "Tue, 15 Dec 2026 12:29:18 +0000"
+   },
+   {
+    "title": "Tech giants still failing to detect child sexual abuse material",
+    "pubDate": "Tue, 15 Dec 2026 11:49:22 +0000"
+   },
+   {
+    "title": "Six Australians hospitalised after receiving IV 'wellness' infusions",
     "pubDate": "Tue, 15 Dec 2026 11:22:03 +0000"
    },
    {
@@ -763,14 +771,6 @@
    {
     "title": "Refusal to cooperate stalls probe into trouble-plagued City of Perth",
     "pubDate": "Tue, 15 Dec 2026 08:04:14 +0000"
-   },
-   {
-    "title": "Big Build program a 'pot of honey' for bikie gangs, expert says",
-    "pubDate": "Tue, 15 Dec 2026 07:30:24 +0000"
-   },
-   {
-    "title": "Aussies warned about giving pets alcohol after Pauline Hanson reindeer 'stunt'",
-    "pubDate": "Tue, 15 Dec 2026 07:27:09 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -843,15 +843,15 @@
     "category": "Advice"
    },
    {
+    "title": "Gordon St, Port Macquarie",
+    "category": "Advice"
+   },
+   {
     "title": "JAKES WAY, WILTON",
     "category": "Advice"
    },
    {
     "title": "Kemps Creek",
-    "category": "Advice"
-   },
-   {
-    "title": "LACHLAN VALLEY WAY, KIACATOO",
     "category": "Advice"
    }
   ],
@@ -895,16 +895,16 @@
     "pubDate": "Mon, 14 Dec 2026 18:52:41 GMT"
    },
    {
-    "title": "STORM CARNAGE: Power cuts, flash flooding and traffic chaos hits Sydney - News.com.au",
-    "pubDate": "Tue, 15 Dec 2026 09:22:30 GMT"
-   },
-   {
     "title": "'You Light It. You Own It.' The stern bushfire warning to Victorians - Country Fire Authority | CFA",
     "pubDate": "Tue, 15 Dec 2026 01:18:29 GMT"
    },
    {
     "title": "Should Australians stock up on food and water because of cyber attacks? What officials advise - Nacionale",
     "pubDate": "Tue, 15 Dec 2026 05:03:28 GMT"
+   },
+   {
+    "title": "Aussie dollar under fire over woeful government policies - The Daily Telegraph",
+    "pubDate": "Tue, 15 Dec 2026 09:07:28 GMT"
    },
    {
     "title": "The final warning: Experts sound alarm over \u2018unregulated\u2019 AI\u2019s potentially deadly future - News24",
@@ -925,8 +925,8 @@
     "pubDate": "Tue, 15 Dec 2026 11:32:34 GMT"
    },
    {
-    "title": "Legal Aid NSW, NSW Police website latest victims of cyber attacks - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Tue, 15 Dec 2026 07:59:23 GMT"
+    "title": "Australia cannot defend itself without US help, Lowy report warns - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Tue, 15 Dec 2026 12:29:18 GMT"
    },
    {
     "title": "Announcing Prisma AIRS in Australia \u2013 AI Security for the Agentic Enterprise - Palo Alto Networks",
@@ -941,8 +941,8 @@
     "pubDate": "Tue, 15 Dec 2026 00:47:52 GMT"
    },
    {
-    "title": "Visit to Timor-Leste - Australian Minister for Foreign Affairs",
-    "pubDate": "Mon, 14 Dec 2026 20:58:46 GMT"
+    "title": "Cyber attacks are sweeping the world. Australia has a problem of its own - SBS",
+    "pubDate": "Tue, 15 Dec 2026 06:07:28 GMT"
    },
    {
     "title": "Cyber attacks in Australia: What to do today, and how to keep operating - Pitcher Partners",
@@ -983,7 +983,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-15T11:45:59+00:00",
+  "generated": "2026-12-15T12:45:52+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 8,
   "errors": 0,
@@ -997,7 +997,7 @@
      "fire"
     ],
     "headline": "IDN22000 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Southern Slopes fire weather district. Issued at 4:35 am EDT on Tuesday 15 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au and www.bom.gov.au. - Call 000 (T",
-    "fetched_at": "2026-12-15T11:45:54+00:00"
+    "fetched_at": "2026-12-15T12:45:47+00:00"
    },
    {
     "id": "IDN36632",
@@ -1008,7 +1008,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:48 pm Australian Eastern Daylight Time on Tuesday 15 December 2026 Flood Warning Number: 13 MINOR FLOODING IS NO LONGER OCCURRING AT WILLARA CROSSING AND WANAARING The Paroo River at Willara Crossing has fallen below the minor flood level following a mino",
-    "fetched_at": "2026-12-15T11:45:55+00:00"
+    "fetched_at": "2026-12-15T12:45:48+00:00"
    },
    {
     "id": "IDT20100",
@@ -1020,7 +1020,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Tuesday 15 December 2026 for the period until midnight EDT Wednesday 16 December 2026. Wind Warnings for Wednesday 16 December Strong Wind Warning for the following areas: Upper East Coast and Lower East Coast The next marine wind warning summary will be issued by 4:00 a",
-    "fetched_at": "2026-12-15T11:45:55+00:00"
+    "fetched_at": "2026-12-15T12:45:48+00:00"
    },
    {
     "id": "IDW20100",
@@ -1032,7 +1032,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Tuesday 15 December 2026 for the period until midnight WST Wednesday 16 December 2026. Wind Warnings for Tuesday 15 December Strong Wind Warning for the following areas: Perth Local Waters, Gascoyne Coast and Geraldton Coast Cancellation for the ",
-    "fetched_at": "2026-12-15T11:45:56+00:00"
+    "fetched_at": "2026-12-15T12:45:49+00:00"
    },
    {
     "id": "IDY21050",
@@ -1044,7 +1044,7 @@
      "marine"
     ],
     "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1136UTC 15 December 2026 GALE WARNING 6 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 151200UTC Vigorous southwesterly flow. AREA AFFECTED Bounded by 51S160E 58S160E 57S149E 50S152E 49S160E 51S160E. FORECAST Southwesterly quarter winds 30/40 knots ",
-    "fetched_at": "2026-12-15T11:45:57+00:00"
+    "fetched_at": "2026-12-15T12:45:50+00:00"
    },
    {
     "id": "IDY21060",
@@ -1056,7 +1056,7 @@
      "marine"
     ],
     "headline": "IDY21060 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1135UTC 15 December 2026 GALE WARNING 7 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 151200UTC Vigorous flow developing associated with a cold front near 40S077E 49S083E 51S082E to low 970hPa forecast west of area near 52S077E at 151800UTC, then near 4",
-    "fetched_at": "2026-12-15T11:45:57+00:00"
+    "fetched_at": "2026-12-15T12:45:50+00:00"
    },
    {
     "id": "IDY21070",
@@ -1068,7 +1068,7 @@
      "marine"
     ],
     "headline": "IDY21070 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1133UTC 15 December 2026 GALE WARNING 8 FOR SOUTHERN AREA SITUATION AT 151200UTC Forecast developing vigorous flow associated with low 973hPa near 56S128E from 160600UTC, and low 973hPa near 57S134E at 161200UTC. AREA AFFECTED Bounded by 52S125E 51S13",
-    "fetched_at": "2026-12-15T11:45:58+00:00"
+    "fetched_at": "2026-12-15T12:45:51+00:00"
    },
    {
     "id": "IDY28000",
@@ -1077,7 +1077,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:13 pm EDT Tuesday on 15 December 2026 A heat trough extends over parts of the Gascoyne and Pilbara regions of Western Australia. Another trough is also present over South Australia, the Northern Territory, and through inland parts of New South Wales. These trough are",
-    "fetched_at": "2026-12-15T11:45:58+00:00"
+    "fetched_at": "2026-12-15T12:45:51+00:00"
    }
   ]
  },

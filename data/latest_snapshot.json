@@ -1,6 +1,14 @@
 {
- "collected_utc": "2026-12-15T01:45:01.990983+00:00",
+ "collected_utc": "2026-12-15T02:45:01.575232+00:00",
  "earthquakes": [
+  {
+   "mag": 4.7,
+   "place": "161 km ESE of Taira, Japan",
+   "time": 1797301199892,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693",
+   "type": "earthquake"
+  },
   {
    "mag": 4.6,
    "place": "271 km ESE of Attu Station, Alaska",
@@ -111,14 +119,6 @@
    "time": 1797217677988,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62v",
-   "type": "earthquake"
-  },
-  {
-   "mag": 5.2,
-   "place": "77 km ENE of Hihifo, Tonga",
-   "time": 1797214163581,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
    "type": "earthquake"
   }
  ],
@@ -469,13 +469,88 @@
    }
   ],
   "report_week": "3 December-9 December 2026",
-  "snapshot_utc": "2026-12-12T01:50:56+00:00",
+  "snapshot_utc": "2026-12-14T00:40:58+00:00",
   "count": 21,
   "new_activity_count": 1
  },
  "reliefweb": {
-  "error": "TimeoutError: The read operation timed out",
-  "trace": "1\")\n               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/socket.py\", line 725, in readinto\n    return self._sock.recv_into(b)\n           ~~~~~~~~~~~~~~~~~~~~^^^\n  File \"/usr/lib/python3.14/ssl.py\", line 1304, in recv_into\n    return self.read(nbytes, buffer)\n           ~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/ssl.py\", line 1138, in read\n    return self._sslobj.read(len, buffer)\n           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTimeoutError: The read operation timed out\n"
+  "disasters": [
+   {
+    "title": "Iraq: Flash Floods - Nov 2026",
+    "pubDate": "Sat, 07 Nov 2026 00:00:00 +0000",
+    "link": "https://reliefweb.int/disaster/ff-2026-000206-irq"
+   },
+   {
+    "title": "Argentina: Floods - Nov 2026",
+    "pubDate": "Tue, 03 Nov 2026 00:00:00 +0000",
+    "link": "https://reliefweb.int/disaster/fl-2026-000212-arg"
+   },
+   {
+    "title": "Bolivia: Drought - Oct 2026",
+    "pubDate": "Sat, 31 Oct 2026 00:00:00 +0000",
+    "link": "https://reliefweb.int/disaster/dr-2026-000209-bol"
+   },
+   {
+    "title": "Haiti: Floods - Oct 2026",
+    "pubDate": "Sat, 24 Oct 2026 00:00:00 +0000",
+    "link": "https://reliefweb.int/disaster/fl-2026-000201-hti"
+   },
+   {
+    "title": "Congo: Floods - Oct 2026",
+    "pubDate": "Fri, 09 Oct 2026 00:00:00 +0000",
+    "link": "https://reliefweb.int/disaster/fl-2026-000196-cog"
+   },
+   {
+    "title": "Panama: Earthquake - Oct 2026",
+    "pubDate": "Fri, 09 Oct 2026 00:00:00 +0000",
+    "link": "https://reliefweb.int/disaster/eq-2026-000188-pan"
+   },
+   {
+    "title": "Pacific: Drought - Sep 2026",
+    "pubDate": "Mon, 14 Sep 2026 00:00:00 +0000",
+    "link": "https://reliefweb.int/disaster/dr-2026-000211-fji"
+   },
+   {
+    "title": "Indonesia: Drought - Sep 2026",
+    "pubDate": "Tue, 08 Sep 2026 00:00:00 +0000",
+    "link": "https://reliefweb.int/disaster/dr-2026-000178-idn"
+   },
+   {
+    "title": "Bangladesh: Dengue Outbreak - Sep 2026",
+    "pubDate": "Tue, 01 Sep 2026 00:00:00 +0000",
+    "link": "https://reliefweb.int/disaster/ep-2026-000174-bgd"
+   },
+   {
+    "title": "Niger: Floods - Sep 2026",
+    "pubDate": "Tue, 01 Sep 2026 00:00:00 +0000",
+    "link": "https://reliefweb.int/disaster/fl-2026-000181-ner"
+   },
+   {
+    "title": "Ecuador: Floods - Aug 2026",
+    "pubDate": "Sat, 29 Aug 2026 00:00:00 +0000",
+    "link": "https://reliefweb.int/disaster/fl-2026-000193-ecu"
+   },
+   {
+    "title": "Philippines: Floods - Aug 2026",
+    "pubDate": "Sat, 29 Aug 2026 00:00:00 +0000",
+    "link": "https://reliefweb.int/disaster/fl-2026-000169-phl"
+   },
+   {
+    "title": "Nepal: Flash Floods - Aug 2026",
+    "pubDate": "Wed, 26 Aug 2026 00:00:00 +0000",
+    "link": "https://reliefweb.int/disaster/ff-2026-000162-npl"
+   },
+   {
+    "title": "Liberia: Floods - Aug 2026",
+    "pubDate": "Mon, 24 Aug 2026 00:00:00 +0000",
+    "link": "https://reliefweb.int/disaster/fl-2026-000175-lbr"
+   },
+   {
+    "title": "Indonesia: Earthquake - Aug 2026",
+    "pubDate": "Sat, 15 Aug 2026 00:00:00 +0000",
+    "link": "https://reliefweb.int/disaster/eq-2026-000150-idn"
+   }
+  ]
  },
  "nhc_storms": [],
  "eonet": {
@@ -629,6 +704,10 @@
    "pubDate": "Fri, 04 Dec 2026 11:17:11 GMT"
   },
   {
+   "title": "Ukraine: Russia-Ukraine War and Nuclear Energy - World Nuclear Association",
+   "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT"
+  },
+  {
    "title": "IAEA Convenes National Nuclear Emergency Competent Authorities as Early Notification and Assistance Conventions Mark 40 Years - International Atomic Energy Agency",
    "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT"
   },
@@ -647,10 +726,6 @@
   {
    "title": "IAEA\u2019s Grossi Says Iran Nuclear Plant Strike Risks Crossing \u2018Reddest Line\u2019 - NucNet",
    "pubDate": "Thu, 19 Mar 2026 07:00:00 GMT"
-  },
-  {
-   "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
-   "pubDate": "Fri, 10 Jul 2026 12:44:51 GMT"
   }
  ],
  "famine_news": [
@@ -690,7 +765,35 @@
  "australia": {
   "abc_news": [
    {
-    "title": "Super Rugby Women get marquee double-header with Wallabies Test in Sydney",
+    "title": "Farmers recovering from drought donate $100k of hay to struggling producers",
+    "pubDate": "Tue, 15 Dec 2026 02:32:34 +0000"
+   },
+   {
+    "title": "Entire police force in rural US town resigns after 70yo tasered three times",
+    "pubDate": "Tue, 15 Dec 2026 02:15:08 +0000"
+   },
+   {
+    "title": "Victorian election results show Labor perilously close to winning no seats",
+    "pubDate": "Tue, 15 Dec 2026 02:13:23 +0000"
+   },
+   {
+    "title": "Alan Jones trial shown 'sexually suggestive' texts sent by accuser",
+    "pubDate": "Tue, 15 Dec 2026 02:05:21 +0000"
+   },
+   {
+    "title": "The mental load of making Christmas magical each year",
+    "pubDate": "Tue, 15 Dec 2026 02:01:18 +0000"
+   },
+   {
+    "title": "Child seriously injured at Wollongong preschool",
+    "pubDate": "Tue, 15 Dec 2026 01:54:03 +0000"
+   },
+   {
+    "title": "SA government to ask Google to delete negative reviews of tree removalist",
+    "pubDate": "Tue, 15 Dec 2026 01:44:49 +0000"
+   },
+   {
+    "title": "Super Rugby Women get marquee double-header with Wallabies Test",
     "pubDate": "Tue, 15 Dec 2026 01:37:27 +0000"
    },
    {
@@ -700,34 +803,6 @@
    {
     "title": "Sacked 36ers coach defends team relationship amid 'disconnect' claim",
     "pubDate": "Tue, 15 Dec 2026 00:00:00 +0000"
-   },
-   {
-    "title": "Apprentice bakers and butchers face wage subsidy cuts",
-    "pubDate": "Mon, 14 Dec 2026 23:50:53 +0000"
-   },
-   {
-    "title": "Man charged after allegedly biting and spitting at SA Police officers",
-    "pubDate": "Mon, 14 Dec 2026 23:47:26 +0000"
-   },
-   {
-    "title": "Country town trucks in drinking water as restrictions escalate",
-    "pubDate": "Mon, 14 Dec 2026 23:39:50 +0000"
-   },
-   {
-    "title": "Horner may want Ferrari's top job but unlikely to get it, says former F1 boss",
-    "pubDate": "Mon, 14 Dec 2026 23:20:19 +0000"
-   },
-   {
-    "title": "Retailers laud new anti-shoplifting unit in nation's 'retail crime capital'",
-    "pubDate": "Mon, 14 Dec 2026 22:35:24 +0000"
-   },
-   {
-    "title": "Mitch Marsh signs huge T20 contract worth reported $13m in Pakistan",
-    "pubDate": "Mon, 14 Dec 2026 22:24:24 +0000"
-   },
-   {
-    "title": "Live: PM meets Donald Trump at G20 meeting in Florida",
-    "pubDate": "Mon, 14 Dec 2026 22:16:20 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -800,15 +875,15 @@
     "category": "Advice"
    },
    {
-    "title": "HOWES TRAIL, HOWES VALLEY",
-    "category": "Advice"
-   },
-   {
     "title": "JAKES WAY, WILTON",
     "category": "Advice"
    },
    {
     "title": "KANANGRA VALE RD, WALCHA",
+    "category": "Advice"
+   },
+   {
+    "title": "Kemps Creek",
     "category": "Advice"
    }
   ],
@@ -853,23 +928,23 @@
    },
    {
     "title": "Aussie dollar under fire over woeful government policies - The Australian",
-    "pubDate": "Tue, 15 Dec 2026 00:19:37 GMT"
-   },
-   {
-    "title": "Six homes saved after fire tears through Wilton, police reveal cause - Illawarra Mercury",
-    "pubDate": "Mon, 14 Dec 2026 12:13:54 GMT"
+    "pubDate": "Tue, 15 Dec 2026 00:51:38 GMT"
    },
    {
     "title": "DAB+ advances in Southeast Asia - RadioInfo Australia",
     "pubDate": "Mon, 14 Dec 2026 21:53:14 GMT"
    },
    {
+    "title": "Six homes saved after fire tears through Wilton, police reveal cause - Illawarra Mercury",
+    "pubDate": "Mon, 14 Dec 2026 12:13:54 GMT"
+   },
+   {
     "title": "50C days in Australian capital cities \u2018cannot be ruled out\u2019 - Starts at 60",
     "pubDate": "Mon, 14 Dec 2026 19:49:19 GMT"
    },
    {
-    "title": "New Sites Added To Victoria\u2019s Flood Warning Service - The National Tribune",
-    "pubDate": "Mon, 14 Dec 2026 04:08:28 GMT"
+    "title": "Indoor Air Quality Alert: Florida and Southeast USA Flooding - IQAir",
+    "pubDate": "Mon, 14 Dec 2026 11:12:55 GMT"
    }
   ],
   "au_security_news": [
@@ -890,20 +965,20 @@
     "pubDate": "Mon, 14 Dec 2026 22:30:07 GMT"
    },
    {
+    "title": "Charting India-Australia critical minerals partnership - Institute for Energy Economics and Financial Analysis (IEEFA)",
+    "pubDate": "Tue, 15 Dec 2026 01:58:28 GMT"
+   },
+   {
     "title": "Australia and Europe should compare notes on how Chinese investment adapts - East Asia Forum",
     "pubDate": "Mon, 14 Dec 2026 23:00:00 GMT"
    },
    {
-    "title": "Prepared citizens are the best defence against cyber-attacks on society - The Strategist | ASPI's analysis and commentary site",
-    "pubDate": "Mon, 14 Dec 2026 19:03:32 GMT"
+    "title": "South Korea getting SSNs is good for Australia - The Strategist | ASPI's analysis and commentary site",
+    "pubDate": "Tue, 15 Dec 2026 01:37:54 GMT"
    },
    {
-    "title": "Talk is cheap. Australia needs more action from its PM over AI dangers - PS News",
-    "pubDate": "Mon, 14 Dec 2026 22:41:02 GMT"
-   },
-   {
-    "title": "Sandpapergate and a quiet defence law: Australia's movers and shakers on the stories overcooked and overlooked - Crikey",
-    "pubDate": "Tue, 15 Dec 2026 01:12:59 GMT"
+    "title": "Westpac Intensifies Cyber Security as Australia Faces Attacks - Bloomberg",
+    "pubDate": "Tue, 15 Dec 2026 02:12:00 GMT"
    }
   ],
   "au_health_news": [
@@ -940,7 +1015,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-15T01:46:14+00:00",
+  "generated": "2026-12-15T02:45:51+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 8,
   "errors": 0,
@@ -954,7 +1029,7 @@
      "fire"
     ],
     "headline": "IDN22000 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Southern Slopes fire weather district. Issued at 4:35 am EDT on Tuesday 15 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au and www.bom.gov.au. - Call 000 (T",
-    "fetched_at": "2026-12-15T01:46:09+00:00"
+    "fetched_at": "2026-12-15T02:45:46+00:00"
    },
    {
     "id": "IDN36632",
@@ -965,7 +1040,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Minor Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 3:08 pm Australian Eastern Daylight Time on Monday 14 December 2026 Flood Warning Number: 12 Reissued to include the latest available data for Wanaaring MINOR FLOODING OCCURRING AT WILLARA CROSSING MINOR FLOODING OCCURRING AT WANAARING Minor flooding contin",
-    "fetched_at": "2026-12-15T01:46:10+00:00"
+    "fetched_at": "2026-12-15T02:45:47+00:00"
    },
    {
     "id": "IDT20100",
@@ -977,7 +1052,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:00 am EDT on Tuesday 15 December 2026 for the period until midnight EDT Wednesday 16 December 2026. Wind Warnings for Tuesday 15 December Cancellation for the following area: South East Coast Wind Warnings for Wednesday 16 December Strong Wind Warning for the following area: ",
-    "fetched_at": "2026-12-15T01:46:10+00:00"
+    "fetched_at": "2026-12-15T02:45:48+00:00"
    },
    {
     "id": "IDW20100",
@@ -989,7 +1064,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 8:49 am WST on Tuesday 15 December 2026 for the period until midnight WST Wednesday 16 December 2026. Wind Warnings for Tuesday 15 December Strong Wind Warning for the following areas: Perth Local Waters, Ningaloo Coast, Gascoyne Coast and Geraldton Coast Wind Warnings",
-    "fetched_at": "2026-12-15T01:46:11+00:00"
+    "fetched_at": "2026-12-15T02:45:48+00:00"
    },
    {
     "id": "IDY21040",
@@ -1001,7 +1076,7 @@
      "marine"
     ],
     "headline": "IDY21040 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1927UTC 14 December 2026 FINAL GALE WARNING 5 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 141800UTC Vigorous westerly flow easing. AREA AFFECTED Bounded by 50S086E 48S094E 52S096E 55S092E 55S082E 50S086E. FORECAST Westerly quarter winds 30/40 knots, e",
-    "fetched_at": "2026-12-15T01:46:12+00:00"
+    "fetched_at": "2026-12-15T02:45:49+00:00"
    },
    {
     "id": "IDY21050",
@@ -1013,7 +1088,7 @@
      "marine"
     ],
     "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2355UTC 14 December 2026 GALE WARNING 6 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 150000UTC Vigorous westerly flow. AREA AFFECTED Bounded by 51S160E 59S160E 60S145E 51S148E 49S160E 51S160E. FORECAST Westerly quarter winds 30/40 knots throughout",
-    "fetched_at": "2026-12-15T01:46:12+00:00"
+    "fetched_at": "2026-12-15T02:45:49+00:00"
    },
    {
     "id": "IDY21060",
@@ -1025,7 +1100,7 @@
      "marine"
     ],
     "headline": "IDY21060 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2355UTC 14 December 2026 GALE WARNING 7 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 150000UTC Vigorous flow developing associated with a cold front near 40S077E 49S083E 51S082E to low 970hPa forecast west of area near 52S077E at 151800UTC, then near 4",
-    "fetched_at": "2026-12-15T01:46:13+00:00"
+    "fetched_at": "2026-12-15T02:45:50+00:00"
    },
    {
     "id": "IDY28000",
@@ -1034,7 +1109,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 12:37 pm EDT Tuesday on 15 December 2026 A heat trough extends over parts of the Gascoyne and Pilbara regions of Western Australia. Another trough is also present over South Australia, the Northern Territory, and through inland parts of New South Wales. These trough ar",
-    "fetched_at": "2026-12-15T01:46:13+00:00"
+    "fetched_at": "2026-12-15T02:45:50+00:00"
    }
   ]
  },
@@ -1118,6 +1193,16 @@
     "source": "UN News"
    },
    {
+    "title": "Haiti: Ha\u00efti - Mise \u00e0 jour des messages cl\u00e9s : L\u2019ins\u00e9curit\u00e9 alimentaire aigu\u00eb persiste malgr\u00e9 des am\u00e9liorations s\u00e9curitaires, Novembre 2026 - Mai 2027",
+    "pubDate": "Tue, 15 Dec 2026 01:52:41 +0000",
+    "source": "ReliefWeb"
+   },
+   {
+    "title": "Measuring the value of using social protection for emergency response: Case study of the \"Lisha Jamii\" drought response in Kenya (2025)",
+    "pubDate": "Mon, 14 Dec 2026 15:33:18 +0000",
+    "source": "ReliefWeb"
+   },
+   {
     "title": "WFP Afghanistan Country Brief, December 2026",
     "pubDate": "Mon, 14 Dec 2026 14:28:21 +0000",
     "source": "ReliefWeb"
@@ -1126,16 +1211,6 @@
     "title": "Haiti: Ha\u00efti : R\u00e9ponse \u00e0 l'\u00e9chelle nationale \u2013 Rapport de situation n\u00b0 4 (au 31 octobre 2026)",
     "pubDate": "Mon, 14 Dec 2026 14:23:00 +0000",
     "source": "ReliefWeb"
-   },
-   {
-    "title": "UNICEF Yemen Humanitarian Situation Update No.3 (Escalation of Conflict in Yemen), 3 December 2026",
-    "pubDate": "Mon, 14 Dec 2026 13:20:30 +0000",
-    "source": "ReliefWeb"
-   },
-   {
-    "title": "UNICEF South Sudan Humanitarian Situation Report No. 9, 1-31 October 2026",
-    "pubDate": "Mon, 14 Dec 2026 13:13:47 +0000",
-    "source": "ReliefWeb"
    }
   ],
   "conflict": [
@@ -1143,6 +1218,11 @@
     "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
     "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
     "source": "UN News"
+   },
+   {
+    "title": "Afghanistan Complex Emergency - DREF Operational Update #2 (MDRAF020)",
+    "pubDate": "Tue, 15 Dec 2026 01:56:44 +0000",
+    "source": "ReliefWeb"
    },
    {
     "title": "World: Childhood in the Shadow of Violence: The struggle to grow up safely in Latin America and the Caribbean",
@@ -1157,6 +1237,11 @@
    {
     "title": "oPt: Remarks Delivered at the Second 2026 CSO Consultations convened by the Committee on the Exercise of the Inalienable Rights of the Palestinian People",
     "pubDate": "Mon, 14 Dec 2026 18:33:07 +0000",
+    "source": "ReliefWeb"
+   },
+   {
+    "title": "World: UNICEF Executive Director Catherine Russell remarks at the United Nations Security Council Briefing on the Humanitarian Situation in Ukraine (14 December 2026)",
+    "pubDate": "Mon, 14 Dec 2026 16:33:09 +0000",
     "source": "ReliefWeb"
    },
    {

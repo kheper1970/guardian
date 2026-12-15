@@ -1,21 +1,9 @@
 {
- "generated": "2026-12-15T10:45:55+00:00",
+ "generated": "2026-12-15T11:45:59+00:00",
  "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
  "count": 8,
  "errors": 0,
  "warnings": [
-  {
-   "id": "IDN21033",
-   "title": "Cancellation of Severe Thunderstorm Warning",
-   "issued": "",
-   "severity": "info",
-   "ptype": [
-    "flood",
-    "severe_thunderstorm"
-   ],
-   "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Hunter and Metropolitan Forecast Districts. Issued at 5:28 pm Tuesday, 15 December 2026. This warning is now cancelled. 47.8 mm of rainfall recorded at Bankstown Airport in the 1 hour to 4:33 pm. 92 km/h wind gust recorded at Bankstown Airport at 3:53 ",
-   "fetched_at": "2026-12-15T10:45:48+00:00"
-  },
   {
    "id": "IDN22000",
    "title": "New South Wales",
@@ -25,7 +13,7 @@
     "fire"
    ],
    "headline": "IDN22000 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Southern Slopes fire weather district. Issued at 4:35 am EDT on Tuesday 15 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au and www.bom.gov.au. - Call 000 (T",
-   "fetched_at": "2026-12-15T10:45:49+00:00"
+   "fetched_at": "2026-12-15T11:45:54+00:00"
   },
   {
    "id": "IDN36632",
@@ -36,19 +24,19 @@
     "flood"
    ],
    "headline": "IDN36632 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:48 pm Australian Eastern Daylight Time on Tuesday 15 December 2026 Flood Warning Number: 13 MINOR FLOODING IS NO LONGER OCCURRING AT WILLARA CROSSING AND WANAARING The Paroo River at Willara Crossing has fallen below the minor flood level following a mino",
-   "fetched_at": "2026-12-15T10:45:49+00:00"
+   "fetched_at": "2026-12-15T11:45:55+00:00"
   },
   {
    "id": "IDT20100",
-   "title": "Updated Marine Wind Warning Summary for Tasmania",
+   "title": "for the period until midnight EDT Wednesday 16 December 2026.",
    "issued": "",
    "severity": "low",
    "ptype": [
     "wind",
     "marine"
    ],
-   "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Tuesday 15 December 2026 for the period until midnight EDT Wednesday 16 December 2026. Wind Warnings for Wednesday 16 December Strong Wind Warning for the following areas: Upper East Coast and Lower East Coast The next marine wind warning summary will be issued by",
-   "fetched_at": "2026-12-15T10:45:50+00:00"
+   "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Tuesday 15 December 2026 for the period until midnight EDT Wednesday 16 December 2026. Wind Warnings for Wednesday 16 December Strong Wind Warning for the following areas: Upper East Coast and Lower East Coast The next marine wind warning summary will be issued by 4:00 a",
+   "fetched_at": "2026-12-15T11:45:55+00:00"
   },
   {
    "id": "IDW20100",
@@ -59,8 +47,8 @@
     "wind",
     "marine"
    ],
-   "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 1:01 pm WST on Tuesday 15 December 2026 for the period until midnight WST Wednesday 16 December 2026. Wind Warnings for Tuesday 15 December Strong Wind Warning for the following areas: Perth Local Waters, Ningaloo Coast, Gascoyne Coast and Geraldton Coast Wind ",
-   "fetched_at": "2026-12-15T10:45:50+00:00"
+   "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Tuesday 15 December 2026 for the period until midnight WST Wednesday 16 December 2026. Wind Warnings for Tuesday 15 December Strong Wind Warning for the following areas: Perth Local Waters, Gascoyne Coast and Geraldton Coast Cancellation for the ",
+   "fetched_at": "2026-12-15T11:45:56+00:00"
   },
   {
    "id": "IDY21050",
@@ -71,8 +59,8 @@
     "wind",
     "marine"
    ],
-   "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1027UTC 15 December 2026 GALE WARNING 6 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 151200UTC Vigorous southwesterly flow. AREA AFFECTED Bounded by 51S160E 58S160E 57S149E 50S152E 49S160E 51S160E. FORECAST Southwesterly quarter winds 30/40 knots ",
-   "fetched_at": "2026-12-15T10:45:52+00:00"
+   "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1136UTC 15 December 2026 GALE WARNING 6 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 151200UTC Vigorous southwesterly flow. AREA AFFECTED Bounded by 51S160E 58S160E 57S149E 50S152E 49S160E 51S160E. FORECAST Southwesterly quarter winds 30/40 knots ",
+   "fetched_at": "2026-12-15T11:45:57+00:00"
   },
   {
    "id": "IDY21060",
@@ -83,8 +71,20 @@
     "wind",
     "marine"
    ],
-   "headline": "IDY21060 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0554UTC 15 December 2026 GALE WARNING 7 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 150600UTC Vigorous flow developing associated with a cold front near 40S077E 49S083E 51S082E to low 970hPa forecast west of area near 52S077E at 151800UTC, then near 4",
-   "fetched_at": "2026-12-15T10:45:53+00:00"
+   "headline": "IDY21060 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1135UTC 15 December 2026 GALE WARNING 7 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 151200UTC Vigorous flow developing associated with a cold front near 40S077E 49S083E 51S082E to low 970hPa forecast west of area near 52S077E at 151800UTC, then near 4",
+   "fetched_at": "2026-12-15T11:45:57+00:00"
+  },
+  {
+   "id": "IDY21070",
+   "title": "High Seas Weather Warning for METAREA 10",
+   "issued": "",
+   "severity": "medium",
+   "ptype": [
+    "wind",
+    "marine"
+   ],
+   "headline": "IDY21070 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1133UTC 15 December 2026 GALE WARNING 8 FOR SOUTHERN AREA SITUATION AT 151200UTC Forecast developing vigorous flow associated with low 973hPa near 56S128E from 160600UTC, and low 973hPa near 57S134E at 161200UTC. AREA AFFECTED Bounded by 52S125E 51S13",
+   "fetched_at": "2026-12-15T11:45:58+00:00"
   },
   {
    "id": "IDY28000",
@@ -93,7 +93,7 @@
    "severity": "low",
    "ptype": [],
    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:13 pm EDT Tuesday on 15 December 2026 A heat trough extends over parts of the Gascoyne and Pilbara regions of Western Australia. Another trough is also present over South Australia, the Northern Territory, and through inland parts of New South Wales. These trough are",
-   "fetched_at": "2026-12-15T10:45:54+00:00"
+   "fetched_at": "2026-12-15T11:45:58+00:00"
   }
  ]
 }

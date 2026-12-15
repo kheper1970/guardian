@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-15T10:45:01.152263+00:00",
+ "collected_utc": "2026-12-15T11:45:01.303940+00:00",
  "earthquakes": [
   {
    "mag": 4.8,
@@ -95,14 +95,6 @@
    "time": 1797260004640,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64g",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.6,
-   "place": "31 km NNW of Bima, Indonesia",
-   "time": 1797246405530,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642",
    "type": "earthquake"
   }
  ],
@@ -741,6 +733,10 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Australians hospitalised after IV 'wellness' infusions, prompting investigation",
+    "pubDate": "Tue, 15 Dec 2026 11:22:03 +0000"
+   },
+   {
     "title": "Gis\u00e8le Pelicot 'counting on' Joanne Young to continue fight for justice",
     "pubDate": "Tue, 15 Dec 2026 09:52:34 +0000"
    },
@@ -775,10 +771,6 @@
    {
     "title": "Aussies warned about giving pets alcohol after Pauline Hanson reindeer 'stunt'",
     "pubDate": "Tue, 15 Dec 2026 07:27:09 +0000"
-   },
-   {
-    "title": "Deadly blast in Serbia sends shock waves through Indonesian migrant workforce",
-    "pubDate": "Tue, 15 Dec 2026 07:05:03 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -859,7 +851,7 @@
     "category": "Advice"
    },
    {
-    "title": "KOSCIUSZKO RD, COOTRALANTRA",
+    "title": "LACHLAN VALLEY WAY, KIACATOO",
     "category": "Advice"
    }
   ],
@@ -907,12 +899,12 @@
     "pubDate": "Tue, 15 Dec 2026 09:22:30 GMT"
    },
    {
-    "title": "Should Australians stock up on food and water because of cyber attacks? What officials advise - Nacionale",
-    "pubDate": "Tue, 15 Dec 2026 05:03:28 GMT"
+    "title": "'You Light It. You Own It.' The stern bushfire warning to Victorians - Country Fire Authority | CFA",
+    "pubDate": "Tue, 15 Dec 2026 01:18:29 GMT"
    },
    {
-    "title": "Aussie dollar under fire over woeful government policies - The Daily Telegraph",
-    "pubDate": "Tue, 15 Dec 2026 09:07:28 GMT"
+    "title": "Should Australians stock up on food and water because of cyber attacks? What officials advise - Nacionale",
+    "pubDate": "Tue, 15 Dec 2026 05:03:28 GMT"
    },
    {
     "title": "The final warning: Experts sound alarm over \u2018unregulated\u2019 AI\u2019s potentially deadly future - News24",
@@ -929,6 +921,14 @@
     "pubDate": "Tue, 15 Dec 2026 05:19:21 GMT"
    },
    {
+    "title": "Degrees of autonomy: Australia\u2019s self-reliance within the alliance - Lowy Institute",
+    "pubDate": "Tue, 15 Dec 2026 11:32:34 GMT"
+   },
+   {
+    "title": "Legal Aid NSW, NSW Police website latest victims of cyber attacks - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Tue, 15 Dec 2026 07:59:23 GMT"
+   },
+   {
     "title": "Announcing Prisma AIRS in Australia \u2013 AI Security for the Agentic Enterprise - Palo Alto Networks",
     "pubDate": "Tue, 15 Dec 2026 06:17:39 GMT"
    },
@@ -937,24 +937,16 @@
     "pubDate": "Tue, 15 Dec 2026 06:20:51 GMT"
    },
    {
-    "title": "Graduation a first for Australian submariners - Defence News",
-    "pubDate": "Tue, 15 Dec 2026 05:53:32 GMT"
+    "title": "Shaping Australian capability for 85 years - Defence News",
+    "pubDate": "Tue, 15 Dec 2026 00:47:52 GMT"
    },
    {
-    "title": "Legal Aid NSW, NSW Police website latest victims of cyber attacks - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Tue, 15 Dec 2026 07:59:23 GMT"
-   },
-   {
-    "title": "Cyber attacks are sweeping the world. Australia has a problem of its own - SBS",
-    "pubDate": "Tue, 15 Dec 2026 06:07:28 GMT"
+    "title": "Visit to Timor-Leste - Australian Minister for Foreign Affairs",
+    "pubDate": "Mon, 14 Dec 2026 20:58:46 GMT"
    },
    {
     "title": "Cyber attacks in Australia: What to do today, and how to keep operating - Pitcher Partners",
     "pubDate": "Mon, 14 Dec 2026 20:16:11 GMT"
-   },
-   {
-    "title": "Westpac Intensifies Cyber Security as Australia Faces Attacks - Bloomberg",
-    "pubDate": "Tue, 15 Dec 2026 02:12:00 GMT"
    }
   ],
   "au_health_news": [
@@ -991,23 +983,11 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-15T10:45:55+00:00",
+  "generated": "2026-12-15T11:45:59+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 8,
   "errors": 0,
   "warnings": [
-   {
-    "id": "IDN21033",
-    "title": "Cancellation of Severe Thunderstorm Warning",
-    "issued": "",
-    "severity": "info",
-    "ptype": [
-     "flood",
-     "severe_thunderstorm"
-    ],
-    "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Hunter and Metropolitan Forecast Districts. Issued at 5:28 pm Tuesday, 15 December 2026. This warning is now cancelled. 47.8 mm of rainfall recorded at Bankstown Airport in the 1 hour to 4:33 pm. 92 km/h wind gust recorded at Bankstown Airport at 3:53 ",
-    "fetched_at": "2026-12-15T10:45:48+00:00"
-   },
    {
     "id": "IDN22000",
     "title": "New South Wales",
@@ -1017,7 +997,7 @@
      "fire"
     ],
     "headline": "IDN22000 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Southern Slopes fire weather district. Issued at 4:35 am EDT on Tuesday 15 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au and www.bom.gov.au. - Call 000 (T",
-    "fetched_at": "2026-12-15T10:45:49+00:00"
+    "fetched_at": "2026-12-15T11:45:54+00:00"
    },
    {
     "id": "IDN36632",
@@ -1028,19 +1008,19 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:48 pm Australian Eastern Daylight Time on Tuesday 15 December 2026 Flood Warning Number: 13 MINOR FLOODING IS NO LONGER OCCURRING AT WILLARA CROSSING AND WANAARING The Paroo River at Willara Crossing has fallen below the minor flood level following a mino",
-    "fetched_at": "2026-12-15T10:45:49+00:00"
+    "fetched_at": "2026-12-15T11:45:55+00:00"
    },
    {
     "id": "IDT20100",
-    "title": "Updated Marine Wind Warning Summary for Tasmania",
+    "title": "for the period until midnight EDT Wednesday 16 December 2026.",
     "issued": "",
     "severity": "low",
     "ptype": [
      "wind",
      "marine"
     ],
-    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Tuesday 15 December 2026 for the period until midnight EDT Wednesday 16 December 2026. Wind Warnings for Wednesday 16 December Strong Wind Warning for the following areas: Upper East Coast and Lower East Coast The next marine wind warning summary will be issued by",
-    "fetched_at": "2026-12-15T10:45:50+00:00"
+    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Tuesday 15 December 2026 for the period until midnight EDT Wednesday 16 December 2026. Wind Warnings for Wednesday 16 December Strong Wind Warning for the following areas: Upper East Coast and Lower East Coast The next marine wind warning summary will be issued by 4:00 a",
+    "fetched_at": "2026-12-15T11:45:55+00:00"
    },
    {
     "id": "IDW20100",
@@ -1051,8 +1031,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 1:01 pm WST on Tuesday 15 December 2026 for the period until midnight WST Wednesday 16 December 2026. Wind Warnings for Tuesday 15 December Strong Wind Warning for the following areas: Perth Local Waters, Ningaloo Coast, Gascoyne Coast and Geraldton Coast Wind ",
-    "fetched_at": "2026-12-15T10:45:50+00:00"
+    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Tuesday 15 December 2026 for the period until midnight WST Wednesday 16 December 2026. Wind Warnings for Tuesday 15 December Strong Wind Warning for the following areas: Perth Local Waters, Gascoyne Coast and Geraldton Coast Cancellation for the ",
+    "fetched_at": "2026-12-15T11:45:56+00:00"
    },
    {
     "id": "IDY21050",
@@ -1063,8 +1043,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1027UTC 15 December 2026 GALE WARNING 6 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 151200UTC Vigorous southwesterly flow. AREA AFFECTED Bounded by 51S160E 58S160E 57S149E 50S152E 49S160E 51S160E. FORECAST Southwesterly quarter winds 30/40 knots ",
-    "fetched_at": "2026-12-15T10:45:52+00:00"
+    "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1136UTC 15 December 2026 GALE WARNING 6 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 151200UTC Vigorous southwesterly flow. AREA AFFECTED Bounded by 51S160E 58S160E 57S149E 50S152E 49S160E 51S160E. FORECAST Southwesterly quarter winds 30/40 knots ",
+    "fetched_at": "2026-12-15T11:45:57+00:00"
    },
    {
     "id": "IDY21060",
@@ -1075,8 +1055,20 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21060 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0554UTC 15 December 2026 GALE WARNING 7 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 150600UTC Vigorous flow developing associated with a cold front near 40S077E 49S083E 51S082E to low 970hPa forecast west of area near 52S077E at 151800UTC, then near 4",
-    "fetched_at": "2026-12-15T10:45:53+00:00"
+    "headline": "IDY21060 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1135UTC 15 December 2026 GALE WARNING 7 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 151200UTC Vigorous flow developing associated with a cold front near 40S077E 49S083E 51S082E to low 970hPa forecast west of area near 52S077E at 151800UTC, then near 4",
+    "fetched_at": "2026-12-15T11:45:57+00:00"
+   },
+   {
+    "id": "IDY21070",
+    "title": "High Seas Weather Warning for METAREA 10",
+    "issued": "",
+    "severity": "medium",
+    "ptype": [
+     "wind",
+     "marine"
+    ],
+    "headline": "IDY21070 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1133UTC 15 December 2026 GALE WARNING 8 FOR SOUTHERN AREA SITUATION AT 151200UTC Forecast developing vigorous flow associated with low 973hPa near 56S128E from 160600UTC, and low 973hPa near 57S134E at 161200UTC. AREA AFFECTED Bounded by 52S125E 51S13",
+    "fetched_at": "2026-12-15T11:45:58+00:00"
    },
    {
     "id": "IDY28000",
@@ -1085,31 +1077,74 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:13 pm EDT Tuesday on 15 December 2026 A heat trough extends over parts of the Gascoyne and Pilbara regions of Western Australia. Another trough is also present over South Australia, the Northern Territory, and through inland parts of New South Wales. These trough are",
-    "fetched_at": "2026-12-15T10:45:54+00:00"
+    "fetched_at": "2026-12-15T11:45:58+00:00"
    }
   ]
  },
- "iaea": {
-  "error": "TimeoutError: The read operation timed out",
-  "trace": "1\")\n               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/socket.py\", line 725, in readinto\n    return self._sock.recv_into(b)\n           ~~~~~~~~~~~~~~~~~~~~^^^\n  File \"/usr/lib/python3.14/ssl.py\", line 1304, in recv_into\n    return self.read(nbytes, buffer)\n           ~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/ssl.py\", line 1138, in read\n    return self._sslobj.read(len, buffer)\n           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTimeoutError: The read operation timed out\n"
- },
+ "iaea": [
+  {
+   "title": "IAEA Reviews Fukushima Soil Management Progress",
+   "link": "http://www.iaea.org/newscenter/news/iaea-reviews-fukushima-soil-management-progress",
+   "pubDate": "Tue, 15 Dec 26 09:53:23 +0100"
+  },
+  {
+   "title": "IAEA Partnership with First Lady Melania Trump Initiative   to Advance Nuclear Technology Education for Peaceful Purposes",
+   "link": "http://www.iaea.org/newscenter/pressreleases/iaea-partnership-with-first-lady-melania-trump-initiative-to-advance-nuclear-technology-education-for-peaceful-purposes",
+   "pubDate": "Mon, 14 Dec 26 18:00:51 +0100"
+  },
+  {
+   "title": "IAEA Safety Mission Sees Progress at Hungary\u2019s Paks Nuclear Power Plant, Encourages Continued Improvement",
+   "link": "http://www.iaea.org/newscenter/pressreleases/iaea-safety-mission-sees-progress-at-hungarys-paks-nuclear-power-plant-encourages-continued-improvement",
+   "pubDate": "Mon, 14 Dec 26 15:46:29 +0100"
+  },
+  {
+   "title": "Can Nuclear Science Help Flood-hit Nepal Find Clean Water?",
+   "link": "http://www.iaea.org/newscenter/multimedia/videos/can-nuclear-science-help-flood-hit-nepal-find-clean-water",
+   "pubDate": "Mon, 14 Dec 26 10:04:14 +0100"
+  },
+  {
+   "title": "Lebanon Makes Steady Progress in Cancer Control, Review Finds",
+   "link": "http://www.iaea.org/newscenter/news/lebanon-makes-steady-progress-in-cancer-control-review-finds",
+   "pubDate": "Mon, 14 Dec 26 09:31:00 +0100"
+  },
+  {
+   "title": "Serbia Seeks to Strengthen Radiation Safety for Workers",
+   "link": "http://www.iaea.org/newscenter/news/serbia-seeks-to-strengthen-radiation-safety-for-workers",
+   "pubDate": "Mon, 14 Dec 26 09:00:00 +0100"
+  },
+  {
+   "title": "Japan\u2019s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
+   "link": "http://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
+   "pubDate": "Fri, 11 Dec 26 16:50:00 +0100"
+  },
+  {
+   "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
+   "link": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
+   "pubDate": "Fri, 11 Dec 26 16:30:00 +0100"
+  },
+  {
+   "title": "IAEA Mission to Indonesia Finds Sustained Commitment to Strengthening Nuclear Security",
+   "link": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-security",
+   "pubDate": "Fri, 11 Dec 26 13:19:43 +0100"
+  },
+  {
+   "title": "Testing Jamaica\u2019s Bridges After Hurricane Melissa",
+   "link": "http://www.iaea.org/newscenter/news/testing-jamaicas-bridges-after-hurricane-melissa",
+   "pubDate": "Fri, 11 Dec 26 09:21:46 +0100"
+  },
+  {
+   "title": "Testing Jamaica\u2019s Bridges After Hurricane Melissa",
+   "link": "http://www.iaea.org/newscenter/news/testing-jamaicas-bridges-after-hurricane-melissa",
+   "pubDate": "Fri, 11 Dec 26 09:21:46 +0100"
+  },
+  {
+   "title": "Update 379 \u2013 IAEA Director General Statement on Situation in Ukraine",
+   "link": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
+   "pubDate": "Thu, 10 Dec 26 17:59:10 +0100"
+  }
+ ],
  "humanitarian_watch": {
   "famine": [
-   {
-    "title": "Treating malnutrition, one child at a time in central Haiti",
-    "pubDate": "Sun, 13 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
    {
     "title": "World Vision mobilises Emergency WASH and Anticipatory Response for over 23,000 people as El Ni\u00f1o threatens millions in Papua New Guinea",
     "pubDate": "Tue, 15 Dec 2026 06:30:33 +0000",
@@ -1122,11 +1157,6 @@
    }
   ],
   "conflict": [
-   {
-    "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
    {
     "title": "oPt: Gaza: Israeli Forces Impede Aid Near Shifting \u2018Yellow Line\u2019 [EN/AR]",
     "pubDate": "Tue, 15 Dec 2026 06:10:46 +0000",

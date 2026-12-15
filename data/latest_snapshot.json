@@ -1,6 +1,22 @@
 {
- "collected_utc": "2026-12-15T08:45:01.437739+00:00",
+ "collected_utc": "2026-12-15T09:45:01.332539+00:00",
  "earthquakes": [
+  {
+   "mag": 4.8,
+   "place": "48 km E of Ossora, Russia",
+   "time": 1797322091754,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac",
+   "type": "earthquake"
+  },
+  {
+   "mag": 4.6,
+   "place": "97 km WSW of Abra Pampa, Argentina",
+   "time": 1797317028868,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6",
+   "type": "earthquake"
+  },
   {
    "mag": 5.3,
    "place": "52 km ENE of Ossora, Russia",
@@ -96,35 +112,11 @@
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y",
    "type": "earthquake"
-  },
-  {
-   "mag": 4.8,
-   "place": "Carlsberg Ridge",
-   "time": 1797238838951,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63t",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.8,
-   "place": "211 km SSE of Tateyama, Japan",
-   "time": 1797238597070,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63r",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.6,
-   "place": "45 km W of San Agust\u00edn de Valle F\u00e9rtil, Argentina",
-   "time": 1797238189409,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63p",
-   "type": "earthquake"
   }
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2026-12-15T03:00:00",
+   "time_tag": "2026-12-15T06:00:00",
    "Kp": 3.33,
    "a_running": 18,
    "station_count": 8
@@ -361,117 +353,9 @@
   "total_us_volcanoes": 161
  },
  "gvp_weekly": {
-  "volcanoes": [
-   {
-    "volcano": "Awu (Indonesia)",
-    "week": "3 December-9 December 2026",
-    "status": "New Eruptive Activity"
-   },
-   {
-    "volcano": "Aira (Japan)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Dukono (Indonesia)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Fuego (Guatemala)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Great Sitkin (United States)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Ibu (Indonesia)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Kanlaon (Philippines)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Karangetang (Indonesia)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "K\u012blauea (United States)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Krasheninnikov (Russia)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Lewotolok (Indonesia)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Marapi (Indonesia)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Mayon (Philippines)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Merapi (Indonesia)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Nevados de Chill\u00e1n (Chile)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Purac\u00e9 (Colombia)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Sabancaya (Peru)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Santa Mar\u00eda (Guatemala)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Semeru (Indonesia)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Sheveluch (Russia)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Suwanosejima (Japan)",
-    "week": "3 December-9 December 2026",
-    "status": "Continuing Eruptive Activity"
-   }
-  ],
-  "report_week": "3 December-9 December 2026",
-  "snapshot_utc": "2026-12-14T00:40:58+00:00",
-  "count": 21,
-  "new_activity_count": 1
+  "volcanoes": [],
+  "report_week": null,
+  "error": "no wayback snapshot available"
  },
  "reliefweb": {
   "disasters": [
@@ -757,6 +641,14 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Woman gets intensive corrections order over Nazi imagery on boat",
+    "pubDate": "Tue, 15 Dec 2026 09:06:37 +0000"
+   },
+   {
+    "title": "Coroner finds SES failed to manage risks of flood evacuation that killed woman",
+    "pubDate": "Tue, 15 Dec 2026 08:42:47 +0000"
+   },
+   {
     "title": "Funeral service for 'one in a million' teenager killed in Lockyer Valley crash",
     "pubDate": "Tue, 15 Dec 2026 08:41:56 +0000"
    },
@@ -787,21 +679,9 @@
    {
     "title": "Perth mum launches petition to address youth mob violence after son attacked",
     "pubDate": "Tue, 15 Dec 2026 07:00:00 +0000"
-   },
-   {
-    "title": "Rugby league players jailed for at least four years over rape of woman",
-    "pubDate": "Tue, 15 Dec 2026 06:45:19 +0000"
-   },
-   {
-    "title": "Government wants billionaires to fund eyewatering Aboriginal Cultural Centre shortfall",
-    "pubDate": "Tue, 15 Dec 2026 06:37:34 +0000"
    }
   ],
   "nsw_rfs_incidents": [
-   {
-    "title": "LITTLE RIVER RD, LITTLE RIVER",
-    "category": "Watch and Act"
-   },
    {
     "title": "ADDERLEY CREEK, COLO HEIGHTS",
     "category": "Advice"
@@ -816,10 +696,6 @@
    },
    {
     "title": "BIRIDOO ST, TOMINGLEY",
-    "category": "Advice"
-   },
-   {
-    "title": "Bonnay Linton",
     "category": "Advice"
    },
    {
@@ -844,6 +720,10 @@
    },
    {
     "title": "CASTLEREAGH HWY, APPLE TREE FLAT",
+    "category": "Advice"
+   },
+   {
+    "title": "CHAPMAN ST, COOMA",
     "category": "Advice"
    },
    {
@@ -876,6 +756,10 @@
    },
    {
     "title": "JAKES WAY, WILTON",
+    "category": "Advice"
+   },
+   {
+    "title": "Kemps Creek",
     "category": "Advice"
    }
   ],
@@ -911,10 +795,6 @@
     "pubDate": "Mon, 14 Dec 2026 05:32:47 GMT"
    },
    {
-    "title": "'You Light It. You Own It.' The stern bushfire warning to Victorians - Country Fire Authority | CFA",
-    "pubDate": "Tue, 15 Dec 2026 01:18:29 GMT"
-   },
-   {
     "title": "Crews Contain Bushfire at Reedy Lake Wetland Near Geelong - Nature World News",
     "pubDate": "Tue, 15 Dec 2026 01:01:11 GMT"
    },
@@ -927,26 +807,26 @@
     "pubDate": "Tue, 15 Dec 2026 05:03:28 GMT"
    },
    {
-    "title": "Heat is on to cut emissions as Australian climate warms \u2013 AAP - Michael West Media",
-    "pubDate": "Tue, 15 Dec 2026 05:12:20 GMT"
-   },
-   {
     "title": "The final warning: Experts sound alarm over \u2018unregulated\u2019 AI\u2019s potentially deadly future - News24",
     "pubDate": "Tue, 15 Dec 2026 06:30:23 GMT"
    },
    {
     "title": "Aussie dollar under fire over woeful government policies - The Australian",
-    "pubDate": "Tue, 15 Dec 2026 00:33:46 GMT"
+    "pubDate": "Tue, 15 Dec 2026 01:21:39 GMT"
+   },
+   {
+    "title": "'You Light It. You Own It.' The stern bushfire warning to Victorians - Country Fire Authority | CFA",
+    "pubDate": "Tue, 15 Dec 2026 01:18:29 GMT"
+   },
+   {
+    "title": "DAB+ advances in Southeast Asia - RadioInfo Australia",
+    "pubDate": "Tue, 15 Dec 2026 01:13:10 GMT"
    }
   ],
   "au_security_news": [
    {
     "title": "Cyber teams help keep Australia safe - Defence News",
     "pubDate": "Tue, 15 Dec 2026 05:18:52 GMT"
-   },
-   {
-    "title": "Graduation a first for Australian submariners - Defence News",
-    "pubDate": "Tue, 15 Dec 2026 05:53:32 GMT"
    },
    {
     "title": "Announcing Prisma AIRS in Australia \u2013 AI Security for the Agentic Enterprise - Palo Alto Networks",
@@ -957,8 +837,16 @@
     "pubDate": "Tue, 15 Dec 2026 06:20:51 GMT"
    },
    {
-    "title": "Australia faces scrutiny over risk its weapons will be used in Sudan war - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Mon, 14 Dec 2026 18:00:00 GMT"
+    "title": "Cyber attacks are sweeping the world. Australia has a problem of its own - SBS",
+    "pubDate": "Tue, 15 Dec 2026 06:07:28 GMT"
+   },
+   {
+    "title": "Graduation a first for Australian submariners - Defence News",
+    "pubDate": "Tue, 15 Dec 2026 05:53:32 GMT"
+   },
+   {
+    "title": "Legal Aid NSW, NSW Police website latest victims of cyber attacks - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Tue, 15 Dec 2026 07:59:23 GMT"
    },
    {
     "title": "Cyber attacks in Australia: What to do today, and how to keep operating - Pitcher Partners",
@@ -967,10 +855,6 @@
    {
     "title": "Westpac Intensifies Cyber Security as Australia Faces Attacks - Bloomberg",
     "pubDate": "Tue, 15 Dec 2026 02:12:00 GMT"
-   },
-   {
-    "title": "Graphic texts from Alan Jones were banter between friends, broadcaster\u2019s defence tells court - The Guardian",
-    "pubDate": "Tue, 15 Dec 2026 05:28:00 GMT"
    }
   ],
   "au_health_news": [
@@ -1007,9 +891,9 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-15T08:45:58+00:00",
+  "generated": "2026-12-15T09:45:51+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 9,
+  "count": 8,
   "errors": 0,
   "warnings": [
    {
@@ -1022,19 +906,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Hunter and Metropolitan Forecast Districts. Issued at 5:28 pm Tuesday, 15 December 2026. This warning is now cancelled. 47.8 mm of rainfall recorded at Bankstown Airport in the 1 hour to 4:33 pm. 92 km/h wind gust recorded at Bankstown Airport at 3:53 ",
-    "fetched_at": "2026-12-15T08:45:52+00:00"
-   },
-   {
-    "id": "IDN21035",
-    "title": "Cancellation of Detailed Severe Thunderstorm Warning",
-    "issued": "",
-    "severity": "info",
-    "ptype": [
-     "flood",
-     "severe_thunderstorm"
-    ],
-    "headline": "IDN21035 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Detailed Severe Thunderstorm Warning For people in Gosford/Wyong and Sydney areas. Issued at 5:28 pm Tuesday, 15 December 2026. Severe thunderstorms are no longer affecting Sydney Newcastle Wollongong and surrounding areas. This warning is now cancelled. 47.8 mm of rainfall recorded at Banksto",
-    "fetched_at": "2026-12-15T08:45:53+00:00"
+    "fetched_at": "2026-12-15T09:45:47+00:00"
    },
    {
     "id": "IDN22000",
@@ -1045,7 +917,7 @@
      "fire"
     ],
     "headline": "IDN22000 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Southern Slopes fire weather district. Issued at 4:35 am EDT on Tuesday 15 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au and www.bom.gov.au. - Call 000 (T",
-    "fetched_at": "2026-12-15T08:45:54+00:00"
+    "fetched_at": "2026-12-15T09:45:48+00:00"
    },
    {
     "id": "IDN36632",
@@ -1056,7 +928,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:48 pm Australian Eastern Daylight Time on Tuesday 15 December 2026 Flood Warning Number: 13 MINOR FLOODING IS NO LONGER OCCURRING AT WILLARA CROSSING AND WANAARING The Paroo River at Willara Crossing has fallen below the minor flood level following a mino",
-    "fetched_at": "2026-12-15T08:45:54+00:00"
+    "fetched_at": "2026-12-15T09:45:48+00:00"
    },
    {
     "id": "IDT20100",
@@ -1068,7 +940,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Tuesday 15 December 2026 for the period until midnight EDT Wednesday 16 December 2026. Wind Warnings for Wednesday 16 December Strong Wind Warning for the following areas: Upper East Coast and Lower East Coast The next marine wind warning summary will be issued by",
-    "fetched_at": "2026-12-15T08:45:55+00:00"
+    "fetched_at": "2026-12-15T09:45:49+00:00"
    },
    {
     "id": "IDW20100",
@@ -1080,7 +952,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 1:01 pm WST on Tuesday 15 December 2026 for the period until midnight WST Wednesday 16 December 2026. Wind Warnings for Tuesday 15 December Strong Wind Warning for the following areas: Perth Local Waters, Ningaloo Coast, Gascoyne Coast and Geraldton Coast Wind ",
-    "fetched_at": "2026-12-15T08:45:56+00:00"
+    "fetched_at": "2026-12-15T09:45:49+00:00"
    },
    {
     "id": "IDY21050",
@@ -1092,7 +964,7 @@
      "marine"
     ],
     "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0552UTC 15 December 2026 GALE WARNING 6 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 150600UTC Vigorous westerly flow. AREA AFFECTED Bounded by 51S160E 58S160E 59S145E 51S148E 49S160E 51S160E. FORECAST Westerly quarter winds 30/40 knots throughout",
-    "fetched_at": "2026-12-15T08:45:56+00:00"
+    "fetched_at": "2026-12-15T09:45:50+00:00"
    },
    {
     "id": "IDY21060",
@@ -1104,7 +976,7 @@
      "marine"
     ],
     "headline": "IDY21060 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0554UTC 15 December 2026 GALE WARNING 7 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 150600UTC Vigorous flow developing associated with a cold front near 40S077E 49S083E 51S082E to low 970hPa forecast west of area near 52S077E at 151800UTC, then near 4",
-    "fetched_at": "2026-12-15T08:45:57+00:00"
+    "fetched_at": "2026-12-15T09:45:51+00:00"
    },
    {
     "id": "IDY28000",
@@ -1113,7 +985,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:13 pm EDT Tuesday on 15 December 2026 A heat trough extends over parts of the Gascoyne and Pilbara regions of Western Australia. Another trough is also present over South Australia, the Northern Territory, and through inland parts of New South Wales. These trough are",
-    "fetched_at": "2026-12-15T08:45:57+00:00"
+    "fetched_at": "2026-12-15T09:45:51+00:00"
    }
   ]
  },
@@ -1182,21 +1054,6 @@
  "humanitarian_watch": {
   "famine": [
    {
-    "title": "Treating malnutrition, one child at a time in central Haiti",
-    "pubDate": "Sun, 13 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
     "title": "World Vision mobilises Emergency WASH and Anticipatory Response for over 23,000 people as El Ni\u00f1o threatens millions in Papua New Guinea",
     "pubDate": "Tue, 15 Dec 2026 06:30:33 +0000",
     "source": "ReliefWeb"
@@ -1210,19 +1067,9 @@
     "title": "Pakistan: IPC Acute Food Insecurity Analysis (October 2026 - June 2027) Published on 14 December 2026",
     "pubDate": "Tue, 15 Dec 2026 03:44:12 +0000",
     "source": "ReliefWeb"
-   },
-   {
-    "title": "Guatemala - Actualizaci\u00f3n de mensajes clave: Retraso y reducci\u00f3n de cosechas de subsistencia prolonga dependencia en el mercado, Noviembre 2026 - Mayo 2027",
-    "pubDate": "Tue, 15 Dec 2026 03:34:59 +0000",
-    "source": "ReliefWeb"
    }
   ],
   "conflict": [
-   {
-    "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
    {
     "title": "oPt: Gaza: Israeli Forces Impede Aid Near Shifting \u2018Yellow Line\u2019 [EN/AR]",
     "pubDate": "Tue, 15 Dec 2026 06:10:46 +0000",

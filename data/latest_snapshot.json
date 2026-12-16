@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-15T23:45:01.432649+00:00",
+ "collected_utc": "2026-12-16T00:45:01.618965+00:00",
  "earthquakes": [
   {
    "mag": 4.6,
@@ -148,9 +148,9 @@
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2026-12-15T18:00:00",
-   "Kp": 2.0,
-   "a_running": 7,
+   "time_tag": "2026-12-15T21:00:00",
+   "Kp": 3.0,
+   "a_running": 15,
    "station_count": 8
   },
   "kp_max_24h": 3.67,
@@ -183,37 +183,8 @@
   ]
  },
  "neo": {
-  "count": 2,
+  "count": 4,
   "events": [
-   {
-    "name": "(2026 XZ8)",
-    "designation": "2026 XZ8",
-    "approach_utc": "2026-Dec-15 09:26",
-    "diameter_min_m": 17,
-    "diameter_max_m": 38,
-    "hazardous": false,
-    "miss_km": 1326199,
-    "miss_au": 0.00886509069054111,
-    "velocity_kph": 29041,
-    "h": 25.958,
-    "time_uncertainty": "00:03"
-   },
-   {
-    "name": "(2026 WD4)",
-    "designation": "2026 WD4",
-    "approach_utc": "2026-Dec-15 02:04",
-    "diameter_min_m": 32,
-    "diameter_max_m": 71,
-    "hazardous": false,
-    "miss_km": 5318008,
-    "miss_au": 0.0355486894728551,
-    "velocity_kph": 24539,
-    "h": 24.623,
-    "time_uncertainty": "00:01"
-   }
-  ],
-  "upcoming_count": 10,
-  "upcoming": [
    {
     "name": "(2026 XN7)",
     "designation": "2026 XN7",
@@ -265,7 +236,10 @@
     "velocity_kph": 45838,
     "h": 24.409,
     "time_uncertainty": "< 00:01"
-   },
+   }
+  ],
+  "upcoming_count": 8,
+  "upcoming": [
    {
     "name": "(2026 XH7)",
     "designation": "2026 XH7",
@@ -343,12 +317,38 @@
     "velocity_kph": 40514,
     "h": 25.316,
     "time_uncertainty": "00:17"
+   },
+   {
+    "name": "(2026 XT6)",
+    "designation": "2026 XT6",
+    "approach_utc": "2026-Dec-23 11:22",
+    "diameter_min_m": 17,
+    "diameter_max_m": 38,
+    "hazardous": false,
+    "miss_km": 5114393,
+    "miss_au": 0.0341876067232094,
+    "velocity_kph": 25957,
+    "h": 25.951,
+    "time_uncertainty": "00:02"
+   },
+   {
+    "name": "(2026 XW4)",
+    "designation": "2026 XW4",
+    "approach_utc": "2026-Dec-23 00:43",
+    "diameter_min_m": 20,
+    "diameter_max_m": 44,
+    "hazardous": false,
+    "miss_km": 6396071,
+    "miss_au": 0.0427550920674137,
+    "velocity_kph": 35627,
+    "h": 25.632,
+    "time_uncertainty": "00:03"
    }
   ],
   "source": "JPL CAD",
   "window_utc": [
-   "2026-12-15",
-   "2026-12-23"
+   "2026-12-16",
+   "2026-12-24"
   ]
  },
  "who_news": [
@@ -773,6 +773,10 @@
    "pubDate": "Wed, 02 Dec 2026 10:21:59 GMT"
   },
   {
+   "title": "Sarov Nuclear Centre Fire: Must Russia Tell the World What Happened? - Diplomacy and Law",
+   "pubDate": "Fri, 04 Dec 2026 11:17:11 GMT"
+  },
+  {
    "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
   },
@@ -783,10 +787,6 @@
   {
    "title": "European nuclear regulators warn of escalating accident risks in Ukraine this winter - Bellona Foundation",
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
-  },
-  {
-   "title": "Sarov Nuclear Centre Fire: Must Russia Tell the World What Happened? - Diplomacy and Law",
-   "pubDate": "Fri, 04 Dec 2026 11:17:11 GMT"
   },
   {
    "title": "Risk Of Nuclear Accident In Ukraine Increasing This Winter, Say Safety Groups - NucNet",
@@ -811,6 +811,10 @@
    "pubDate": "Mon, 07 Dec 2026 03:28:05 GMT"
   },
   {
+   "title": "Why Billionaire David Tepper Is Making 30 Gifts Of $1 Million Or More - Forbes",
+   "pubDate": "Tue, 15 Dec 2026 14:00:00 GMT"
+  },
+  {
    "title": "A record 8.7 million people in South Sudan face severe food insecurity as hunger and child malnutrition are set to worsen in 2027 unless urgent action is taken - UNICEF",
    "pubDate": "Thu, 10 Dec 2026 18:20:08 GMT"
   },
@@ -829,14 +833,34 @@
   {
    "title": "Conflict and disease outbreaks deepen DR Congo\u2019s hunger crisis as record numbers are projected to face acute food insecurity - World Health Organization (WHO)",
    "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT"
-  },
-  {
-   "title": "WFP warnings become a reality as food insecurity in Haiti on track to reach record highs - UN World Food Programme",
-   "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT"
   }
  ],
  "australia": {
   "abc_news": [
+   {
+    "title": "Calls to end supermarket duopoly in favour of 'little guys'",
+    "pubDate": "Wed, 16 Dec 2026 00:29:49 +0000"
+   },
+   {
+    "title": "Fossil found in Taiwan could be world's oldest saltwater crocodile",
+    "pubDate": "Wed, 16 Dec 2026 00:08:56 +0000"
+   },
+   {
+    "title": "PM hopeful of AI guardrails as Trump and Xi meet",
+    "pubDate": "Wed, 16 Dec 2026 00:08:53 +0000"
+   },
+   {
+    "title": "Fishermen winched to safety after boat ends up wedged in cliff cave",
+    "pubDate": "Wed, 16 Dec 2026 00:04:31 +0000"
+   },
+   {
+    "title": "Volodymyr Zelenskyy says he is willing to step down if it would help end war",
+    "pubDate": "Tue, 15 Dec 2026 23:58:17 +0000"
+   },
+   {
+    "title": "Cummins to miss Adelaide Test with shoulder injury",
+    "pubDate": "Tue, 15 Dec 2026 23:45:21 +0000"
+   },
    {
     "title": "Victorian farmers on track to harvest their biggest crop on record",
     "pubDate": "Tue, 15 Dec 2026 23:40:17 +0000"
@@ -852,30 +876,6 @@
    {
     "title": "Gulf recovery centre to close months after $6.3m grant",
     "pubDate": "Tue, 15 Dec 2026 23:25:28 +0000"
-   },
-   {
-    "title": "Women build confidence and resilience as they turn their hands to woodworking",
-    "pubDate": "Tue, 15 Dec 2026 23:00:00 +0000"
-   },
-   {
-    "title": "Two planes clip tails on the ground at New York Airport",
-    "pubDate": "Tue, 15 Dec 2026 22:25:41 +0000"
-   },
-   {
-    "title": "Person arrested after pro-Palestinian protesters block Melbourne road",
-    "pubDate": "Tue, 15 Dec 2026 22:13:23 +0000"
-   },
-   {
-    "title": "ICE officer charged with second-degree murder over death of Alex Pretti",
-    "pubDate": "Tue, 15 Dec 2026 22:12:55 +0000"
-   },
-   {
-    "title": "Care service fears closure after NDIS price reductions",
-    "pubDate": "Tue, 15 Dec 2026 21:55:50 +0000"
-   },
-   {
-    "title": "No traffic lights between Victoria and Queensland with bypass set to open",
-    "pubDate": "Tue, 15 Dec 2026 21:54:20 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -924,10 +924,6 @@
     "category": "Advice"
    },
    {
-    "title": "GOLDEN HWY, GOLLAN",
-    "category": "Advice"
-   },
-   {
     "title": "JAKES WAY, WILTON",
     "category": "Advice"
    },
@@ -956,7 +952,11 @@
     "category": "Advice"
    },
    {
-    "title": "Mesa",
+    "title": "MITCHELL HWY, MARYVALE",
+    "category": "Advice"
+   },
+   {
+    "title": "MOOREBANK AV, HOLSWORTHY",
     "category": "Advice"
    }
   ],
@@ -993,15 +993,19 @@
    },
    {
     "title": "Severe thunderstorms slam Sydney - News.com.au",
-    "pubDate": "Tue, 15 Dec 2026 21:37:47 GMT"
+    "pubDate": "Wed, 16 Dec 2026 00:38:46 GMT"
+   },
+   {
+    "title": "NSW Residents Urged to Download Four Emergency Apps - Mirage News",
+    "pubDate": "Tue, 15 Dec 2026 22:22:00 GMT"
+   },
+   {
+    "title": "Human Rights Must Guide Disaster Recovery, National Report Warns - Northern Rivers Times",
+    "pubDate": "Tue, 15 Dec 2026 23:23:06 GMT"
    },
    {
     "title": "More people with heat-related illness in SA hospitals - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
     "pubDate": "Tue, 15 Dec 2026 20:32:17 GMT"
-   },
-   {
-    "title": "Human Rights Must Guide Disaster Recovery, National Report Warns - Northern Rivers Times",
-    "pubDate": "Tue, 15 Dec 2026 23:24:31 GMT"
    },
    {
     "title": "Six homes saved after fire tears through Wilton, police reveal cause - Illawarra Mercury",
@@ -1014,44 +1018,40 @@
    {
     "title": "Flash Flood Warning Issued For Hernando County - The Weekly Times",
     "pubDate": "Tue, 15 Dec 2026 11:47:53 GMT"
-   },
-   {
-    "title": "Super members warned of heightened scam risks following cyberattacks - SMSF Adviser",
-    "pubDate": "Mon, 14 Dec 2026 18:52:41 GMT"
    }
   ],
   "au_security_news": [
-   {
-    "title": "Cyber teams help keep Australia safe - Defence News",
-    "pubDate": "Tue, 15 Dec 2026 05:19:21 GMT"
-   },
    {
     "title": "THeMIS UGV on show at Army Innovation Day - Australian Defence Magazine",
     "pubDate": "Tue, 15 Dec 2026 23:44:41 GMT"
    },
    {
-    "title": "ADF lacks fuel, missiles and command to fight alone, report finds - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Tue, 15 Dec 2026 12:29:18 GMT"
+    "title": "Cyber teams help keep Australia safe - Defence News",
+    "pubDate": "Tue, 15 Dec 2026 05:19:21 GMT"
+   },
+   {
+    "title": "Australia warned it's too reliant on US for defence - The Canberra Times",
+    "pubDate": "Wed, 16 Dec 2026 00:06:35 GMT"
    },
    {
     "title": "Degrees of autonomy: Australia\u2019s self-reliance within the alliance - Lowy Institute",
     "pubDate": "Tue, 15 Dec 2026 11:32:34 GMT"
    },
    {
+    "title": "ADF lacks fuel, missiles and command to fight alone, report finds - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Tue, 15 Dec 2026 12:29:18 GMT"
+   },
+   {
+    "title": "Canada's defence minerals framework reinforces strategic opportunity for Australian resources - Proactive Investors Australia",
+    "pubDate": "Wed, 16 Dec 2026 00:13:22 GMT"
+   },
+   {
     "title": "Australia no longer understands self-reliance from US alliance, says new strategic report - Defence Connect",
     "pubDate": "Tue, 15 Dec 2026 11:31:18 GMT"
    },
    {
-    "title": "News archive - Department of Home Affairs Website",
-    "pubDate": "Tue, 15 Dec 2026 09:06:23 GMT"
-   },
-   {
-    "title": "Islands missile plan puts strategic rivals in striking range - The Australian",
-    "pubDate": "Tue, 15 Dec 2026 18:27:26 GMT"
-   },
-   {
-    "title": "Announcing Prisma AIRS in Australia \u2013 AI Security for the Agentic Enterprise - Palo Alto Networks",
-    "pubDate": "Tue, 15 Dec 2026 06:17:39 GMT"
+    "title": "National Australia Bank Lodges National RMBS Master Security Trust Deed Dated October 2010 - Kalkine",
+    "pubDate": "Wed, 16 Dec 2026 00:12:10 GMT"
    }
   ],
   "au_health_news": [
@@ -1088,7 +1088,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-15T23:45:55+00:00",
+  "generated": "2026-12-16T00:45:55+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 10,
   "errors": 0,
@@ -1103,7 +1103,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 10:00 am EDT on Wednesday 16 December 2026 for the period until midnight EDT Thursday 17 December 2026. Wind Warnings for Thursday 17 December Strong Wind Warning for the following area: Eden Coast The next marine wind warning summary will be issued by 4:05 pm EDT Wednesda",
-    "fetched_at": "2026-12-15T23:45:49+00:00"
+    "fetched_at": "2026-12-16T00:45:49+00:00"
    },
    {
     "id": "IDN36632",
@@ -1114,7 +1114,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:48 pm Australian Eastern Daylight Time on Tuesday 15 December 2026 Flood Warning Number: 13 MINOR FLOODING IS NO LONGER OCCURRING AT WILLARA CROSSING AND WANAARING The Paroo River at Willara Crossing has fallen below the minor flood level following a mino",
-    "fetched_at": "2026-12-15T23:45:50+00:00"
+    "fetched_at": "2026-12-16T00:45:50+00:00"
    },
    {
     "id": "IDS20201",
@@ -1126,7 +1126,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 9:30 am CDT on Wednesday 16 December 2026 for the period until midnight CDT Thursday 17 December 2026. Wind Warnings for Thursday 17 December Strong Wind Warning for the following areas: Upper West Coast, Lower West Coast, Spencer Gulf, Gulf St Vincent, Investigator Strait",
-    "fetched_at": "2026-12-15T23:45:50+00:00"
+    "fetched_at": "2026-12-16T00:45:50+00:00"
    },
    {
     "id": "IDT20100",
@@ -1138,7 +1138,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 am EDT on Wednesday 16 December 2026 for the period until midnight EDT Thursday 17 December 2026. Wind Warnings for Wednesday 16 December Strong Wind Warning for the following areas: Upper East Coast and Lower East Coast Wind Warnings for Thursday 17 December Strong Wind Warning f",
-    "fetched_at": "2026-12-15T23:45:51+00:00"
+    "fetched_at": "2026-12-16T00:45:51+00:00"
    },
    {
     "id": "IDV20600",
@@ -1150,7 +1150,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Marine Wind Warning Summary for Victoria Issued at 10:00 am EDT on Wednesday 16 December 2026 for the period until midnight EDT Thursday 17 December 2026. Wind Warnings for Thursday 17 December Strong Wind Warning for the following areas: Central Coast, Central Gippsland Coast and East Gippsland Coast The next marine wind warning summar",
-    "fetched_at": "2026-12-15T23:45:51+00:00"
+    "fetched_at": "2026-12-16T00:45:52+00:00"
    },
    {
     "id": "IDW20100",
@@ -1162,7 +1162,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 7:01 am WST on Wednesday 16 December 2026 for the period until midnight WST Thursday 17 December 2026. Wind Warnings for Wednesday 16 December Strong Wind Warning for the following areas: Perth Local Waters, Gascoyne Coast, Perth Coast, Bunbury Geographe Coast ",
-    "fetched_at": "2026-12-15T23:45:52+00:00"
+    "fetched_at": "2026-12-16T00:45:52+00:00"
    },
    {
     "id": "IDY21050",
@@ -1174,7 +1174,7 @@
      "marine"
     ],
     "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1748UTC 15 December 2026 FINAL GALE WARNING 6 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 151800UTC Vigorous southwesterly flow easing. AREA AFFECTED Bounded by 51S160E 58S160E 58S154E 50S155E 49S160E 51S160E. FORECAST Southwesterly quarter winds",
-    "fetched_at": "2026-12-15T23:45:52+00:00"
+    "fetched_at": "2026-12-16T00:45:53+00:00"
    },
    {
     "id": "IDY21060",
@@ -1185,8 +1185,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21060 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1748UTC 15 December 2026 GALE WARNING 7 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 151800UTC Vigorous flow associated with a cold front near 40S077E 49S083E 51S082E to low 970hPa near 52S077E. Forecast cold front 41S081E 48S087E 51S086E to low 970hPa",
-    "fetched_at": "2026-12-15T23:45:53+00:00"
+    "headline": "IDY21060 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2359UTC 15 December 2026 GALE WARNING 7 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 160000UTC Vigorous flow associated with a cold front near 41S081E 46S087E 50S087E to low 954hPa near 52S080E. Forecast cold front 45S089E 47S091E 51S091E to low 955hPa",
+    "fetched_at": "2026-12-16T00:45:53+00:00"
    },
    {
     "id": "IDY21070",
@@ -1197,8 +1197,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21070 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1750UTC 15 December 2026 GALE WARNING 8 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 151800UTC Forecast developing vigorous flow associated with low 973hPa near 56S128E from 160600UTC, low 972hPa near 57S134E at 161200UTC, and low 973hPa near 57S1",
-    "fetched_at": "2026-12-15T23:45:54+00:00"
+    "headline": "IDY21070 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0000UTC 16 December 2026 GALE WARNING 8 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 160000UTC Forecast developing vigorous flow associated with trough 51S125E 56S128E from 160600UTC, 51S128E 55S132E at 161200UTC, 50S132E 54S136E at 161800UTC, and",
+    "fetched_at": "2026-12-16T00:45:54+00:00"
    },
    {
     "id": "IDY28000",
@@ -1207,7 +1207,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1800UTC Chart Issued at 6:27 am EDT Wednesday on 16 December 2026 A heat trough is present over parts of the Gascoyne and Pilbara regions of Western Australia extending to the southeast of the state, bringing thunderstorms and mid to upper level cloud. Another heat trough extends across North",
-    "fetched_at": "2026-12-15T23:45:54+00:00"
+    "fetched_at": "2026-12-16T00:45:55+00:00"
    }
   ]
  },
@@ -1276,6 +1276,21 @@
  "humanitarian_watch": {
   "famine": [
    {
+    "title": "Treating malnutrition, one child at a time in central Haiti",
+    "pubDate": "Sun, 13 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
+    "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
+    "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
     "title": "Nigeria: West and Central Africa: Latest Events at a glance (8\u201314 December 2026)",
     "pubDate": "Tue, 15 Dec 2026 14:12:07 +0000",
     "source": "ReliefWeb"
@@ -1297,6 +1312,11 @@
    }
   ],
   "conflict": [
+   {
+    "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+    "pubDate": "Thu, 10 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
    {
     "title": "Ukraine war situation update | 28 November \u2013 4 December 2026",
     "pubDate": "Tue, 15 Dec 2026 11:33:05 +0000",

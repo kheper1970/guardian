@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16T15:46:16+00:00",
+ "generated": "2026-12-16T16:46:02+00:00",
  "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
- "count": 13,
+ "count": 12,
  "errors": 0,
  "warnings": [
   {
@@ -14,7 +14,7 @@
     "marine"
    ],
    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 10:00 pm EDT on Wednesday 16 December 2026 for the period until midnight EDT Thursday 17 December 2026. Wind Warnings for Thursday 17 December Strong Wind Warning for the following area: Eden Coast The next marine wind warning summary will be issued by 4:00 am EDT Thursday",
-   "fetched_at": "2026-12-16T15:46:09+00:00"
+   "fetched_at": "2026-12-16T16:45:55+00:00"
   },
   {
    "id": "IDN36632",
@@ -25,7 +25,7 @@
     "flood"
    ],
    "headline": "IDN36632 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:48 pm Australian Eastern Daylight Time on Tuesday 15 December 2026 Flood Warning Number: 13 MINOR FLOODING IS NO LONGER OCCURRING AT WILLARA CROSSING AND WANAARING The Paroo River at Willara Crossing has fallen below the minor flood level following a mino",
-   "fetched_at": "2026-12-16T15:46:09+00:00"
+   "fetched_at": "2026-12-16T16:45:56+00:00"
   },
   {
    "id": "IDS20201",
@@ -37,7 +37,7 @@
     "marine"
    ],
    "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 9:16 pm CDT on Wednesday 16 December 2026 for the period until midnight CDT Thursday 17 December 2026. Wind Warnings for Thursday 17 December Strong Wind Warning for the following areas: Upper West Coast, Lower West Coast, Spencer Gulf, Gulf St Vincent, Investigator Strait",
-   "fetched_at": "2026-12-16T15:46:10+00:00"
+   "fetched_at": "2026-12-16T16:45:57+00:00"
   },
   {
    "id": "IDS20290",
@@ -48,7 +48,7 @@
     "fire"
    ],
    "headline": "IDS20290 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the Riverland and Upper South East fire weather districts. Issued at 4:12 pm CDT on Wednesday 16 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, and www.bom.gov.a",
-   "fetched_at": "2026-12-16T15:46:10+00:00"
+   "fetched_at": "2026-12-16T16:45:57+00:00"
   },
   {
    "id": "IDT20100",
@@ -60,7 +60,7 @@
     "marine"
    ],
    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 11:10 pm EDT on Wednesday 16 December 2026 for the period until midnight EDT Thursday 17 December 2026. Wind Warnings for Wednesday 16 December Strong Wind Warning for the following areas: Upper East Coast and Lower East Coast Wind Warnings for Thursday 17 December Strong Wind W",
-   "fetched_at": "2026-12-16T15:46:11+00:00"
+   "fetched_at": "2026-12-16T16:45:58+00:00"
   },
   {
    "id": "IDV20600",
@@ -72,7 +72,7 @@
     "marine"
    ],
    "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Marine Wind Warning Summary for Victoria Issued at 11:10 pm EDT on Wednesday 16 December 2026 for the period until midnight EDT Thursday 17 December 2026. Wind Warnings for Thursday 17 December Strong Wind Warning for the following areas: Port Phillip, Gippsland Lakes, Central Coast, Central Gippsland Coast and East Gippsland Coast The ",
-   "fetched_at": "2026-12-16T15:46:12+00:00"
+   "fetched_at": "2026-12-16T16:45:58+00:00"
   },
   {
    "id": "IDV22000",
@@ -83,7 +83,7 @@
     "fire"
    ],
    "headline": "IDV22000 Australian Government Bureau of Meteorology Victoria Fire Weather Warning for the Mallee, Northern Country and Wimmera fire weather districts. Issued at 4:11 pm EDT on Wednesday 16 December 2026. The CFA advises that you: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through ABC Local Radio, commercial and designated community radio stations, or Sky Ne",
-   "fetched_at": "2026-12-16T15:46:12+00:00"
+   "fetched_at": "2026-12-16T16:45:59+00:00"
   },
   {
    "id": "IDW20100",
@@ -95,19 +95,7 @@
     "marine"
    ],
    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Wednesday 16 December 2026 for the period until midnight WST Thursday 17 December 2026. Wind Warnings for Wednesday 16 December Strong Wind Warning for the following areas: Gascoyne Coast, Bunbury Geographe Coast and Leeuwin Coast Cancellation fo",
-   "fetched_at": "2026-12-16T15:46:13+00:00"
-  },
-  {
-   "id": "IDW21033",
-   "title": "Cancellation of Severe Thunderstorm Warning",
-   "issued": "",
-   "severity": "info",
-   "ptype": [
-    "flood",
-    "severe_thunderstorm"
-   ],
-   "headline": "IDW21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Pilbara and Gascoyne districts. Issued at 8:04 pm Wednesday, 16 December 2026. Thunderstorms have eased over the Pilbara and the warning is now cancelled. A separate severe thunderstorm warning is still current over parts of the Goldfields district. Th",
-   "fetched_at": "2026-12-16T15:46:13+00:00"
+   "fetched_at": "2026-12-16T16:45:59+00:00"
   },
   {
    "id": "IDW21034",
@@ -119,7 +107,7 @@
     "severe_thunderstorm"
    ],
    "headline": "IDW21034 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Goldfields district. Issued at 9:12 pm Wednesday, 16 December 2026. This warning is now cancelled. The Department of Fire and Emergency Services advises that people should: * Keep away from flooded drains, rivers, streams and waterways. * Be careful of",
-   "fetched_at": "2026-12-16T15:46:14+00:00"
+   "fetched_at": "2026-12-16T16:46:00+00:00"
   },
   {
    "id": "IDY21060",
@@ -131,7 +119,7 @@
     "marine"
    ],
    "headline": "IDY21060 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1149UTC 16 December 2026 GALE WARNING 7 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 161200UTC Vigorous flow associated with a low 956hPa near 52S086E, then forecast low 957hPa near 54S088E at 161800UTC, low 961hPa near 55S091E at 170000UTC, low 963hPa",
-   "fetched_at": "2026-12-16T15:46:14+00:00"
+   "fetched_at": "2026-12-16T16:46:01+00:00"
   },
   {
    "id": "IDY21070",
@@ -143,7 +131,7 @@
     "marine"
    ],
    "headline": "IDY21070 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1147UTC 16 December 2026 GALE WARNING 8 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 161200UTC Vigorous flow associated with trough 51S127E 55S131E, forecast 50S132E 54S135E at 161800UTC, 49S137E 53S141E at 170000UTC, 53S147E 48S142E at 170600UTC,",
-   "fetched_at": "2026-12-16T15:46:15+00:00"
+   "fetched_at": "2026-12-16T16:46:01+00:00"
   },
   {
    "id": "IDY28000",
@@ -152,7 +140,7 @@
    "severity": "low",
    "ptype": [],
    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 1:04 am EDT Thursday on 17 December 2026 Heat troughs are present over parts of the PIlbara region in Western Australia extending up to the northwest and down to the southeast of the state, and also across Northern Territory and southwestern Queensland. These heat trou",
-   "fetched_at": "2026-12-16T15:46:15+00:00"
+   "fetched_at": "2026-12-16T16:46:02+00:00"
   }
  ]
 }

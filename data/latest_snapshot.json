@@ -1,6 +1,14 @@
 {
- "collected_utc": "2026-12-17T09:45:01.654114+00:00",
+ "collected_utc": "2026-12-17T10:45:01.957207+00:00",
  "earthquakes": [
+  {
+   "mag": 4.7,
+   "place": "174 km SSE of Alo, Wallis and Futuna",
+   "time": 1797499676952,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rt",
+   "type": "earthquake"
+  },
   {
    "mag": 5,
    "place": "south of Africa",
@@ -71,22 +79,6 @@
    "time": 1797417938117,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.5,
-   "place": "198 km SSW of Panguna, Papua New Guinea",
-   "time": 1797417051788,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ih",
-   "type": "earthquake"
-  },
-  {
-   "mag": 5,
-   "place": "277 km SSW of Severo-Kuril\u2019sk, Russia",
-   "time": 1797414426959,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ia",
    "type": "earthquake"
   }
  ],
@@ -722,32 +714,32 @@
    "pubDate": "Wed, 02 Dec 2026 10:21:59 GMT"
   },
   {
-   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
-   "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
-  },
-  {
-   "title": "Missile Strikes Iran\u2019s Bushehr Nuclear Plant Again as IAEA Urges Restraint - News On AIR",
-   "pubDate": "Thu, 17 Dec 2026 00:16:45 GMT"
-  },
-  {
-   "title": "IAEA Reviews Bangladesh\u2019s Nuclear and Radiological Emergency Preparedness and Response - International Atomic Energy Agency",
-   "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
+   "title": "IAEA Convenes National Nuclear Emergency Competent Authorities as Early Notification and Assistance Conventions Mark 40 Years - International Atomic Energy Agency",
+   "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT"
   },
   {
    "title": "European nuclear regulators warn of escalating accident risks in Ukraine this winter - Bellona Foundation",
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "Transport of Radioactive Material - World Nuclear Association",
-   "pubDate": "Sun, 16 Aug 2026 07:00:00 GMT"
+   "title": "UN nuclear agency chief \u2018deeply concerned\u2019 by reports of latest attack on Iran power plant - UN News",
+   "pubDate": "Sat, 04 Apr 2026 07:00:00 GMT"
   },
   {
-   "title": "Risk Of Nuclear Accident In Ukraine Increasing This Winter, Say Safety Groups - NucNet",
-   "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
+   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
+   "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
    "pubDate": "Fri, 10 Jul 2026 12:44:51 GMT"
+  },
+  {
+   "title": "Transport of Radioactive Material - World Nuclear Association",
+   "pubDate": "Sun, 16 Aug 2026 07:00:00 GMT"
+  },
+  {
+   "title": "IAEA\u2019s Grossi Says Iran Nuclear Plant Strike Risks Crossing \u2018Reddest Line\u2019 - NucNet",
+   "pubDate": "Thu, 19 Mar 2026 07:00:00 GMT"
   }
  ],
  "famine_news": [
@@ -776,16 +768,20 @@
    "pubDate": "Tue, 15 Dec 2026 05:00:59 GMT"
   },
   {
-   "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement - UN News",
-   "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT"
+   "title": "Three eastern provinces account for 83% of DR Congo\u2019s emergency hunger cases - Politics - African Media Digest - Ahram Online",
+   "pubDate": "Thu, 17 Dec 2026 10:29:28 GMT"
   },
   {
-   "title": "Mali - UN World Food Programme",
-   "pubDate": "Tue, 08 Sep 2026 07:14:10 GMT"
+   "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement - UN News",
+   "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT"
   }
  ],
  "australia": {
   "abc_news": [
+   {
+    "title": "Country footy player admits coward punching opponent",
+    "pubDate": "Thu, 17 Dec 2026 10:00:24 +0000"
+   },
    {
     "title": "Seafood from popular fishing spots too contaminated to eat, doctors warn",
     "pubDate": "Thu, 17 Dec 2026 09:34:36 +0000"
@@ -803,7 +799,7 @@
     "pubDate": "Thu, 17 Dec 2026 08:20:26 +0000"
    },
    {
-    "title": "Sacred serpent trumps Andrew Forrest in WA irrigation project",
+    "title": "Billionaire suffers renewed setback over plans to alter Pilbara river",
     "pubDate": "Thu, 17 Dec 2026 08:20:04 +0000"
    },
    {
@@ -821,10 +817,6 @@
    {
     "title": "Drug-fuelled driver who struck schoolboys has sentence appeal dismissed",
     "pubDate": "Thu, 17 Dec 2026 06:31:31 +0000"
-   },
-   {
-    "title": "Deja vu as Albanese limps towards the end of the year",
-    "pubDate": "Thu, 17 Dec 2026 06:31:12 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -942,31 +934,31 @@
    },
    {
     "title": "How to sort an emergency kit for just $134 - The Nightly",
-    "pubDate": "Thu, 17 Dec 2026 03:27:38 GMT"
-   },
-   {
-    "title": "Severe thunderstorms slam Sydney - News.com.au",
-    "pubDate": "Thu, 17 Dec 2026 00:40:52 GMT"
+    "pubDate": "Thu, 17 Dec 2026 03:59:09 GMT"
    },
    {
     "title": "Australian allies join growing calls to keep emergency cash and food stockpiles over imminent threats - Yahoo News Australia",
     "pubDate": "Wed, 16 Dec 2026 21:02:52 GMT"
    },
    {
-    "title": "The clinical stories that had us talking in 2026 - Medical Republic",
-    "pubDate": "Thu, 17 Dec 2026 01:51:56 GMT"
+    "title": "Severe thunderstorms slam Sydney - News.com.au",
+    "pubDate": "Thu, 17 Dec 2026 00:40:52 GMT"
    },
    {
     "title": "An El Ni\u00f1o summer can bring extreme heat, fires and energy outages. Are you prepared? - The Conversation",
     "pubDate": "Wed, 16 Dec 2026 19:10:04 GMT"
    },
    {
+    "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks - The Guardian",
+    "pubDate": "Thu, 17 Dec 2026 02:30:00 GMT"
+   },
+   {
     "title": "Woolworths to face Senate inquiry as Burke rules out household stockpiles - SMH.com.au",
     "pubDate": "Thu, 17 Dec 2026 03:22:58 GMT"
    },
    {
-    "title": "NZ residents told to stock three days of essentials amid cyber threats - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Wed, 16 Dec 2026 12:08:01 GMT"
+    "title": "Bringing the heat: Summer scorchers prompt warning - WE ARE.SA",
+    "pubDate": "Wed, 16 Dec 2026 04:43:39 GMT"
    }
   ],
   "au_security_news": [
@@ -976,7 +968,7 @@
    },
    {
     "title": "Record growth in Defence exports catalogue drives call for 2027 submissions - Australian Defence Magazine",
-    "pubDate": "Thu, 17 Dec 2026 04:16:42 GMT"
+    "pubDate": "Thu, 17 Dec 2026 08:15:55 GMT"
    },
    {
     "title": "Suspend all Australian military exports to the UAE - Amnesty International Australia",
@@ -987,20 +979,20 @@
     "pubDate": "Wed, 16 Dec 2026 22:28:49 GMT"
    },
    {
-    "title": "As the Security Environment Changes, the Women, Peace and Security Agenda Matters More Than Ever - Australian Institute of International Affairs",
-    "pubDate": "Thu, 17 Dec 2026 06:19:57 GMT"
+    "title": "Australia extradites former US pilot accused of training Chinese military - TRT World",
+    "pubDate": "Thu, 17 Dec 2026 07:53:43 GMT"
    },
    {
     "title": "Australia's defence strategy has a weakness it can no longer ignore - SBS",
     "pubDate": "Wed, 16 Dec 2026 00:57:57 GMT"
    },
    {
-    "title": "Australian Defence Technologies Academy signs $1.5 million partnership with DEWC Services - space &amp; defense",
-    "pubDate": "Wed, 16 Dec 2026 23:28:50 GMT"
+    "title": "As the Security Environment Changes, the Women, Peace and Security Agenda Matters More Than Ever - Australian Institute of International Affairs",
+    "pubDate": "Thu, 17 Dec 2026 06:19:57 GMT"
    },
    {
-    "title": "Woolworths to face Senate inquiry as Burke rules out household stockpiles - SMH.com.au",
-    "pubDate": "Thu, 17 Dec 2026 03:22:58 GMT"
+    "title": "newsGP - Spate of cyber-attacks prompts warning to GPs - Royal Australian College of General Practitioners (RACGP)",
+    "pubDate": "Thu, 17 Dec 2026 04:30:39 GMT"
    }
   ],
   "au_health_news": [
@@ -1037,7 +1029,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-17T09:45:54+00:00",
+  "generated": "2026-12-17T10:46:07+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 14,
   "errors": 0,
@@ -1052,7 +1044,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 4:05 pm EDT on Thursday 17 December 2026 for the period until midnight EDT Friday 18 December 2026. Wind Warnings for Thursday 17 December Strong Wind Warning for the following areas: Batemans Coast and Eden Coast Wind Warnings for Friday 18 December Strong Wind Wa",
-    "fetched_at": "2026-12-17T09:45:46+00:00"
+    "fetched_at": "2026-12-17T10:46:00+00:00"
    },
    {
     "id": "IDN21033",
@@ -1063,8 +1055,8 @@
      "flood",
      "severe_thunderstorm"
     ],
-    "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY RAINFALL For people in parts of North West Slopes and Plains Forecast District. Issued at 7:38 pm Thursday, 17 December 2026. Severe thunderstorms producing heavy rainfall Weather Situation: Slow moving severe thunderstorms continue in the north and will gradually ease du",
-    "fetched_at": "2026-12-17T09:45:47+00:00"
+    "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY RAINFALL For people in parts of North West Slopes and Plains Forecast District. Issued at 9:00 pm Thursday, 17 December 2026. Severe thunderstorm south of Moree Weather Situation: Slow moving severe thunderstorms continue in the northeast and will gradually ease during th",
+    "fetched_at": "2026-12-17T10:46:00+00:00"
    },
    {
     "id": "IDN36632",
@@ -1075,7 +1067,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:48 pm Australian Eastern Daylight Time on Tuesday 15 December 2026 Flood Warning Number: 13 MINOR FLOODING IS NO LONGER OCCURRING AT WILLARA CROSSING AND WANAARING The Paroo River at Willara Crossing has fallen below the minor flood level following a mino",
-    "fetched_at": "2026-12-17T09:45:47+00:00"
+    "fetched_at": "2026-12-17T10:46:01+00:00"
    },
    {
     "id": "IDQ20815",
@@ -1086,7 +1078,7 @@
      "flood"
     ],
     "headline": "IDQ20815 Australian Government Bureau of Meteorology Final Flood Warning for Teviot Brook Issued at 3:51 pm AEST on Thursday 17 December 2026 Flood Warning Number: 2 FLOODING EASING ALONG TEVIOT BROOK Rainfall across the upper reaches of the Logan-Albert catchment during Wednesday resulted in minor to moderate flooding along Teviot Brook. Flooding has now eased along the upper Teviot Brook. River ",
-    "fetched_at": "2026-12-17T09:45:48+00:00"
+    "fetched_at": "2026-12-17T10:46:01+00:00"
    },
    {
     "id": "IDS20201",
@@ -1098,7 +1090,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Updated Marine Wind Warning Summary for South Australia Issued at 3:30 pm CDT on Thursday 17 December 2026 for the period until midnight CDT Friday 18 December 2026. Wind Warnings for Thursday 17 December Strong Wind Warning for the following areas: Adelaide Metropolitan Waters, Upper West Coast, Lower West Coast, Spencer Gulf, G",
-    "fetched_at": "2026-12-17T09:45:48+00:00"
+    "fetched_at": "2026-12-17T10:46:02+00:00"
    },
    {
     "id": "IDS20290",
@@ -1109,7 +1101,7 @@
      "fire"
     ],
     "headline": "IDS20290 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the Riverland and Upper South East fire weather districts. Issued at 4:00 pm CDT on Thursday 17 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, and www.bom.gov.au",
-    "fetched_at": "2026-12-17T09:45:49+00:00"
+    "fetched_at": "2026-12-17T10:46:03+00:00"
    },
    {
     "id": "IDT20100",
@@ -1121,7 +1113,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Thursday 17 December 2026 for the period until midnight EDT Friday 18 December 2026. Wind Warnings for Thursday 17 December Strong Wind Warning for the following areas: Storm Bay, Far North West Coast, Central North Coast, Banks Strait and Franklin Sound, East of Flinders",
-    "fetched_at": "2026-12-17T09:45:50+00:00"
+    "fetched_at": "2026-12-17T10:46:03+00:00"
    },
    {
     "id": "IDV20600",
@@ -1133,7 +1125,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Marine Wind Warning Summary for Victoria Issued at 4:15 pm EDT on Thursday 17 December 2026 for the period until midnight EDT Friday 18 December 2026. Wind Warnings for Thursday 17 December Strong Wind Warning for the following areas: Port Phillip, Gippsland Lakes, Central Coast, Central Gippsland Coast and East Gippsland Coast Wind War",
-    "fetched_at": "2026-12-17T09:45:50+00:00"
+    "fetched_at": "2026-12-17T10:46:04+00:00"
    },
    {
     "id": "IDV22000",
@@ -1144,7 +1136,7 @@
      "fire"
     ],
     "headline": "IDV22000 Australian Government Bureau of Meteorology Victoria Fire Weather Warning for the Mallee, Northern Country and Wimmera fire weather districts. Issued at 4:14 pm EDT on Thursday 17 December 2026. The CFA advises that you: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through ABC Local Radio, commercial and designated community radio stations, or Sky New",
-    "fetched_at": "2026-12-17T09:45:51+00:00"
+    "fetched_at": "2026-12-17T10:46:04+00:00"
    },
    {
     "id": "IDW20100",
@@ -1156,7 +1148,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 1:01 pm WST on Thursday 17 December 2026 for the period until midnight WST Friday 18 December 2026. Wind Warnings for Thursday 17 December Strong Wind Warning for the following areas: Leeuwin Coast, Albany Coast and Esperance Coast Wind Warnings for Friday 18 December ",
-    "fetched_at": "2026-12-17T09:45:51+00:00"
+    "fetched_at": "2026-12-17T10:46:05+00:00"
    },
    {
     "id": "IDW21033",
@@ -1168,8 +1160,8 @@
      "severe_thunderstorm",
      "wind"
     ],
-    "headline": "IDW21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS and HEAVY RAINFALL For people in parts of Great Southern, Central Wheat Belt and Lower West districts. Issued at 5:00 pm Thursday, 17 December 2026. Severe thunderstorms continuing over parts of the South West Land Division. Weather Situation: A trough near the w",
-    "fetched_at": "2026-12-17T09:45:52+00:00"
+    "headline": "IDW21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS and HEAVY RAINFALL For people in parts of Great Southern, South Coastal and Central Wheat Belt districts. Issued at 6:31 pm Thursday, 17 December 2026. Severe thunderstorms continuing over parts of the South West Land Division. Weather Situation: A trough near th",
+    "fetched_at": "2026-12-17T10:46:05+00:00"
    },
    {
     "id": "IDY21060",
@@ -1181,7 +1173,7 @@
      "marine"
     ],
     "headline": "IDY21060 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2345UTC 16 December 2026 FINAL GALE WARNING 7 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 170000UTC Vigorous northwesterly flow easing. AREA AFFECTED Bounded by 51S085E 46S085E 47S097E 50S101E 52S096E 51S085E. FORECAST Northwesterly quarter winds 30/4",
-    "fetched_at": "2026-12-17T09:45:52+00:00"
+    "fetched_at": "2026-12-17T10:46:06+00:00"
    },
    {
     "id": "IDY21070",
@@ -1193,7 +1185,7 @@
      "marine"
     ],
     "headline": "IDY21070 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0559UTC 17 December 2026 GALE WARNING 8 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 170600UTC Vigorous flow associated with trough 48S142E 53S147E. Forecast 48S148E 51S152E at 171200UTC, 47S150E 50S153E at 171500UTC, then weakening thereafter. AR",
-    "fetched_at": "2026-12-17T09:45:53+00:00"
+    "fetched_at": "2026-12-17T10:46:07+00:00"
    },
    {
     "id": "IDY28000",
@@ -1202,7 +1194,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 7:04 pm EDT Thursday on 17 December 2026 Heat troughs are present over parts of western Queensland extending down to central New South Wales, and also the west of Western Australia, with associated thunderstorm activity triggering mid to upper cloud throughout the vici",
-    "fetched_at": "2026-12-17T09:45:54+00:00"
+    "fetched_at": "2026-12-17T10:46:07+00:00"
    }
   ]
  },
@@ -1276,20 +1268,20 @@
     "source": "UN News"
    },
    {
-    "title": "Humanitarian Action for Children 2027 - South Sudan",
-    "pubDate": "Thu, 17 Dec 2026 06:30:16 +0000",
+    "title": "Burkina Faso: FSNWG Alert Note: 49.5 million people projected to face acute food insecurity in West Africa and the Sahel in 2027 (December 2026)",
+    "pubDate": "Thu, 17 Dec 2026 10:35:46 +0000",
     "source": "ReliefWeb"
    },
    {
-    "title": "Humanitarian Action for Children 2027 - Afghanistan",
-    "pubDate": "Thu, 17 Dec 2026 06:26:15 +0000",
+    "title": "World: Two thirds of UK public say overseas aid is important for improving children\u2019s lives \u2013 Right to Childhood",
+    "pubDate": "Thu, 17 Dec 2026 10:15:58 +0000",
     "source": "ReliefWeb"
    }
   ],
   "conflict": [
    {
-    "title": "oPt: Gaza: Israeli Forces Kill, Wound Children [EN/AR]",
-    "pubDate": "Thu, 17 Dec 2026 06:12:55 +0000",
+    "title": "Georgia: Missing since the 1992-93 Abkhazia conflict: Search for people continues",
+    "pubDate": "Thu, 17 Dec 2026 08:55:30 +0000",
     "source": "ReliefWeb"
    }
   ],

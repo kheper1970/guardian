@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-17T02:45:01.214731+00:00",
+ "collected_utc": "2026-12-17T03:45:01.837328+00:00",
  "earthquakes": [
   {
    "mag": 4.9,
@@ -108,7 +108,7 @@
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2026-12-16T21:00:00",
+   "time_tag": "2026-12-17T00:00:00",
    "Kp": 1.67,
    "a_running": 6,
    "station_count": 8
@@ -143,7 +143,7 @@
   ]
  },
  "neo": {
-  "count": 1,
+  "count": 2,
   "events": [
    {
     "name": "(2026 XH7)",
@@ -157,6 +157,19 @@
     "velocity_kph": 23366,
     "h": 28.795,
     "time_uncertainty": "< 00:01"
+   },
+   {
+    "name": "(2026 YC)",
+    "designation": "2026 YC",
+    "approach_utc": "2026-Dec-17 07:01",
+    "diameter_min_m": 16,
+    "diameter_max_m": 35,
+    "hazardous": false,
+    "miss_km": 4418910,
+    "miss_au": 0.0295385882659924,
+    "velocity_kph": 36601,
+    "h": 26.153,
+    "time_uncertainty": "00:48"
    }
   ],
   "upcoming_count": 9,
@@ -703,12 +716,12 @@
    "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT"
   },
   {
-   "title": "UN nuclear agency chief \u2018deeply concerned\u2019 by reports of latest attack on Iran power plant - UN News",
-   "pubDate": "Sat, 04 Apr 2026 07:00:00 GMT"
-  },
-  {
    "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
+  },
+  {
+   "title": "UN nuclear agency chief \u2018deeply concerned\u2019 by reports of latest attack on Iran power plant - UN News",
+   "pubDate": "Sat, 04 Apr 2026 07:00:00 GMT"
   },
   {
    "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
@@ -745,24 +758,32 @@
    "pubDate": "Thu, 10 Dec 2026 18:20:08 GMT"
   },
   {
-   "title": "Why Billionaire David Tepper Is Making 30 Gifts Of $1 Million Or More - Forbes",
-   "pubDate": "Tue, 15 Dec 2026 14:00:00 GMT"
+   "title": "Action Against Hunger Receives $20 Million from USDA to Deliver Emergency Food and Nutrition Assistance in Haiti - Action Against Hunger",
+   "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement - UN News",
    "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "Pakistan's food security declines as 14.7 million face acute hunger, UN warns - ANI News",
-   "pubDate": "Wed, 16 Dec 2026 09:06:00 GMT"
+   "title": "Why Billionaire David Tepper Is Making 30 Gifts Of $1 Million Or More - Forbes",
+   "pubDate": "Tue, 15 Dec 2026 14:00:00 GMT"
   },
   {
-   "title": "Conflict and disease outbreaks deepen DR Congo\u2019s hunger crisis as record numbers are projected to face acute food insecurity - World Health Organization (WHO)",
-   "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT"
+   "title": "Pakistan's food security declines as 14.7 million face acute hunger, UN warns - ANI News",
+   "pubDate": "Wed, 16 Dec 2026 09:06:00 GMT"
   }
  ],
  "australia": {
   "abc_news": [
+   {
+    "title": "Prawn prices rise as trawlers face challenging year",
+    "pubDate": "Thu, 17 Dec 2026 03:11:58 +0000"
+   },
+   {
+    "title": "US jet avoided icy weather but flew into turbulence before explosive crash",
+    "pubDate": "Thu, 17 Dec 2026 03:11:10 +0000"
+   },
    {
     "title": "Apartment owners in 'stand-off' with Canberra Strata liquidators over funds access",
     "pubDate": "Thu, 17 Dec 2026 02:39:45 +0000"
@@ -780,7 +801,7 @@
     "pubDate": "Thu, 17 Dec 2026 02:04:12 +0000"
    },
    {
-    "title": "Five artworks that bring the tender craft of love letters to life",
+    "title": "This exhibition brings the tender art of love letters to life",
     "pubDate": "Thu, 17 Dec 2026 02:00:00 +0000"
    },
    {
@@ -794,14 +815,6 @@
    {
     "title": "Devils name first AFLW head coach, Pies announce history-making appointment",
     "pubDate": "Thu, 17 Dec 2026 01:40:51 +0000"
-   },
-   {
-    "title": "White-collar workers are the new face of job loss. Recovery is a mixed story",
-    "pubDate": "Thu, 17 Dec 2026 01:38:53 +0000"
-   },
-   {
-    "title": "Door still shut to WA GST shake-up despite another damning report",
-    "pubDate": "Thu, 17 Dec 2026 01:09:50 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -822,11 +835,11 @@
     "category": "Advice"
    },
    {
-    "title": "GOAN CREEK RD, BALLIMORE",
+    "title": "GIBRALTER RD, BRAYTON",
     "category": "Advice"
    },
    {
-    "title": "HAWKSVIEW RD, WIRLINGA",
+    "title": "GOAN CREEK RD, BALLIMORE",
     "category": "Advice"
    },
    {
@@ -835,6 +848,10 @@
    },
    {
     "title": "Main Creek, WOLLANGAMBE",
+    "category": "Advice"
+   },
+   {
+    "title": "Martindale Creek",
     "category": "Advice"
    },
    {
@@ -847,6 +864,10 @@
    },
    {
     "title": "MORANS RD, BRIBBAREE",
+    "category": "Advice"
+   },
+   {
+    "title": "Peak 702",
     "category": "Advice"
    },
    {
@@ -875,14 +896,6 @@
    },
    {
     "title": "Tinda Creek",
-    "category": "Advice"
-   },
-   {
-    "title": "Tullock Rd",
-    "category": "Advice"
-   },
-   {
-    "title": "UKEREBAGH TRK, TWEED HEADS SOUTH",
     "category": "Advice"
    }
   ],
@@ -922,7 +935,7 @@
     "pubDate": "Thu, 17 Dec 2026 00:40:52 GMT"
    },
    {
-    "title": "Aussie allies join calls to keep emergency cash, food stockpiles over imminent threats - Yahoo News Australia",
+    "title": "Australian allies join growing calls to keep emergency cash and food stockpiles over imminent threats - Yahoo News Australia",
     "pubDate": "Wed, 16 Dec 2026 21:02:52 GMT"
    },
    {
@@ -938,12 +951,12 @@
     "pubDate": "Thu, 17 Dec 2026 02:11:23 GMT"
    },
    {
-    "title": "Kiwis warned to keep cash and three days of food as cyber fears grow - Nine.com.au",
-    "pubDate": "Wed, 16 Dec 2026 18:44:00 GMT"
-   },
-   {
     "title": "Bringing Heat: Summer Scorchers Prompt Warning - Mirage News",
     "pubDate": "Wed, 16 Dec 2026 05:17:00 GMT"
+   },
+   {
+    "title": "Kiwis warned to keep cash and three days of food as cyber fears grow - Nine.com.au",
+    "pubDate": "Wed, 16 Dec 2026 18:44:00 GMT"
    }
   ],
   "au_security_news": [
@@ -960,12 +973,12 @@
     "pubDate": "Thu, 17 Dec 2026 00:36:01 GMT"
    },
    {
-    "title": "Former US marines pilot Daniel Duggan extradited from Australia to US - The Guardian",
-    "pubDate": "Thu, 17 Dec 2026 01:11:00 GMT"
-   },
-   {
     "title": "Australia's defence strategy has a weakness it can no longer ignore - SBS",
     "pubDate": "Wed, 16 Dec 2026 00:57:57 GMT"
+   },
+   {
+    "title": "Former US marines pilot Daniel Duggan extradited from Australia to US - The Guardian",
+    "pubDate": "Thu, 17 Dec 2026 01:11:00 GMT"
    },
    {
     "title": "Australian Defence Technologies Academy signs $1.5 million partnership with DEWC Services - space &amp; defense",
@@ -976,16 +989,45 @@
     "pubDate": "Wed, 16 Dec 2026 18:02:34 GMT"
    },
    {
-    "title": "New SA subs build boss named as major AUKUS deal signed - InDaily South Australia",
-    "pubDate": "Thu, 17 Dec 2026 01:47:05 GMT"
+    "title": "Food security and farmer compensation on agenda for Senate Woolworths probe - SMH.com.au",
+    "pubDate": "Thu, 17 Dec 2026 03:22:58 GMT"
    }
   ],
-  "au_health_news": {
-   "error": "The read operation timed out"
-  }
+  "au_health_news": [
+   {
+    "title": "Have your say on NDIS supports"
+   },
+   {
+    "title": "Disability Royal Commission 2026 Progress Report"
+   },
+   {
+    "title": "New guidance for more inclusive health and medical research"
+   },
+   {
+    "title": "Chief Medical Officer warns Australians about the serious health risks of IV wellness infusions"
+   },
+   {
+    "title": "New escalation pathway for aged care assessment introduced"
+   },
+   {
+    "title": "NDIS access consultation: What we heard"
+   },
+   {
+    "title": "Additional funding to support aged care wage increases"
+   },
+   {
+    "title": "Have your say on the National Medicines Record"
+   },
+   {
+    "title": "Overseas travellers urged to check measles vaccination status"
+   },
+   {
+    "title": "Interim Commissioner Update \u2013 November 2026"
+   }
+  ]
  },
  "bom": {
-  "generated": "2026-12-17T02:46:19+00:00",
+  "generated": "2026-12-17T03:45:57+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 12,
   "errors": 0,
@@ -1000,7 +1042,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 10:55 am EDT on Thursday 17 December 2026 for the period until midnight EDT Friday 18 December 2026. Wind Warnings for Thursday 17 December Strong Wind Warning for the following areas: Batemans Coast and Eden Coast Wind Warnings for Friday 18 December Strong Wind Warning f",
-    "fetched_at": "2026-12-17T02:46:12+00:00"
+    "fetched_at": "2026-12-17T03:45:51+00:00"
    },
    {
     "id": "IDN36632",
@@ -1011,7 +1053,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (NSW) at Willara Crossing and Wanaaring Issued at 1:48 pm Australian Eastern Daylight Time on Tuesday 15 December 2026 Flood Warning Number: 13 MINOR FLOODING IS NO LONGER OCCURRING AT WILLARA CROSSING AND WANAARING The Paroo River at Willara Crossing has fallen below the minor flood level following a mino",
-    "fetched_at": "2026-12-17T02:46:12+00:00"
+    "fetched_at": "2026-12-17T03:45:51+00:00"
    },
    {
     "id": "IDQ20815",
@@ -1022,7 +1064,7 @@
      "flood"
     ],
     "headline": "IDQ20815 Australian Government Bureau of Meteorology Flood Warning for Teviot Brook Issued at 6:42 am AEST on Thursday 17 December 2026 Flood Warning Number: 1 FLOODING OCCURRING ALONG TEVIOT BROOK Rainfall across the upper reaches of the Logan-Albert catchment during Wednesday has resulted in rises along Teviot Brook. Minor flooding is occurring at Harpers Crossing and Boonah, following a minor f",
-    "fetched_at": "2026-12-17T02:46:13+00:00"
+    "fetched_at": "2026-12-17T03:45:52+00:00"
    },
    {
     "id": "IDS20201",
@@ -1034,7 +1076,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 10:25 am CDT on Thursday 17 December 2026 for the period until midnight CDT Friday 18 December 2026. Wind Warnings for Thursday 17 December Strong Wind Warning for the following areas: Adelaide Metropolitan Waters, Upper West Coast, Lower West Coast, Spencer Gulf, Gulf St ",
-    "fetched_at": "2026-12-17T02:46:14+00:00"
+    "fetched_at": "2026-12-17T03:45:52+00:00"
    },
    {
     "id": "IDS20290",
@@ -1045,7 +1087,7 @@
      "fire"
     ],
     "headline": "IDS20290 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the Riverland and Upper South East fire weather districts. Issued at 5:47 am CDT on Thursday 17 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, and www.bom.gov.au",
-    "fetched_at": "2026-12-17T02:46:14+00:00"
+    "fetched_at": "2026-12-17T03:45:53+00:00"
    },
    {
     "id": "IDT20100",
@@ -1057,7 +1099,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 am EDT on Thursday 17 December 2026 for the period until midnight EDT Friday 18 December 2026. Wind Warnings for Thursday 17 December Strong Wind Warning for the following areas: Storm Bay, Far North West Coast, Central North Coast, Banks Strait and Franklin Sound, East of Flinder",
-    "fetched_at": "2026-12-17T02:46:15+00:00"
+    "fetched_at": "2026-12-17T03:45:54+00:00"
    },
    {
     "id": "IDV20600",
@@ -1069,7 +1111,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Marine Wind Warning Summary for Victoria Issued at 10:55 am EDT on Thursday 17 December 2026 for the period until midnight EDT Friday 18 December 2026. Wind Warnings for Thursday 17 December Strong Wind Warning for the following areas: Port Phillip, Gippsland Lakes, Central Coast, Central Gippsland Coast and East Gippsland Coast Wind Wa",
-    "fetched_at": "2026-12-17T02:46:16+00:00"
+    "fetched_at": "2026-12-17T03:45:54+00:00"
    },
    {
     "id": "IDV22000",
@@ -1080,7 +1122,7 @@
      "fire"
     ],
     "headline": "IDV22000 Australian Government Bureau of Meteorology Victoria Fire Weather Warning for the Mallee, Northern Country and Wimmera fire weather districts. Issued at 4:32 am EDT on Thursday 17 December 2026. The CFA advises that you: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through ABC Local Radio, commercial and designated community radio stations, or Sky New",
-    "fetched_at": "2026-12-17T02:46:16+00:00"
+    "fetched_at": "2026-12-17T03:45:55+00:00"
    },
    {
     "id": "IDW20100",
@@ -1092,7 +1134,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:55 am WST on Thursday 17 December 2026 for the period until midnight WST Friday 18 December 2026. Wind Warnings for Thursday 17 December Strong Wind Warning for the following areas: Leeuwin Coast, Albany Coast and Esperance Coast Wind Warnings for Friday 18 December ",
-    "fetched_at": "2026-12-17T02:46:17+00:00"
+    "fetched_at": "2026-12-17T03:45:55+00:00"
    },
    {
     "id": "IDY21060",
@@ -1104,7 +1146,7 @@
      "marine"
     ],
     "headline": "IDY21060 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2345UTC 16 December 2026 FINAL GALE WARNING 7 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 170000UTC Vigorous northwesterly flow easing. AREA AFFECTED Bounded by 51S085E 46S085E 47S097E 50S101E 52S096E 51S085E. FORECAST Northwesterly quarter winds 30/4",
-    "fetched_at": "2026-12-17T02:46:17+00:00"
+    "fetched_at": "2026-12-17T03:45:56+00:00"
    },
    {
     "id": "IDY21070",
@@ -1116,7 +1158,7 @@
      "marine"
     ],
     "headline": "IDY21070 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2345UTC 16 December 2026 GALE WARNING 8 FOR SOUTHERN AND SOUTHEASTERN AREAS SITUATION AT 170000UTC Vigorous flow associated with trough 49S136E 55S141E. Forecast trough 53S147E 48S142E at 170600UTC, 48S148E 51S152E at 171200UTC, 48S151E 50S154E at 171",
-    "fetched_at": "2026-12-17T02:46:18+00:00"
+    "fetched_at": "2026-12-17T03:45:57+00:00"
    },
    {
     "id": "IDY28000",
@@ -1125,7 +1167,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 11:56 am EDT Thursday on 17 December 2026 Heat troughs are present over parts of western Queensland extending down to central New South Wales, and also across central Western Australia, with mid to upper level cloud and remnant convective activity in their vicinity. A ",
-    "fetched_at": "2026-12-17T02:46:18+00:00"
+    "fetched_at": "2026-12-17T03:45:57+00:00"
    }
   ]
  },
@@ -1194,11 +1236,6 @@
  "humanitarian_watch": {
   "famine": [
    {
-    "title": "Treating malnutrition, one child at a time in central Haiti",
-    "pubDate": "Sun, 13 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
     "title": "GIEWS Country Brief: Malawi 16-December-2026",
     "pubDate": "Thu, 17 Dec 2026 00:16:53 +0000",
     "source": "ReliefWeb"
@@ -1209,8 +1246,8 @@
     "source": "ReliefWeb"
    },
    {
-    "title": "Humanitarian needs rise in South Sudan as 11.7 million people require assistance in 2027",
-    "pubDate": "Wed, 16 Dec 2026 14:17:51 +0000",
+    "title": "World: Global Weather Hazards Summary, December 17, 2026 \u2013 December 23, 2026",
+    "pubDate": "Wed, 16 Dec 2026 21:03:09 +0000",
     "source": "ReliefWeb"
    }
   ],
@@ -1226,18 +1263,13 @@
     "source": "ReliefWeb"
    },
    {
-    "title": "HAITI: Violence and displacement in the communes of Port-au-Prince and Carrefour Flash Update No. 2 As of 15 December 2026",
+    "title": "Haiti: Violence and displacement in the communes of Port-au-Prince and Carrefour - Flash Update No. 2 (As of 15 December 2026)",
     "pubDate": "Wed, 16 Dec 2026 16:47:09 +0000",
     "source": "ReliefWeb"
    },
    {
     "title": "South Sudan Humanitarian Needs and Response Plan 2027 \u2013 At a Glance",
     "pubDate": "Wed, 16 Dec 2026 15:09:14 +0000",
-    "source": "ReliefWeb"
-   },
-   {
-    "title": "Community-led resilience amid displacement: lessons from Lebanon | The Chronicles of Displacement",
-    "pubDate": "Wed, 16 Dec 2026 14:33:21 +0000",
     "source": "ReliefWeb"
    }
   ],

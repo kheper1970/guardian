@@ -1,6 +1,14 @@
 {
- "collected_utc": "2026-12-18T17:45:01.497102+00:00",
+ "collected_utc": "2026-12-18T18:45:01.468341+00:00",
  "earthquakes": [
+  {
+   "mag": 4.5,
+   "place": "123 km WSW of Gorontalo, Indonesia",
+   "time": 1797617002303,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t",
+   "type": "earthquake"
+  },
   {
    "mag": 4.9,
    "place": "100 km SSE of Lorengau, Papua New Guinea",
@@ -100,9 +108,9 @@
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2026-12-18T12:00:00",
-   "Kp": 0.33,
-   "a_running": 2,
+   "time_tag": "2026-12-18T15:00:00",
+   "Kp": 1.0,
+   "a_running": 4,
    "station_count": 8
   },
   "kp_max_24h": 2.33,
@@ -821,44 +829,44 @@
  "australia": {
   "abc_news": [
    {
-    "title": "UK PM Burnham denies rift with King Charles over House of Lords overhaul",
-    "pubDate": "Fri, 18 Dec 2026 16:21:26 +0000"
+    "title": "ABC 50/50 quiz: Live Aid, Psycho, Medusa and dogs playing poker",
+    "pubDate": "Fri, 18 Dec 2026 18:30:00 +0000"
    },
    {
-    "title": "Ukraine targets Crimean bridge, one week before Christmas ceasefire",
-    "pubDate": "Fri, 18 Dec 2026 11:46:47 +0000"
+    "title": "Moon landing technician too busy to notice 'one small step for man'",
+    "pubDate": "Fri, 18 Dec 2026 18:30:00 +0000"
    },
    {
-    "title": "Parklands protesters promise to return 'with a vengeance'",
-    "pubDate": "Fri, 18 Dec 2026 10:34:37 +0000"
+    "title": "How the 'no-man's land' of airports influences our behaviour",
+    "pubDate": "Fri, 18 Dec 2026 18:30:00 +0000"
    },
    {
-    "title": "Kiwi tail's awkward shapes enough to heap more pain on Aussie bowlers",
-    "pubDate": "Fri, 18 Dec 2026 09:04:02 +0000"
+    "title": "Security veterans reject Bondi inquiry's 'no intelligence failure'",
+    "pubDate": "Fri, 18 Dec 2026 18:00:00 +0000"
    },
    {
-    "title": "Quick hits: Another Smudge spectacular as Latham gives him a life",
-    "pubDate": "Fri, 18 Dec 2026 08:34:08 +0000"
+    "title": "Severe heatwave brewing for southern Australia before Christmas",
+    "pubDate": "Fri, 18 Dec 2026 18:00:00 +0000"
    },
    {
-    "title": "Landlord seeks to keep Rundle Mall's David Jones store open",
-    "pubDate": "Fri, 18 Dec 2026 08:10:54 +0000"
+    "title": "Survivors, families hope royal commission findings steer Australia forward",
+    "pubDate": "Fri, 18 Dec 2026 18:00:00 +0000"
    },
    {
-    "title": "Nearly 5,000 people affected by AMP Bank cyber attack",
-    "pubDate": "Fri, 18 Dec 2026 07:58:55 +0000"
+    "title": "Chef Shannon Bennett says fine dining is an 'easy target'",
+    "pubDate": "Fri, 18 Dec 2026 18:00:00 +0000"
    },
    {
-    "title": "Teen accused of street racing over crash that killed pregnant woman",
-    "pubDate": "Fri, 18 Dec 2026 07:48:21 +0000"
+    "title": "'Disinterest and ignorance' could be the biggest threats to global stability",
+    "pubDate": "Fri, 18 Dec 2026 18:00:00 +0000"
    },
    {
-    "title": "Proposed university protest ban a flashpoint in royal commission findings",
-    "pubDate": "Fri, 18 Dec 2026 07:46:09 +0000"
+    "title": "Microsoft warns world is 'not ready' if AI breaks encryption safeguards",
+    "pubDate": "Fri, 18 Dec 2026 18:00:00 +0000"
    },
    {
-    "title": "Aussie surfer faces off against son's babysitter at Pipe Masters",
-    "pubDate": "Fri, 18 Dec 2026 07:25:20 +0000"
+    "title": "Bondi upended Australian politics. A year on, the divisions endure",
+    "pubDate": "Fri, 18 Dec 2026 18:00:00 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -987,12 +995,12 @@
     "pubDate": "Fri, 18 Dec 2026 01:20:00 GMT"
    },
    {
-    "title": "Burke warns Australians should \u2018only buy what they require\u2019 - The Saturday Paper",
-    "pubDate": "Thu, 17 Dec 2026 20:46:02 GMT"
-   },
-   {
     "title": "How Suncorp\u2019s Disaster Management Centre drives earlier action - Suncorp Group",
     "pubDate": "Thu, 17 Dec 2026 01:20:29 GMT"
+   },
+   {
+    "title": "Burke warns Australians should \u2018only buy what they require\u2019 - The Saturday Paper",
+    "pubDate": "Thu, 17 Dec 2026 20:46:02 GMT"
    },
    {
     "title": "Albanese\u2019s AI crisis meeting is \u2018months overdue\u2019 as Woolworths hack costs $180m in five days - The Australian",
@@ -1022,19 +1030,19 @@
    },
    {
     "title": "Nearly 5,000 people affected by AMP Bank cyber attack - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Fri, 18 Dec 2026 09:28:38 GMT"
+    "pubDate": "Fri, 18 Dec 2026 07:58:55 GMT"
    },
    {
     "title": "What the 2026 words of the year reveal about Australia\u2019s national security - The Strategist | ASPI's analysis and commentary site",
     "pubDate": "Fri, 18 Dec 2026 00:04:57 GMT"
    },
    {
-    "title": "Royal commission finds Australian Jews remain under threat a year after Bondi - Jewish Telegraphic Agency",
-    "pubDate": "Fri, 18 Dec 2026 15:33:36 GMT"
-   },
-   {
     "title": "Suspend all Australian military exports to the UAE - Amnesty International Australia",
     "pubDate": "Thu, 17 Dec 2026 00:45:26 GMT"
+   },
+   {
+    "title": "Royal commission finds Australian Jews remain under threat a year after Bondi - Jewish Telegraphic Agency",
+    "pubDate": "Fri, 18 Dec 2026 15:33:36 GMT"
    }
   ],
   "au_health_news": [
@@ -1071,22 +1079,11 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-18T17:46:00+00:00",
+  "generated": "2026-12-18T18:45:50+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 10,
+  "count": 7,
   "errors": 0,
   "warnings": [
-   {
-    "id": "IDN20400",
-    "title": "New South Wales",
-    "issued": "",
-    "severity": "info",
-    "ptype": [
-     "marine"
-    ],
-    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 9:23 pm EDT on Friday 18 December 2026 for the period until midnight EDT Friday 18 December 2026. Wind Warnings for Friday 18 December Cancellation for the following areas: Sydney Enclosed Waters, Illawarra Coast, Batemans Coast and Eden Coast The next Marine Wind Warning ",
-    "fetched_at": "2026-12-18T17:45:54+00:00"
-   },
    {
     "id": "IDN21033",
     "title": "Cancellation of Severe Thunderstorm Warning",
@@ -1097,7 +1094,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Northern Rivers Forecast District. Issued at 4:21 am Saturday, 19 December 2026. Severe thunderstorms in the Northern Rivers have eased. Weather Situation: Slow moving thunderstorms have eased for the northern parts of the state. This warning is now ca",
-    "fetched_at": "2026-12-18T17:45:55+00:00"
+    "fetched_at": "2026-12-18T18:45:46+00:00"
    },
    {
     "id": "IDS20201",
@@ -1109,7 +1106,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Updated Marine Wind Warning Summary for South Australia Issued at 3:40 am CDT on Saturday 19 December 2026 for the period until midnight CDT Saturday 19 December 2026. Wind Warnings for Saturday 19 December Strong Wind Warning for the following areas: Gulf St Vincent, Upper South East Coast and Lower South East Coast The next mar",
-    "fetched_at": "2026-12-18T17:45:56+00:00"
+    "fetched_at": "2026-12-18T18:45:47+00:00"
    },
    {
     "id": "IDS20299",
@@ -1119,8 +1116,8 @@
     "ptype": [
      "fire"
     ],
-    "headline": "IDS20299 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the West Coast, Eastern Eyre Peninsula, Mid North, Mount Lofty Ranges, Yorke Peninsula and Upper South East fire weather districts. Issued at 4:37 pm CDT on Friday 18 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation ",
-    "fetched_at": "2026-12-18T17:45:56+00:00"
+    "headline": "IDS20299 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the West Coast, Eastern Eyre Peninsula, Mid North, Mount Lofty Ranges, Yorke Peninsula and Upper South East fire weather districts. Issued at 4:30 am CDT on Saturday 19 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situatio",
+    "fetched_at": "2026-12-18T18:45:47+00:00"
    },
    {
     "id": "IDT20100",
@@ -1132,7 +1129,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 4:00 am EDT on Saturday 19 December 2026 for the period until midnight EDT Sunday 20 December 2026. Wind Warnings for Saturday 19 December Strong Wind Warning for the following areas: Lower East Coast and South East Coast Wind Warnings for Sunday 20 December Strong Wind Warning for the ",
-    "fetched_at": "2026-12-18T17:45:57+00:00"
+    "fetched_at": "2026-12-18T18:45:48+00:00"
    },
    {
     "id": "IDV22001",
@@ -1143,31 +1140,7 @@
      "fire"
     ],
     "headline": "IDV22001 Australian Government Bureau of Meteorology Victoria Fire Weather Warning for the Mallee and Wimmera fire weather districts. Issued at 4:42 am EDT on Saturday 19 December 2026. The CFA advises that you: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through ABC Local Radio, commercial and designated community radio stations, or Sky News TV, www.emergenc",
-    "fetched_at": "2026-12-18T17:45:57+00:00"
-   },
-   {
-    "id": "IDW20100",
-    "title": "Western Australia",
-    "issued": "",
-    "severity": "low",
-    "ptype": [
-     "wind",
-     "marine"
-    ],
-    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Friday 18 December 2026 for the period until midnight WST Friday 18 December 2026. Wind Warnings for Friday 18 December Strong Wind Warning for the following area: Esperance Coast The next Marine Wind Warning Summary will be issued when required. =======",
-    "fetched_at": "2026-12-18T17:45:58+00:00"
-   },
-   {
-    "id": "IDW21033",
-    "title": "Cancellation of Severe Thunderstorm Warning",
-    "issued": "",
-    "severity": "info",
-    "ptype": [
-     "flood",
-     "severe_thunderstorm"
-    ],
-    "headline": "IDW21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Pilbara, Gascoyne, North Interior, South Interior and Central West districts. Issued at 10:04 pm Friday, 18 December 2026. This warning is now cancelled. The Department of Fire and Emergency Services advises that people should: * Keep away from flooded",
-    "fetched_at": "2026-12-18T17:45:58+00:00"
+    "fetched_at": "2026-12-18T18:45:48+00:00"
    },
    {
     "id": "IDY21080",
@@ -1178,8 +1151,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21080 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1154UTC 18 December 2026 GALE WARNING 9 FOR SOUTHERN AREA SITUATION AT 181200UTC Vigorous southwesterly flow. AREA AFFECTED Bounded by 59S160E 55S160E 56S155E 59S153E 59S160E. FORECAST Southwesterly quarter winds 30/40 knots. Winds easing below 34 kno",
-    "fetched_at": "2026-12-18T17:45:59+00:00"
+    "headline": "IDY21080 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1757UTC 18 December 2026 FINAL GALE WARNING 9 FOR SOUTHERN AREA SITUATION AT 181800UTC Vigorous southwesterly flow easing. AREA AFFECTED Bounded by 58S160E 55S160E 55S156E 57S154E 58S160E. FORECAST Southwesterly quarter winds 30/40 knots. Winds easing",
+    "fetched_at": "2026-12-18T18:45:49+00:00"
    },
    {
     "id": "IDY28000",
@@ -1188,7 +1161,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 12:50 am EDT Saturday on 19 December 2026 A heat trough through the interior of the country, and a secondary heat trough in the PIlbara are supporting thick cloud with embedded thunderstorms. An upper level disturbance is developing mid to upper level cloud with embedd",
-    "fetched_at": "2026-12-18T17:46:00+00:00"
+    "fetched_at": "2026-12-18T18:45:50+00:00"
    }
   ]
  },
@@ -1257,6 +1230,16 @@
  "humanitarian_watch": {
   "famine": [
    {
+    "title": "Afghanistan: \u2018More and more children are going to die\u2019 as clinics close",
+    "pubDate": "Fri, 18 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
+    "title": "Treating malnutrition, one child at a time in central Haiti",
+    "pubDate": "Sun, 13 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
     "title": "South Sudan: Multi-cluster advocacy: Saving lives in 2027 means doing things differently",
     "pubDate": "Fri, 18 Dec 2026 14:44:23 +0000",
     "source": "ReliefWeb"
@@ -1268,6 +1251,16 @@
    }
   ],
   "conflict": [
+   {
+    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+    "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
+    "title": "Ecuador: Latin America &amp; The Caribbean Weekly Situation Update as of 18 December 2026",
+    "pubDate": "Fri, 18 Dec 2026 18:08:02 +0000",
+    "source": "ReliefWeb"
+   },
    {
     "title": "DR Congo: Crisis Analysis Team - Monthly Displacement Report - Eastern DRC | November 2026",
     "pubDate": "Fri, 18 Dec 2026 15:19:13 +0000",

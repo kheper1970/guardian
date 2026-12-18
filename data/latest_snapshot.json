@@ -1,6 +1,22 @@
 {
- "collected_utc": "2026-12-18T12:45:01.806108+00:00",
+ "collected_utc": "2026-12-18T13:45:01.761086+00:00",
  "earthquakes": [
+  {
+   "mag": 4.9,
+   "place": "100 km SSE of Lorengau, Papua New Guinea",
+   "time": 1797600231558,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72g",
+   "type": "earthquake"
+  },
+  {
+   "mag": 7.1,
+   "place": "180 km NE of Nemuro, Japan",
+   "time": 1797598485853,
+   "tsunami": true,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+   "type": "earthquake"
+  },
   {
    "mag": 4.5,
    "place": "48 km SE of San Pedro de Atacama, Chile",
@@ -204,13 +220,13 @@
     "name": "(2026 XS9)",
     "designation": "2026 XS9",
     "approach_utc": "2026-Dec-19 07:00",
-    "diameter_min_m": 42,
+    "diameter_min_m": 41,
     "diameter_max_m": 93,
     "hazardous": false,
-    "miss_km": 2399420,
-    "miss_au": 0.0160391340627338,
-    "velocity_kph": 46918,
-    "h": 24.027,
+    "miss_km": 2399652,
+    "miss_au": 0.0160406854636453,
+    "velocity_kph": 46923,
+    "h": 24.037,
     "time_uncertainty": "< 00:01"
    },
    {
@@ -244,13 +260,13 @@
     "designation": "2026 YF",
     "approach_utc": "2026-Dec-21 09:21",
     "diameter_min_m": 8,
-    "diameter_max_m": 19,
+    "diameter_max_m": 18,
     "hazardous": false,
-    "miss_km": 3222654,
-    "miss_au": 0.0215421121788042,
-    "velocity_kph": 33922,
-    "h": 27.498,
-    "time_uncertainty": "00:11"
+    "miss_km": 3209550,
+    "miss_au": 0.0214545138786688,
+    "velocity_kph": 33758,
+    "h": 27.619,
+    "time_uncertainty": "< 00:01"
    },
    {
     "name": "(2026 XB3)",
@@ -309,26 +325,26 @@
     "designation": "2026 XJ9",
     "approach_utc": "2026-Dec-24 00:22",
     "diameter_min_m": 21,
-    "diameter_max_m": 47,
+    "diameter_max_m": 48,
     "hazardous": false,
-    "miss_km": 5873068,
-    "miss_au": 0.0392590313801468,
-    "velocity_kph": 26908,
-    "h": 25.513,
+    "miss_km": 5875008,
+    "miss_au": 0.039272004623386,
+    "velocity_kph": 26921,
+    "h": 25.471,
     "time_uncertainty": "00:07"
    },
    {
     "name": "(2026 YO)",
     "designation": "2026 YO",
-    "approach_utc": "2026-Dec-24 08:12",
-    "diameter_min_m": 102,
-    "diameter_max_m": 227,
+    "approach_utc": "2026-Dec-24 08:15",
+    "diameter_min_m": 100,
+    "diameter_max_m": 223,
     "hazardous": false,
-    "miss_km": 7383622,
-    "miss_au": 0.0493564663045992,
-    "velocity_kph": 71837,
-    "h": 22.086,
-    "time_uncertainty": "00:38"
+    "miss_km": 7402682,
+    "miss_au": 0.0494838707715243,
+    "velocity_kph": 71943,
+    "h": 22.133,
+    "time_uncertainty": "00:18"
    },
    {
     "name": "(2026 XF3)",
@@ -397,8 +413,8 @@
   "latest_product": "Tsunami Information Statement Number 1",
   "entries": [
    {
-    "event": "45 miles NW of Amchitka, Alaska",
-    "updated": "2026-12-16T21:21:21Z",
+    "event": "near the Kuril Islands, Russia",
+    "updated": "2026-12-18T13:05:56Z",
     "category": "Information"
    }
   ],
@@ -764,32 +780,32 @@
    "pubDate": "Wed, 02 Dec 2026 10:21:59 GMT"
   },
   {
-   "title": "IAEA Convenes National Nuclear Emergency Competent Authorities as Early Notification and Assistance Conventions Mark 40 Years - International Atomic Energy Agency",
-   "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT"
+   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
+   "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "European nuclear regulators warn of escalating accident risks in Ukraine this winter - Bellona Foundation",
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "UN nuclear agency chief \u2018deeply concerned\u2019 by reports of latest attack on Iran power plant - UN News",
-   "pubDate": "Sat, 04 Apr 2026 07:00:00 GMT"
-  },
-  {
-   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
-   "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
-  },
-  {
-   "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
-   "pubDate": "Fri, 10 Jul 2026 12:44:51 GMT"
+   "title": "IAEA Reviews Bangladesh\u2019s Nuclear and Radiological Emergency Preparedness and Response - International Atomic Energy Agency",
+   "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
    "title": "Transport of Radioactive Material - World Nuclear Association",
    "pubDate": "Sun, 16 Aug 2026 07:00:00 GMT"
   },
   {
-   "title": "IAEA\u2019s Grossi Says Iran Nuclear Plant Strike Risks Crossing \u2018Reddest Line\u2019 - NucNet",
-   "pubDate": "Thu, 19 Mar 2026 07:00:00 GMT"
+   "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
+   "pubDate": "Fri, 10 Jul 2026 12:44:51 GMT"
+  },
+  {
+   "title": "IAEA Urges Kenya To Finalise Policies On Radioactive Waste Management - NucNet",
+   "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT"
+  },
+  {
+   "title": "Sarov Nuclear Centre Fire: Must Russia Tell the World What Happened? - Diplomacy and Law",
+   "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
   }
  ],
  "famine_news": [
@@ -991,6 +1007,10 @@
     "pubDate": "Thu, 17 Dec 2026 22:00:00 GMT"
    },
    {
+    "title": "Experts: Bushfire Season 2026-2027 - Mirage News",
+    "pubDate": "Fri, 18 Dec 2026 01:20:00 GMT"
+   },
+   {
     "title": "Burke warns Australians should \u2018only buy what they require\u2019 - The Saturday Paper",
     "pubDate": "Thu, 17 Dec 2026 20:46:02 GMT"
    },
@@ -1005,10 +1025,6 @@
    {
     "title": "How to sort an emergency kit for just $134 - The Nightly",
     "pubDate": "Thu, 17 Dec 2026 04:00:41 GMT"
-   },
-   {
-    "title": "Severe thunderstorms slam Sydney - News.com.au",
-    "pubDate": "Thu, 17 Dec 2026 10:40:25 GMT"
    }
   ],
   "au_security_news": [
@@ -1079,9 +1095,9 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-18T12:45:59+00:00",
+  "generated": "2026-12-18T13:45:51+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 13,
+  "count": 11,
   "errors": 0,
   "warnings": [
    {
@@ -1093,7 +1109,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 9:23 pm EDT on Friday 18 December 2026 for the period until midnight EDT Friday 18 December 2026. Wind Warnings for Friday 18 December Cancellation for the following areas: Sydney Enclosed Waters, Illawarra Coast, Batemans Coast and Eden Coast The next Marine Wind Warning ",
-    "fetched_at": "2026-12-18T12:45:50+00:00"
+    "fetched_at": "2026-12-18T13:45:45+00:00"
    },
    {
     "id": "IDN21033",
@@ -1104,8 +1120,8 @@
      "flood",
      "severe_thunderstorm"
     ],
-    "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY, LOCALLY INTENSE RAINFALL For people in parts of Northern Rivers, Hunter, North West Slopes and Plains, Mid North Coast, Central Tablelands and Central West Slopes and Plains Forecast Districts. Issued at 11:10 pm Friday, 18 December 2026. INTENSE RAINFALL OCCURRING NEAR ",
-    "fetched_at": "2026-12-18T12:45:52+00:00"
+    "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY, LOCALLY INTENSE RAINFALL For people in parts of Northern Rivers, Mid North Coast, Hunter, North West Slopes and Plains and Northern Tablelands Forecast Districts. Issued at 12:31 am Saturday, 19 December 2026. INTENSE RAINFALL OCCURRING NEAR LISMORE Weather Situation: Sl",
+    "fetched_at": "2026-12-18T13:45:46+00:00"
    },
    {
     "id": "IDQ21033",
@@ -1117,7 +1133,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Central Highlands and Coalfields, Central West and Maranoa and Warrego Forecast Districts. Issued at 8:11 pm Friday, 18 December 2026. Heavy rainfall has eased throughout the state This warning is now cancelled. 74 MM OF RAINFALL WAS RECORDED AT DUNVEG",
-    "fetched_at": "2026-12-18T12:45:53+00:00"
+    "fetched_at": "2026-12-18T13:45:47+00:00"
    },
    {
     "id": "IDS20201",
@@ -1129,18 +1145,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 9:30 pm CDT on Friday 18 December 2026 for the period until midnight CDT Saturday 19 December 2026. Wind Warnings for Friday 18 December Strong Wind Warning for the following areas: Upper West Coast, Lower West Coast, Central Coast, South Central Coast, Spencer Gulf, Gulf ",
-    "fetched_at": "2026-12-18T12:45:53+00:00"
-   },
-   {
-    "id": "IDS20290",
-    "title": "South Australia",
-    "issued": "",
-    "severity": "medium",
-    "ptype": [
-     "fire"
-    ],
-    "headline": "IDS20290 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the Upper South East fire weather district. Issued at 4:20 am CDT on Friday 18 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, and www.bom.gov.au. - Call 000 (Tri",
-    "fetched_at": "2026-12-18T12:45:54+00:00"
+    "fetched_at": "2026-12-18T13:45:47+00:00"
    },
    {
     "id": "IDS20299",
@@ -1151,7 +1156,7 @@
      "fire"
     ],
     "headline": "IDS20299 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the West Coast, Eastern Eyre Peninsula, Mid North, Mount Lofty Ranges, Yorke Peninsula and Upper South East fire weather districts. Issued at 4:37 pm CDT on Friday 18 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation ",
-    "fetched_at": "2026-12-18T12:45:54+00:00"
+    "fetched_at": "2026-12-18T13:45:48+00:00"
    },
    {
     "id": "IDT20100",
@@ -1163,18 +1168,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Friday 18 December 2026 for the period until midnight EDT Saturday 19 December 2026. Wind Warnings for Friday 18 December Strong Wind Warning for the following areas: Lower East Coast and South East Coast Wind Warnings for Saturday 19 December Strong Wind Warning for the",
-    "fetched_at": "2026-12-18T12:45:55+00:00"
-   },
-   {
-    "id": "IDV22000",
-    "title": "Fire Weather Warning",
-    "issued": "",
-    "severity": "medium",
-    "ptype": [
-     "fire"
-    ],
-    "headline": "IDV22000 Australian Government Bureau of Meteorology Victoria Fire Weather Warning for the Mallee and Wimmera fire weather districts. Issued at 4:45 am EDT on Friday 18 December 2026. The CFA advises that you: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through ABC Local Radio, commercial and designated community radio stations, or Sky News TV, www.emergency.",
-    "fetched_at": "2026-12-18T12:45:56+00:00"
+    "fetched_at": "2026-12-18T13:45:48+00:00"
    },
    {
     "id": "IDV22001",
@@ -1185,7 +1179,7 @@
      "fire"
     ],
     "headline": "IDV22001 Australian Government Bureau of Meteorology Victoria Fire Weather Warning for the Mallee and Wimmera fire weather districts. Issued at 3:38 pm EDT on Friday 18 December 2026. The CFA advises that you: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through ABC Local Radio, commercial and designated community radio stations, or Sky News TV, www.emergency.",
-    "fetched_at": "2026-12-18T12:45:56+00:00"
+    "fetched_at": "2026-12-18T13:45:49+00:00"
    },
    {
     "id": "IDW20100",
@@ -1197,7 +1191,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Friday 18 December 2026 for the period until midnight WST Friday 18 December 2026. Wind Warnings for Friday 18 December Strong Wind Warning for the following area: Esperance Coast The next Marine Wind Warning Summary will be issued when required. =======",
-    "fetched_at": "2026-12-18T12:45:57+00:00"
+    "fetched_at": "2026-12-18T13:45:49+00:00"
    },
    {
     "id": "IDW21033",
@@ -1209,8 +1203,8 @@
      "severe_thunderstorm",
      "wind"
     ],
-    "headline": "IDW21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS and HEAVY RAINFALL For people in parts of Pilbara, Gascoyne, Central West, Lower West, South West, South Coastal, Great Southern and Central Wheat Belt districts. Issued at 7:03 pm Friday, 18 December 2026. Damaging wind gusts and heavy rainfall likely with thund",
-    "fetched_at": "2026-12-18T12:45:57+00:00"
+    "headline": "IDW21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS and HEAVY RAINFALL For people in parts of Pilbara, Gascoyne, North Interior, South Interior and Central West districts. Issued at 9:30 pm Friday, 18 December 2026. Damaging wind gusts and heavy rainfall likely with thunderstorms over parts of the central west, Ga",
+    "fetched_at": "2026-12-18T13:45:50+00:00"
    },
    {
     "id": "IDY21080",
@@ -1222,7 +1216,7 @@
      "marine"
     ],
     "headline": "IDY21080 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1154UTC 18 December 2026 GALE WARNING 9 FOR SOUTHERN AREA SITUATION AT 181200UTC Vigorous southwesterly flow. AREA AFFECTED Bounded by 59S160E 55S160E 56S155E 59S153E 59S160E. FORECAST Southwesterly quarter winds 30/40 knots. Winds easing below 34 kno",
-    "fetched_at": "2026-12-18T12:45:58+00:00"
+    "fetched_at": "2026-12-18T13:45:51+00:00"
    },
    {
     "id": "IDY28000",
@@ -1231,7 +1225,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:28 pm EDT Friday on 18 December 2026 A heat trough through the interior of the country, and a secondary heat trough in the PIlbara are supporting thick cloud with embedded thunderstorms. An upper level disturbance is developing mid to upper level cloud with embedded ",
-    "fetched_at": "2026-12-18T12:45:59+00:00"
+    "fetched_at": "2026-12-18T13:45:51+00:00"
    }
   ]
  },
@@ -1300,11 +1294,6 @@
  "humanitarian_watch": {
   "famine": [
    {
-    "title": "Treating malnutrition, one child at a time in central Haiti",
-    "pubDate": "Sun, 13 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
     "title": "WFP Ecuador Country Brief, December 2026",
     "pubDate": "Fri, 18 Dec 2026 12:29:12 +0000",
     "source": "ReliefWeb"
@@ -1313,32 +1302,17 @@
     "title": "Afghanistan's girls face impossible odds. The world is adding to them",
     "pubDate": "Fri, 18 Dec 2026 11:33:10 +0000",
     "source": "ReliefWeb"
-   },
-   {
-    "title": "WFP Central African Republic Country Brief, December 2026",
-    "pubDate": "Fri, 18 Dec 2026 10:50:38 +0000",
-    "source": "ReliefWeb"
-   },
-   {
-    "title": "Afghanistan: Despite growing restrictions on their rights and freedoms, Afghan women are working to deliver life-saving humanitarian assistance",
-    "pubDate": "Fri, 18 Dec 2026 10:03:20 +0000",
-    "source": "ReliefWeb"
    }
   ],
   "conflict": [
    {
-    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-    "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
+    "title": "Northern Mozambique: 10,000s of people flee escalating violence",
+    "pubDate": "Fri, 18 Dec 2026 12:33:05 +0000",
+    "source": "ReliefWeb"
    },
    {
     "title": "WFP Ecuador Country Brief, December 2026",
     "pubDate": "Fri, 18 Dec 2026 12:29:12 +0000",
-    "source": "ReliefWeb"
-   },
-   {
-    "title": "Afghanistan: Despite growing restrictions on their rights and freedoms, Afghan women are working to deliver life-saving humanitarian assistance",
-    "pubDate": "Fri, 18 Dec 2026 10:03:20 +0000",
     "source": "ReliefWeb"
    }
   ],

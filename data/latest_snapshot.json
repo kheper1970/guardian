@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-18T20:45:01.716607+00:00",
+ "collected_utc": "2026-12-18T21:45:01.305798+00:00",
  "earthquakes": [
   {
    "mag": 5.5,
@@ -15,6 +15,14 @@
    "time": 1797617002303,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t",
+   "type": "earthquake"
+  },
+  {
+   "mag": 4.5,
+   "place": "90 km WNW of San Antonio de los Cobres, Argentina",
+   "time": 1797603858411,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r",
    "type": "earthquake"
   },
   {
@@ -116,7 +124,7 @@
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2026-12-18T15:00:00",
+   "time_tag": "2026-12-18T18:00:00",
    "Kp": 1.0,
    "a_running": 4,
    "station_count": 8
@@ -650,8 +658,40 @@
  },
  "nhc_storms": [],
  "eonet": {
-  "open_total": 24,
+  "open_total": 29,
   "tracked": [
+   {
+    "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-15T16:30:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297"
+   },
+   {
+    "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-15T13:49:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298"
+   },
+   {
+    "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-15T13:49:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299"
+   },
+   {
+    "title": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-15T13:48:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27300"
+   },
    {
     "title": "Tropical Cyclone Yani",
     "categories": [
@@ -707,6 +747,14 @@
     ],
     "date": "2026-12-07T09:39:00Z",
     "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27006"
+   },
+   {
+    "title": "Prescribed Fire RX UPPER SHIRTS, Boise, Idaho",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-07T09:36:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27295"
    },
    {
     "title": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
@@ -837,44 +885,44 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Charities welcome surge in food donations amid Woolies cyber attack",
+    "pubDate": "Fri, 18 Dec 2026 21:34:51 +0000"
+   },
+   {
+    "title": "Breaking: Luigi Mangione jailed for more than 35 years for stalking healthcare CEO",
+    "pubDate": "Fri, 18 Dec 2026 21:32:48 +0000"
+   },
+   {
+    "title": "Former billionaire Nathan Tinkler's coal comeback rejected",
+    "pubDate": "Fri, 18 Dec 2026 21:15:31 +0000"
+   },
+   {
+    "title": "Qld health minister accused of being 'tricky' on voluntary assisted dying review",
+    "pubDate": "Fri, 18 Dec 2026 21:09:53 +0000"
+   },
+   {
+    "title": "The cost of the Hobart stadium: The knowns and unknowns",
+    "pubDate": "Fri, 18 Dec 2026 21:09:45 +0000"
+   },
+   {
+    "title": "Gun control row rumbles on despite royal commission vindicating PM's stance",
+    "pubDate": "Fri, 18 Dec 2026 21:09:19 +0000"
+   },
+   {
+    "title": "LNP's 'code' to One Nation voters dressed up as community consultation",
+    "pubDate": "Fri, 18 Dec 2026 21:06:55 +0000"
+   },
+   {
+    "title": "Canberrans are being generous ahead of holidays despite rising costs",
+    "pubDate": "Fri, 18 Dec 2026 21:06:31 +0000"
+   },
+   {
+    "title": "Rubbish strike to hit bin collections across Victoria ahead of Christmas",
+    "pubDate": "Fri, 18 Dec 2026 20:59:42 +0000"
+   },
+   {
     "title": "Murdered NSW woman's loved ones question slow police response",
     "pubDate": "Fri, 18 Dec 2026 20:30:00 +0000"
-   },
-   {
-    "title": "Australia and Sri Lanka medicos help collapsed groundskeeper at rained-out ODI",
-    "pubDate": "Fri, 18 Dec 2026 20:14:22 +0000"
-   },
-   {
-    "title": "Rain cools off Queensland this weekend, uncertainty around tropical low",
-    "pubDate": "Fri, 18 Dec 2026 20:00:00 +0000"
-   },
-   {
-    "title": "Wine drinkers rethink their festive pour as low-alcohol options gain popularity",
-    "pubDate": "Fri, 18 Dec 2026 19:30:00 +0000"
-   },
-   {
-    "title": "The questions Australian football's leaders don't want to answer",
-    "pubDate": "Fri, 18 Dec 2026 19:26:44 +0000"
-   },
-   {
-    "title": "What happens now the Philippines vice-president has been impeached?",
-    "pubDate": "Fri, 18 Dec 2026 19:13:57 +0000"
-   },
-   {
-    "title": "After decades of disbelief, ME/CFS has new numbers to back its case",
-    "pubDate": "Fri, 18 Dec 2026 19:09:48 +0000"
-   },
-   {
-    "title": "Baby sent home from hospital in regional Victoria with brain bleed",
-    "pubDate": "Fri, 18 Dec 2026 19:08:15 +0000"
-   },
-   {
-    "title": "Judge deliberates Alan Jones ruling as 82-day trial concludes",
-    "pubDate": "Fri, 18 Dec 2026 19:07:58 +0000"
-   },
-   {
-    "title": "The women who travel vast distances for pregnancy care, leaving kids behind",
-    "pubDate": "Fri, 18 Dec 2026 19:07:28 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -1011,12 +1059,12 @@
     "pubDate": "Fri, 18 Dec 2026 01:20:00 GMT"
    },
    {
-    "title": "How to sort an emergency kit for just $134 - The Nightly",
-    "pubDate": "Thu, 17 Dec 2026 04:00:41 GMT"
+    "title": "How Suncorp\u2019s Disaster Management Centre drives earlier action - Suncorp Group",
+    "pubDate": "Thu, 17 Dec 2026 01:20:29 GMT"
    },
    {
-    "title": "Albanese\u2019s AI crisis meeting is \u2018months overdue\u2019 as Woolworths hack costs $180m in five days - The Australian",
-    "pubDate": "Fri, 18 Dec 2026 04:46:49 GMT"
+    "title": "How to sort an emergency kit for just $134 - The Nightly",
+    "pubDate": "Thu, 17 Dec 2026 04:00:41 GMT"
    }
   ],
   "au_security_news": [
@@ -1041,16 +1089,16 @@
     "pubDate": "Fri, 18 Dec 2026 09:28:38 GMT"
    },
    {
-    "title": "What the 2026 words of the year reveal about Australia\u2019s national security - The Strategist | ASPI's analysis and commentary site",
-    "pubDate": "Fri, 18 Dec 2026 00:04:57 GMT"
+    "title": "Latest Henderson Defence Precinct News - Australian Property Investor Magazine",
+    "pubDate": "Fri, 18 Dec 2026 20:45:40 GMT"
    },
    {
     "title": "Suspend all Australian military exports to the UAE - Amnesty International Australia",
     "pubDate": "Thu, 17 Dec 2026 00:45:26 GMT"
    },
    {
-    "title": "Royal commission finds Australian Jews remain under threat a year after Bondi - Jewish Telegraphic Agency",
-    "pubDate": "Fri, 18 Dec 2026 15:33:36 GMT"
+    "title": "Australian cyberattacks prompt calls to put security before uptime - TechTarget",
+    "pubDate": "Fri, 18 Dec 2026 20:48:45 GMT"
    }
   ],
   "au_health_news": [
@@ -1087,7 +1135,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-18T20:45:53+00:00",
+  "generated": "2026-12-18T21:45:49+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 7,
   "errors": 0,
@@ -1101,8 +1149,8 @@
      "flood",
      "severe_thunderstorm"
     ],
-    "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY RAINFALL For people in parts of Mid North Coast Forecast District. Issued at 6:44 am Saturday, 19 December 2026. Severe thunderstorms in the Mid North Coast this morning. Weather Situation: Slow moving thunderstorms have developed for the Mid north coast. Severe thunderst",
-    "fetched_at": "2026-12-18T20:45:49+00:00"
+    "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY RAINFALL For people in parts of Mid North Coast Forecast District. Issued at 8:36 am Saturday, 19 December 2026. Severe thunderstorms in the Mid North Coast this morning. Weather Situation: Slow moving thunderstorms have developed for the Mid north coast. Severe thunderst",
+    "fetched_at": "2026-12-18T21:45:46+00:00"
    },
    {
     "id": "IDS20201",
@@ -1114,7 +1162,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Updated Marine Wind Warning Summary for South Australia Issued at 3:40 am CDT on Saturday 19 December 2026 for the period until midnight CDT Saturday 19 December 2026. Wind Warnings for Saturday 19 December Strong Wind Warning for the following areas: Gulf St Vincent, Upper South East Coast and Lower South East Coast The next mar",
-    "fetched_at": "2026-12-18T20:45:49+00:00"
+    "fetched_at": "2026-12-18T21:45:46+00:00"
    },
    {
     "id": "IDS20299",
@@ -1125,7 +1173,7 @@
      "fire"
     ],
     "headline": "IDS20299 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the West Coast, Eastern Eyre Peninsula, Mid North, Mount Lofty Ranges, Yorke Peninsula and Upper South East fire weather districts. Issued at 4:30 am CDT on Saturday 19 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situatio",
-    "fetched_at": "2026-12-18T20:45:50+00:00"
+    "fetched_at": "2026-12-18T21:45:47+00:00"
    },
    {
     "id": "IDT20100",
@@ -1137,7 +1185,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 4:00 am EDT on Saturday 19 December 2026 for the period until midnight EDT Sunday 20 December 2026. Wind Warnings for Saturday 19 December Strong Wind Warning for the following areas: Lower East Coast and South East Coast Wind Warnings for Sunday 20 December Strong Wind Warning for the ",
-    "fetched_at": "2026-12-18T20:45:51+00:00"
+    "fetched_at": "2026-12-18T21:45:47+00:00"
    },
    {
     "id": "IDV22001",
@@ -1148,7 +1196,7 @@
      "fire"
     ],
     "headline": "IDV22001 Australian Government Bureau of Meteorology Victoria Fire Weather Warning for the Mallee and Wimmera fire weather districts. Issued at 4:42 am EDT on Saturday 19 December 2026. The CFA advises that you: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through ABC Local Radio, commercial and designated community radio stations, or Sky News TV, www.emergenc",
-    "fetched_at": "2026-12-18T20:45:51+00:00"
+    "fetched_at": "2026-12-18T21:45:48+00:00"
    },
    {
     "id": "IDY21080",
@@ -1160,7 +1208,7 @@
      "marine"
     ],
     "headline": "IDY21080 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1757UTC 18 December 2026 FINAL GALE WARNING 9 FOR SOUTHERN AREA SITUATION AT 181800UTC Vigorous southwesterly flow easing. AREA AFFECTED Bounded by 58S160E 55S160E 55S156E 57S154E 58S160E. FORECAST Southwesterly quarter winds 30/40 knots. Winds easing",
-    "fetched_at": "2026-12-18T20:45:52+00:00"
+    "fetched_at": "2026-12-18T21:45:49+00:00"
    },
    {
     "id": "IDY28000",
@@ -1169,7 +1217,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1800UTC Chart Issued at 6:18 am EDT Saturday on 19 December 2026 A heat trough through the interior of the country, extending down the western coastline towards Perth, is supporting thick cloud with embedded thunderstorms. An upper level disturbance is developing mid to upper level cloud with",
-    "fetched_at": "2026-12-18T20:45:52+00:00"
+    "fetched_at": "2026-12-18T21:45:49+00:00"
    }
   ]
  },

@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-19T00:45:01.452368+00:00",
+ "collected_utc": "2026-12-19T01:45:01.352702+00:00",
  "earthquakes": [
   {
    "mag": 4.9,
@@ -39,6 +39,14 @@
    "time": 1797631883794,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
+   "type": "earthquake"
+  },
+  {
+   "mag": 4.5,
+   "place": "123 km SW of Puerto Madero, Mexico",
+   "time": 1797631527314,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a",
    "type": "earthquake"
   },
   {
@@ -152,14 +160,6 @@
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y7",
    "type": "earthquake"
-  },
-  {
-   "mag": 4.5,
-   "place": "277 km SSW of Ambon, Indonesia",
-   "time": 1797558056707,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xp",
-   "type": "earthquake"
   }
  ],
  "space_weather": {
@@ -172,29 +172,29 @@
   "kp_max_24h": 1.67,
   "alerts_recent": [
    {
-    "id": "A20F",
-    "issued": "2026-11-24 14:19:26.753",
-    "message": "Space Weather Message Code: WATA20\r\nSerial Number: 1139\r\nIssue Time: 2026 Nov 24 1419 UTC\r\n\r\nWATCH: Geomagnetic Storm Category G1 Predicted \nHighest Storm Level Predicted by Day:\nNov 25:  None (Below G1)   Nov 26:  None (Below G1)   Nov 27:  G1 (Minor)   \nTHIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT\nComment: Anticipated onset of positive polarity coronal hole high speed stream\n\r\n\r\nNOAA Space We"
-   },
-   {
-    "id": "K04W",
-    "issued": "2026-11-19 01:18:16.670",
-    "message": "Space Weather Message Code: WARK04\r\nSerial Number: 5457\r\nIssue Time: 2026 Nov 19 0118 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5456\nValid From: 2026 Nov 19 0040 UTC\nNow Valid Until: 2026 Nov 19 0900 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impact"
-   },
-   {
-    "id": "K05A",
-    "issued": "2026-11-19 01:08:54.450",
-    "message": "Space Weather Message Code: ALTK05\r\nSerial Number: 2063\r\nIssue Time: 2026 Nov 19 0108 UTC\r\n\r\nALERT: Geomagnetic K-index of 5 \nThreshold Reached: 2026 Nov 19 0105 UTC\nSynoptic Period: 0000-0300\nActive Warning: YES\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area o"
-   },
-   {
     "id": "K05W",
-    "issued": "2026-11-19 01:00:25.897",
-    "message": "Space Weather Message Code: WARK05\r\nSerial Number: 2276\r\nIssue Time: 2026 Nov 19 0100 UTC\r\n\r\nWARNING: Geomagnetic K-index of 5 expected \nValid From: 2026 Nov 19 0055 UTC\nValid To: 2026 Nov 19 0300 UTC\nWarning Conditions: Onset\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential I"
+    "issued": "2026-11-28 19:25:01.183",
+    "message": "Space Weather Message Code: WARK05\r\nSerial Number: 2277\r\nIssue Time: 2026 Nov 28 1925 UTC\r\n\r\nWARNING: Geomagnetic K-index of 5 expected \nValid From: 2026 Nov 28 1922 UTC\nValid To: 2026 Nov 29 0600 UTC\nWarning Conditions: Onset\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential I"
    },
    {
     "id": "K04A",
-    "issued": "2026-11-19 00:46:31.780",
-    "message": "Space Weather Message Code: ALTK04\r\nSerial Number: 2698\r\nIssue Time: 2026 Nov 19 0046 UTC\r\n\r\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2026 Nov 19 0042 UTC\nSynoptic Period: 0000-0300\nActive Warning: YES\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagn"
+    "issued": "2026-11-28 01:17:48.273",
+    "message": "Space Weather Message Code: ALTK04\r\nSerial Number: 2699\r\nIssue Time: 2026 Nov 28 0117 UTC\r\n\r\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2026 Nov 28 0105 UTC\nSynoptic Period: 0000-0300\nActive Warning: YES\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagn"
+   },
+   {
+    "id": "K04W",
+    "issued": "2026-11-28 00:57:12.993",
+    "message": "Space Weather Message Code: WARK04\r\nSerial Number: 5458\r\nIssue Time: 2026 Nov 28 0057 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Nov 28 0056 UTC\nValid To: 2026 Nov 28 2359 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 d"
+   },
+   {
+    "id": "A20F",
+    "issued": "2026-11-25 08:33:12.430",
+    "message": "Space Weather Message Code: WATA20\r\nSerial Number: 1140\r\nIssue Time: 2026 Nov 25 0833 UTC\r\n\r\nWATCH: Geomagnetic Storm Category G1 Predicted \nHighest Storm Level Predicted by Day:\nNov 26:  G1 (Minor)   Nov 27:  G1 (Minor)   Nov 28:  None (Below G1)   \nTHIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT\nComment: G1 (Minor) geomagnetic storms are likely by late 26 Nov and extending into the early portion"
+   },
+   {
+    "id": "A20F",
+    "issued": "2026-11-24 14:19:26.753",
+    "message": "Space Weather Message Code: WATA20\r\nSerial Number: 1139\r\nIssue Time: 2026 Nov 24 1419 UTC\r\n\r\nWATCH: Geomagnetic Storm Category G1 Predicted \nHighest Storm Level Predicted by Day:\nNov 25:  None (Below G1)   Nov 26:  None (Below G1)   Nov 27:  G1 (Minor)   \nTHIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT\nComment: Anticipated onset of positive polarity coronal hole high speed stream\n\r\n\r\nNOAA Space We"
    }
   ]
  },
@@ -241,7 +241,7 @@
     "time_uncertainty": "00:02"
    }
   ],
-  "upcoming_count": 10,
+  "upcoming_count": 11,
   "upcoming": [
    {
     "name": "(2026 XW2)",
@@ -255,6 +255,19 @@
     "velocity_kph": 47282,
     "h": 25.104,
     "time_uncertainty": "< 00:01"
+   },
+   {
+    "name": "(2026 YV)",
+    "designation": "2026 YV",
+    "approach_utc": "2026-Dec-21 10:02",
+    "diameter_min_m": 40,
+    "diameter_max_m": 89,
+    "hazardous": false,
+    "miss_km": 1021641,
+    "miss_au": 0.00682924586173414,
+    "velocity_kph": 31873,
+    "h": 24.121,
+    "time_uncertainty": "00:05"
    },
    {
     "name": "(2026 YF)",
@@ -479,117 +492,9 @@
   "total_us_volcanoes": 161
  },
  "gvp_weekly": {
-  "volcanoes": [
-   {
-    "volcano": "Aira (Japan)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Dukono (Indonesia)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Fuego (Guatemala)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Great Sitkin (United States)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Ibu (Indonesia)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Kanlaon (Philippines)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Karangetang (Indonesia)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "K\u012blauea (United States)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Krasheninnikov (Russia)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Lewotolok (Indonesia)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Marapi (Indonesia)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Merapi (Indonesia)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Popocat\u00e9petl (Mexico)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Purac\u00e9 (Colombia)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Reventador (Ecuador)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Sabancaya (Peru)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Sangay (Ecuador)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Santa Mar\u00eda (Guatemala)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Semeru (Indonesia)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Sheveluch (Russia)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Stromboli (Italy)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   }
-  ],
-  "report_week": "10 December-16 December 2026",
-  "snapshot_utc": "2026-12-18T10:06:51+00:00",
-  "count": 21,
-  "new_activity_count": 0
+  "volcanoes": [],
+  "report_week": null,
+  "error": "no wayback snapshot available"
  },
  "reliefweb": {
   "disasters": [
@@ -899,15 +804,31 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Building the railway that linked WA to the nation",
+    "pubDate": "Sat, 19 Dec 2026 01:33:51 +0000"
+   },
+   {
+    "title": "Labor MPs urge rivals not to play politics with antisemitism royal commission",
+    "pubDate": "Sat, 19 Dec 2026 01:09:22 +0000"
+   },
+   {
+    "title": "Saving Gabby 'the most rewarding thing' for new owner",
+    "pubDate": "Sat, 19 Dec 2026 01:02:05 +0000"
+   },
+   {
+    "title": "Tribunal rules 13-year-old's confinement justified over safety concerns",
+    "pubDate": "Sat, 19 Dec 2026 00:58:17 +0000"
+   },
+   {
     "title": "US soldier who won bet on Nicol\u00e1s Maduro removal found guilty of wire fraud",
     "pubDate": "Sat, 19 Dec 2026 00:42:52 +0000"
    },
    {
-    "title": "Police tell court of truck driver's failure to stop after fatal hit-and-run",
+    "title": "Police disappointed truck driver wasn't charged for fatal 'hit-and-run'",
     "pubDate": "Sat, 19 Dec 2026 00:31:42 +0000"
    },
    {
-    "title": "Live: Head eyeing another Adelaide Oval ton as Aussies resume on day three",
+    "title": "Live: Head delights home crowd with another Adelaide Oval ton",
     "pubDate": "Sat, 19 Dec 2026 00:07:50 +0000"
    },
    {
@@ -921,22 +842,6 @@
    {
     "title": "What a drought-prone US state wants Australians to know about data centres",
     "pubDate": "Fri, 18 Dec 2026 23:31:44 +0000"
-   },
-   {
-    "title": "Distance stars cap breakout seasons with Aus Athletics awards",
-    "pubDate": "Fri, 18 Dec 2026 23:09:33 +0000"
-   },
-   {
-    "title": "It's mango sticky rice time as summer fruit, rice harvest line up",
-    "pubDate": "Fri, 18 Dec 2026 22:39:00 +0000"
-   },
-   {
-    "title": "Kmart becomes latest to reveal customer data breach via third party",
-    "pubDate": "Fri, 18 Dec 2026 22:35:45 +0000"
-   },
-   {
-    "title": "'Megaquake' advisory in Japan after magnitude-7.2 tremor off Hokkaido",
-    "pubDate": "Fri, 18 Dec 2026 22:34:31 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -1017,7 +922,7 @@
     "category": "Advice"
    },
    {
-    "title": "DANDALOO RD, NARROMINE",
+    "title": "FISHERS LANE, WERRIS CREEK",
     "category": "Not Applicable"
    }
   ],
@@ -1065,16 +970,16 @@
     "pubDate": "Thu, 17 Dec 2026 22:00:00 GMT"
    },
    {
-    "title": "SA Fire Weather Warning - Early Warning Network",
-    "pubDate": "Thu, 17 Dec 2026 08:51:57 GMT"
-   },
-   {
     "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn\u2019t Australia doing the same? - The Guardian",
     "pubDate": "Fri, 18 Dec 2026 05:18:00 GMT"
    },
    {
     "title": "Experts: Bushfire Season 2026-2027 - Mirage News",
     "pubDate": "Fri, 18 Dec 2026 01:20:00 GMT"
+   },
+   {
+    "title": "How to sort an emergency kit for just $134 - The Nightly",
+    "pubDate": "Thu, 17 Dec 2026 04:00:41 GMT"
    },
    {
     "title": "'It will burn like hell': residents fear bushfire danger metres from homes - The Advocate | Burnie, TAS",
@@ -1087,12 +992,12 @@
     "pubDate": "Fri, 18 Dec 2026 03:38:00 GMT"
    },
    {
-    "title": "Merry Christmas and a Happy New Year! - Australian Defence Magazine",
-    "pubDate": "Fri, 18 Dec 2026 09:34:08 GMT"
-   },
-   {
     "title": "Why did Australia join the ANZUS Pact under Robert Menzies? - Britannica",
     "pubDate": "Fri, 18 Dec 2026 22:25:07 GMT"
+   },
+   {
+    "title": "Merry Christmas and a Happy New Year! - Australian Defence Magazine",
+    "pubDate": "Fri, 18 Dec 2026 09:34:08 GMT"
    },
    {
     "title": "Top 5 for 2026: Defence Connect\u2019s best land stories - www.defenceconnect.com.au",
@@ -1103,12 +1008,12 @@
     "pubDate": "Thu, 17 Dec 2026 23:43:52 GMT"
    },
    {
-    "title": "EU Parliament calls for upgrading EU-Australia relations to a strategic partnership - INSIGHT EU MONITORING",
-    "pubDate": "Fri, 18 Dec 2026 23:04:02 GMT"
+    "title": "Kmart, Officeworks latest to reveal customer data breach via third party - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Fri, 18 Dec 2026 22:35:45 GMT"
    },
    {
-    "title": "Kmart becomes latest to reveal customer data breach via third party - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Fri, 18 Dec 2026 22:35:45 GMT"
+    "title": "EU Parliament calls for upgrading EU-Australia relations to a strategic partnership - INSIGHT EU MONITORING",
+    "pubDate": "Fri, 18 Dec 2026 23:04:02 GMT"
    },
    {
     "title": "Boeing says Australian MQ-28 Ghost Bat factory is complete, with production to start in early 2027 - Defence Industry Europe",
@@ -1149,7 +1054,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-19T00:46:01+00:00",
+  "generated": "2026-12-19T01:45:55+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 8,
   "errors": 0,
@@ -1164,20 +1069,19 @@
      "severe_thunderstorm"
     ],
     "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Mid North Coast Forecast District. Issued at 11:02 am Saturday, 19 December 2026. This warning is now cancelled. The State Emergency Service advises that people should: * Keep clear of fallen power lines. * Keep clear of creeks and storm drains. * Don'",
-    "fetched_at": "2026-12-19T00:45:57+00:00"
+    "fetched_at": "2026-12-19T01:45:51+00:00"
    },
    {
     "id": "IDQ21033",
-    "title": "Severe Thunderstorm Warning",
+    "title": "Cancellation of Severe Thunderstorm Warning",
     "issued": "",
-    "severity": "high",
+    "severity": "info",
     "ptype": [
      "flood",
-     "severe_thunderstorm",
-     "wind"
+     "severe_thunderstorm"
     ],
-    "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY RAINFALL For people in parts of Central West and Maranoa and Warrego Forecast Districts. Issued at 8:57 am Saturday, 19 December 2026. Isolated heavy thunderstorm south of Tambo. Weather Situation: isolated thunderstorms triggering in a moist environment. Severe thunderst",
-    "fetched_at": "2026-12-19T00:45:58+00:00"
+    "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Central West and Maranoa and Warrego Forecast Districts. Issued at 10:56 am Saturday, 19 December 2026. This warning is now cancelled. Emergency services advise people to: * Stay out of flood water. Never drive, walk, play or ride through it. It is dan",
+    "fetched_at": "2026-12-19T01:45:52+00:00"
    },
    {
     "id": "IDS20201",
@@ -1189,7 +1093,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 9:32 am CDT on Saturday 19 December 2026 for the period until midnight CDT Saturday 19 December 2026. Wind Warnings for Saturday 19 December Strong Wind Warning for the following areas: Gulf St Vincent, Upper South East Coast and Lower South East Coast The next marine wind",
-    "fetched_at": "2026-12-19T00:45:58+00:00"
+    "fetched_at": "2026-12-19T01:45:52+00:00"
    },
    {
     "id": "IDS20299",
@@ -1200,7 +1104,7 @@
      "fire"
     ],
     "headline": "IDS20299 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the West Coast, Eastern Eyre Peninsula, Mid North, Mount Lofty Ranges, Yorke Peninsula and Upper South East fire weather districts. Issued at 4:30 am CDT on Saturday 19 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situatio",
-    "fetched_at": "2026-12-19T00:45:59+00:00"
+    "fetched_at": "2026-12-19T01:45:53+00:00"
    },
    {
     "id": "IDT20100",
@@ -1212,7 +1116,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:02 am EDT on Saturday 19 December 2026 for the period until midnight EDT Sunday 20 December 2026. Wind Warnings for Saturday 19 December Strong Wind Warning for the following areas: Lower East Coast and South East Coast Wind Warnings for Sunday 20 December Strong Wind Warning for the",
-    "fetched_at": "2026-12-19T00:45:59+00:00"
+    "fetched_at": "2026-12-19T01:45:53+00:00"
    },
    {
     "id": "IDV22001",
@@ -1223,7 +1127,7 @@
      "fire"
     ],
     "headline": "IDV22001 Australian Government Bureau of Meteorology Victoria Fire Weather Warning for the Mallee and Wimmera fire weather districts. Issued at 4:42 am EDT on Saturday 19 December 2026. The CFA advises that you: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through ABC Local Radio, commercial and designated community radio stations, or Sky News TV, www.emergenc",
-    "fetched_at": "2026-12-19T00:46:00+00:00"
+    "fetched_at": "2026-12-19T01:45:54+00:00"
    },
    {
     "id": "IDY21080",
@@ -1235,7 +1139,7 @@
      "marine"
     ],
     "headline": "IDY21080 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1757UTC 18 December 2026 FINAL GALE WARNING 9 FOR SOUTHERN AREA SITUATION AT 181800UTC Vigorous southwesterly flow easing. AREA AFFECTED Bounded by 58S160E 55S160E 55S156E 57S154E 58S160E. FORECAST Southwesterly quarter winds 30/40 knots. Winds easing",
-    "fetched_at": "2026-12-19T00:46:01+00:00"
+    "fetched_at": "2026-12-19T01:45:54+00:00"
    },
    {
     "id": "IDY28000",
@@ -1243,8 +1147,8 @@
     "issued": "",
     "severity": "low",
     "ptype": [],
-    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1800UTC Chart Issued at 6:18 am EDT Saturday on 19 December 2026 A heat trough through the interior of the country, extending down the western coastline towards Perth, is supporting thick cloud with embedded thunderstorms. An upper level disturbance is developing mid to upper level cloud with",
-    "fetched_at": "2026-12-19T00:46:01+00:00"
+    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 12:24 pm EDT Saturday on 19 December 2026 Heat troughs extending down the western coastline and through the interior of Queensland and New South Wales are supporting thick cloud with embedded thunderstorms. An upper level disturbance is developing mid to upper level cl",
+    "fetched_at": "2026-12-19T01:45:55+00:00"
    }
   ]
  },
@@ -1313,12 +1217,27 @@
  "humanitarian_watch": {
   "famine": [
    {
+    "title": "Afghanistan: \u2018More and more children are going to die\u2019 as clinics close",
+    "pubDate": "Fri, 18 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
+    "title": "Treating malnutrition, one child at a time in central Haiti",
+    "pubDate": "Sun, 13 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
     "title": "South Sudan: Multi-cluster advocacy: Saving lives in 2027 means doing things differently",
     "pubDate": "Fri, 18 Dec 2026 14:44:23 +0000",
     "source": "ReliefWeb"
    }
   ],
   "conflict": [
+   {
+    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+    "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
    {
     "title": "Ecuador: Latin America &amp; The Caribbean Weekly Situation Update as of 18 December 2026",
     "pubDate": "Fri, 18 Dec 2026 18:08:02 +0000",

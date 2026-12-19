@@ -1,6 +1,22 @@
 {
- "collected_utc": "2026-12-19T21:45:01.447180+00:00",
+ "collected_utc": "2026-12-19T22:45:01.430716+00:00",
  "earthquakes": [
+  {
+   "mag": 4.5,
+   "place": "105 km SSE of Lata, Solomon Islands",
+   "time": 1797717375341,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bu",
+   "type": "earthquake"
+  },
+  {
+   "mag": 5.8,
+   "place": "34 km ESE of Erci\u015f, Turkey",
+   "time": 1797716182332,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+   "type": "earthquake"
+  },
   {
    "mag": 4.7,
    "place": "181 km SSW of Severo-Kuril\u2019sk, Russia",
@@ -103,38 +119,6 @@
    "time": 1797634813875,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775",
-   "type": "earthquake"
-  },
-  {
-   "mag": 5.1,
-   "place": "100 km W of El Aguilar, Argentina",
-   "time": 1797633497823,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t",
-   "type": "earthquake"
-  },
-  {
-   "mag": 5.6,
-   "place": "244 km N of Saipan, Northern Mariana Islands",
-   "time": 1797632892078,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
-   "type": "earthquake"
-  },
-  {
-   "mag": 5,
-   "place": "57 km WSW of Puerto Madero, Mexico",
-   "time": 1797631883794,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.5,
-   "place": "123 km SW of Puerto Madero, Mexico",
-   "time": 1797631527314,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a",
    "type": "earthquake"
   }
  ],
@@ -437,7 +421,14 @@
    "link": "https://www.who.int/news/item/19-08-2020-world-humanitarian-day-2020-a-tribute-to-aid-workers-on-the-front-lines"
   }
  ],
- "gdacs": [],
+ "gdacs": [
+  {
+   "severity": "Orange",
+   "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI&gt;=VII).",
+   "description": "On 12/19/2026 9:36:22 PM, an earthquake occurred in Turkey potentially affecting 50 thousand (in MMI&gt;=VII). The earthquake had Magnitude 5.8M, Depth:10km.",
+   "pubdate": "2026-12-19T21:57:25Z"
+  }
+ ],
  "tsunami": {
   "latest_product": "Tsunami Information Statement Number 1",
   "entries": [
@@ -869,12 +860,12 @@
    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
   },
   {
-   "title": "Goiania accident (1987) | Description &amp; Facts - Britannica",
-   "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT"
-  },
-  {
    "title": "Transport of Radioactive Material - World Nuclear Association",
    "pubDate": "Sun, 16 Aug 2026 07:00:00 GMT"
+  },
+  {
+   "title": "IAEA\u2019s Grossi Says Iran Nuclear Plant Strike Risks Crossing \u2018Reddest Line\u2019 - NucNet",
+   "pubDate": "Thu, 19 Mar 2026 07:00:00 GMT"
   }
  ],
  "famine_news": [
@@ -914,11 +905,31 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Experts warn of privacy concerns with AI toys targeted at children",
+    "pubDate": "Sat, 19 Dec 2026 22:35:21 +0000"
+   },
+   {
+    "title": "Advocates say partners staying on maternity wards overnight 'necessary, needed'",
+    "pubDate": "Sat, 19 Dec 2026 22:32:27 +0000"
+   },
+   {
+    "title": "US to sell nearly $US7 billion worth of weapons to Israel",
+    "pubDate": "Sat, 19 Dec 2026 22:16:42 +0000"
+   },
+   {
+    "title": "Queensland council hit by scammers as caller impersonates IT help staff",
+    "pubDate": "Sat, 19 Dec 2026 22:01:02 +0000"
+   },
+   {
+    "title": "Man dead and woman critical after explosion in makeshift spray-paint booth",
+    "pubDate": "Sat, 19 Dec 2026 21:48:53 +0000"
+   },
+   {
     "title": "Residents preserve town's historic buildings by simply moving in",
     "pubDate": "Sat, 19 Dec 2026 21:30:39 +0000"
    },
    {
-    "title": "'End of an era' as suburban David Jones stores begin to empty",
+    "title": "Festive cheer replaced by empty shelves at some David Jones stores",
     "pubDate": "Sat, 19 Dec 2026 21:13:55 +0000"
    },
    {
@@ -932,26 +943,6 @@
    {
     "title": "Paramedic told to 'dump' patient at Launceston hospital",
     "pubDate": "Sat, 19 Dec 2026 20:59:35 +0000"
-   },
-   {
-    "title": "Joe Root surpasses Ricky Ponting with another Test century in South Africa",
-    "pubDate": "Sat, 19 Dec 2026 20:54:14 +0000"
-   },
-   {
-    "title": "Diver leaves wine bottles to age offshore in DIY project",
-    "pubDate": "Sat, 19 Dec 2026 20:42:04 +0000"
-   },
-   {
-    "title": "Prosecco recalled after it was wrongly labelled alcohol-free",
-    "pubDate": "Sat, 19 Dec 2026 20:16:17 +0000"
-   },
-   {
-    "title": "Murder victim gets graveside justice 163 years after cover-up",
-    "pubDate": "Sat, 19 Dec 2026 19:35:24 +0000"
-   },
-   {
-    "title": "Antisemitism royal commission 'vindicates' fears over online hate",
-    "pubDate": "Sat, 19 Dec 2026 19:33:35 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -969,10 +960,6 @@
    },
    {
     "title": "CANOBLA RD, STUART TOWN",
-    "category": "Advice"
-   },
-   {
-    "title": "CANOWINDRA RD, BILLIMARI",
     "category": "Advice"
    },
    {
@@ -1034,6 +1021,10 @@
    {
     "title": "FREEMANTLE RD, WATTON",
     "category": "Not Applicable"
+   },
+   {
+    "title": "HAMLINS RD, BOREE CREEK",
+    "category": "Not Applicable"
    }
   ],
   "au_quakes": [
@@ -1076,24 +1067,24 @@
     "pubDate": "Fri, 18 Dec 2026 06:08:00 GMT"
    },
    {
-    "title": "How Australia is preparing for this bushfire season - The University of Melbourne",
-    "pubDate": "Thu, 17 Dec 2026 23:31:48 GMT"
-   },
-   {
-    "title": "Digital insecurity is the bushfire that Labor must put out - AFR",
-    "pubDate": "Thu, 17 Dec 2026 22:00:00 GMT"
-   },
-   {
-    "title": "Australia issues extreme fire danger warnings as six districts face total fire bans - Latest news from Azerbaijan",
-    "pubDate": "Sat, 19 Dec 2026 08:19:33 GMT"
+    "title": "Christmas leftovers could land your pet in emergency, vets warn - Murdoch University",
+    "pubDate": "Fri, 18 Dec 2026 04:14:35 GMT"
    },
    {
     "title": "City Beach bushfire: Warning downgraded after posing \u2018possible threat\u2019 to residents near West Coast Highway - The West Australian",
     "pubDate": "Fri, 18 Dec 2026 05:39:00 GMT"
    },
    {
+    "title": "Australia issues extreme fire danger warnings as six districts face total fire bans - Latest news from Azerbaijan",
+    "pubDate": "Sat, 19 Dec 2026 08:19:33 GMT"
+   },
+   {
     "title": "Sharks spotted at popular SA beach amid extreme fire warnings - Adelaide Now",
     "pubDate": "Sat, 19 Dec 2026 06:50:41 GMT"
+   },
+   {
+    "title": "Weather tomorrow, Sunday 20 December: Adelaide 35C, Brisbane showers, then 40C heat in the south-east - Nacionale",
+    "pubDate": "Sat, 19 Dec 2026 10:32:52 GMT"
    }
   ],
   "au_security_news": [
@@ -1104,6 +1095,10 @@
    {
     "title": "Boeing\u2019s Australian MQ-28 production facility to open in 2027 - Asia Pacific Defence Reporter",
     "pubDate": "Sat, 19 Dec 2026 21:19:48 GMT"
+   },
+   {
+    "title": "Australian Defence Science and Technology Group testing demonstrates Oscilloquartz sub-nanosecond GNSS-independent timing over 293km - AFP.com",
+    "pubDate": "Sat, 19 Dec 2026 20:25:16 GMT"
    },
    {
     "title": "Australia, U.S. partner to develop defense research satellites - Indo-Pacific Defense FORUM",
@@ -1122,12 +1117,8 @@
     "pubDate": "Sat, 19 Dec 2026 05:02:00 GMT"
    },
    {
-    "title": "Australia Under Attack And The Nation\u2019s Escalating Cyber Security Crisis - Tech Business News",
-    "pubDate": "Sat, 19 Dec 2026 10:45:00 GMT"
-   },
-   {
-    "title": "The cracks in Australia\u2019s Defence policy: Ignoring climate change - Crikey",
-    "pubDate": "Thu, 17 Dec 2026 23:43:52 GMT"
+    "title": "MP slams reports of funding cut to cyber security squad amid hacking crisis - SMH.com.au",
+    "pubDate": "Sat, 19 Dec 2026 22:01:22 GMT"
    }
   ],
   "au_health_news": [
@@ -1164,7 +1155,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-19T21:46:29+00:00",
+  "generated": "2026-12-19T22:45:56+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 7,
   "errors": 0,
@@ -1179,7 +1170,7 @@
      "marine"
     ],
     "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 6:42 am EST on Sunday 20 December 2026 for the period until midnight EST Sunday 20 December 2026. Wind Warnings for Sunday 20 December Strong Wind Warning for the following areas: Sunshine Coast Waters, Moreton Bay and Gold Coast Waters The next marine wind warning summary will be i",
-    "fetched_at": "2026-12-19T21:46:20+00:00"
+    "fetched_at": "2026-12-19T22:45:52+00:00"
    },
    {
     "id": "IDS20290",
@@ -1190,7 +1181,7 @@
      "fire"
     ],
     "headline": "IDS20290 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the Yorke Peninsula fire weather district. Issued at 3:55 am CDT on Sunday 20 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, and www.bom.gov.au. - Call 000 (Trip",
-    "fetched_at": "2026-12-19T21:46:22+00:00"
+    "fetched_at": "2026-12-19T22:45:52+00:00"
    },
    {
     "id": "IDT20100",
@@ -1202,7 +1193,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 4:00 am EDT on Sunday 20 December 2026 for the period until midnight EDT Sunday 20 December 2026. Wind Warnings for Sunday 20 December Strong Wind Warning for the following areas: Channel and South East Coast The next marine wind warning summary will be issued by 10:00 am EDT Sunday. ==",
-    "fetched_at": "2026-12-19T21:46:22+00:00"
+    "fetched_at": "2026-12-19T22:45:53+00:00"
    },
    {
     "id": "IDW20100",
@@ -1214,7 +1205,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 5:15 am WST on Sunday 20 December 2026 for the period until midnight WST Monday 21 December 2026. Wind Warnings for Sunday 20 December Strong Wind Warning for the following area: Ningaloo Coast Wind Warnings for Monday 21 December Strong Wind Warning for the following ",
-    "fetched_at": "2026-12-19T21:46:24+00:00"
+    "fetched_at": "2026-12-19T22:45:54+00:00"
    },
    {
     "id": "IDW30000",
@@ -1225,7 +1216,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Exmouth Gulf Coast fire weather district. Issued at 4:28 am WST on Sunday 20 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and w",
-    "fetched_at": "2026-12-19T21:46:25+00:00"
+    "fetched_at": "2026-12-19T22:45:54+00:00"
    },
    {
     "id": "IDY21090",
@@ -1237,7 +1228,7 @@
      "marine"
     ],
     "headline": "IDY21090 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1754UTC 19 December 2026 GALE WARNING 10 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 191800UTC Vigorous flow developing with low forecast 983hPa near 47S109E at 200000UTC, low 982hPa near 49S112E at 200600UTC, and low 983hPa near 50S115E at 201200UTC,",
-    "fetched_at": "2026-12-19T21:46:27+00:00"
+    "fetched_at": "2026-12-19T22:45:55+00:00"
    },
    {
     "id": "IDY28000",
@@ -1246,7 +1237,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1800UTC Chart Issued at 6:56 am EDT Sunday on 20 December 2026 A heat trough extending from the Pilbara down through Western Australia is bringing patchy mid level cloud along the southwest coast with higher level cloud along the northeast of the state. Another heat trough stretching across t",
-    "fetched_at": "2026-12-19T21:46:28+00:00"
+    "fetched_at": "2026-12-19T22:45:55+00:00"
    }
   ]
  },
@@ -1315,11 +1306,6 @@
  "humanitarian_watch": {
   "famine": [
    {
-    "title": "Afghanistan: \u2018More and more children are going to die\u2019 as clinics close",
-    "pubDate": "Fri, 18 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
     "title": "Joint statement: Urgent action needed to avert a worsening food and nutrition catastrophe in Sudan",
     "pubDate": "Sat, 19 Dec 2026 09:12:15 +0000",
     "source": "ReliefWeb"
@@ -1331,11 +1317,6 @@
    }
   ],
   "conflict": [
-   {
-    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-    "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
    {
     "title": "Ecuador: Latin America &amp; The Caribbean Weekly Situation Update as of 18 December 2026",
     "pubDate": "Fri, 18 Dec 2026 18:08:02 +0000",

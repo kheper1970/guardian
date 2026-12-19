@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-19T13:45:02.026451+00:00",
+ "collected_utc": "2026-12-19T14:45:01.434171+00:00",
  "earthquakes": [
   {
    "mag": 4.6,
@@ -119,22 +119,6 @@
    "time": 1797617002303,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.5,
-   "place": "90 km WNW of San Antonio de los Cobres, Argentina",
-   "time": 1797603858411,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.5,
-   "place": "11 km SW of Ha, Bhutan",
-   "time": 1797603633848,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72q",
    "type": "earthquake"
   }
  ],
@@ -1068,20 +1052,24 @@
     "pubDate": "Fri, 18 Dec 2026 19:30:59 GMT"
    },
    {
-    "title": "Aussies face \u2018exorbitant\u2019 $100k cruise ship evacuation warning as January claims spike - Yahoo News Australia",
-    "pubDate": "Fri, 18 Dec 2026 06:08:00 GMT"
+    "title": "Australia issues extreme fire danger warnings as six districts face total fire bans - Latest news from Azerbaijan",
+    "pubDate": "Sat, 19 Dec 2026 08:19:33 GMT"
    },
    {
     "title": "Digital insecurity is the bushfire that Labor must put out - AFR",
     "pubDate": "Thu, 17 Dec 2026 22:00:00 GMT"
    },
    {
-    "title": "Sharks spotted at popular SA beach amid extreme fire warnings - Adelaide Now",
-    "pubDate": "Sat, 19 Dec 2026 06:50:41 GMT"
+    "title": "Aussies face \u2018exorbitant\u2019 $100k cruise ship evacuation warning as January claims spike - Yahoo News Australia",
+    "pubDate": "Fri, 18 Dec 2026 06:08:05 GMT"
    },
    {
     "title": "\u2018You Light It. You Own It.\u2019 The stern bushfire warning to Victorians. - Upper Yarra Star Mail",
     "pubDate": "Sat, 19 Dec 2026 00:02:15 GMT"
+   },
+   {
+    "title": "Sharks spotted at popular SA beach amid extreme fire warnings - Adelaide Now",
+    "pubDate": "Sat, 19 Dec 2026 06:50:41 GMT"
    },
    {
     "title": "Weather tomorrow, Sunday 20 December: Adelaide 35C, Brisbane showers, then 40C heat in the south-east - Nacionale",
@@ -1090,10 +1078,6 @@
    {
     "title": "City Beach bushfire: Warning downgraded after posing \u2018possible threat\u2019 to residents near West Coast Highway - The West Australian",
     "pubDate": "Fri, 18 Dec 2026 05:39:00 GMT"
-   },
-   {
-    "title": "'Megaquake' advisory in Japan after magnitude-7.2 tremor off Hokkaido - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Fri, 18 Dec 2026 22:34:31 GMT"
    }
   ],
   "au_security_news": [
@@ -1118,16 +1102,16 @@
     "pubDate": "Sat, 19 Dec 2026 09:36:41 GMT"
    },
    {
-    "title": "Aldi struck by \u2018security incident\u2019 hours after Kmart cyber attack - SMH.com.au",
-    "pubDate": "Sat, 19 Dec 2026 07:31:24 GMT"
-   },
-   {
-    "title": "Aldi confirms a security incident hit its internal and supplier systems in Australia - Startup Fortune",
-    "pubDate": "Sat, 19 Dec 2026 08:56:26 GMT"
+    "title": "Aldi Hit By Security Incident Hours After Kmart Breach As Australian Retail Cyber Crisis Deepens At Christmas - International Business Times Australia",
+    "pubDate": "Sat, 19 Dec 2026 13:40:56 GMT"
    },
    {
     "title": "The cracks in Australia\u2019s Defence policy: Ignoring climate change - Crikey",
     "pubDate": "Thu, 17 Dec 2026 23:43:52 GMT"
+   },
+   {
+    "title": "Aldi struck by \u2018security incident\u2019 hours after Kmart cyber attack - SMH.com.au",
+    "pubDate": "Sat, 19 Dec 2026 07:31:24 GMT"
    }
   ],
   "au_health_news": [
@@ -1164,7 +1148,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-19T13:45:56+00:00",
+  "generated": "2026-12-19T14:46:01+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 8,
   "errors": 0,
@@ -1179,7 +1163,7 @@
      "marine"
     ],
     "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 9:00 pm EST on Saturday 19 December 2026 for the period until midnight EST Sunday 20 December 2026. Wind Warnings for Sunday 20 December Strong Wind Warning for the following areas: Sunshine Coast Waters, Moreton Bay and Gold Coast Waters The next marine wind warning summary will be",
-    "fetched_at": "2026-12-19T13:45:52+00:00"
+    "fetched_at": "2026-12-19T14:45:57+00:00"
    },
    {
     "id": "IDQ21033",
@@ -1192,7 +1176,7 @@
      "wind"
     ],
     "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for INTENSE RAINFALL For people in parts of Northern Goldfields and Upper Flinders and Herbert and Lower Burdekin Forecast Districts. Issued at 10:07 pm Saturday, 19 December 2026. Slow moving thunderstorms producing heavy to LOCALLY INTENSE rainfall. Weather Situation: A moist and",
-    "fetched_at": "2026-12-19T13:45:52+00:00"
+    "fetched_at": "2026-12-19T14:45:57+00:00"
    },
    {
     "id": "IDS20201",
@@ -1203,7 +1187,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 9:30 pm CDT on Saturday 19 December 2026 for the period until midnight CDT Saturday 19 December 2026. Wind Warnings for Saturday 19 December Cancellation for the following areas: Gulf St Vincent, Upper South East Coast and Lower South East Coast The next Marine Wind Warnin",
-    "fetched_at": "2026-12-19T13:45:53+00:00"
+    "fetched_at": "2026-12-19T14:45:58+00:00"
    },
    {
     "id": "IDS20290",
@@ -1214,7 +1198,7 @@
      "fire"
     ],
     "headline": "IDS20290 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the Yorke Peninsula fire weather district. Issued at 4:06 pm CDT on Saturday 19 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, and www.bom.gov.au. - Call 000 (Tr",
-    "fetched_at": "2026-12-19T13:45:54+00:00"
+    "fetched_at": "2026-12-19T14:45:59+00:00"
    },
    {
     "id": "IDT20100",
@@ -1226,7 +1210,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Saturday 19 December 2026 for the period until midnight EDT Sunday 20 December 2026. Wind Warnings for Sunday 20 December Strong Wind Warning for the following areas: Channel and South East Coast The next marine wind warning summary will be issued by 4:00 am EDT Sunday. ",
-    "fetched_at": "2026-12-19T13:45:54+00:00"
+    "fetched_at": "2026-12-19T14:45:59+00:00"
    },
    {
     "id": "IDW30000",
@@ -1237,7 +1221,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Exmouth Gulf Coast fire weather district. Issued at 3:40 pm WST on Saturday 19 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and",
-    "fetched_at": "2026-12-19T13:45:55+00:00"
+    "fetched_at": "2026-12-19T14:46:00+00:00"
    },
    {
     "id": "IDY21090",
@@ -1249,7 +1233,7 @@
      "marine"
     ],
     "headline": "IDY21090 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1156UTC 19 December 2026 GALE WARNING 10 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 191200UTC Vigorous flow developing with low forecast 983hPa near 47S109E at 200000UTC, low 982hPa near 49S112E at 200600UTC, and low 983hPa near 50S115E at 201200UTC.",
-    "fetched_at": "2026-12-19T13:45:55+00:00"
+    "fetched_at": "2026-12-19T14:46:00+00:00"
    },
    {
     "id": "IDY28000",
@@ -1257,8 +1241,8 @@
     "issued": "",
     "severity": "low",
     "ptype": [],
-    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:21 pm EDT Saturday on 19 December 2026 Heat troughs extending from the Pilbara down through Western Australia and through the interior of Queensland and New South Wales are supporting thick cloud with embedded thunderstorms throughout large parts of the continent. An",
-    "fetched_at": "2026-12-19T13:45:56+00:00"
+    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 1:44 am EDT Sunday on 20 December 2026 A heat trough extending from the Pilbara down through Western Australia is bringing mid level cloud along the southwest coast with higher level cloud along the northeast of the state. Another heat trough stretching across the Nort",
+    "fetched_at": "2026-12-19T14:46:01+00:00"
    }
   ]
  },
@@ -1327,6 +1311,16 @@
  "humanitarian_watch": {
   "famine": [
    {
+    "title": "Afghanistan: \u2018More and more children are going to die\u2019 as clinics close",
+    "pubDate": "Fri, 18 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
+    "title": "Treating malnutrition, one child at a time in central Haiti",
+    "pubDate": "Sun, 13 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
+   {
     "title": "Joint statement: Urgent action needed to avert a worsening food and nutrition catastrophe in Sudan",
     "pubDate": "Sat, 19 Dec 2026 09:12:15 +0000",
     "source": "ReliefWeb"
@@ -1338,6 +1332,11 @@
    }
   ],
   "conflict": [
+   {
+    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+    "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
+    "source": "UN News"
+   },
    {
     "title": "Ecuador: Latin America &amp; The Caribbean Weekly Situation Update as of 18 December 2026",
     "pubDate": "Fri, 18 Dec 2026 18:08:02 +0000",

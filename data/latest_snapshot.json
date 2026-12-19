@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-19T02:45:01.654964+00:00",
+ "collected_utc": "2026-12-19T03:45:01.899455+00:00",
  "earthquakes": [
   {
    "mag": 4.9,
@@ -152,19 +152,11 @@
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya",
    "type": "earthquake"
-  },
-  {
-   "mag": 5.2,
-   "place": "59 km ENE of Ossora, Russia",
-   "time": 1797563481365,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y7",
-   "type": "earthquake"
   }
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2026-12-18T21:00:00",
+   "time_tag": "2026-12-19T00:00:00",
    "Kp": 0.67,
    "a_running": 3,
    "station_count": 8
@@ -494,115 +486,115 @@
  "gvp_weekly": {
   "volcanoes": [
    {
+    "volcano": "Awu (Indonesia)",
+    "week": "3 December-9 December 2026",
+    "status": "New Eruptive Activity"
+   },
+   {
     "volcano": "Aira (Japan)",
-    "week": "10 December-16 December 2026",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
     "volcano": "Dukono (Indonesia)",
-    "week": "10 December-16 December 2026",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
     "volcano": "Fuego (Guatemala)",
-    "week": "10 December-16 December 2026",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
     "volcano": "Great Sitkin (United States)",
-    "week": "10 December-16 December 2026",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
     "volcano": "Ibu (Indonesia)",
-    "week": "10 December-16 December 2026",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
     "volcano": "Kanlaon (Philippines)",
-    "week": "10 December-16 December 2026",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
     "volcano": "Karangetang (Indonesia)",
-    "week": "10 December-16 December 2026",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
     "volcano": "K\u012blauea (United States)",
-    "week": "10 December-16 December 2026",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
     "volcano": "Krasheninnikov (Russia)",
-    "week": "10 December-16 December 2026",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
     "volcano": "Lewotolok (Indonesia)",
-    "week": "10 December-16 December 2026",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
     "volcano": "Marapi (Indonesia)",
-    "week": "10 December-16 December 2026",
+    "week": "3 December-9 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Mayon (Philippines)",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
     "volcano": "Merapi (Indonesia)",
-    "week": "10 December-16 December 2026",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
-    "volcano": "Popocat\u00e9petl (Mexico)",
-    "week": "10 December-16 December 2026",
+    "volcano": "Nevados de Chill\u00e1n (Chile)",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
     "volcano": "Purac\u00e9 (Colombia)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Reventador (Ecuador)",
-    "week": "10 December-16 December 2026",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
     "volcano": "Sabancaya (Peru)",
-    "week": "10 December-16 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Sangay (Ecuador)",
-    "week": "10 December-16 December 2026",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
     "volcano": "Santa Mar\u00eda (Guatemala)",
-    "week": "10 December-16 December 2026",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
     "volcano": "Semeru (Indonesia)",
-    "week": "10 December-16 December 2026",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
     "volcano": "Sheveluch (Russia)",
-    "week": "10 December-16 December 2026",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    },
    {
-    "volcano": "Stromboli (Italy)",
-    "week": "10 December-16 December 2026",
+    "volcano": "Suwanosejima (Japan)",
+    "week": "3 December-9 December 2026",
     "status": "Continuing Eruptive Activity"
    }
   ],
-  "report_week": "10 December-16 December 2026",
-  "snapshot_utc": "2026-12-18T10:06:51+00:00",
+  "report_week": "3 December-9 December 2026",
+  "snapshot_utc": "2026-12-16T21:05:11+00:00",
   "count": 21,
-  "new_activity_count": 0
+  "new_activity_count": 1
  },
  "reliefweb": {
   "disasters": [
@@ -877,16 +869,24 @@
  ],
  "famine_news": [
   {
-   "title": "Yemen 2026: Food Security and Displacement - Emergency Food Security Assessment - ReliefWeb",
-   "pubDate": "Mon, 07 Dec 2026 03:28:05 GMT"
+   "title": "Mali | Complex Emergency - Emergency Appeal (MDRML022) - ReliefWeb",
+   "pubDate": "Fri, 18 Dec 2026 00:12:42 GMT"
   },
   {
    "title": "Global Emergency and Resilience Appeal 2027 - Food and Agriculture Organization",
    "pubDate": "Tue, 15 Dec 2026 14:18:32 GMT"
   },
   {
+   "title": "Top 10 humanitarian crises the world can\u2019t ignore in 2027 - International Rescue Committee",
+   "pubDate": "Tue, 15 Dec 2026 05:00:59 GMT"
+  },
+  {
    "title": "The City Colleges of Chicago Foundation Focuses on Food Insecurity and Emergency Funds this Giving Tuesday - City Colleges of Chicago",
    "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
+  },
+  {
+   "title": "Why Billionaire David Tepper Is Making 30 Gifts Of $1 Million Or More - Forbes",
+   "pubDate": "Tue, 15 Dec 2026 14:00:00 GMT"
   },
   {
    "title": "A record 8.7 million people in South Sudan face severe food insecurity as hunger and child malnutrition are set to worsen in 2027 unless urgent action is taken - Unicef",
@@ -897,26 +897,34 @@
    "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
   },
   {
-   "title": "Top 10 humanitarian crises the world can\u2019t ignore in 2027 - International Rescue Committee",
-   "pubDate": "Tue, 15 Dec 2026 05:00:59 GMT"
-  },
-  {
-   "title": "Why Billionaire David Tepper Is Making 30 Gifts Of $1 Million Or More - Forbes",
-   "pubDate": "Tue, 15 Dec 2026 14:00:00 GMT"
-  },
-  {
-   "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement - UN News",
-   "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT"
+   "title": "Yemen 2026: Food Security and Displacement - Emergency Food Security Assessment - ReliefWeb",
+   "pubDate": "Mon, 07 Dec 2026 03:28:05 GMT"
   }
  ],
  "australia": {
   "abc_news": [
    {
+    "title": "Two-year-old dies after being struck by bus in Perth",
+    "pubDate": "Sat, 19 Dec 2026 03:40:46 +0000"
+   },
+   {
+    "title": "New hooded plover chicks prompt call for protection",
+    "pubDate": "Sat, 19 Dec 2026 03:01:53 +0000"
+   },
+   {
+    "title": "Three people dead on NSW roads as police issue holiday warning",
+    "pubDate": "Sat, 19 Dec 2026 02:48:31 +0000"
+   },
+   {
+    "title": "End of an era as David Jones stores begin to close",
+    "pubDate": "Sat, 19 Dec 2026 02:41:37 +0000"
+   },
+   {
     "title": "Onshore fuel requirements to be lifted from next year",
     "pubDate": "Sat, 19 Dec 2026 02:05:52 +0000"
    },
    {
-    "title": "Two dead after crash on Victoria's notorious Western Highway",
+    "title": "Two die in fiery collision on Victoria's notorious Western Highway",
     "pubDate": "Sat, 19 Dec 2026 02:04:12 +0000"
    },
    {
@@ -934,22 +942,6 @@
    {
     "title": "Saving Gabby 'the most rewarding thing' for new owner",
     "pubDate": "Sat, 19 Dec 2026 01:02:05 +0000"
-   },
-   {
-    "title": "Tribunal rules 13-year-old's confinement justified over safety concerns",
-    "pubDate": "Sat, 19 Dec 2026 00:58:17 +0000"
-   },
-   {
-    "title": "US soldier who won bet on Nicol\u00e1s Maduro removal found guilty of wire fraud",
-    "pubDate": "Sat, 19 Dec 2026 00:42:52 +0000"
-   },
-   {
-    "title": "Police disappointed truck driver wasn't charged for fatal 'hit-and-run'",
-    "pubDate": "Sat, 19 Dec 2026 00:31:42 +0000"
-   },
-   {
-    "title": "Live: Head delights home crowd with another Adelaide Oval ton",
-    "pubDate": "Sat, 19 Dec 2026 00:07:50 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -963,10 +955,6 @@
    },
    {
     "title": "BIRIDOO ST, TOMINGLEY",
-    "category": "Advice"
-   },
-   {
-    "title": "CARINDA RD, MUMBLEBONE PLAIN",
     "category": "Advice"
    },
    {
@@ -991,10 +979,6 @@
    },
    {
     "title": "Martindale Creek",
-    "category": "Advice"
-   },
-   {
-    "title": "MOGRIGUY RD, EUMUNGERIE",
     "category": "Advice"
    },
    {
@@ -1030,7 +1014,15 @@
     "category": "Advice"
    },
    {
+    "title": "BYLONG VALLEY WAY, RYLSTONE",
+    "category": "Not Applicable"
+   },
+   {
     "title": "FISHERS LANE, WERRIS CREEK",
+    "category": "Not Applicable"
+   },
+   {
+    "title": "GEURIE HOMESTEAD RD, GEURIE",
     "category": "Not Applicable"
    }
   ],
@@ -1070,12 +1062,12 @@
     "pubDate": "Fri, 18 Dec 2026 06:08:00 GMT"
    },
    {
-    "title": "City Beach bushfire: Warning downgraded after posing \u2018possible threat\u2019 to residents near West Coast Highway - The West Australian",
-    "pubDate": "Fri, 18 Dec 2026 05:39:00 GMT"
-   },
-   {
     "title": "Digital insecurity is the bushfire that Labor must put out - AFR",
     "pubDate": "Thu, 17 Dec 2026 22:00:00 GMT"
+   },
+   {
+    "title": "City Beach bushfire: Warning downgraded after posing \u2018possible threat\u2019 to residents near West Coast Highway - The West Australian",
+    "pubDate": "Fri, 18 Dec 2026 05:39:00 GMT"
    },
    {
     "title": "SA Fire Weather Warning - Early Warning Network",
@@ -1100,6 +1092,10 @@
     "pubDate": "Fri, 18 Dec 2026 03:38:00 GMT"
    },
    {
+    "title": "Golf Australia security incident: Clubs urged to change passwords as handicapping disruption continues - Australian Golf Digest",
+    "pubDate": "Sat, 19 Dec 2026 02:42:39 GMT"
+   },
+   {
     "title": "Kmart, Officeworks latest to reveal customer data breach via third party - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
     "pubDate": "Fri, 18 Dec 2026 22:35:45 GMT"
    },
@@ -1112,20 +1108,16 @@
     "pubDate": "Fri, 18 Dec 2026 09:34:08 GMT"
    },
    {
-    "title": "Top 5 for 2026: Defence Connect\u2019s best land stories - www.defenceconnect.com.au",
-    "pubDate": "Fri, 18 Dec 2026 07:32:16 GMT"
-   },
-   {
     "title": "The cracks in Australia\u2019s Defence policy: Ignoring climate change - Crikey",
     "pubDate": "Thu, 17 Dec 2026 23:43:52 GMT"
    },
    {
-    "title": "EU Parliament calls for upgrading EU-Australia relations to a strategic partnership - INSIGHT EU MONITORING",
-    "pubDate": "Fri, 18 Dec 2026 23:04:02 GMT"
+    "title": "Podcast S05E07 - The Australian Naval Institute",
+    "pubDate": "Sat, 19 Dec 2026 03:39:35 GMT"
    },
    {
-    "title": "Boeing says Australian MQ-28 Ghost Bat factory is complete, with production to start in early 2027 - Defence Industry Europe",
-    "pubDate": "Sat, 19 Dec 2026 00:17:08 GMT"
+    "title": "Top 5 for 2026: Defence Connect\u2019s best land stories - www.defenceconnect.com.au",
+    "pubDate": "Fri, 18 Dec 2026 07:32:16 GMT"
    }
   ],
   "au_health_news": [
@@ -1162,7 +1154,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-19T02:45:53+00:00",
+  "generated": "2026-12-19T03:45:50+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 8,
   "errors": 0,
@@ -1177,7 +1169,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Mid North Coast Forecast District. Issued at 11:02 am Saturday, 19 December 2026. This warning is now cancelled. The State Emergency Service advises that people should: * Keep clear of fallen power lines. * Keep clear of creeks and storm drains. * Don'",
-    "fetched_at": "2026-12-19T02:45:48+00:00"
+    "fetched_at": "2026-12-19T03:45:45+00:00"
    },
    {
     "id": "IDQ21033",
@@ -1189,7 +1181,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Central West and Maranoa and Warrego Forecast Districts. Issued at 10:56 am Saturday, 19 December 2026. This warning is now cancelled. Emergency services advise people to: * Stay out of flood water. Never drive, walk, play or ride through it. It is dan",
-    "fetched_at": "2026-12-19T02:45:49+00:00"
+    "fetched_at": "2026-12-19T03:45:46+00:00"
    },
    {
     "id": "IDS20201",
@@ -1201,7 +1193,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 9:32 am CDT on Saturday 19 December 2026 for the period until midnight CDT Saturday 19 December 2026. Wind Warnings for Saturday 19 December Strong Wind Warning for the following areas: Gulf St Vincent, Upper South East Coast and Lower South East Coast The next marine wind",
-    "fetched_at": "2026-12-19T02:45:49+00:00"
+    "fetched_at": "2026-12-19T03:45:47+00:00"
    },
    {
     "id": "IDS20299",
@@ -1212,7 +1204,7 @@
      "fire"
     ],
     "headline": "IDS20299 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the West Coast, Eastern Eyre Peninsula, Mid North, Mount Lofty Ranges, Yorke Peninsula and Upper South East fire weather districts. Issued at 4:30 am CDT on Saturday 19 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situatio",
-    "fetched_at": "2026-12-19T02:45:50+00:00"
+    "fetched_at": "2026-12-19T03:45:47+00:00"
    },
    {
     "id": "IDT20100",
@@ -1224,7 +1216,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:02 am EDT on Saturday 19 December 2026 for the period until midnight EDT Sunday 20 December 2026. Wind Warnings for Saturday 19 December Strong Wind Warning for the following areas: Lower East Coast and South East Coast Wind Warnings for Sunday 20 December Strong Wind Warning for the",
-    "fetched_at": "2026-12-19T02:45:51+00:00"
+    "fetched_at": "2026-12-19T03:45:48+00:00"
    },
    {
     "id": "IDV22001",
@@ -1235,7 +1227,7 @@
      "fire"
     ],
     "headline": "IDV22001 Australian Government Bureau of Meteorology Victoria Fire Weather Warning for the Mallee and Wimmera fire weather districts. Issued at 4:42 am EDT on Saturday 19 December 2026. The CFA advises that you: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through ABC Local Radio, commercial and designated community radio stations, or Sky News TV, www.emergenc",
-    "fetched_at": "2026-12-19T02:45:51+00:00"
+    "fetched_at": "2026-12-19T03:45:48+00:00"
    },
    {
     "id": "IDY21080",
@@ -1247,7 +1239,7 @@
      "marine"
     ],
     "headline": "IDY21080 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1757UTC 18 December 2026 FINAL GALE WARNING 9 FOR SOUTHERN AREA SITUATION AT 181800UTC Vigorous southwesterly flow easing. AREA AFFECTED Bounded by 58S160E 55S160E 55S156E 57S154E 58S160E. FORECAST Southwesterly quarter winds 30/40 knots. Winds easing",
-    "fetched_at": "2026-12-19T02:45:52+00:00"
+    "fetched_at": "2026-12-19T03:45:49+00:00"
    },
    {
     "id": "IDY28000",
@@ -1256,7 +1248,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 12:24 pm EDT Saturday on 19 December 2026 Heat troughs extending down the western coastline and through the interior of Queensland and New South Wales are supporting thick cloud with embedded thunderstorms. An upper level disturbance is developing mid to upper level cl",
-    "fetched_at": "2026-12-19T02:45:52+00:00"
+    "fetched_at": "2026-12-19T03:45:49+00:00"
    }
   ]
  },

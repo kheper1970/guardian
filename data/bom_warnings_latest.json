@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T05:45:57+00:00",
+ "generated": "2026-12-19T06:45:57+00:00",
  "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
- "count": 9,
+ "count": 8,
  "errors": 0,
  "warnings": [
   {
@@ -14,7 +14,7 @@
     "marine"
    ],
    "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 3:00 pm EST on Saturday 19 December 2026 for the period until midnight EST Sunday 20 December 2026. Wind Warnings for Sunday 20 December Strong Wind Warning for the following areas: Sunshine Coast Waters, Moreton Bay and Gold Coast Waters The next marine wind warning summary will be",
-   "fetched_at": "2026-12-19T05:45:52+00:00"
+   "fetched_at": "2026-12-19T06:45:53+00:00"
   },
   {
    "id": "IDQ21033",
@@ -27,7 +27,7 @@
     "wind"
    ],
    "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY RAINFALL For people in parts of Central West, Maranoa and Warrego and Darling Downs and Granite Belt Forecast Districts. Issued at 3:05 pm Saturday, 19 December 2026. Heavy rainfall from slow moving thunderstorms about southern interior parts of the state. Weather Situati",
-   "fetched_at": "2026-12-19T05:45:53+00:00"
+   "fetched_at": "2026-12-19T06:45:53+00:00"
   },
   {
    "id": "IDS20201",
@@ -39,7 +39,7 @@
     "marine"
    ],
    "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 3:30 pm CDT on Saturday 19 December 2026 for the period until midnight CDT Saturday 19 December 2026. Wind Warnings for Saturday 19 December Strong Wind Warning for the following areas: Gulf St Vincent, Upper South East Coast and Lower South East Coast The next marine wind",
-   "fetched_at": "2026-12-19T05:45:54+00:00"
+   "fetched_at": "2026-12-19T06:45:54+00:00"
   },
   {
    "id": "IDS20290",
@@ -50,7 +50,7 @@
     "fire"
    ],
    "headline": "IDS20290 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the Yorke Peninsula fire weather district. Issued at 4:06 pm CDT on Saturday 19 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, and www.bom.gov.au. - Call 000 (Tr",
-   "fetched_at": "2026-12-19T05:45:54+00:00"
+   "fetched_at": "2026-12-19T06:45:55+00:00"
   },
   {
    "id": "IDS20299",
@@ -61,7 +61,7 @@
     "fire"
    ],
    "headline": "IDS20299 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the West Coast, Eastern Eyre Peninsula, Mid North, Mount Lofty Ranges, Yorke Peninsula and Upper South East fire weather districts. Issued at 4:30 am CDT on Saturday 19 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situatio",
-   "fetched_at": "2026-12-19T05:45:55+00:00"
+   "fetched_at": "2026-12-19T06:45:55+00:00"
   },
   {
    "id": "IDT20100",
@@ -73,7 +73,7 @@
     "marine"
    ],
    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Saturday 19 December 2026 for the period until midnight EDT Sunday 20 December 2026. Wind Warnings for Saturday 19 December Cancellation for the following areas: Lower East Coast and South East Coast Wind Warnings for Sunday 20 December Strong Wind Warning for the",
-   "fetched_at": "2026-12-19T05:45:55+00:00"
+   "fetched_at": "2026-12-19T06:45:56+00:00"
   },
   {
    "id": "IDV22001",
@@ -84,19 +84,7 @@
     "fire"
    ],
    "headline": "IDV22001 Australian Government Bureau of Meteorology Victoria Fire Weather Warning for the Mallee and Wimmera fire weather districts. Issued at 4:42 am EDT on Saturday 19 December 2026. The CFA advises that you: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through ABC Local Radio, commercial and designated community radio stations, or Sky News TV, www.emergenc",
-   "fetched_at": "2026-12-19T05:45:56+00:00"
-  },
-  {
-   "id": "IDY21080",
-   "title": "High Seas Weather Warning for METAREA 10",
-   "issued": "",
-   "severity": "medium",
-   "ptype": [
-    "wind",
-    "marine"
-   ],
-   "headline": "IDY21080 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1757UTC 18 December 2026 FINAL GALE WARNING 9 FOR SOUTHERN AREA SITUATION AT 181800UTC Vigorous southwesterly flow easing. AREA AFFECTED Bounded by 58S160E 55S160E 55S156E 57S154E 58S160E. FORECAST Southwesterly quarter winds 30/40 knots. Winds easing",
-   "fetched_at": "2026-12-19T05:45:57+00:00"
+   "fetched_at": "2026-12-19T06:45:56+00:00"
   },
   {
    "id": "IDY28000",
@@ -105,7 +93,7 @@
    "severity": "low",
    "ptype": [],
    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 12:24 pm EDT Saturday on 19 December 2026 Heat troughs extending down the western coastline and through the interior of Queensland and New South Wales are supporting thick cloud with embedded thunderstorms. An upper level disturbance is developing mid to upper level cl",
-   "fetched_at": "2026-12-19T05:45:57+00:00"
+   "fetched_at": "2026-12-19T06:45:57+00:00"
   }
  ]
 }

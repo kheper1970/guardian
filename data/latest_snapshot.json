@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-19T12:45:01.618448+00:00",
+ "collected_utc": "2026-12-19T13:45:02.026451+00:00",
  "earthquakes": [
   {
    "mag": 4.6,
@@ -136,22 +136,6 @@
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72q",
    "type": "earthquake"
-  },
-  {
-   "mag": 4.9,
-   "place": "100 km SSE of Lorengau, Papua New Guinea",
-   "time": 1797600231558,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72g",
-   "type": "earthquake"
-  },
-  {
-   "mag": 7.1,
-   "place": "East of Hokkaido, Japan",
-   "time": 1797598485853,
-   "tsunami": true,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
-   "type": "earthquake"
   }
  ],
  "space_weather": {
@@ -197,13 +181,13 @@
     "name": "(2026 XC10)",
     "designation": "2026 XC10",
     "approach_utc": "2026-Dec-19 14:16",
-    "diameter_min_m": 11,
+    "diameter_min_m": 12,
     "diameter_max_m": 26,
     "hazardous": false,
-    "miss_km": 2123996,
-    "miss_au": 0.0141980364438147,
-    "velocity_kph": 26174,
-    "h": 26.833,
+    "miss_km": 2123807,
+    "miss_au": 0.0141967759139331,
+    "velocity_kph": 26171,
+    "h": 26.791,
     "time_uncertainty": "< 00:01"
    },
    {
@@ -238,15 +222,15 @@
    {
     "name": "(2026 YX)",
     "designation": "2026 YX",
-    "approach_utc": "2026-Dec-20 02:30",
+    "approach_utc": "2026-Dec-20 02:29",
     "diameter_min_m": 29,
     "diameter_max_m": 64,
     "hazardous": false,
-    "miss_km": 4642765,
-    "miss_au": 0.0310349678140834,
+    "miss_km": 4642813,
+    "miss_au": 0.0310352892145287,
     "velocity_kph": 37444,
-    "h": 24.837,
-    "time_uncertainty": "00:24"
+    "h": 24.84,
+    "time_uncertainty": "00:21"
    },
    {
     "name": "(2026 XW2)",
@@ -255,10 +239,10 @@
     "diameter_min_m": 25,
     "diameter_max_m": 57,
     "hazardous": false,
-    "miss_km": 5130566,
-    "miss_au": 0.0342957129846458,
-    "velocity_kph": 47282,
-    "h": 25.104,
+    "miss_km": 5138177,
+    "miss_au": 0.0343465946003399,
+    "velocity_kph": 47351,
+    "h": 25.093,
     "time_uncertainty": "< 00:01"
    },
    {
@@ -268,50 +252,50 @@
     "diameter_min_m": 40,
     "diameter_max_m": 89,
     "hazardous": false,
-    "miss_km": 1021641,
-    "miss_au": 0.00682924586173414,
-    "velocity_kph": 31873,
-    "h": 24.121,
-    "time_uncertainty": "00:05"
+    "miss_km": 1021314,
+    "miss_au": 0.00682706467100695,
+    "velocity_kph": 31857,
+    "h": 24.125,
+    "time_uncertainty": "00:03"
    },
    {
     "name": "(2026 YF)",
     "designation": "2026 YF",
     "approach_utc": "2026-Dec-21 09:21",
     "diameter_min_m": 8,
-    "diameter_max_m": 18,
+    "diameter_max_m": 19,
     "hazardous": false,
-    "miss_km": 3209550,
-    "miss_au": 0.0214545138786688,
-    "velocity_kph": 33758,
-    "h": 27.619,
+    "miss_km": 3209267,
+    "miss_au": 0.0214526272942359,
+    "velocity_kph": 33756,
+    "h": 27.485,
     "time_uncertainty": "< 00:01"
    },
    {
     "name": "(2026 XB3)",
     "designation": "2026 XB3",
     "approach_utc": "2026-Dec-22 14:56",
-    "diameter_min_m": 23,
-    "diameter_max_m": 51,
+    "diameter_min_m": 22,
+    "diameter_max_m": 50,
     "hazardous": false,
-    "miss_km": 7094550,
-    "miss_au": 0.0474241388214258,
-    "velocity_kph": 40444,
-    "h": 25.332,
+    "miss_km": 7092573,
+    "miss_au": 0.0474109241135815,
+    "velocity_kph": 40432,
+    "h": 25.387,
     "time_uncertainty": "< 00:01"
    },
    {
     "name": "(2026 YG)",
     "designation": "2026 YG",
-    "approach_utc": "2026-Dec-23 22:41",
+    "approach_utc": "2026-Dec-23 22:39",
     "diameter_min_m": 10,
-    "diameter_max_m": 23,
+    "diameter_max_m": 22,
     "hazardous": false,
-    "miss_km": 3132822,
-    "miss_au": 0.0209416193638045,
-    "velocity_kph": 26746,
-    "h": 27.049,
-    "time_uncertainty": "00:19"
+    "miss_km": 3132148,
+    "miss_au": 0.0209371159042915,
+    "velocity_kph": 26763,
+    "h": 27.123,
+    "time_uncertainty": "< 00:01"
    },
    {
     "name": "(2026 XT6)",
@@ -343,27 +327,27 @@
     "name": "(2026 XJ9)",
     "designation": "2026 XJ9",
     "approach_utc": "2026-Dec-24 00:22",
-    "diameter_min_m": 21,
-    "diameter_max_m": 48,
+    "diameter_min_m": 22,
+    "diameter_max_m": 49,
     "hazardous": false,
-    "miss_km": 5875008,
-    "miss_au": 0.039272004623386,
-    "velocity_kph": 26921,
-    "h": 25.471,
-    "time_uncertainty": "00:07"
+    "miss_km": 5875559,
+    "miss_au": 0.0392756869118233,
+    "velocity_kph": 26925,
+    "h": 25.432,
+    "time_uncertainty": "00:02"
    },
    {
     "name": "(2026 YO)",
     "designation": "2026 YO",
     "approach_utc": "2026-Dec-24 08:15",
-    "diameter_min_m": 100,
-    "diameter_max_m": 223,
+    "diameter_min_m": 105,
+    "diameter_max_m": 235,
     "hazardous": false,
-    "miss_km": 7402682,
-    "miss_au": 0.0494838707715243,
-    "velocity_kph": 71943,
-    "h": 22.133,
-    "time_uncertainty": "00:18"
+    "miss_km": 7400428,
+    "miss_au": 0.0494688026700588,
+    "velocity_kph": 71930,
+    "h": 22.018,
+    "time_uncertainty": "00:03"
    },
    {
     "name": "(2026 XF3)",
@@ -930,6 +914,10 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Royals could visit Australia for Prince William's environmental prize",
+    "pubDate": "Sat, 19 Dec 2026 13:01:16 +0000"
+   },
+   {
     "title": "Cambridge chancellor denies misconduct allegations over kiss with student",
     "pubDate": "Sat, 19 Dec 2026 11:55:17 +0000"
    },
@@ -964,10 +952,6 @@
    {
     "title": "Two die in Barton Highway crash a day after renewed calls for upgrades",
     "pubDate": "Sat, 19 Dec 2026 05:24:02 +0000"
-   },
-   {
-    "title": "Premier defends response to allegations against new Liberal MP,  as accuser speaks",
-    "pubDate": "Sat, 19 Dec 2026 05:08:47 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -1048,8 +1032,8 @@
     "category": "Advice"
    },
    {
-    "title": "Yarrabee St, Griffith",
-    "category": "Advice"
+    "title": "FREEMANTLE RD, WATTON",
+    "category": "Not Applicable"
    }
   ],
   "au_quakes": [
@@ -1088,10 +1072,6 @@
     "pubDate": "Fri, 18 Dec 2026 06:08:00 GMT"
    },
    {
-    "title": "How Australia is preparing for this bushfire season - The University of Melbourne",
-    "pubDate": "Thu, 17 Dec 2026 23:31:48 GMT"
-   },
-   {
     "title": "Digital insecurity is the bushfire that Labor must put out - AFR",
     "pubDate": "Thu, 17 Dec 2026 22:00:00 GMT"
    },
@@ -1108,6 +1088,10 @@
     "pubDate": "Sat, 19 Dec 2026 10:32:52 GMT"
    },
    {
+    "title": "City Beach bushfire: Warning downgraded after posing \u2018possible threat\u2019 to residents near West Coast Highway - The West Australian",
+    "pubDate": "Fri, 18 Dec 2026 05:39:00 GMT"
+   },
+   {
     "title": "'Megaquake' advisory in Japan after magnitude-7.2 tremor off Hokkaido - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
     "pubDate": "Fri, 18 Dec 2026 22:34:31 GMT"
    }
@@ -1122,16 +1106,16 @@
     "pubDate": "Sat, 19 Dec 2026 02:42:39 GMT"
    },
    {
+    "title": "Australia Under Attack And The Nation\u2019s Escalating Cyber Security Crisis - Tech Business News",
+    "pubDate": "Sat, 19 Dec 2026 10:45:00 GMT"
+   },
+   {
     "title": "Aldi Says Australian Systems Impacted by \u2018Security Incident\u2019 - Bloomberg",
     "pubDate": "Sat, 19 Dec 2026 05:02:00 GMT"
    },
    {
-    "title": "Aldi impacted by \u2018security incident\u2019 - Sky News Australia",
+    "title": "Aldi impacted by \u2018security incident\u2019 - News24",
     "pubDate": "Sat, 19 Dec 2026 09:36:41 GMT"
-   },
-   {
-    "title": "Australia Under Attack: Inside the Nation\u2019s Escalating Cyber Security Crisis - www.techbusinessnews.com.au",
-    "pubDate": "Sat, 19 Dec 2026 07:24:37 GMT"
    },
    {
     "title": "Aldi struck by \u2018security incident\u2019 hours after Kmart cyber attack - SMH.com.au",
@@ -1180,24 +1164,11 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-19T12:45:53+00:00",
+  "generated": "2026-12-19T13:45:56+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 11,
+  "count": 8,
   "errors": 0,
   "warnings": [
-   {
-    "id": "IDD21033",
-    "title": "Cancellation of Severe Thunderstorm Warning",
-    "issued": "",
-    "severity": "info",
-    "ptype": [
-     "flood",
-     "cyclone",
-     "severe_thunderstorm"
-    ],
-    "headline": "IDD21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Daly district. Issued at 5:59 pm Saturday, 19 December 2026. Heavy rainfall has eased about central Daly for now Weather Situation: A moist and unstable airmass combined with a trough through the central Daly to produce isolated heavy rainfall this aft",
-    "fetched_at": "2026-12-19T12:45:47+00:00"
-   },
    {
     "id": "IDQ20085",
     "title": "Queensland",
@@ -1208,7 +1179,7 @@
      "marine"
     ],
     "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 9:00 pm EST on Saturday 19 December 2026 for the period until midnight EST Sunday 20 December 2026. Wind Warnings for Sunday 20 December Strong Wind Warning for the following areas: Sunshine Coast Waters, Moreton Bay and Gold Coast Waters The next marine wind warning summary will be",
-    "fetched_at": "2026-12-19T12:45:48+00:00"
+    "fetched_at": "2026-12-19T13:45:52+00:00"
    },
    {
     "id": "IDQ21033",
@@ -1221,7 +1192,7 @@
      "wind"
     ],
     "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for INTENSE RAINFALL For people in parts of Northern Goldfields and Upper Flinders and Herbert and Lower Burdekin Forecast Districts. Issued at 10:07 pm Saturday, 19 December 2026. Slow moving thunderstorms producing heavy to LOCALLY INTENSE rainfall. Weather Situation: A moist and",
-    "fetched_at": "2026-12-19T12:45:48+00:00"
+    "fetched_at": "2026-12-19T13:45:52+00:00"
    },
    {
     "id": "IDS20201",
@@ -1232,7 +1203,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 9:30 pm CDT on Saturday 19 December 2026 for the period until midnight CDT Saturday 19 December 2026. Wind Warnings for Saturday 19 December Cancellation for the following areas: Gulf St Vincent, Upper South East Coast and Lower South East Coast The next Marine Wind Warnin",
-    "fetched_at": "2026-12-19T12:45:49+00:00"
+    "fetched_at": "2026-12-19T13:45:53+00:00"
    },
    {
     "id": "IDS20290",
@@ -1243,18 +1214,7 @@
      "fire"
     ],
     "headline": "IDS20290 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the Yorke Peninsula fire weather district. Issued at 4:06 pm CDT on Saturday 19 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, and www.bom.gov.au. - Call 000 (Tr",
-    "fetched_at": "2026-12-19T12:45:50+00:00"
-   },
-   {
-    "id": "IDS20299",
-    "title": "South Australia",
-    "issued": "",
-    "severity": "medium",
-    "ptype": [
-     "fire"
-    ],
-    "headline": "IDS20299 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the West Coast, Eastern Eyre Peninsula, Mid North, Mount Lofty Ranges, Yorke Peninsula and Upper South East fire weather districts. Issued at 4:30 am CDT on Saturday 19 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situatio",
-    "fetched_at": "2026-12-19T12:45:50+00:00"
+    "fetched_at": "2026-12-19T13:45:54+00:00"
    },
    {
     "id": "IDT20100",
@@ -1266,18 +1226,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Saturday 19 December 2026 for the period until midnight EDT Sunday 20 December 2026. Wind Warnings for Sunday 20 December Strong Wind Warning for the following areas: Channel and South East Coast The next marine wind warning summary will be issued by 4:00 am EDT Sunday. ",
-    "fetched_at": "2026-12-19T12:45:51+00:00"
-   },
-   {
-    "id": "IDV22001",
-    "title": "Fire Weather Warning",
-    "issued": "",
-    "severity": "medium",
-    "ptype": [
-     "fire"
-    ],
-    "headline": "IDV22001 Australian Government Bureau of Meteorology Victoria Fire Weather Warning for the Mallee and Wimmera fire weather districts. Issued at 4:42 am EDT on Saturday 19 December 2026. The CFA advises that you: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through ABC Local Radio, commercial and designated community radio stations, or Sky News TV, www.emergenc",
-    "fetched_at": "2026-12-19T12:45:51+00:00"
+    "fetched_at": "2026-12-19T13:45:54+00:00"
    },
    {
     "id": "IDW30000",
@@ -1288,7 +1237,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Exmouth Gulf Coast fire weather district. Issued at 3:40 pm WST on Saturday 19 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and",
-    "fetched_at": "2026-12-19T12:45:52+00:00"
+    "fetched_at": "2026-12-19T13:45:55+00:00"
    },
    {
     "id": "IDY21090",
@@ -1300,7 +1249,7 @@
      "marine"
     ],
     "headline": "IDY21090 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1156UTC 19 December 2026 GALE WARNING 10 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 191200UTC Vigorous flow developing with low forecast 983hPa near 47S109E at 200000UTC, low 982hPa near 49S112E at 200600UTC, and low 983hPa near 50S115E at 201200UTC.",
-    "fetched_at": "2026-12-19T12:45:52+00:00"
+    "fetched_at": "2026-12-19T13:45:55+00:00"
    },
    {
     "id": "IDY28000",
@@ -1309,7 +1258,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:21 pm EDT Saturday on 19 December 2026 Heat troughs extending from the Pilbara down through Western Australia and through the interior of Queensland and New South Wales are supporting thick cloud with embedded thunderstorms throughout large parts of the continent. An",
-    "fetched_at": "2026-12-19T12:45:53+00:00"
+    "fetched_at": "2026-12-19T13:45:56+00:00"
    }
   ]
  },

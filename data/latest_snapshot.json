@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-20T13:45:01.569525+00:00",
+ "collected_utc": "2026-12-20T14:45:01.732525+00:00",
  "earthquakes": [
   {
    "mag": 5.2,
@@ -144,22 +144,6 @@
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b4",
    "type": "earthquake"
-  },
-  {
-   "mag": 4.9,
-   "place": "294 km E of Levuka, Fiji",
-   "time": 1797691413467,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7af",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.5,
-   "place": "45 km S of Jurm, Afghanistan",
-   "time": 1797689638751,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ac",
-   "type": "earthquake"
   }
  ],
  "space_weather": {
@@ -204,15 +188,15 @@
    {
     "name": "(2026 YX)",
     "designation": "2026 YX",
-    "approach_utc": "2026-Dec-20 02:29",
-    "diameter_min_m": 29,
-    "diameter_max_m": 64,
+    "approach_utc": "2026-Dec-20 02:25",
+    "diameter_min_m": 28,
+    "diameter_max_m": 62,
     "hazardous": false,
-    "miss_km": 4642813,
-    "miss_au": 0.0310352892145287,
-    "velocity_kph": 37444,
-    "h": 24.84,
-    "time_uncertainty": "00:21"
+    "miss_km": 4640955,
+    "miss_au": 0.0310228694463785,
+    "velocity_kph": 37417,
+    "h": 24.894,
+    "time_uncertainty": "00:02"
    },
    {
     "name": "(2026 XW2)",
@@ -234,14 +218,14 @@
     "name": "(2026 YV)",
     "designation": "2026 YV",
     "approach_utc": "2026-Dec-21 10:02",
-    "diameter_min_m": 40,
-    "diameter_max_m": 89,
+    "diameter_min_m": 44,
+    "diameter_max_m": 98,
     "hazardous": false,
-    "miss_km": 1021314,
-    "miss_au": 0.00682706467100695,
-    "velocity_kph": 31857,
-    "h": 24.125,
-    "time_uncertainty": "00:03"
+    "miss_km": 1020012,
+    "miss_au": 0.00681835968434557,
+    "velocity_kph": 31819,
+    "h": 23.911,
+    "time_uncertainty": "< 00:01"
    },
    {
     "name": "(2026 YF)",
@@ -250,10 +234,10 @@
     "diameter_min_m": 8,
     "diameter_max_m": 19,
     "hazardous": false,
-    "miss_km": 3209267,
-    "miss_au": 0.0214526272942359,
-    "velocity_kph": 33756,
-    "h": 27.485,
+    "miss_km": 3208140,
+    "miss_au": 0.0214450885909613,
+    "velocity_kph": 33743,
+    "h": 27.513,
     "time_uncertainty": "< 00:01"
    },
    {
@@ -276,11 +260,11 @@
     "diameter_min_m": 7,
     "diameter_max_m": 15,
     "hazardous": false,
-    "miss_km": 958332,
-    "miss_au": 0.00640605561471123,
-    "velocity_kph": 21552,
-    "h": 28.047,
-    "time_uncertainty": "00:28"
+    "miss_km": 958452,
+    "miss_au": 0.00640685303043213,
+    "velocity_kph": 21554,
+    "h": 28.019,
+    "time_uncertainty": "00:14"
    },
    {
     "name": "(2026 YG)",
@@ -300,12 +284,12 @@
     "designation": "2026 XT6",
     "approach_utc": "2026-Dec-23 11:21",
     "diameter_min_m": 16,
-    "diameter_max_m": 35,
+    "diameter_max_m": 36,
     "hazardous": false,
-    "miss_km": 5113925,
-    "miss_au": 0.0341844762782644,
-    "velocity_kph": 25957,
-    "h": 26.159,
+    "miss_km": 5109442,
+    "miss_au": 0.0341545101825987,
+    "velocity_kph": 25935,
+    "h": 26.117,
     "time_uncertainty": "< 00:01"
    },
    {
@@ -389,15 +373,15 @@
    {
     "name": "(2026 YP)",
     "designation": "2026 YP",
-    "approach_utc": "2026-Dec-27 10:02",
+    "approach_utc": "2026-Dec-27 10:05",
     "diameter_min_m": 3,
     "diameter_max_m": 8,
     "hazardous": false,
-    "miss_km": 543017,
-    "miss_au": 0.00362984447128335,
-    "velocity_kph": 8362,
-    "h": 29.405,
-    "time_uncertainty": "00:32"
+    "miss_km": 543233,
+    "miss_au": 0.00363128811550881,
+    "velocity_kph": 8360,
+    "h": 29.404,
+    "time_uncertainty": "00:08"
    },
    {
     "name": "(2026 YD)",
@@ -910,6 +894,10 @@
    "pubDate": "Tue, 15 Dec 2026 14:18:32 GMT"
   },
   {
+   "title": "Top 10 humanitarian crises the world can\u2019t ignore in 2027 - International Rescue Committee",
+   "pubDate": "Tue, 15 Dec 2026 05:00:59 GMT"
+  },
+  {
    "title": "The City Colleges of Chicago Foundation Focuses on Food Insecurity and Emergency Funds this Giving Tuesday - City Colleges of Chicago",
    "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
   },
@@ -922,10 +910,6 @@
    "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
   },
   {
-   "title": "Top 10 humanitarian crises the world can\u2019t ignore in 2027 - International Rescue Committee",
-   "pubDate": "Tue, 15 Dec 2026 05:00:59 GMT"
-  },
-  {
    "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement - UN News",
    "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT"
   },
@@ -936,6 +920,10 @@
  ],
  "australia": {
   "abc_news": [
+   {
+    "title": "Perry bats her way to greatest Australian run-scorer with unbeaten century",
+    "pubDate": "Sun, 20 Dec 2026 14:03:01 +0000"
+   },
    {
     "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
     "pubDate": "Sun, 20 Dec 2026 12:52:08 +0000"
@@ -971,19 +959,11 @@
    {
     "title": "Pacific Highway traffic delays as crews clear toxic hazard after truck rollover",
     "pubDate": "Sun, 20 Dec 2026 06:18:11 +0000"
-   },
-   {
-    "title": "Miscommunication led to grandmother's hospital morphine overdose, inquest finds",
-    "pubDate": "Sun, 20 Dec 2026 06:04:32 +0000"
    }
   ],
   "nsw_rfs_incidents": [
    {
     "title": "BAERAMI RANGE",
-    "category": "Advice"
-   },
-   {
-    "title": "BIRIDOO ST, TOMINGLEY",
     "category": "Advice"
    },
    {
@@ -1057,6 +1037,10 @@
    {
     "title": "WALKERS LANE, LUE",
     "category": "Advice"
+   },
+   {
+    "title": "WILBERTROY LANE, JEMALONG",
+    "category": "Advice"
    }
   ],
   "au_quakes": [
@@ -1088,11 +1072,15 @@
   "au_emergency_news": [
    {
     "title": "Warnings downgraded after toxic smoke from industrial fire clears - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Sun, 20 Dec 2026 07:14:49 GMT"
+    "pubDate": "Sun, 20 Dec 2026 05:36:17 GMT"
    },
    {
     "title": "How to sort an emergency kit for just $134 - The Nightly",
     "pubDate": "Sat, 19 Dec 2026 18:52:21 GMT"
+   },
+   {
+    "title": "Bushfire threatens lives in Cheynes Beach - The New Daily",
+    "pubDate": "Fri, 18 Dec 2026 19:30:59 GMT"
    },
    {
     "title": "SA\u2019s dreaming of a cooler Xmas as scorching run heats up again - Adelaide Now",
@@ -1103,20 +1091,16 @@
     "pubDate": "Sat, 19 Dec 2026 23:15:00 GMT"
    },
    {
-    "title": "Bushfire threatens lives in Cheynes Beach - The New Daily",
-    "pubDate": "Fri, 18 Dec 2026 19:30:59 GMT"
-   },
-   {
     "title": "\u2018Refusing to allow them to fly\u2019: Qantas locks out 250 A220 pilots over Christmas pay row - The Australian",
-    "pubDate": "Sun, 20 Dec 2026 08:37:40 GMT"
+    "pubDate": "Sun, 20 Dec 2026 09:07:41 GMT"
    },
    {
     "title": "Preparing for emergencies when a cyber attack can clear a supermarket shelf - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
     "pubDate": "Sat, 19 Dec 2026 18:00:00 GMT"
    },
    {
-    "title": "Weekend ruined for 1000s of Aussie golfers after latest breach - CODE Sports",
-    "pubDate": "Sun, 20 Dec 2026 08:03:45 GMT"
+    "title": "Mega fires could be detected early, but we'd have to trust AI cameras - The Canberra Times",
+    "pubDate": "Sat, 19 Dec 2026 18:32:28 GMT"
    }
   ],
   "au_security_news": [
@@ -1126,7 +1110,7 @@
    },
    {
     "title": "Cyber security irony as Department of Home Affairs becomes latest target - News24",
-    "pubDate": "Sun, 20 Dec 2026 03:41:05 GMT"
+    "pubDate": "Sun, 20 Dec 2026 03:53:19 GMT"
    },
    {
     "title": "Australia\u2019s defence failures on AUKUS, drones, missiles leave nation exposed: Greg Sheridan - The Australian",
@@ -1187,24 +1171,11 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-20T13:46:16+00:00",
+  "generated": "2026-12-20T14:45:55+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 9,
+  "count": 8,
   "errors": 0,
   "warnings": [
-   {
-    "id": "IDD21033",
-    "title": "Cancellation of Severe Thunderstorm Warning",
-    "issued": "",
-    "severity": "info",
-    "ptype": [
-     "flood",
-     "cyclone",
-     "severe_thunderstorm"
-    ],
-    "headline": "IDD21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Daly and Arnhem districts. Issued at 6:56 pm Sunday, 20 December 2026. Severe thunderstorms have eased about the western Top End. This warning is now cancelled. There is the chance of thunderstorms with heavy rainfall redeveloping over the southern Top",
-    "fetched_at": "2026-12-20T13:46:11+00:00"
-   },
    {
     "id": "IDS20201",
     "title": "South Australia",
@@ -1215,7 +1186,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 9:30 pm CDT on Sunday 20 December 2026 for the period until midnight CDT Monday 21 December 2026. Wind Warnings for Monday 21 December Strong Wind Warning for the following area: Far West Coast The next marine wind warning summary will be issued by 3:40 am CDT Monday. ====",
-    "fetched_at": "2026-12-20T13:46:12+00:00"
+    "fetched_at": "2026-12-20T14:45:51+00:00"
    },
    {
     "id": "IDT20100",
@@ -1226,7 +1197,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Sunday 20 December 2026 for the period until midnight EDT Sunday 20 December 2026. Wind Warnings for Sunday 20 December Cancellation for the following areas: Channel and South East Coast The next Marine Wind Warning Summary will be issued when required. =================",
-    "fetched_at": "2026-12-20T13:46:13+00:00"
+    "fetched_at": "2026-12-20T14:45:51+00:00"
    },
    {
     "id": "IDW20100",
@@ -1238,7 +1209,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Sunday 20 December 2026 for the period until midnight WST Monday 21 December 2026. Wind Warnings for Sunday 20 December Strong Wind Warning for the following area: Ningaloo Coast Wind Warnings for Monday 21 December Strong Wind Warning for the following ",
-    "fetched_at": "2026-12-20T13:46:13+00:00"
+    "fetched_at": "2026-12-20T14:45:52+00:00"
    },
    {
     "id": "IDW21033",
@@ -1251,7 +1222,7 @@
      "wind"
     ],
     "headline": "IDW21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Goldfields, South Coastal, South East Coastal, Great Southern and Central Wheat Belt districts. Issued at 8:42 pm Sunday, 20 December 2026. Gusty thunderstorms easing through the Great Southern district. Weather Situation: High based thunderstorms cont",
-    "fetched_at": "2026-12-20T13:46:14+00:00"
+    "fetched_at": "2026-12-20T14:45:52+00:00"
    },
    {
     "id": "IDW30000",
@@ -1262,7 +1233,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Exmouth Gulf Coast fire weather district. Issued at 2:34 pm WST on Sunday 20 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and w",
-    "fetched_at": "2026-12-20T13:46:14+00:00"
+    "fetched_at": "2026-12-20T14:45:53+00:00"
    },
    {
     "id": "IDY21090",
@@ -1274,7 +1245,7 @@
      "marine"
     ],
     "headline": "IDY21090 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1149UTC 20 December 2026 GALE WARNING 10 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 201200UTC Vigorous flow associated with trough near 45S116E 51S116E. Forecast trough 46S120E 52S120E at 201800UTC, 48S123E 53S123E at 210000UTC, 49S127E 56S127E at 21",
-    "fetched_at": "2026-12-20T13:46:15+00:00"
+    "fetched_at": "2026-12-20T14:45:54+00:00"
    },
    {
     "id": "IDY21091",
@@ -1286,7 +1257,7 @@
      "marine"
     ],
     "headline": "IDY21091 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1150UTC 20 December 2026 GALE WARNING 11 FOR SOUTHERN AREA SITUATION AT 201200UTC Vigorous northwesterly flow developing. AREA AFFECTED Bounded by 52S080E 53S087E 56S088E 57S080E 52S080E. FORECAST Northwesterly quarter winds 30/40 knots developing fro",
-    "fetched_at": "2026-12-20T13:46:16+00:00"
+    "fetched_at": "2026-12-20T14:45:54+00:00"
    },
    {
     "id": "IDY28000",
@@ -1294,8 +1265,8 @@
     "issued": "",
     "severity": "low",
     "ptype": [],
-    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:08 pm EDT Sunday on 20 December 2026 Low to mid level cloud with embedded thunderstorms are seen through in western, central and northern Australia due to heat troughs. An upper level disturbance is developing a thick cloud mass of mid to high level cloud over much o",
-    "fetched_at": "2026-12-20T13:46:16+00:00"
+    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 1:14 am EDT Monday on 21 December 2026 Low to mid level cloud with embedded thunderstorms are seen through in western, central and northern Australia due to heat troughs. An upper level disturbance is developing a thick cloud mass of mid to high level cloud over much o",
+    "fetched_at": "2026-12-20T14:45:55+00:00"
    }
   ]
  },
@@ -1364,11 +1335,6 @@
  "humanitarian_watch": {
   "famine": [
    {
-    "title": "Afghanistan: \u2018More and more children are going to die\u2019 as clinics close",
-    "pubDate": "Fri, 18 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
     "title": "Yemen Market and Trade Bulletin November 2026 - Issued on 20th December 2026",
     "pubDate": "Sun, 20 Dec 2026 06:27:52 +0000",
     "source": "ReliefWeb"
@@ -1385,11 +1351,6 @@
    }
   ],
   "conflict": [
-   {
-    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-    "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
    {
     "title": "Ecuador: Latin America &amp; The Caribbean Weekly Situation Update as of 18 December 2026",
     "pubDate": "Fri, 18 Dec 2026 18:08:02 +0000",

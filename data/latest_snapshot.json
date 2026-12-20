@@ -1,6 +1,30 @@
 {
- "collected_utc": "2026-12-20T03:45:01.909452+00:00",
+ "collected_utc": "2026-12-20T04:45:01.863617+00:00",
  "earthquakes": [
+  {
+   "mag": 4.7,
+   "place": "Southwest Indian Ridge",
+   "time": 1797739396056,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7db",
+   "type": "earthquake"
+  },
+  {
+   "mag": 4.9,
+   "place": "Southwest Indian Ridge",
+   "time": 1797739263646,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7da",
+   "type": "earthquake"
+  },
+  {
+   "mag": 4.5,
+   "place": "15 km SSE of Sh\u016bsh, Iran",
+   "time": 1797738891634,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7d7",
+   "type": "earthquake"
+  },
   {
    "mag": 5.8,
    "place": "South Sandwich Islands region",
@@ -111,22 +135,6 @@
    "time": 1797656206701,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e",
-   "type": "earthquake"
-  },
-  {
-   "mag": 5.3,
-   "place": "45 km SSE of Champerico, Guatemala",
-   "time": 1797653551922,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.6,
-   "place": "16 km S of Nyaungdon, Burma (Myanmar)",
-   "time": 1797652835529,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u789",
    "type": "earthquake"
   }
  ],
@@ -900,6 +908,22 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Elderly pair dead after rollover crash in rural Tasmania",
+    "pubDate": "Sun, 20 Dec 2026 04:37:18 +0000"
+   },
+   {
+    "title": "Extended outage spoils Christmas trade in Harvey",
+    "pubDate": "Sun, 20 Dec 2026 04:28:01 +0000"
+   },
+   {
+    "title": "Dampier's 60 years of cyclones, iron ore bustle and Red Dog",
+    "pubDate": "Sun, 20 Dec 2026 04:00:57 +0000"
+   },
+   {
+    "title": "'Learn to tell the truth': Melania Trump hits back at Epstein files claim",
+    "pubDate": "Sun, 20 Dec 2026 03:44:35 +0000"
+   },
+   {
     "title": "Flights cancelled as QantasLink pilots begin week of industrial action",
     "pubDate": "Sun, 20 Dec 2026 02:09:19 +0000"
    },
@@ -922,29 +946,9 @@
    {
     "title": "Aussie Molly Picklum wins back-to-back surfing world titles",
     "pubDate": "Sun, 20 Dec 2026 01:04:41 +0000"
-   },
-   {
-    "title": "The 89-year-old knitter defying gender roles",
-    "pubDate": "Sun, 20 Dec 2026 00:33:08 +0000"
-   },
-   {
-    "title": "Roger Cook eyes rare fourth Labor term despite 'toughest' year in office",
-    "pubDate": "Sun, 20 Dec 2026 00:15:20 +0000"
-   },
-   {
-    "title": "Live: Boland strikes first ball after lunch as Aussies lose Carey and Starc",
-    "pubDate": "Sun, 20 Dec 2026 00:08:01 +0000"
-   },
-   {
-    "title": "'Incredible' yield for WA farmers, despite fuel and fertiliser shortages",
-    "pubDate": "Sun, 20 Dec 2026 00:02:34 +0000"
    }
   ],
   "nsw_rfs_incidents": [
-   {
-    "title": "Appletree",
-    "category": "Advice"
-   },
    {
     "title": "BAERAMI RANGE",
     "category": "Advice"
@@ -958,11 +962,19 @@
     "category": "Advice"
    },
    {
+    "title": "Cowper St, Port Kembla",
+    "category": "Advice"
+   },
+   {
     "title": "GOAN CREEK RD, BALLIMORE",
     "category": "Advice"
    },
    {
     "title": "GWYDIR HWY, COLLARENEBRI",
+    "category": "Advice"
+   },
+   {
+    "title": "IRONBARK RIDGE",
     "category": "Advice"
    },
    {
@@ -987,10 +999,6 @@
    },
    {
     "title": "NANGAR LOOKOUT",
-    "category": "Advice"
-   },
-   {
-    "title": "Peak 702",
     "category": "Advice"
    },
    {
@@ -1054,6 +1062,10 @@
     "pubDate": "Sat, 19 Dec 2026 18:52:21 GMT"
    },
    {
+    "title": "Preparing for emergencies when a cyber attack can clear a supermarket shelf - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Sat, 19 Dec 2026 18:00:00 GMT"
+   },
+   {
     "title": "Cyclone Tracy hit Darwin early on Christmas Day 1974, after warnings went out on Christmas Eve, destroying or badly damaging most of the city\u2019s homes, and within weeks three-quarters of its people had left - The Watchers",
     "pubDate": "Sat, 19 Dec 2026 23:15:00 GMT"
    },
@@ -1070,10 +1082,6 @@
     "pubDate": "Sat, 19 Dec 2026 20:05:01 GMT"
    },
    {
-    "title": "Police issue summer safety warning to rock fishers - Port Macquarie News Of The Area",
-    "pubDate": "Sat, 19 Dec 2026 21:22:22 GMT"
-   },
-   {
     "title": "City Beach bushfire: Warning downgraded after posing \u2018possible threat\u2019 to residents near West Coast Highway - The West Australian",
     "pubDate": "Fri, 18 Dec 2026 05:39:00 GMT"
    },
@@ -1088,8 +1096,12 @@
     "pubDate": "Sat, 19 Dec 2026 23:03:45 GMT"
    },
    {
+    "title": "Cyber security irony as Department of Home Affairs becomes latest target - News24",
+    "pubDate": "Sun, 20 Dec 2026 03:41:05 GMT"
+   },
+   {
     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more - The Guardian",
-    "pubDate": "Sun, 20 Dec 2026 00:31:00 GMT"
+    "pubDate": "Sun, 20 Dec 2026 00:29:00 GMT"
    },
    {
     "title": "Boeing\u2019s Australian MQ-28 production facility to open in 2027 - Asia Pacific Defence Reporter",
@@ -1102,10 +1114,6 @@
    {
     "title": "Australia, U.S. partner to develop defense research satellites - Indo-Pacific Defense FORUM",
     "pubDate": "Sat, 19 Dec 2026 14:00:06 GMT"
-   },
-   {
-    "title": "Strategic Blindspot - The Institute Of Public Affairs",
-    "pubDate": "Sat, 19 Dec 2026 22:08:01 GMT"
    },
    {
     "title": "Home Affairs architect demands answers from Burke over \u2018serious flaws\u2019 exposed by Bondi inquiry - SMH.com.au",
@@ -1150,7 +1158,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-20T03:45:54+00:00",
+  "generated": "2026-12-20T04:45:59+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 9,
   "errors": 0,
@@ -1165,7 +1173,7 @@
      "marine"
     ],
     "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 10:11 am EST on Sunday 20 December 2026 for the period until midnight EST Sunday 20 December 2026. Wind Warnings for Sunday 20 December Strong Wind Warning for the following areas: Sunshine Coast Waters, Moreton Bay and Gold Coast Waters The next marine wind warning summary will be ",
-    "fetched_at": "2026-12-20T03:45:49+00:00"
+    "fetched_at": "2026-12-20T04:45:54+00:00"
    },
    {
     "id": "IDS20201",
@@ -1177,7 +1185,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 9:30 am CDT on Sunday 20 December 2026 for the period until midnight CDT Monday 21 December 2026. Wind Warnings for Monday 21 December Strong Wind Warning for the following area: Far West Coast The next marine wind warning summary will be issued by 3:30 pm CDT Sunday. ====",
-    "fetched_at": "2026-12-20T03:45:49+00:00"
+    "fetched_at": "2026-12-20T04:45:54+00:00"
    },
    {
     "id": "IDS20290",
@@ -1188,7 +1196,7 @@
      "fire"
     ],
     "headline": "IDS20290 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the Yorke Peninsula fire weather district. Issued at 3:55 am CDT on Sunday 20 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, and www.bom.gov.au. - Call 000 (Trip",
-    "fetched_at": "2026-12-20T03:45:50+00:00"
+    "fetched_at": "2026-12-20T04:45:55+00:00"
    },
    {
     "id": "IDT20100",
@@ -1200,7 +1208,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 am EDT on Sunday 20 December 2026 for the period until midnight EDT Sunday 20 December 2026. Wind Warnings for Sunday 20 December Strong Wind Warning for the following areas: Channel and South East Coast The next marine wind warning summary will be issued by 4:05 pm EDT Sunday. ==",
-    "fetched_at": "2026-12-20T03:45:50+00:00"
+    "fetched_at": "2026-12-20T04:45:55+00:00"
    },
    {
     "id": "IDW20100",
@@ -1212,7 +1220,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:32 am WST on Sunday 20 December 2026 for the period until midnight WST Monday 21 December 2026. Wind Warnings for Sunday 20 December Strong Wind Warning for the following area: Ningaloo Coast Wind Warnings for Monday 21 December Strong Wind Warning for the following ",
-    "fetched_at": "2026-12-20T03:45:51+00:00"
+    "fetched_at": "2026-12-20T04:45:56+00:00"
    },
    {
     "id": "IDW30000",
@@ -1223,7 +1231,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Exmouth Gulf Coast fire weather district. Issued at 4:28 am WST on Sunday 20 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and w",
-    "fetched_at": "2026-12-20T03:45:52+00:00"
+    "fetched_at": "2026-12-20T04:45:57+00:00"
    },
    {
     "id": "IDY21090",
@@ -1235,7 +1243,7 @@
      "marine"
     ],
     "headline": "IDY21090 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0011UTC 20 December 2026 GALE WARNING 10 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 200000UTC Vigorous flow associated with trough near 44S110E 49S110E. Forecast trough near 45S113E 50S113E at 200600UTC, near 45S116E 51S116E at 201200UTC, near 46S120",
-    "fetched_at": "2026-12-20T03:45:52+00:00"
+    "fetched_at": "2026-12-20T04:45:57+00:00"
    },
    {
     "id": "IDY21091",
@@ -1247,7 +1255,7 @@
      "marine"
     ],
     "headline": "IDY21091 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0011UTC 20 December 2026 GALE WARNING 11 FOR SOUTHERN AREA SITUATION AT 200000UTC Vigorous northwesterly flow developing. AREA AFFECTED Bounded by 51S080E 56S085E 56S080E 51S080E. FORECAST Northwesterly quarter winds 30/40 knots developing at 210000UT",
-    "fetched_at": "2026-12-20T03:45:53+00:00"
+    "fetched_at": "2026-12-20T04:45:58+00:00"
    },
    {
     "id": "IDY28000",
@@ -1256,7 +1264,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 11:50 am EDT Sunday on 20 December 2026 Low to mid level cloud linger in central and northern Australia from overnight thunderstorms. An upper level disturbance is developing a thick cloud mass of mid to high level cloud over much of southeastern Queensland and northea",
-    "fetched_at": "2026-12-20T03:45:53+00:00"
+    "fetched_at": "2026-12-20T04:45:58+00:00"
    }
   ]
  },
@@ -1371,7 +1379,7 @@
  },
  "doomsday_clock": {
   "seconds_to_midnight": 85,
-  "checked_utc": "2026-12-13T04:16:03.856011+00:00",
+  "checked_utc": "2026-12-20T04:16:05.878874+00:00",
   "source": "https://thebulletin.org/doomsday-clock/"
  }
 }

@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-20T19:45:01.856386+00:00",
+ "collected_utc": "2026-12-20T20:45:01.768016+00:00",
  "earthquakes": [
   {
    "mag": 5.2,
@@ -501,9 +501,117 @@
   "total_us_volcanoes": 161
  },
  "gvp_weekly": {
-  "volcanoes": [],
-  "report_week": null,
-  "error": "no wayback snapshot available"
+  "volcanoes": [
+   {
+    "volcano": "Aira (Japan)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Dukono (Indonesia)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Fuego (Guatemala)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Great Sitkin (United States)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Ibu (Indonesia)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Kanlaon (Philippines)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Karangetang (Indonesia)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "K\u012blauea (United States)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Krasheninnikov (Russia)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Lewotolok (Indonesia)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Marapi (Indonesia)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Merapi (Indonesia)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Popocat\u00e9petl (Mexico)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Purac\u00e9 (Colombia)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Reventador (Ecuador)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sabancaya (Peru)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sangay (Ecuador)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Santa Mar\u00eda (Guatemala)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Semeru (Indonesia)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sheveluch (Russia)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Stromboli (Italy)",
+    "week": "10 December-16 December 2026",
+    "status": "Continuing Eruptive Activity"
+   }
+  ],
+  "report_week": "10 December-16 December 2026",
+  "snapshot_utc": "2026-12-19T00:44:56+00:00",
+  "count": 21,
+  "new_activity_count": 0
  },
  "reliefweb": {
   "disasters": [
@@ -805,44 +913,44 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Darwin girl wins humanitarian award for helping croc attack survivor open up",
+    "pubDate": "Sun, 20 Dec 2026 20:41:20 +0000"
+   },
+   {
+    "title": "The NT EPA worried about carcinogens. Then it gave Santos extra polluting days",
+    "pubDate": "Sun, 20 Dec 2026 20:34:05 +0000"
+   },
+   {
+    "title": "New poison bait being explored to cull native birds ravaging crops",
+    "pubDate": "Sun, 20 Dec 2026 20:33:23 +0000"
+   },
+   {
+    "title": "Australian athletics great Pam Kilborn-Ryan dies aged 87",
+    "pubDate": "Sun, 20 Dec 2026 20:15:35 +0000"
+   },
+   {
+    "title": "Live: ASX set to gain as Wall Street rally rolls on",
+    "pubDate": "Sun, 20 Dec 2026 20:06:25 +0000"
+   },
+   {
+    "title": "Insurance quote of $25,000 for fire-resilient home shocks couple",
+    "pubDate": "Sun, 20 Dec 2026 20:03:37 +0000"
+   },
+   {
+    "title": "New Israeli prime minister condemns violent pro-Netanyahu protests",
+    "pubDate": "Sun, 20 Dec 2026 20:01:47 +0000"
+   },
+   {
+    "title": "People voice concern over the use of AI-equipped cameras at swimming spots",
+    "pubDate": "Sun, 20 Dec 2026 19:56:00 +0000"
+   },
+   {
+    "title": "Supermarket wobbles and ship breakdown won't stop Tasmanians getting fed",
+    "pubDate": "Sun, 20 Dec 2026 19:53:19 +0000"
+   },
+   {
     "title": "Research centre linked to Kathleen Folbigg exoneration in evidence bungle",
     "pubDate": "Sun, 20 Dec 2026 19:32:45 +0000"
-   },
-   {
-    "title": "Man United to spend Christmas at the bottom of the Premier League",
-    "pubDate": "Sun, 20 Dec 2026 19:30:27 +0000"
-   },
-   {
-    "title": "Hopes traffic cones will restore 'devastated' fish habitat",
-    "pubDate": "Sun, 20 Dec 2026 19:10:23 +0000"
-   },
-   {
-    "title": "Revenge killing of police witness prompts family to push for review",
-    "pubDate": "Sun, 20 Dec 2026 19:07:29 +0000"
-   },
-   {
-    "title": "Deadly car explosion in Iran labelled 'targeted assassination'",
-    "pubDate": "Sun, 20 Dec 2026 19:02:13 +0000"
-   },
-   {
-    "title": "Coroner to deliver findings after mammoth William Tyrrell inquest",
-    "pubDate": "Sun, 20 Dec 2026 19:01:42 +0000"
-   },
-   {
-    "title": "Australia is being swamped by cyber attacks, but it's far from alone",
-    "pubDate": "Sun, 20 Dec 2026 18:45:53 +0000"
-   },
-   {
-    "title": "Fake invoices, sexual harassment, drug deals on 'Uber' for disability",
-    "pubDate": "Sun, 20 Dec 2026 18:43:38 +0000"
-   },
-   {
-    "title": "Qld's Christmas Day forecast is for rain with chance of cyclone",
-    "pubDate": "Sun, 20 Dec 2026 18:40:52 +0000"
-   },
-   {
-    "title": "How to reach 100 points of recovery this festive season",
-    "pubDate": "Sun, 20 Dec 2026 18:30:00 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -852,10 +960,6 @@
    },
    {
     "title": "CANOBLA RD, STUART TOWN",
-    "category": "Advice"
-   },
-   {
-    "title": "CANTWELL ST, KURRI KURRI",
     "category": "Advice"
    },
    {
@@ -876,10 +980,6 @@
    },
    {
     "title": "LEGGETTS DR, PELAW MAIN",
-    "category": "Advice"
-   },
-   {
-    "title": "Letitia Rd, Tweed",
     "category": "Advice"
    },
    {
@@ -925,6 +1025,14 @@
    {
     "title": "Appletree",
     "category": "Not Applicable"
+   },
+   {
+    "title": "CASTLEREAGH HWY, ARMATREE",
+    "category": "Not Applicable"
+   },
+   {
+    "title": "COTSWOLD RD, MATHOURA",
+    "category": "Not Applicable"
    }
   ],
   "au_quakes": [
@@ -956,11 +1064,15 @@
   "au_emergency_news": [
    {
     "title": "Warnings downgraded after toxic smoke from industrial fire clears - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Sun, 20 Dec 2026 07:14:49 GMT"
+    "pubDate": "Sun, 20 Dec 2026 05:36:17 GMT"
    },
    {
     "title": "How to sort an emergency kit for just $134 - The Nightly",
     "pubDate": "Sat, 19 Dec 2026 18:52:21 GMT"
+   },
+   {
+    "title": "Watch 9News Latest Stories - Season 2026 - Why experts are sounding the alarm over AI air traffic control - 9Now",
+    "pubDate": "Sun, 20 Dec 2026 19:35:29 GMT"
    },
    {
     "title": "SA\u2019s dreaming of a cooler Xmas as scorching run heats up again - Adelaide Now",
@@ -981,24 +1093,24 @@
    {
     "title": "Weekend ruined for 1000s of Aussie golfers after latest breach - CODE Sports",
     "pubDate": "Sun, 20 Dec 2026 08:03:45 GMT"
-   },
-   {
-    "title": "\u2018You Light It. You Own It.\u2019 The stern bushfire warning to Victorians. - Upper Yarra Star Mail",
-    "pubDate": "Sat, 19 Dec 2026 00:02:15 GMT"
    }
   ],
   "au_security_news": [
+   {
+    "title": "Editors\u2019 picks for 2026: \u2018As US depletes missile stocks, Australian industry should step up\u2019 - The Strategist | ASPI's analysis and commentary site",
+    "pubDate": "Sun, 20 Dec 2026 19:05:07 GMT"
+   },
    {
     "title": "Australia\u2019s defence failures on AUKUS, drones, missiles leave nation exposed: Greg Sheridan - The Australian",
     "pubDate": "Sun, 20 Dec 2026 17:01:37 GMT"
    },
    {
-    "title": "Editors\u2019 picks for 2026: \u2018As US depletes missile stocks, Australian industry should step up\u2019 - The Strategist | ASPI's analysis and commentary site",
-    "pubDate": "Sun, 20 Dec 2026 19:04:56 GMT"
+    "title": "No confirmation of which services hit by Home Affairs cyber attack - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Sun, 20 Dec 2026 07:54:16 GMT"
    },
    {
-    "title": "Cyber attack hits 'security focussed government agency' - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Sun, 20 Dec 2026 07:54:16 GMT"
+    "title": "Home Affairs Cyber Incident Forces Government Services Offline - Australian Cyber Security Magazine",
+    "pubDate": "Sun, 20 Dec 2026 20:40:47 GMT"
    },
    {
     "title": "Cyber security irony as Department of Home Affairs becomes latest target - News24",
@@ -1015,10 +1127,6 @@
    {
     "title": "New Defence agency heads from old Australian economy, Budget control dreaming &amp; new Secretary's big bucks - Strategic Analysis Australia",
     "pubDate": "Sun, 20 Dec 2026 01:38:47 GMT"
-   },
-   {
-    "title": "REVEALED: SA\u2019s quiet push to steal WA\u2019s warship build - The West Australian",
-    "pubDate": "Sun, 20 Dec 2026 18:00:00 GMT"
    }
   ],
   "au_health_news": [
@@ -1055,23 +1163,23 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-20T19:46:00+00:00",
+  "generated": "2026-12-20T20:46:07+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 10,
   "errors": 0,
   "warnings": [
    {
     "id": "IDD21033",
-    "title": "Severe Thunderstorm Warning",
+    "title": "Cancellation of Severe Thunderstorm Warning",
     "issued": "",
-    "severity": "high",
+    "severity": "info",
     "ptype": [
      "flood",
      "cyclone",
      "severe_thunderstorm"
     ],
-    "headline": "IDD21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY RAINFALL For people in parts of Arnhem district. Issued at 4:54 am Monday, 21 December 2026. Slow moving thunderstorms are producing heavy rain. Weather Situation:Slow moving thunderstorms are locally producing heavy rain. Severe thunderstorms are likely to produce heavy ",
-    "fetched_at": "2026-12-20T19:45:54+00:00"
+    "headline": "IDD21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Arnhem district. Issued at 5:54 am Monday, 21 December 2026. Showers and thunderstorms have weakened through Arnhem this morning. Weather Situation: Storm activity has eased but further slow moving thunderstorms with the risk of heavy rainfall are agai",
+    "fetched_at": "2026-12-20T20:46:01+00:00"
    },
    {
     "id": "IDN20400",
@@ -1083,7 +1191,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 4:00 am EDT on Monday 21 December 2026 for the period until midnight EDT Tuesday 22 December 2026. Wind Warnings for Tuesday 22 December Strong Wind Warning for the following areas: Macquarie Coast, Hunter Coast, Sydney Coast, Illawarra Coast, Batemans Coast and Eden Coast",
-    "fetched_at": "2026-12-20T19:45:55+00:00"
+    "fetched_at": "2026-12-20T20:46:02+00:00"
    },
    {
     "id": "IDS20201",
@@ -1095,7 +1203,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Updated Marine Wind Warning Summary for South Australia Issued at 3:40 am CDT on Monday 21 December 2026 for the period until midnight CDT Tuesday 22 December 2026. Wind Warnings for Monday 21 December Strong Wind Warning for the following area: Far West Coast Wind Warnings for Tuesday 22 December Strong Wind Warning for the foll",
-    "fetched_at": "2026-12-20T19:45:55+00:00"
+    "fetched_at": "2026-12-20T20:46:03+00:00"
    },
    {
     "id": "IDT20100",
@@ -1107,7 +1215,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 4:12 am EDT on Monday 21 December 2026 for the period until midnight EDT Tuesday 22 December 2026. Wind Warnings for Tuesday 22 December Strong Wind Warning for the following areas: Far North West Coast and Central West Coast The next marine wind warning summary will be issued by 10:00 ",
-    "fetched_at": "2026-12-20T19:45:56+00:00"
+    "fetched_at": "2026-12-20T20:46:03+00:00"
    },
    {
     "id": "IDV20600",
@@ -1118,8 +1226,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Marine Wind Warning Summary for Victoria Issued at 4:12 am EDT on Monday 21 December 2026 for the period until midnight EDT Tuesday 22 December 2026. Wind Warnings for Tuesday 22 December Strong Wind Warning for the following area: East Gippsland Coast The next marine wind warning summary will be issued by 10:00 am EDT Monday. =========",
-    "fetched_at": "2026-12-20T19:45:56+00:00"
+    "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Marine Wind Warning Summary for Victoria Issued at 7:15 am EDT on Monday 21 December 2026 for the period until midnight EDT Tuesday 22 December 2026. Wind Warnings for Tuesday 22 December Strong Wind Warning for the following area: East Gippsland Coast The next marine wind warning summary will be issued by 10:00 am EDT Monday. =========",
+    "fetched_at": "2026-12-20T20:46:04+00:00"
    },
    {
     "id": "IDW20100",
@@ -1131,7 +1239,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 1:01 am WST on Monday 21 December 2026 for the period until midnight WST Tuesday 22 December 2026. Wind Warnings for Monday 21 December Strong Wind Warning for the following areas: Perth Local Waters, Pilbara Coast West, Ningaloo Coast, Gascoyne Coast, Geraldton Coast,",
-    "fetched_at": "2026-12-20T19:45:57+00:00"
+    "fetched_at": "2026-12-20T20:46:04+00:00"
    },
    {
     "id": "IDW30000",
@@ -1141,8 +1249,8 @@
     "ptype": [
      "fire"
     ],
-    "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Exmouth Gulf Coast fire weather district. Issued at 3:45 am WST on Monday 21 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and w",
-    "fetched_at": "2026-12-20T19:45:58+00:00"
+    "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Exmouth Gulf Coast fire weather district. Issued at 4:14 am WST on Monday 21 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and w",
+    "fetched_at": "2026-12-20T20:46:05+00:00"
    },
    {
     "id": "IDY21090",
@@ -1154,7 +1262,7 @@
      "marine"
     ],
     "headline": "IDY21090 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1748UTC 20 December 2026 GALE WARNING 10 FOR WESTERN AND SOUTHERN AREAS SITUATION AT 201800UTC Vigorous flow associated with trough near 46S120E 52S120E. Forecast trough 48S123E 53S123E at 210000UTC, 49S127E 56S127E at 210600UTC, 50S131E 56S131E at 21",
-    "fetched_at": "2026-12-20T19:45:58+00:00"
+    "fetched_at": "2026-12-20T20:46:06+00:00"
    },
    {
     "id": "IDY21091",
@@ -1166,7 +1274,7 @@
      "marine"
     ],
     "headline": "IDY21091 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1750UTC 20 December 2026 GALE WARNING 11 FOR SOUTHERN AREA SITUATION AT 201800UTC Vigorous northwesterly flow developing. AREA AFFECTED Bounded by 50S080E 50S088E 56S092E 57S080E 50S080E. FORECAST Northwesterly quarter winds 30/40 knots developing fro",
-    "fetched_at": "2026-12-20T19:45:59+00:00"
+    "fetched_at": "2026-12-20T20:46:06+00:00"
    },
    {
     "id": "IDY28000",
@@ -1174,8 +1282,8 @@
     "issued": "",
     "severity": "low",
     "ptype": [],
-    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 1:14 am EDT Monday on 21 December 2026 Low to mid level cloud with embedded thunderstorms are seen through in western, central and northern Australia due to heat troughs. An upper level disturbance is developing a thick cloud mass of mid to high level cloud over much o",
-    "fetched_at": "2026-12-20T19:45:59+00:00"
+    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1800UTC Chart Issued at 7:01 am EDT Monday on 21 December 2026 Low to mid level cloud with embedded thunderstorms is seen through western and northern Australia due to heat troughs. An upper air disturbance over southwestern Western Australia is driving mid level cloud with emedded thundersto",
+    "fetched_at": "2026-12-20T20:46:07+00:00"
    }
   ]
  },

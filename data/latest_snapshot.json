@@ -1,6 +1,14 @@
 {
- "collected_utc": "2026-12-20T09:45:01.520586+00:00",
+ "collected_utc": "2026-12-20T10:45:01.413659+00:00",
  "earthquakes": [
+  {
+   "mag": 4.7,
+   "place": "southern Mid-Atlantic Ridge",
+   "time": 1797759855524,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7eh",
+   "type": "earthquake"
+  },
   {
    "mag": 5.4,
    "place": "northern Mid-Atlantic Ridge",
@@ -967,6 +975,10 @@
     "category": "Advice"
    },
    {
+    "title": "COULSONS CREEK RD, MERRIWA",
+    "category": "Advice"
+   },
+   {
     "title": "COWPER ST, PORT KEMBLA",
     "category": "Advice"
    },
@@ -1015,10 +1027,6 @@
     "category": "Advice"
    },
    {
-    "title": "Poplar Av, Leeton",
-    "category": "Advice"
-   },
-   {
     "title": "PUTTY VALLEY RD, PUTTY",
     "category": "Advice"
    },
@@ -1063,8 +1071,8 @@
   ],
   "au_emergency_news": [
    {
-    "title": "Warning to stay indoors as toxic smoke billows from Irymple industrial fire - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Sun, 20 Dec 2026 05:38:03 GMT"
+    "title": "Warnings downgraded after toxic smoke from industrial fire clears - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Sun, 20 Dec 2026 07:14:49 GMT"
    },
    {
     "title": "How to sort an emergency kit for just $134 - The Nightly",
@@ -1106,7 +1114,7 @@
    },
    {
     "title": "Australia\u2019s defence failures on AUKUS, drones, missiles leave nation exposed: Greg Sheridan - The Australian",
-    "pubDate": "Sun, 20 Dec 2026 08:59:51 GMT"
+    "pubDate": "Sun, 20 Dec 2026 09:31:53 GMT"
    },
    {
     "title": "Australia: Home Affairs department hacked in wave of cyberattacks - BBC",
@@ -1163,7 +1171,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-20T09:45:58+00:00",
+  "generated": "2026-12-20T10:46:00+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 11,
   "errors": 0,
@@ -1179,7 +1187,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDD21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Daly and Arnhem districts. Issued at 6:56 pm Sunday, 20 December 2026. Severe thunderstorms have eased about the western Top End. This warning is now cancelled. There is the chance of thunderstorms with heavy rainfall redeveloping over the southern Top",
-    "fetched_at": "2026-12-20T09:45:52+00:00"
+    "fetched_at": "2026-12-20T10:45:54+00:00"
    },
    {
     "id": "IDQ20085",
@@ -1191,7 +1199,7 @@
      "marine"
     ],
     "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 3:00 pm EST on Sunday 20 December 2026 for the period until midnight EST Sunday 20 December 2026. Wind Warnings for Sunday 20 December Strong Wind Warning for the following areas: Sunshine Coast Waters, Moreton Bay and Gold Coast Waters The next marine wind warning summary will be i",
-    "fetched_at": "2026-12-20T09:45:53+00:00"
+    "fetched_at": "2026-12-20T10:45:54+00:00"
    },
    {
     "id": "IDS20201",
@@ -1203,7 +1211,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 3:30 pm CDT on Sunday 20 December 2026 for the period until midnight CDT Monday 21 December 2026. Wind Warnings for Monday 21 December Strong Wind Warning for the following area: Far West Coast The next marine wind warning summary will be issued by 9:30 pm CDT Sunday. ====",
-    "fetched_at": "2026-12-20T09:45:53+00:00"
+    "fetched_at": "2026-12-20T10:45:55+00:00"
    },
    {
     "id": "IDS20290",
@@ -1214,7 +1222,7 @@
      "fire"
     ],
     "headline": "IDS20290 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the Yorke Peninsula fire weather district. Issued at 3:55 am CDT on Sunday 20 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, and www.bom.gov.au. - Call 000 (Trip",
-    "fetched_at": "2026-12-20T09:45:54+00:00"
+    "fetched_at": "2026-12-20T10:45:55+00:00"
    },
    {
     "id": "IDT20100",
@@ -1226,7 +1234,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Sunday 20 December 2026 for the period until midnight EDT Sunday 20 December 2026. Wind Warnings for Sunday 20 December Strong Wind Warning for the following areas: Channel and South East Coast The next marine wind warning summary will be issued by 10:00 pm EDT Sunday. ==",
-    "fetched_at": "2026-12-20T09:45:54+00:00"
+    "fetched_at": "2026-12-20T10:45:56+00:00"
    },
    {
     "id": "IDW20100",
@@ -1238,7 +1246,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 4:01 pm WST on Sunday 20 December 2026 for the period until midnight WST Monday 21 December 2026. Wind Warnings for Sunday 20 December Strong Wind Warning for the following area: Ningaloo Coast Wind Warnings for Monday 21 December Strong Wind Warning for the following ",
-    "fetched_at": "2026-12-20T09:45:55+00:00"
+    "fetched_at": "2026-12-20T10:45:57+00:00"
    },
    {
     "id": "IDW21033",
@@ -1250,8 +1258,8 @@
      "severe_thunderstorm",
      "wind"
     ],
-    "headline": "IDW21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS For people in parts of Great Southern, Central Wheat Belt, Central West, South Coastal and South East Coastal districts. Issued at 4:18 pm Sunday, 20 December 2026. Gusty thunderstorms have developed through the Wheat Belt and Great Southern Weather Situation: Hi",
-    "fetched_at": "2026-12-20T09:45:56+00:00"
+    "headline": "IDW21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS For people in parts of Great Southern and Central Wheat Belt districts. Issued at 5:52 pm Sunday, 20 December 2026. Gusty thunderstorms continuing through the Central Wheat Belt and Great Southern Weather Situation: High based gusty thunderstorms have developed o",
+    "fetched_at": "2026-12-20T10:45:57+00:00"
    },
    {
     "id": "IDW30000",
@@ -1262,7 +1270,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Exmouth Gulf Coast fire weather district. Issued at 2:34 pm WST on Sunday 20 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and w",
-    "fetched_at": "2026-12-20T09:45:56+00:00"
+    "fetched_at": "2026-12-20T10:45:58+00:00"
    },
    {
     "id": "IDY21090",
@@ -1274,7 +1282,7 @@
      "marine"
     ],
     "headline": "IDY21090 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0601UTC 20 December 2026 GALE WARNING 10 FOR SOUTHEASTERN, WESTERN AND SOUTHERN AREAS SITUATION AT 200600UTC Vigorous flow associated with trough near 45S113E 50S113E. Forecast near 45S116E 51S116E at 201200UTC, near 46S120E 52S120E at 201800UTC, near",
-    "fetched_at": "2026-12-20T09:45:57+00:00"
+    "fetched_at": "2026-12-20T10:45:58+00:00"
    },
    {
     "id": "IDY21091",
@@ -1286,7 +1294,7 @@
      "marine"
     ],
     "headline": "IDY21091 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0601UTC 20 December 2026 GALE WARNING 11 FOR SOUTHERN AREA SITUATION AT 200600UTC Vigorous northwesterly flow developing. AREA AFFECTED Bounded by 52S080E 53S086E 56S087E 57S080E 52S080E. FORECAST Northwesterly quarter winds 30/40 knots developing at ",
-    "fetched_at": "2026-12-20T09:45:57+00:00"
+    "fetched_at": "2026-12-20T10:45:59+00:00"
    },
    {
     "id": "IDY28000",
@@ -1295,7 +1303,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:08 pm EDT Sunday on 20 December 2026 Low to mid level cloud with embedded thunderstorms are seen through in western, central and northern Australia due to heat troughs. An upper level disturbance is developing a thick cloud mass of mid to high level cloud over much o",
-    "fetched_at": "2026-12-20T09:45:58+00:00"
+    "fetched_at": "2026-12-20T10:45:59+00:00"
    }
   ]
  },
@@ -1364,11 +1372,6 @@
  "humanitarian_watch": {
   "famine": [
    {
-    "title": "Afghanistan: \u2018More and more children are going to die\u2019 as clinics close",
-    "pubDate": "Fri, 18 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
     "title": "Yemen Market and Trade Bulletin November 2026 - Issued on 20th December 2026",
     "pubDate": "Sun, 20 Dec 2026 06:27:52 +0000",
     "source": "ReliefWeb"
@@ -1385,11 +1388,6 @@
    }
   ],
   "conflict": [
-   {
-    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-    "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
    {
     "title": "Ecuador: Latin America &amp; The Caribbean Weekly Situation Update as of 18 December 2026",
     "pubDate": "Fri, 18 Dec 2026 18:08:02 +0000",

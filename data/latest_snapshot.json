@@ -1,6 +1,14 @@
 {
- "collected_utc": "2026-12-21T07:45:01.233112+00:00",
+ "collected_utc": "2026-12-21T08:45:01.901918+00:00",
  "earthquakes": [
+  {
+   "mag": 5,
+   "place": "8 km NE of La Cocha, Argentina",
+   "time": 1797837791957,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb",
+   "type": "earthquake"
+  },
   {
    "mag": 4.5,
    "place": "85 km SSW of Finschhafen, Papua New Guinea",
@@ -71,22 +79,6 @@
    "time": 1797757005246,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ea",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.9,
-   "place": "146 km WSW of Ternate, Indonesia",
-   "time": 1797754615179,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e5",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.9,
-   "place": "southeast of Easter Island",
-   "time": 1797753670839,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e2",
    "type": "earthquake"
   }
  ],
@@ -865,7 +857,15 @@
  "australia": {
   "abc_news": [
    {
-    "title": "AI used to detect crime in real time amid fears of 'Big Brother' surveillance",
+    "title": "Woman accused of repeatedly running over man with car granted bail",
+    "pubDate": "Mon, 21 Dec 2026 07:51:14 +0000"
+   },
+   {
+    "title": "Mum of schoolies bashing victim shares 'heartbreaking' update",
+    "pubDate": "Mon, 21 Dec 2026 07:50:19 +0000"
+   },
+   {
+    "title": "AI to scan CCTV footage for weapons and violence at Perth beach",
     "pubDate": "Mon, 21 Dec 2026 07:36:19 +0000"
    },
    {
@@ -893,16 +893,8 @@
     "pubDate": "Mon, 21 Dec 2026 06:25:42 +0000"
    },
    {
-    "title": "Proposal to lift building heights in Adelaide CBD open for consultation",
+    "title": "Plans to scrap building height limits in large parts of Adelaide CBD",
     "pubDate": "Mon, 21 Dec 2026 06:23:53 +0000"
-   },
-   {
-    "title": "Liberal minister defends vow to revoke Treaty as thousands rally in Victoria",
-    "pubDate": "Mon, 21 Dec 2026 05:34:43 +0000"
-   },
-   {
-    "title": "Shire loses faith in DFES equipment after repeated failures",
-    "pubDate": "Mon, 21 Dec 2026 05:32:32 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -943,6 +935,10 @@
     "category": "Advice"
    },
    {
+    "title": "Michelle Av, Lavington",
+    "category": "Advice"
+   },
+   {
     "title": "NANGAR LOOKOUT",
     "category": "Advice"
    },
@@ -979,11 +975,7 @@
     "category": "Not Applicable"
    },
    {
-    "title": "COTSWOLD RD, MATHOURA",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "GUM CREEK RD, WILLBRIGGIE",
+    "title": "CLARK RD, WILLBRIGGIE",
     "category": "Not Applicable"
    }
   ],
@@ -1023,6 +1015,14 @@
     "pubDate": "Mon, 21 Dec 2026 04:18:00 GMT"
    },
    {
+    "title": "Heatwave warnings issued for 5 Australian states ahead of Christmas - chinadailyhk",
+    "pubDate": "Mon, 21 Dec 2026 06:56:12 GMT"
+   },
+   {
+    "title": "The unexpected Christmas hazards landing Australians in hospital every year - SBS",
+    "pubDate": "Mon, 21 Dec 2026 07:19:17 GMT"
+   },
+   {
     "title": "Qld's Christmas Day forecast is for rain with chance of cyclone - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
     "pubDate": "Sun, 20 Dec 2026 18:40:52 GMT"
    },
@@ -1031,30 +1031,26 @@
     "pubDate": "Mon, 21 Dec 2026 02:52:13 GMT"
    },
    {
-    "title": "The unexpected Christmas hazards landing Australians in hospital every year - SBS",
-    "pubDate": "Mon, 21 Dec 2026 07:19:17 GMT"
+    "title": "Worst bushfire danger since Black Summer - SMH.com.au",
+    "pubDate": "Mon, 21 Dec 2026 07:59:38 GMT"
    },
    {
     "title": "Five states brace for \u2018catastrophic\u2019 pre-Christmas heat - The Australian",
     "pubDate": "Mon, 21 Dec 2026 05:20:25 GMT"
-   },
-   {
-    "title": "\u2018Take this seriously\u2019: SA braces for worst bushfire danger since 2019 as state hits 43C - Adelaide Now",
-    "pubDate": "Sun, 20 Dec 2026 23:22:23 GMT"
-   },
-   {
-    "title": "Warning signs you\u2019ve been hacked \u2013 and what to do if you think you\u2019ve been hit - SMH.com.au",
-    "pubDate": "Mon, 21 Dec 2026 04:45:00 GMT"
    }
   ],
   "au_security_news": [
    {
-    "title": "Training makes Pacific islands safer - Defence News",
-    "pubDate": "Mon, 21 Dec 2026 03:11:00 GMT"
+    "title": "Indo-Pacific naval leaders plan and prepare - Defence News",
+    "pubDate": "Mon, 21 Dec 2026 04:11:08 GMT"
    },
    {
     "title": "Editors' picks for 2026: 'Just in case: Australia needs to prepare for a world without US leadership' - The Strategist | ASPI's analysis and commentary site",
     "pubDate": "Mon, 21 Dec 2026 01:01:01 GMT"
+   },
+   {
+    "title": "Home Affairs Cyber Incident Forces Government Services Offline - Australian Cyber Security Magazine",
+    "pubDate": "Sun, 20 Dec 2026 20:40:47 GMT"
    },
    {
     "title": "Australia Boosts Domestic Missile and Air Defence Production - Mirage News",
@@ -1065,20 +1061,16 @@
     "pubDate": "Mon, 21 Dec 2026 02:00:59 GMT"
    },
    {
-    "title": "Industry Voice: Australia's cyber security wake-up call: What partners should do now - CRN Australia",
-    "pubDate": "Mon, 21 Dec 2026 03:52:21 GMT"
-   },
-   {
     "title": "UNSW observatory tracks Australia\u2019s quantum security readiness - Cyber Daily",
     "pubDate": "Mon, 21 Dec 2026 02:09:25 GMT"
    },
    {
-    "title": "Strike missile fast-tracked as factory plan stalls - The Australian",
-    "pubDate": "Mon, 21 Dec 2026 07:18:32 GMT"
+    "title": "Industry Voice: Australia's cyber security wake-up call: What partners should do now - CRN Australia",
+    "pubDate": "Mon, 21 Dec 2026 03:52:21 GMT"
    },
    {
-    "title": "Home Affairs Cyber Incident Forces Government Services Offline - Australian Cyber Security Magazine",
-    "pubDate": "Sun, 20 Dec 2026 20:40:47 GMT"
+    "title": "Strike missile fast-tracked as factory plan stalls - The Australian",
+    "pubDate": "Mon, 21 Dec 2026 07:18:32 GMT"
    }
   ],
   "au_health_news": [
@@ -1115,7 +1107,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-21T07:45:52+00:00",
+  "generated": "2026-12-21T08:45:57+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 16,
   "errors": 0,
@@ -1129,7 +1121,7 @@
      "flood"
     ],
     "headline": "IDD20565 Australian Government Bureau of Meteorology Initial Minor Flood Warning for the Waterhouse River Issued at 5:10 pm ACST on Monday 21 December 2026 Flood Warning Number: 1 MINOR FLOODING POSSIBLE AT BESWICK BRIDGE FROM MONDAY EVENING Moderate rainfall observed over the weekend has resulted in river level rises along the Waterhouse River. Further rainfall is forecast for the remainder of Mo",
-    "fetched_at": "2026-12-21T07:45:43+00:00"
+    "fetched_at": "2026-12-21T08:45:48+00:00"
    },
    {
     "id": "IDN20400",
@@ -1141,7 +1133,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 4:05 pm EDT on Monday 21 December 2026 for the period until midnight EDT Tuesday 22 December 2026. Wind Warnings for Tuesday 22 December Strong Wind Warning for the following areas: Macquarie Coast, Hunter Coast, Sydney Coast, Illawarra Coast, Batemans Coast and Eden Coast",
-    "fetched_at": "2026-12-21T07:45:44+00:00"
+    "fetched_at": "2026-12-21T08:45:48+00:00"
    },
    {
     "id": "IDQ20842",
@@ -1152,7 +1144,7 @@
      "flood"
     ],
     "headline": "IDQ20842 Australian Government Bureau of Meteorology Initial Minor Flood Warning for Wallam Creek Issued at 1:21 pm AEST on Monday 21 December 2026 Flood Warning Number: 1 MINOR FLOODING POSSIBLE AT BOLLON FROM LATE MONDAY AFTERNOON Moderate rainfall was observed along upper parts of the Wallam Creek catchment over the weekend which has resulted in creek level rises. Minor flooding is possible alo",
-    "fetched_at": "2026-12-21T07:45:44+00:00"
+    "fetched_at": "2026-12-21T08:45:49+00:00"
    },
    {
     "id": "IDS20201",
@@ -1164,7 +1156,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Updated Marine Wind Warning Summary for South Australia Issued at 3:30 pm CDT on Monday 21 December 2026 for the period until midnight CDT Tuesday 22 December 2026. Wind Warnings for Monday 21 December Strong Wind Warning for the following area: Far West Coast Wind Warnings for Tuesday 22 December Strong Wind Warning for the foll",
-    "fetched_at": "2026-12-21T07:45:45+00:00"
+    "fetched_at": "2026-12-21T08:45:49+00:00"
    },
    {
     "id": "IDS20290",
@@ -1176,7 +1168,7 @@
      "fire"
     ],
     "headline": "IDS20290 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the North West Pastoral, North East Pastoral, West Coast, Eastern Eyre Peninsula, Lower Eyre Peninsula, Flinders, Mid North, Mount Lofty Ranges, Yorke Peninsula, Kangaroo Island, Riverland, Murraylands, Upper South East and Lower South East fire weather districts. Issued at 4:09 pm CDT on Monday 21 Decemb",
-    "fetched_at": "2026-12-21T07:45:46+00:00"
+    "fetched_at": "2026-12-21T08:45:50+00:00"
    },
    {
     "id": "IDS20299",
@@ -1187,7 +1179,7 @@
      "fire"
     ],
     "headline": "IDS20299 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the Eastern Eyre Peninsula and Lower Eyre Peninsula fire weather districts. Issued at 11:36 am CDT on Monday 21 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, an",
-    "fetched_at": "2026-12-21T07:45:46+00:00"
+    "fetched_at": "2026-12-21T08:45:51+00:00"
    },
    {
     "id": "IDT20100",
@@ -1199,7 +1191,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Monday 21 December 2026 for the period until midnight EDT Tuesday 22 December 2026. Wind Warnings for Tuesday 22 December Strong Wind Warning for the following areas: Far North West Coast and Central West Coast The next marine wind warning summary will be issued by 10:00 ",
-    "fetched_at": "2026-12-21T07:45:47+00:00"
+    "fetched_at": "2026-12-21T08:45:51+00:00"
    },
    {
     "id": "IDV20600",
@@ -1211,7 +1203,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 4:22 pm EDT on Monday 21 December 2026 for the period until midnight EDT Tuesday 22 December 2026. Wind Warnings for Tuesday 22 December Strong Wind Warning for the following areas: West Coast and East Gippsland Coast The next marine wind warning summary will be issued by 10:00 ",
-    "fetched_at": "2026-12-21T07:45:47+00:00"
+    "fetched_at": "2026-12-21T08:45:52+00:00"
    },
    {
     "id": "IDV22000",
@@ -1223,7 +1215,7 @@
      "fire"
     ],
     "headline": "IDV22000 Australian Government Bureau of Meteorology Victoria Fire Weather Warning for the Mallee, Northern Country, South West and Wimmera fire weather districts. Issued at 4:03 pm EDT on Monday 21 December 2026. The CFA advises that you: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through ABC Local Radio, commercial and designated community radio stations, ",
-    "fetched_at": "2026-12-21T07:45:48+00:00"
+    "fetched_at": "2026-12-21T08:45:52+00:00"
    },
    {
     "id": "IDW20100",
@@ -1235,7 +1227,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 1:01 pm WST on Monday 21 December 2026 for the period until midnight WST Tuesday 22 December 2026. Wind Warnings for Monday 21 December Strong Wind Warning for the following areas: Perth Local Waters, Pilbara Coast West, Ningaloo Coast, Gascoyne Coast, Geraldton Coast,",
-    "fetched_at": "2026-12-21T07:45:49+00:00"
+    "fetched_at": "2026-12-21T08:45:53+00:00"
    },
    {
     "id": "IDW21033",
@@ -1248,7 +1240,7 @@
      "wind"
     ],
     "headline": "IDW21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS and HEAVY RAINFALL For people in parts of Goldfields, Eucla, Gascoyne and South Interior districts. Issued at 3:19 pm Monday, 21 December 2026. Damaging winds and possible heavy rainfall with severe thunderstorms this afternoon. Weather Situation: A trough throug",
-    "fetched_at": "2026-12-21T07:45:49+00:00"
+    "fetched_at": "2026-12-21T08:45:54+00:00"
    },
    {
     "id": "IDW30000",
@@ -1259,7 +1251,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Ashburton Coast and Exmouth Gulf Coast fire weather districts. Issued at 6:50 am WST on Monday 21 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emer",
-    "fetched_at": "2026-12-21T07:45:50+00:00"
+    "fetched_at": "2026-12-21T08:45:54+00:00"
    },
    {
     "id": "IDW30100",
@@ -1270,7 +1262,7 @@
      "fire"
     ],
     "headline": "IDW30100 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Swan Inland North fire weather district. Issued at 12:59 pm WST on Monday 21 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and w",
-    "fetched_at": "2026-12-21T07:45:50+00:00"
+    "fetched_at": "2026-12-21T08:45:55+00:00"
    },
    {
     "id": "IDY21090",
@@ -1282,7 +1274,7 @@
      "marine"
     ],
     "headline": "IDY21090 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0552UTC 21 December 2026 GALE WARNING 10 FOR SOUTHERN AREA SITUATION AT 210600UTC Vigorous flow associated with trough near 50S124E 56S126E. Forecast 50S131E 56S131E at 211200UTC, 51S135E 56S135E at 211800UTC, and weakening thereafter. AREA AFFECTED B",
-    "fetched_at": "2026-12-21T07:45:51+00:00"
+    "fetched_at": "2026-12-21T08:45:55+00:00"
    },
    {
     "id": "IDY21091",
@@ -1294,7 +1286,7 @@
      "marine"
     ],
     "headline": "IDY21091 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0557UTC 21 December 2026 GALE WARNING 11 FOR SOUTHERN AREA SITUATION AT 210600UTC Vigorous northwesterly flow. AREA AFFECTED Bounded by 50S080E 50S093E 56S093E 57S080E 50S080E. FORECAST Northwesterly quarter winds 30/40 knots, easing below 34 knots we",
-    "fetched_at": "2026-12-21T07:45:52+00:00"
+    "fetched_at": "2026-12-21T08:45:56+00:00"
    },
    {
     "id": "IDY28000",
@@ -1302,8 +1294,8 @@
     "issued": "",
     "severity": "low",
     "ptype": [],
-    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 12:58 pm EDT Monday on 21 December 2026 A heat trough extending through central Northern Territory is bringing scattered low level clouds in its vicinity. Another heat trough over inland Western Australia is driving mid level cloud with embedded thunderstorms over the ",
-    "fetched_at": "2026-12-21T07:45:52+00:00"
+    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:48 pm EDT Monday on 21 December 2026 A heat trough extending through central Northern Territory is bringing scattered low level cloud and thunderstorms in its vicinity. Another heat trough over inland Western Australia is driving mid to upper level cloud with embedde",
+    "fetched_at": "2026-12-21T08:45:57+00:00"
    }
   ]
  },

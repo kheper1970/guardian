@@ -1,6 +1,22 @@
 {
- "collected_utc": "2026-12-22T16:45:01.851716+00:00",
+ "collected_utc": "2026-12-22T17:45:01.629210+00:00",
  "earthquakes": [
+  {
+   "mag": 4.6,
+   "place": "Carlsberg Ridge",
+   "time": 1797957479594,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x8",
+   "type": "earthquake"
+  },
+  {
+   "mag": 4.8,
+   "place": "2 km WNW of Agr\u00f3n, Spain",
+   "time": 1797957155699,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6",
+   "type": "earthquake"
+  },
   {
    "mag": 4.5,
    "place": "46 km SW of Kandrian, Papua New Guinea",
@@ -71,22 +87,6 @@
    "time": 1797879331717,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.6,
-   "place": "136 km S of Dampit, Indonesia",
-   "time": 1797872202307,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.9,
-   "place": "28 km W of Liuli, Tanzania",
-   "time": 1797871985186,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7n8",
    "type": "earthquake"
   }
  ],
@@ -633,16 +633,138 @@
  },
  "nhc_storms": [],
  "eonet": {
-  "error": "TimeoutError: The read operation timed out"
+  "open_total": 27,
+  "tracked": [
+   {
+    "title": "Tropical Cyclone 08P",
+    "categories": [
+     "Severe Storms"
+    ],
+    "date": "2026-12-22T06:00:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376"
+   },
+   {
+    "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-19T11:11:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375"
+   },
+   {
+    "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-15T16:30:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297"
+   },
+   {
+    "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-15T13:49:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298"
+   },
+   {
+    "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-15T13:49:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299"
+   },
+   {
+    "title": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-15T13:48:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27300"
+   },
+   {
+    "title": "Wildfire Marsh 2, Yuma, Arizona",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-11T07:03:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140"
+   },
+   {
+    "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-10T11:47:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141"
+   },
+   {
+    "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-08T12:38:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005"
+   },
+   {
+    "title": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-08T11:07:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27142"
+   },
+   {
+    "title": "Karangtang Volcano, Indonesia",
+    "categories": [
+     "Volcanoes"
+    ],
+    "date": "2026-12-08T00:00:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010"
+   },
+   {
+    "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-07T09:39:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27006"
+   },
+   {
+    "title": "Prescribed Fire RX UPPER SHIRTS, Boise, Idaho",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-07T09:36:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27295"
+   },
+   {
+    "title": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-03T12:56:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27008"
+   },
+   {
+    "title": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
+    "categories": [
+     "Wildfires"
+    ],
+    "date": "2026-12-02T16:21:00Z",
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27009"
+   }
+  ]
  },
  "nuclear_news": [
   {
-   "title": "IAEA warns it 'cannot rule out' possible radiological release from Iran strikes - ABC News - Breaking News, Latest News and Videos",
-   "pubDate": "Sat, 19 Dec 2026 03:42:54 GMT"
-  },
-  {
    "title": "IAEA Nuclear and Radiological Safety Leadership School Held at Nuclear Plant in China - International Atomic Energy Agency",
    "pubDate": "Wed, 02 Dec 2026 10:21:59 GMT"
+  },
+  {
+   "title": "IAEA warns it 'cannot rule out' possible radiological release from Iran strikes - ABC News - Breaking News, Latest News and Videos",
+   "pubDate": "Sat, 19 Dec 2026 03:42:54 GMT"
   },
   {
    "title": "Ukraine: Current status of nuclear power installations - Nuclear Energy Agency (NEA)",
@@ -657,8 +779,8 @@
    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
   },
   {
-   "title": "IAEA and OECD/NEA Release New Guide for Rating and Communicating Nuclear and Radiological Events - International Atomic Energy Agency",
-   "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT"
+   "title": "IAEA Reviews Bangladesh\u2019s Nuclear and Radiological Emergency Preparedness and Response - International Atomic Energy Agency",
+   "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
    "title": "European nuclear regulators warn of escalating accident risks in Ukraine this winter - Bellona Foundation",
@@ -683,34 +805,38 @@
    "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
   },
   {
-   "title": "A record 8.7 million people in South Sudan face severe food insecurity as hunger and child malnutrition are set to worsen in 2027 unless urgent action is taken - UNICEF",
+   "title": "A record 8.7 million people in South Sudan face severe food insecurity as hunger and child malnutrition are set to worsen in 2027 unless urgent action is taken - Unicef",
    "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT"
-  },
-  {
-   "title": "Action Against Hunger Receives $20 Million from USDA to Deliver Emergency Food and Nutrition Assistance in Haiti - Action Against Hunger",
-   "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "FAO's Global Emergency and Resilience Appeal 2027 | FAO Emergency and Resilience - Food and Agriculture Organization",
    "pubDate": "Wed, 16 Dec 2026 03:48:13 GMT"
   },
   {
+   "title": "Action Against Hunger Receives $20 Million from USDA to Deliver Emergency Food and Nutrition Assistance in Haiti - Action Against Hunger",
+   "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
+  },
+  {
    "title": "American Heart Association, IMPD tackle food insecurity - www.heart.org",
    "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "Mali - UN World Food Programme",
-   "pubDate": "Tue, 08 Sep 2026 07:14:10 GMT"
+   "title": "Mali | Complex Emergency - Emergency Appeal (MDRML022) - ReliefWeb",
+   "pubDate": "Fri, 18 Dec 2026 00:12:42 GMT"
   }
  ],
  "australia": {
   "abc_news": [
    {
+    "title": "Man found guilty of threatening former prince Andrew Mountbatten-Windsor",
+    "pubDate": "Tue, 22 Dec 2026 17:03:17 +0000"
+   },
+   {
     "title": "Fears for jailed Hong Kong tycoon Jimmy Lai after reported hospitalisation",
     "pubDate": "Tue, 22 Dec 2026 16:17:01 +0000"
    },
    {
-    "title": "Diego Maradona's medical team convicted over footballing great's death",
+    "title": "Maradona's doctor and medical team jailed over footballing great's death",
     "pubDate": "Tue, 22 Dec 2026 15:48:26 +0000"
    },
    {
@@ -740,10 +866,6 @@
    {
     "title": "Adelaide United sacks men's head coach",
     "pubDate": "Tue, 22 Dec 2026 10:02:02 +0000"
-   },
-   {
-    "title": "Coles has win over ACCC on plans for Australia's biggest outback city",
-    "pubDate": "Tue, 22 Dec 2026 09:04:09 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -768,15 +890,7 @@
     "category": "Advice"
    },
    {
-    "title": "Graham Av, Gwynneville",
-    "category": "Advice"
-   },
-   {
     "title": "IRONBARK RIDGE",
-    "category": "Advice"
-   },
-   {
-    "title": "Johnston St, Wagga Wagga",
     "category": "Advice"
    },
    {
@@ -792,7 +906,7 @@
     "category": "Advice"
    },
    {
-    "title": "MURRAMI RD, STANBRIDGE",
+    "title": "MINORE RD, MINORE",
     "category": "Advice"
    },
    {
@@ -825,6 +939,14 @@
    },
    {
     "title": "THE LOOKDOWN RD, BUNGONIA",
+    "category": "Advice"
+   },
+   {
+    "title": "WALKERS LANE, LUE",
+    "category": "Advice"
+   },
+   {
+    "title": "WARRYS RD, HILL END",
     "category": "Advice"
    }
   ],
@@ -864,6 +986,10 @@
     "pubDate": "Tue, 22 Dec 2026 12:23:00 GMT"
    },
    {
+    "title": "Authorities fear property losses likely as fires near Ballarat spread - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Tue, 22 Dec 2026 06:38:28 GMT"
+   },
+   {
     "title": "Evacuations as bushfires rip through nation\u2019s south - The Australian",
     "pubDate": "Tue, 22 Dec 2026 06:28:57 GMT"
    },
@@ -872,8 +998,8 @@
     "pubDate": "Tue, 22 Dec 2026 07:52:04 GMT"
    },
    {
-    "title": "Authorities fear property losses likely as fires near Ballarat spread - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Tue, 22 Dec 2026 03:00:37 GMT"
+    "title": "Fire Hits Dereel as Second Blaze Threatens Homes Near Launceston - Wood Central",
+    "pubDate": "Tue, 22 Dec 2026 14:59:17 GMT"
    },
    {
     "title": "Where is the Riverland bushfire? Pata fire south of Loxton still not under control - Nacionale",
@@ -882,10 +1008,6 @@
    {
     "title": "\u2018Leave immediately\u2019: Chilling warning to Victorians as grass fire roars - News24",
     "pubDate": "Tue, 22 Dec 2026 05:03:16 GMT"
-   },
-   {
-    "title": "Uncontrolled Riverland bushfire sparks urgent emergency warning - Glam Adelaide",
-    "pubDate": "Tue, 22 Dec 2026 03:10:39 GMT"
    }
   ],
   "au_security_news": [
@@ -898,10 +1020,6 @@
     "pubDate": "Tue, 22 Dec 2026 13:10:33 GMT"
    },
    {
-    "title": "Avalon tapped for new missile defence manufacturing in Australia - Asia Pacific Defence Reporter",
-    "pubDate": "Tue, 22 Dec 2026 02:35:07 GMT"
-   },
-   {
     "title": "Training makes Pacific islands safer - Defence News",
     "pubDate": "Mon, 21 Dec 2026 03:11:00 GMT"
    },
@@ -910,16 +1028,20 @@
     "pubDate": "Tue, 22 Dec 2026 04:42:00 GMT"
    },
    {
+    "title": "Avalon tapped for new missile defence manufacturing in Australia - Asia Pacific Defence Reporter",
+    "pubDate": "Tue, 22 Dec 2026 02:35:07 GMT"
+   },
+   {
     "title": "Australian Industry Group statement on National Cabinet cyber security meeting - Australian Industry Group",
     "pubDate": "Tue, 22 Dec 2026 04:52:45 GMT"
    },
    {
-    "title": "Top 5 of 2026: Defence Connect\u2019s best air stories - www.defenceconnect.com.au",
-    "pubDate": "Mon, 21 Dec 2026 20:14:09 GMT"
-   },
-   {
     "title": "Latest grants prepare Australia\u2019s industrial base for AUKUS opportunities - Australian Submarine Agency",
     "pubDate": "Mon, 21 Dec 2026 10:57:24 GMT"
+   },
+   {
+    "title": "Who's behind Australia's cyber attacks? New details emerge amid warning of second wave - SBS",
+    "pubDate": "Tue, 22 Dec 2026 03:52:22 GMT"
    }
   ],
   "au_health_news": [
@@ -956,9 +1078,9 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-22T16:46:22+00:00",
+  "generated": "2026-12-22T17:46:01+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 19,
+  "count": 21,
   "errors": 0,
   "warnings": [
    {
@@ -970,7 +1092,7 @@
      "fire"
     ],
     "headline": "IDD20320 Australian Government Bureau of Meteorology Northern Territory Fire Weather Warning for the Simpson East fire weather district. Issued at 3:22 pm CST on Tuesday 22 December 2026. Bushfires NT and NT Fire and Rescue Service advise you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.securent.nt.gov.au, and www.bom.",
-    "fetched_at": "2026-12-22T16:46:11+00:00"
+    "fetched_at": "2026-12-22T17:45:49+00:00"
    },
    {
     "id": "IDD20565",
@@ -981,7 +1103,7 @@
      "flood"
     ],
     "headline": "IDD20565 Australian Government Bureau of Meteorology Final Flood Warning for the Waterhouse River Issued at 8:57 am ACST on Tuesday 22 December 2026 Flood Warning Number: 2 FLOODING NO LONGER LIKELY AT BESWICK BRIDGE Minor flooding is no longer likely at Beswick Bridge after a below minor flood peak was observed during Monday evening. Renewed rises are likely over the next few days with continued ",
-    "fetched_at": "2026-12-22T16:46:11+00:00"
+    "fetched_at": "2026-12-22T17:45:50+00:00"
    },
    {
     "id": "IDN20400",
@@ -992,8 +1114,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 10:09 pm EDT on Tuesday 22 December 2026 for the period until midnight EDT Wednesday 23 December 2026. Wind Warnings for Tuesday 22 December Strong Wind Warning for the following areas: Macquarie Coast, Hunter Coast, Sydney Coast, Illawarra Coast and Eden Coast Can",
-    "fetched_at": "2026-12-22T16:46:12+00:00"
+    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 4:00 am EDT on Wednesday 23 December 2026 for the period until midnight EDT Thursday 24 December 2026. Wind Warnings for Wednesday 23 December Gale Warning for the following area: Eden Coast Strong Wind Warning for the following areas: Sydney Enclosed Waters, Byron",
+    "fetched_at": "2026-12-22T17:45:50+00:00"
    },
    {
     "id": "IDN28522",
@@ -1003,8 +1125,8 @@
     "ptype": [
      "marine"
     ],
-    "headline": "IDN28522 Australian Government Bureau of Meteorology New South Wales Hazardous Surf Warning for New South Wales Issued at 4:41 pm EDT on Tuesday 22 December 2026 for the period until midnight EDT Thursday 24 December 2026. Surf and swell conditions are expected to be hazardous for coastal activities such as rock fishing, boating, and swimming in the following areas. Thursday 24 December Hazardous ",
-    "fetched_at": "2026-12-22T16:46:12+00:00"
+    "headline": "IDN28522 Australian Government Bureau of Meteorology New South Wales Hazardous Surf Warning for New South Wales Issued at 3:47 am EDT on Wednesday 23 December 2026 for the period until midnight EDT Thursday 24 December 2026. Surf and swell conditions are expected to be hazardous for coastal activities such as rock fishing, boating, and swimming in the following areas. Thursday 24 December Hazardou",
+    "fetched_at": "2026-12-22T17:45:51+00:00"
    },
    {
     "id": "IDN29000",
@@ -1012,8 +1134,8 @@
     "issued": "",
     "severity": "medium",
     "ptype": [],
-    "headline": "IDN29000 Australian Government Bureau of Meteorology New South Wales Warning to Sheep Graziers for the Southern Tablelands, South West Slopes, Snowy Mountains and Australian Capital Territory forecast districts. Issued at 10:35 pm EDT on Tuesday 22 December 2026. Sheep graziers are warned that cold temperatures, rain and showers and westerly winds are expected during Wednesday. Areas likely to be ",
-    "fetched_at": "2026-12-22T16:46:13+00:00"
+    "headline": "IDN29000 Australian Government Bureau of Meteorology New South Wales Warning to Sheep Graziers for the Southern Tablelands, South West Slopes, Snowy Mountains and Australian Capital Territory forecast districts. Issued at 3:47 am EDT on Wednesday 23 December 2026. Sheep graziers are warned that cold temperatures, rain and showers and westerly winds are expected during Wednesday. Areas likely to be",
+    "fetched_at": "2026-12-22T17:45:51+00:00"
    },
    {
     "id": "IDQ20790",
@@ -1024,7 +1146,7 @@
      "flood"
     ],
     "headline": "IDQ20790 Australian Government Bureau of Meteorology Initial Minor Flood Warning for the Mary River Issued at 2:50 pm AEST on Tuesday 22 December 2026 Flood Warning Number: 1 MINOR FLOODING POSSIBLE AT DAGUN POCKET AND GYMPIE FROM EARLY TUESDAY EVENING Moderate to heavy rainfall has been observed across the Mary River catchment since Tuesday morning. River and Creek level rises are occurring in re",
-    "fetched_at": "2026-12-22T16:46:14+00:00"
+    "fetched_at": "2026-12-22T17:45:52+00:00"
    },
    {
     "id": "IDQ20795",
@@ -1035,7 +1157,7 @@
      "flood"
     ],
     "headline": "IDQ20795 Australian Government Bureau of Meteorology Minor Flood Warning for the Maroochy and Noosa Rivers Issued at 3:33 pm AEST on Tuesday 22 December 2026 Flood Warning Number: 2 MINOR FLOODING POSSIBLE AT PICNIC POINT AND TEWANTIN WEDNESDAY MORNING ON THE HIGH TIDE Moderate to heavy rainfall has been recorded in the Noosa and Maroochy River catchments in the last few days, which has caused riv",
-    "fetched_at": "2026-12-22T16:46:14+00:00"
+    "fetched_at": "2026-12-22T17:45:53+00:00"
    },
    {
     "id": "IDQ20842",
@@ -1046,7 +1168,7 @@
      "flood"
     ],
     "headline": "IDQ20842 Australian Government Bureau of Meteorology Final Flood Warning for the Wallam Creek Issued at 3:36 pm AEST on Tuesday 22 December 2026 Flood Warning Number: 4 MINOR FLOODING EASED AT BOLLON Moderate rainfall was observed along the upper parts of the Wallam Creek catchment over the weekend which has resulted in creek level rises and minor flooding along Wallam Creek at Bollon. Minor flood",
-    "fetched_at": "2026-12-22T16:46:15+00:00"
+    "fetched_at": "2026-12-22T17:45:53+00:00"
    },
    {
     "id": "IDS20201",
@@ -1057,8 +1179,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Updated Marine Wind Warning Summary for South Australia Issued at 9:30 pm CDT on Tuesday 22 December 2026 for the period until midnight CDT Wednesday 23 December 2026. Wind Warnings for Tuesday 22 December Strong Wind Warning for the following areas: Upper West Coast, Lower West Coast, Central Coast, South Central Coast, Spencer ",
-    "fetched_at": "2026-12-22T16:46:15+00:00"
+    "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Updated Marine Wind Warning Summary for South Australia Issued at 3:40 am CDT on Wednesday 23 December 2026 for the period until midnight CDT Thursday 24 December 2026. Wind Warnings for Wednesday 23 December Strong Wind Warning for the following areas: Adelaide Metropolitan Waters, Lower West Coast, Central Coast, South Central ",
+    "fetched_at": "2026-12-22T17:45:54+00:00"
    },
    {
     "id": "IDS20240",
@@ -1067,7 +1189,7 @@
     "severity": "info",
     "ptype": [],
     "headline": "IDS20240 Australian Government Bureau of Meteorology South Australia Cancellation of Road Weather Alert for Adelaide Issued at 1:39 am CDT on Wednesday 23 December 2026. The road weather alert for the Adelaide Area has been cancelled, but the situation will continue to be monitored and further alerts will be issued if necessary. For information on any road closures, please contact your local counc",
-    "fetched_at": "2026-12-22T16:46:16+00:00"
+    "fetched_at": "2026-12-22T17:45:54+00:00"
    },
    {
     "id": "IDS20299",
@@ -1078,7 +1200,7 @@
      "fire"
     ],
     "headline": "IDS20299 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the North East Pastoral fire weather district. Issued at 3:54 pm CDT on Tuesday 22 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, and www.bom.gov.au. - Call 000 ",
-    "fetched_at": "2026-12-22T16:46:17+00:00"
+    "fetched_at": "2026-12-22T17:45:55+00:00"
    },
    {
     "id": "IDT20100",
@@ -1089,8 +1211,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:22 pm EDT on Tuesday 22 December 2026 for the period until midnight EDT Wednesday 23 December 2026. Wind Warnings for Tuesday 22 December Strong Wind Warning for the following areas: Far North West Coast and Central North Coast Cancellation for the following area: Central Wes",
-    "fetched_at": "2026-12-22T16:46:17+00:00"
+    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:05 am EDT on Wednesday 23 December 2026 for the period until midnight EDT Thursday 24 December 2026. Wind Warnings for Wednesday 23 December Gale Warning for the following areas: Far North West Coast, Banks Strait and Franklin Sound, East of Flinders Island, Upper East Coast a",
+    "fetched_at": "2026-12-22T17:45:55+00:00"
    },
    {
     "id": "IDT29000",
@@ -1098,8 +1220,8 @@
     "issued": "",
     "severity": "medium",
     "ptype": [],
-    "headline": "IDT29000 Australian Government Bureau of Meteorology Tasmania Warning to Sheep Graziers for the Midlands, East Coast and South East forecast districts. Issued at 10:35 pm EDT on Tuesday 22 December 2026. Sheep graziers are warned that cold temperatures, rain and showers and southwesterly winds are expected during Wednesday. Areas likely to be affected include parts of the Midlands, East Coast and ",
-    "fetched_at": "2026-12-22T16:46:18+00:00"
+    "headline": "IDT29000 Australian Government Bureau of Meteorology Tasmania Warning to Sheep Graziers for the Midlands, East Coast and South East forecast districts. Issued at 4:28 am EDT on Wednesday 23 December 2026. Sheep graziers are warned that cold temperatures, rain and showers and southwesterly winds are expected during Wednesday. Areas likely to be affected include parts of the Midlands, East Coast and",
+    "fetched_at": "2026-12-22T17:45:56+00:00"
    },
    {
     "id": "IDV20600",
@@ -1110,8 +1232,21 @@
      "wind",
      "marine"
     ],
-    "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 10:22 pm EDT on Tuesday 22 December 2026 for the period until midnight EDT Wednesday 23 December 2026. Wind Warnings for Tuesday 22 December Strong Wind Warning for the following area: East Gippsland Coast Cancellation for the following area: West Coast Wind Warnings for Wednesd",
-    "fetched_at": "2026-12-22T16:46:18+00:00"
+    "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 4:10 am EDT on Wednesday 23 December 2026 for the period until midnight EDT Thursday 24 December 2026. Wind Warnings for Wednesday 23 December Gale Warning for the following areas: Port Phillip, Western Port, Central Coast, Central Gippsland Coast and East Gippsland Coast Strong",
+    "fetched_at": "2026-12-22T17:45:57+00:00"
+   },
+   {
+    "id": "IDV21037",
+    "title": "Severe Weather Warning",
+    "issued": "",
+    "severity": "high",
+    "ptype": [
+     "flood",
+     "severe_weather",
+     "wind"
+    ],
+    "headline": "IDV21037 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Weather Warning for DAMAGING WINDS For people in parts of North East, East Gippsland and West and South Gippsland Forecast Districts. Issued at 4:14 am Wednesday, 23 December 2026. Damaging winds over the alpine peaks. Weather Situation: Northwesterly winds will strengthen over elevated areas this morn",
+    "fetched_at": "2026-12-22T17:45:57+00:00"
    },
    {
     "id": "IDV29000",
@@ -1119,8 +1254,19 @@
     "issued": "",
     "severity": "medium",
     "ptype": [],
-    "headline": "IDV29000 Australian Government Bureau of Meteorology Victoria Warning to Sheep Graziers for the North Central, North East, South West, Central, West and South Gippsland and East Gippsland forecast districts. Issued at 10:35 pm EDT on Tuesday 22 December 2026. Sheep graziers are warned that cold temperatures, rain and showers and southwesterly winds are expected during Wednesday. Areas likely to be",
-    "fetched_at": "2026-12-22T16:46:19+00:00"
+    "headline": "IDV29000 Australian Government Bureau of Meteorology Victoria Warning to Sheep Graziers for the North Central, North East, South West, Central, West and South Gippsland and East Gippsland forecast districts. Issued at 4:28 am EDT on Wednesday 23 December 2026. Sheep graziers are warned that cold temperatures, rain and showers and southwesterly winds are expected during Wednesday and Thursday. Area",
+    "fetched_at": "2026-12-22T17:45:58+00:00"
+   },
+   {
+    "id": "IDV30000",
+    "title": "Road Weather Alert for Melbourne",
+    "issued": "",
+    "severity": "low",
+    "ptype": [
+     "flood"
+    ],
+    "headline": "IDV30000 Australian Government Bureau of Meteorology Victoria Road Weather Alert for Melbourne for all suburbs. Issued at 4:16 am EDT on Wednesday 23 December 2026. Slippery roads will make driving conditions dangerous during Wednesday in all suburbs. Transport Victoria advises drivers to: - Slow down and drive carefully. - Leave more space between you and the vehicle in front. It takes longer to ",
+    "fetched_at": "2026-12-22T17:45:58+00:00"
    },
    {
     "id": "IDW20100",
@@ -1131,8 +1277,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:09 pm WST on Tuesday 22 December 2026 for the period until midnight WST Wednesday 23 December 2026. Wind Warnings for Tuesday 22 December Strong Wind Warning for the following areas: Perth Local Waters, Ningaloo Coast, Gascoyne Coast, Geraldton Coast, Lancelin Coast,",
-    "fetched_at": "2026-12-22T16:46:20+00:00"
+    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 1:01 am WST on Wednesday 23 December 2026 for the period until midnight WST Thursday 24 December 2026. Wind Warnings for Wednesday 23 December Strong Wind Warning for the following area: Gascoyne Coast Cancellation for the following area: Geraldton Coast Wind W",
+    "fetched_at": "2026-12-22T17:45:59+00:00"
    },
    {
     "id": "IDW30100",
@@ -1143,7 +1289,7 @@
      "fire"
     ],
     "headline": "IDW30100 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Swan Inland North fire weather district. Issued at 1:59 pm WST on Tuesday 22 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and w",
-    "fetched_at": "2026-12-22T16:46:20+00:00"
+    "fetched_at": "2026-12-22T17:46:00+00:00"
    },
    {
     "id": "IDY21092",
@@ -1155,7 +1301,7 @@
      "marine"
     ],
     "headline": "IDY21092 40:2:1:04:55S125E35050:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1152UTC 22 December 2026 GALE WARNING 12 FOR SOUTHEASTERN AREA SITUATION AT 221200UTC Vigorous southerly quarter flow developing. AREA AFFECTED Bounded by 39S144E 37S152E 42S150E 41S144E 39S144E. FORECAST Southerly quarter winds 30/40 knots developing",
-    "fetched_at": "2026-12-22T16:46:21+00:00"
+    "fetched_at": "2026-12-22T17:46:00+00:00"
    },
    {
     "id": "IDY28000",
@@ -1164,7 +1310,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 1:20 am EDT Wednesday on 23 December 2026 A low pressure system to the west of Tasmania extends a cold front moving through eastern South Australia and prefrontal trough lying through Victoria and New South Wales, driving a thick mid to upper level cloud band eastward ",
-    "fetched_at": "2026-12-22T16:46:21+00:00"
+    "fetched_at": "2026-12-22T17:46:01+00:00"
    }
   ]
  },

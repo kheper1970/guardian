@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-24T18:45:01.142958+00:00",
+ "collected_utc": "2026-12-24T19:45:01.087935+00:00",
  "earthquakes": [
   {
    "mag": 5,
@@ -409,7 +409,7 @@
     "observatory": "hvo",
     "color": "YELLOW",
     "alert": "ADVISORY",
-    "sent_utc": "2026-12-23 19:41:22",
+    "sent_utc": "2026-12-24 19:22:26",
     "synopsis": "HVO Kilauea YELLOW/ADVISORY - The ongoing summit eruption of K\u012blauea is paused. Forecast models indicate episode 59 is likely to occur between December 26 and January 2.",
     "url": "https://www.usgs.gov/volcanoes/kilauea",
     "region": "Hawaii",
@@ -421,9 +421,82 @@
   "total_us_volcanoes": 161
  },
  "gvp_weekly": {
-  "volcanoes": [],
-  "report_week": null,
-  "error": "no wayback snapshot available"
+  "volcanoes": [
+   {
+    "volcano": "Ahyi (United States)",
+    "week": "17 December-23 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Aira (Japan)",
+    "week": "17 December-23 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Great Sitkin (United States)",
+    "week": "17 December-23 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Ibu (Indonesia)",
+    "week": "17 December-23 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Ioto (Japan)",
+    "week": "17 December-23 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Karangetang (Indonesia)",
+    "week": "17 December-23 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "K\u012blauea (United States)",
+    "week": "17 December-23 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Lewotolok (Indonesia)",
+    "week": "17 December-23 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Marapi (Indonesia)",
+    "week": "17 December-23 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Merapi (Indonesia)",
+    "week": "17 December-23 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sabancaya (Peru)",
+    "week": "17 December-23 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Semeru (Indonesia)",
+    "week": "17 December-23 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Sheveluch (Russia)",
+    "week": "17 December-23 December 2026",
+    "status": "Continuing Eruptive Activity"
+   },
+   {
+    "volcano": "Suwanosejima (Japan)",
+    "week": "17 December-23 December 2026",
+    "status": "Continuing Eruptive Activity"
+   }
+  ],
+  "report_week": "17 December-23 December 2026",
+  "snapshot_utc": "2026-12-23T12:25:20+00:00",
+  "count": 14,
+  "new_activity_count": 0
  },
  "reliefweb": {
   "disasters": [
@@ -701,6 +774,22 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Christmas message reflects calls against injustice in Indonesia",
+    "pubDate": "Thu, 24 Dec 2026 19:03:22 +0000"
+   },
+   {
+    "title": "Christmas special time to keep Macanese culture alive for Sydney diaspora",
+    "pubDate": "Thu, 24 Dec 2026 19:00:00 +0000"
+   },
+   {
+    "title": "Experts weigh in on whether US military training off Cuba may lead to an attack",
+    "pubDate": "Thu, 24 Dec 2026 18:59:20 +0000"
+   },
+   {
+    "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
+    "pubDate": "Thu, 24 Dec 2026 18:55:23 +0000"
+   },
+   {
     "title": "The long and fraught road to rebooting Harry Potter",
     "pubDate": "Thu, 24 Dec 2026 18:30:00 +0000"
    },
@@ -710,10 +799,6 @@
    },
    {
     "title": "Rural communities fear 'flying blind' after mobile failures during fires",
-    "pubDate": "Thu, 24 Dec 2026 18:30:00 +0000"
-   },
-   {
-    "title": "Collapse of Victorian energy company referred to federal police",
     "pubDate": "Thu, 24 Dec 2026 18:30:00 +0000"
    },
    {
@@ -727,18 +812,6 @@
    {
     "title": "What keeps It\u2019s a Wonderful Life sparkling, 80 years on?",
     "pubDate": "Thu, 24 Dec 2026 18:30:00 +0000"
-   },
-   {
-    "title": "Friday news quiz: A Royal Christmas, truckloads of prawns and festive fruit",
-    "pubDate": "Thu, 24 Dec 2026 18:30:00 +0000"
-   },
-   {
-    "title": "How to watch and follow Australia and New Zealand in the Boxing Day Test",
-    "pubDate": "Thu, 24 Dec 2026 18:30:00 +0000"
-   },
-   {
-    "title": "Dutch court bans sale of Meta glasses, citing privacy concerns",
-    "pubDate": "Thu, 24 Dec 2026 12:59:33 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -787,6 +860,10 @@
     "category": "Not Applicable"
    },
    {
+    "title": "CLEVELAND RD, CLEVELAND",
+    "category": "Not Applicable"
+   },
+   {
     "title": "COTSWOLD RD, MATHOURA",
     "category": "Not Applicable"
    },
@@ -816,10 +893,6 @@
    },
    {
     "title": "WEDDERBURN RD, ST HELENS PARK",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "WHITMORE RD, MARAYLYA",
     "category": "Not Applicable"
    }
   ],
@@ -863,16 +936,12 @@
     "pubDate": "Wed, 23 Dec 2026 10:06:51 GMT"
    },
    {
-    "title": "Bushfire prompts smoke warning in Western Australia - www.nampa.org",
-    "pubDate": "Thu, 24 Dec 2026 01:06:14 GMT"
-   },
-   {
     "title": "Scorching heat gives way to dangerous storms for millions as pre-Christmas heatwave eases - Nine.com.au",
     "pubDate": "Wed, 23 Dec 2026 01:31:23 GMT"
    },
    {
-    "title": "\u2018Uncontrollable\u2019: State\u2019s deadly fire fears - The Weekly Times",
-    "pubDate": "Tue, 22 Dec 2026 19:46:00 GMT"
+    "title": "Bushfire prompts smoke warning in Western Australia - www.nampa.org",
+    "pubDate": "Thu, 24 Dec 2026 01:06:14 GMT"
    },
    {
     "title": "Fire danger persists despite overnight cool change - https://aapnews.aap.com.au/",
@@ -881,6 +950,10 @@
    {
     "title": "Urgent plea as wild storms hit before Xmas - News.com.au",
     "pubDate": "Tue, 22 Dec 2026 22:52:14 GMT"
+   },
+   {
+    "title": "BOM watches possible Christmas Day cyclone in far north Qld - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Tue, 22 Dec 2026 21:00:05 GMT"
    }
   ],
   "au_security_news": [
@@ -893,10 +966,6 @@
     "pubDate": "Wed, 23 Dec 2026 03:17:57 GMT"
    },
    {
-    "title": "How Australia won the Pacific Islands contest \u2013 for now - The Australian",
-    "pubDate": "Thu, 24 Dec 2026 16:47:49 GMT"
-   },
-   {
     "title": "Australians told to carry cash, avoid public wi-fi in new travel warnings - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
     "pubDate": "Thu, 24 Dec 2026 00:05:51 GMT"
    },
@@ -905,12 +974,16 @@
     "pubDate": "Wed, 23 Dec 2026 01:29:35 GMT"
    },
    {
-    "title": "Australia considers manufacturing US long-range strike missiles on home soil - News24",
-    "pubDate": "Thu, 24 Dec 2026 10:56:21 GMT"
+    "title": "How Australia won the Pacific Islands contest \u2013 for now - The Australian",
+    "pubDate": "Thu, 24 Dec 2026 10:03:02 GMT"
    },
    {
     "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines\u2019 alleged attack - The Guardian",
     "pubDate": "Wed, 23 Dec 2026 03:40:00 GMT"
+   },
+   {
+    "title": "Australia considers manufacturing US long-range strike missiles on home soil - News24",
+    "pubDate": "Thu, 24 Dec 2026 10:56:21 GMT"
    },
    {
     "title": "Australia\u2019s Praemium reports data security incident - Private Banker International",
@@ -951,9 +1024,9 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-24T18:46:00+00:00",
+  "generated": "2026-12-24T19:46:19+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 25,
+  "count": 26,
   "errors": 0,
   "warnings": [
    {
@@ -966,7 +1039,7 @@
      "marine"
     ],
     "headline": "IDD20105 Australian Government Bureau of Meteorology Northern Territory Marine Wind Warning Summary for the Northern Territory Issued at 2:30 am CST on Friday 25 December 2026 for the period until midnight CST Friday 25 December 2026. Wind Warnings for Friday 25 December Strong Wind Warning for the following area: Gove Peninsula Coast The next marine wind warning summary will be issued by 8:30 am ",
-    "fetched_at": "2026-12-24T18:45:46+00:00"
+    "fetched_at": "2026-12-24T19:46:04+00:00"
    },
    {
     "id": "IDN20400",
@@ -978,7 +1051,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 4:11 am EDT on Friday 25 December 2026 for the period until midnight EDT Saturday 26 December 2026. Wind Warnings for Friday 25 December Gale Warning for the following areas: Sydney Enclosed Waters, Hunter Coast, Sydney Coast, Illawarra Coast, Batemans Coast and Ed",
-    "fetched_at": "2026-12-24T18:45:47+00:00"
+    "fetched_at": "2026-12-24T19:46:05+00:00"
    },
    {
     "id": "IDN21037",
@@ -992,7 +1065,7 @@
      "marine"
     ],
     "headline": "IDN21037 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Weather Warning for DAMAGING WINDS and HEAVY RAINFALL For people in South Coast and parts of Mid North Coast, Hunter, Metropolitan, Illawarra, Southern Tablelands and Snowy Mountains Forecast Districts. Issued at 5:08 am Friday, 25 December 2026. Damaging winds over the Sydney and Illawarra coasts on F",
-    "fetched_at": "2026-12-24T18:45:47+00:00"
+    "fetched_at": "2026-12-24T19:46:05+00:00"
    },
    {
     "id": "IDN21137",
@@ -1005,7 +1078,7 @@
      "wind"
     ],
     "headline": "IDN21137 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Coastal Hazard Warning for DAMAGING SURF and ABNORMALLY HIGH TIDES For people in parts of Hunter, Metropolitan, Illawarra, South Coast and Mid North Coast Forecast Districts. Issued at 4:52 am Friday, 25 December 2026. Damaging Surf conditions expected until Saturday morning to combine with Abnormally High Ti",
-    "fetched_at": "2026-12-24T18:45:48+00:00"
+    "fetched_at": "2026-12-24T19:46:06+00:00"
    },
    {
     "id": "IDN28522",
@@ -1016,7 +1089,7 @@
      "marine"
     ],
     "headline": "IDN28522 Australian Government Bureau of Meteorology New South Wales Hazardous Surf Warning for New South Wales Issued at 5:18 am EDT on Friday 25 December 2026 for the period until midnight EDT Saturday 26 December 2026. Surf and swell conditions are expected to be hazardous for coastal activities such as rock fishing, boating, and swimming in the following areas. Friday 25 December Hazardous Sur",
-    "fetched_at": "2026-12-24T18:45:48+00:00"
+    "fetched_at": "2026-12-24T19:46:07+00:00"
    },
    {
     "id": "IDN29000",
@@ -1025,7 +1098,7 @@
     "severity": "medium",
     "ptype": [],
     "headline": "IDN29000 Australian Government Bureau of Meteorology New South Wales Warning to Sheep Graziers for the Mid North Coast, Hunter, Illawarra, South Coast, Central Tablelands, Southern Tablelands, Snowy Mountains and Australian Capital Territory forecast districts. Issued at 5:18 am EDT on Friday 25 December 2026. Sheep graziers are warned that cold temperatures, very heavy rain and showers and southe",
-    "fetched_at": "2026-12-24T18:45:49+00:00"
+    "fetched_at": "2026-12-24T19:46:07+00:00"
    },
    {
     "id": "IDN36503",
@@ -1036,7 +1109,7 @@
      "flood"
     ],
     "headline": "IDN36503 Australian Government Bureau of Meteorology This Flood Watch provides early advice of possible flooding within the specified catchments Initial Flood Watch for parts of the Sydney and South Coast Catchments in New South Wales Issued at 1:59 pm AEDT on Thursday 24 December 2026 Flood Watch Number: 1 ISOLATED MINOR FLOODING IS POSSIBLE IN THE COOKS RIVER, GEORGES RIVER AND ST GEORGES BASIN ",
-    "fetched_at": "2026-12-24T18:45:49+00:00"
+    "fetched_at": "2026-12-24T19:46:08+00:00"
    },
    {
     "id": "IDN36610",
@@ -1047,7 +1120,18 @@
      "flood"
     ],
     "headline": "IDN36610 Australian Government Bureau of Meteorology Initial Minor Flood Warning for Woronora River at Woronora Bridge Issued at 11:52 pm Australian Eastern Daylight Time on Thursday 24 December 2026 Flood Warning Number: 1 MINOR FLOODING POSSIBLE AT WORONORA BRIDGE FRIDAY MORNING ON THE HIGH TIDE Rainfall is forecast across the Woronora River catchment overnight Thursday into Friday, which may re",
-    "fetched_at": "2026-12-24T18:45:50+00:00"
+    "fetched_at": "2026-12-24T19:46:08+00:00"
+   },
+   {
+    "id": "IDN36638",
+    "title": "Initial Minor Flood Warning for the Wallis Lake",
+    "issued": "",
+    "severity": "medium",
+    "ptype": [
+     "flood"
+    ],
+    "headline": "IDN36638 Australian Government Bureau of Meteorology Initial Minor Flood Warning for the Wallis Lake at Tuncurry Issued at 6:03 am Australian Eastern Daylight Time on Friday 25 December 2026 Flood Warning Number: 1 MINOR FLOODING POSSIBLE AT TUNCURRY FRIDAY MORNING ON THE HIGH TIDE Rainfall is forecast across the Wallis Lake catchment for the remainder of Friday, which may cause river level rises.",
+    "fetched_at": "2026-12-24T19:46:09+00:00"
    },
    {
     "id": "IDN36658",
@@ -1058,7 +1142,7 @@
      "flood"
     ],
     "headline": "IDN36658 Australian Government Bureau of Meteorology Initial Minor Flood Warning for the Cooks River at Tempe Bridge Issued at 11:48 pm Australian Eastern Daylight Time on Thursday 24 December 2026 Flood Warning Number: 1 MINOR FLOODING POSSIBLE AT TEMPE BRIDGE EARLY FRIDAY MORNING ON THE HIGH TIDE Rainfall is forecast across the Cooks River catchment overnight Thursday into Friday, which may resu",
-    "fetched_at": "2026-12-24T18:45:51+00:00"
+    "fetched_at": "2026-12-24T19:46:09+00:00"
    },
    {
     "id": "IDN36669",
@@ -1069,7 +1153,7 @@
      "flood"
     ],
     "headline": "IDN36669 Australian Government Bureau of Meteorology Initial Minor Flood Warning for the St Georges Basin at Sussex Inlet Issued at 11:39 pm Australian Eastern Daylight Time on Thursday 24 December 2026 Flood Warning Number: 1 MINOR FLOODING POSSIBLE AT SUSSEX INLET FRIDAY MORNING ON THE HIGH TIDE Rainfall is forecast across the St Georges Basin overnight Thursday into Friday, which may result in ",
-    "fetched_at": "2026-12-24T18:45:51+00:00"
+    "fetched_at": "2026-12-24T19:46:10+00:00"
    },
    {
     "id": "IDQ20085",
@@ -1081,7 +1165,7 @@
      "marine"
     ],
     "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Updated Marine Wind Warning Summary for Queensland Issued at 3:00 am EST on Friday 25 December 2026 for the period until midnight EST Friday 25 December 2026. Wind Warnings for Friday 25 December Strong Wind Warning for the following area: Torres Strait Cancellation for the following area: Gold Coast Waters The next marine wind warnin",
-    "fetched_at": "2026-12-24T18:45:52+00:00"
+    "fetched_at": "2026-12-24T19:46:11+00:00"
    },
    {
     "id": "IDQ20790",
@@ -1092,7 +1176,7 @@
      "flood"
     ],
     "headline": "IDQ20790 Australian Government Bureau of Meteorology Moderate Flood Warning for the Mary River Issued at 6:24 pm AEST on Thursday 24 December 2026 Flood Warning Number: 7 MODERATE FLOODING POSSIBLE AT MIVA THURSDAY NIGHT MODERATE FLOODING POSSIBLE AT TIARO FRIDAY MORNING MINOR FLOODING PEAKED AT GYMPIE THURSDAY AFTERNOON Minor flooding has peaked at Gympie, where river levels are expected to remai",
-    "fetched_at": "2026-12-24T18:45:52+00:00"
+    "fetched_at": "2026-12-24T19:46:11+00:00"
    },
    {
     "id": "IDQ20795",
@@ -1103,7 +1187,7 @@
      "flood"
     ],
     "headline": "IDQ20795 Australian Government Bureau of Meteorology Final Flood Warning for the Maroochy and Noosa Rivers Issued at 12:27 pm AEST on Thursday 24 December 2026 Flood Warning Number: 4 MINOR RIVERINE FLOODING HAS EASED WITH ELEVATED RIVER LEVELS POSSIBLE DURING HIGH TIDES Upstream floodwaters have passed through the Maroochy and Noosa Rivers, and further minor riverine flooding is not expected. How",
-    "fetched_at": "2026-12-24T18:45:53+00:00"
+    "fetched_at": "2026-12-24T19:46:12+00:00"
    },
    {
     "id": "IDQ20800",
@@ -1114,7 +1198,7 @@
      "flood"
     ],
     "headline": "IDQ20800 Australian Government Bureau of Meteorology Final Flood Warning for the Stanley River Issued at 11:00 am AEST on Thursday 24 December 2026 Flood Warning Number: 2 FLOODING NO LONGER EXPECTED AT WOODFORD Flooding is no longer expected along the Stanley River at Woodford. Further showers and thunderstorms are possible and warnings will be issued if required. Stanley River to Somerset Dam: F",
-    "fetched_at": "2026-12-24T18:45:54+00:00"
+    "fetched_at": "2026-12-24T19:46:12+00:00"
    },
    {
     "id": "IDQ20842",
@@ -1125,7 +1209,7 @@
      "flood"
     ],
     "headline": "IDQ20842 Australian Government Bureau of Meteorology Final Flood Warning for the Wallam Creek Issued at 3:36 pm AEST on Tuesday 22 December 2026 Flood Warning Number: 4 MINOR FLOODING EASED AT BOLLON Moderate rainfall was observed along the upper parts of the Wallam Creek catchment over the weekend which has resulted in creek level rises and minor flooding along Wallam Creek at Bollon. Minor flood",
-    "fetched_at": "2026-12-24T18:45:54+00:00"
+    "fetched_at": "2026-12-24T19:46:13+00:00"
    },
    {
     "id": "IDS20201",
@@ -1137,7 +1221,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 3:40 am CDT on Friday 25 December 2026 for the period until midnight CDT Friday 25 December 2026. Wind Warnings for Friday 25 December Strong Wind Warning for the following areas: Gulf St Vincent and Upper South East Coast The next marine wind warning summary will be issue",
-    "fetched_at": "2026-12-24T18:45:55+00:00"
+    "fetched_at": "2026-12-24T19:46:14+00:00"
    },
    {
     "id": "IDT20100",
@@ -1149,7 +1233,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:00 am EDT on Friday 25 December 2026 for the period until midnight EDT Saturday 26 December 2026. Wind Warnings for Friday 25 December Strong Wind Warning for the following area: East of Flinders Island Wind Warnings for Saturday 26 December Strong Wind Warning for the followi",
-    "fetched_at": "2026-12-24T18:45:55+00:00"
+    "fetched_at": "2026-12-24T19:46:14+00:00"
    },
    {
     "id": "IDV20600",
@@ -1161,7 +1245,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 4:10 am EDT on Friday 25 December 2026 for the period until midnight EDT Saturday 26 December 2026. Wind Warnings for Friday 25 December Strong Wind Warning for the following area: East Gippsland Coast Wind Warnings for Saturday 26 December Gale Warning for the following area: E",
-    "fetched_at": "2026-12-24T18:45:56+00:00"
+    "fetched_at": "2026-12-24T19:46:15+00:00"
    },
    {
     "id": "IDV21037",
@@ -1174,7 +1258,7 @@
      "wind"
     ],
     "headline": "IDV21037 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Weather Warning for DAMAGING WINDS For people in parts of North East and East Gippsland Forecast Districts. Issued at 5:10 am Friday, 25 December 2026. Damaging southerly winds increasing on Friday about the alpine peaks. Weather Situation: A low pressure system offshore of the New South Wales coast is",
-    "fetched_at": "2026-12-24T18:45:57+00:00"
+    "fetched_at": "2026-12-24T19:46:15+00:00"
    },
    {
     "id": "IDW20100",
@@ -1186,7 +1270,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 1:01 am WST on Friday 25 December 2026 for the period until midnight WST Saturday 26 December 2026. Wind Warnings for Friday 25 December Strong Wind Warning for the following areas: Gascoyne Coast, Geraldton Coast, Leeuwin Coast, Albany Coast and Esperance Coas",
-    "fetched_at": "2026-12-24T18:45:57+00:00"
+    "fetched_at": "2026-12-24T19:46:16+00:00"
    },
    {
     "id": "IDW30000",
@@ -1196,8 +1280,8 @@
     "ptype": [
      "fire"
     ],
-    "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Mid West, Watheroo, Mortlock, Avon, Swan Inland North, Brockman, Blackwood, Arthur, Lakes, Stirling North, Stirling West and Fitzgerald fire weather districts. Issued at 2:03 pm WST on Thursday 24 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Sur",
-    "fetched_at": "2026-12-24T18:45:58+00:00"
+    "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Mid West, Watheroo, Mortlock, Avon, Swan Inland North, Brockman, Blackwood, Arthur, Lakes, Stirling North, Stirling West, Stirling Coast and Fitzgerald fire weather districts. Issued at 3:37 am WST on Friday 25 December 2026. The Department of Fire and Emergency Services advises you to: - Action you",
+    "fetched_at": "2026-12-24T19:46:17+00:00"
    },
    {
     "id": "IDY21000",
@@ -1209,7 +1293,7 @@
      "marine"
     ],
     "headline": "IDY21000 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1156UTC 24 December 2026 FINAL GALE WARNING 1 FOR WESTERN AREA SITUATION AT 241200UTC Vigorous flow associated with trough near 40S102E 45S104E, then weakening thereafter. AREA AFFECTED Bounded by 40S100E 46S102E 46S108E 40S108E 40S100E. FORECAST Sout",
-    "fetched_at": "2026-12-24T18:45:58+00:00"
+    "fetched_at": "2026-12-24T19:46:17+00:00"
    },
    {
     "id": "IDY21010",
@@ -1221,7 +1305,7 @@
      "marine"
     ],
     "headline": "IDY21010 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1753UTC 24 December 2026 GALE WARNING 2 FOR SOUTHERN AND WESTERN AREAS SITUATION AT 241800UTC Vigorous southwesterly flow. AREA AFFECTED Bounded by 48S080E 44S088E 45S102E 50S102E 56S090E 59S080E 48S080E. FORECAST Southwesterly quarter winds 30/40 kno",
-    "fetched_at": "2026-12-24T18:45:59+00:00"
+    "fetched_at": "2026-12-24T19:46:18+00:00"
    },
    {
     "id": "IDY21092",
@@ -1233,7 +1317,7 @@
      "marine"
     ],
     "headline": "IDY21092 40:2:1:04:55S125E35050:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1753UTC 24 December 2026 GALE WARNING 12 FOR SOUTHEASTERN AREA IMPACT This is a dangerous weather event that includes cyclonic conditions. It can lead to excessive ship movements including severe roll, pitch, and yaw, leading to reduced ship vessel co",
-    "fetched_at": "2026-12-24T18:45:59+00:00"
+    "fetched_at": "2026-12-24T19:46:18+00:00"
    },
    {
     "id": "IDY28000",
@@ -1242,7 +1326,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 1:00 am EDT Friday on 25 December 2026 A complex low pressure system in the Tasman Sea extends as a trough stretching through coastal areas in New South Wales. This trough is bringing a broad band of rain, and low to mid level cloud across southeastern Australia. Furth",
-    "fetched_at": "2026-12-24T18:46:00+00:00"
+    "fetched_at": "2026-12-24T19:46:19+00:00"
    }
   ]
  },
@@ -1311,14 +1395,9 @@
  "humanitarian_watch": {
   "famine": [
    {
-    "title": "Famine projected in three areas of South Sudan by March",
-    "pubDate": "Mon, 21 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-    "pubDate": "Mon, 21 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
+    "title": "South Sudan Humanitarian Update (1-22 December 2026)",
+    "pubDate": "Thu, 24 Dec 2026 19:17:08 +0000",
+    "source": "ReliefWeb"
    },
    {
     "title": "WFP Nigeria Situation Report, December 2026",
@@ -1326,23 +1405,7 @@
     "source": "ReliefWeb"
    }
   ],
-  "conflict": [
-   {
-    "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-    "pubDate": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "Sudan: 380,000 people now displaced by the escalation amid \u2018colossal\u2019 needs",
-    "pubDate": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-    "pubDate": "Mon, 21 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   }
-  ],
+  "conflict": [],
   "errors": []
  },
  "doomsday_clock": {

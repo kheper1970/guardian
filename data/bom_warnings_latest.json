@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T03:46:03+00:00",
+ "generated": "2026-12-24T04:46:06+00:00",
  "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
  "count": 22,
  "errors": 0,
@@ -14,20 +14,19 @@
     "marine"
    ],
    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 11:08 am EDT on Thursday 24 December 2026 for the period until midnight EDT Friday 25 December 2026. Wind Warnings for Thursday 24 December Gale Warning for the following areas: Sydney Enclosed Waters, Macquarie Coast, Hunter Coast, Sydney Coast, Illawarra Coast, B",
-   "fetched_at": "2026-12-24T03:45:50+00:00"
+   "fetched_at": "2026-12-24T04:45:53+00:00"
   },
   {
    "id": "IDN21033",
-   "title": "Severe Thunderstorm Warning",
+   "title": "Cancellation of Severe Thunderstorm Warning",
    "issued": "",
-   "severity": "high",
+   "severity": "info",
    "ptype": [
     "flood",
-    "severe_thunderstorm",
-    "wind"
+    "severe_thunderstorm"
    ],
-   "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS, LARGE HAILSTONES and HEAVY RAINFALL For people in parts of Northern Rivers Forecast District. Issued at 1:39 pm Thursday, 24 December 2026. Severe thunderstorms this afternoon in the far northeast. Weather Situation: Severe storms are developing ahead of a cold ",
-   "fetched_at": "2026-12-24T03:45:50+00:00"
+   "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Northern Rivers Forecast District. Issued at 3:07 pm Thursday, 24 December 2026. This warning is now cancelled. The State Emergency Service advises that people should: * Keep clear of fallen power lines. * Keep clear of creeks and storm drains. * Don't",
+   "fetched_at": "2026-12-24T04:45:54+00:00"
   },
   {
    "id": "IDN21037",
@@ -40,7 +39,7 @@
     "wind"
    ],
    "headline": "IDN21037 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Weather Warning for DAMAGING WINDS For people in parts of Metropolitan, Illawarra, Hunter and South Coast Forecast Districts. Issued at 10:32 am Thursday, 24 December 2026. Damaging winds developing over coastal parts of Sydney and the Illawarra on Friday. Weather Situation: A low pressure system is in",
-   "fetched_at": "2026-12-24T03:45:51+00:00"
+   "fetched_at": "2026-12-24T04:45:54+00:00"
   },
   {
    "id": "IDN21137",
@@ -52,7 +51,7 @@
     "severe_weather"
    ],
    "headline": "IDN21137 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Coastal Hazard Warning for DAMAGING SURF and ABNORMALLY HIGH TIDES For people in parts of Hunter, Metropolitan, Illawarra, South Coast and Mid North Coast Forecast Districts. Issued at 11:08 am Thursday, 24 December 2026. Damaging Surf conditions from later today to Saturday morning to combine with Abnormally",
-   "fetched_at": "2026-12-24T03:45:52+00:00"
+   "fetched_at": "2026-12-24T04:45:55+00:00"
   },
   {
    "id": "IDN28522",
@@ -63,7 +62,7 @@
     "marine"
    ],
    "headline": "IDN28522 Australian Government Bureau of Meteorology New South Wales Hazardous Surf Warning for New South Wales Issued at 4:31 am EDT on Thursday 24 December 2026 for the period until midnight EDT Friday 25 December 2026. Surf and swell conditions are expected to be hazardous for coastal activities such as rock fishing, boating, and swimming in the following areas. Thursday 24 December Hazardous S",
-   "fetched_at": "2026-12-24T03:45:52+00:00"
+   "fetched_at": "2026-12-24T04:45:56+00:00"
   },
   {
    "id": "IDN29000",
@@ -72,7 +71,7 @@
    "severity": "medium",
    "ptype": [],
    "headline": "IDN29000 Australian Government Bureau of Meteorology New South Wales Warning to Sheep Graziers for the Illawarra, South Coast, Central Tablelands, Southern Tablelands, Snowy Mountains and Australian Capital Territory forecast districts. Issued at 10:51 am EDT on Thursday 24 December 2026. Sheep graziers are warned that cold temperatures, rain and showers and southerly winds are expected during Thu",
-   "fetched_at": "2026-12-24T03:45:53+00:00"
+   "fetched_at": "2026-12-24T04:45:56+00:00"
   },
   {
    "id": "IDN36503",
@@ -83,7 +82,7 @@
     "flood"
    ],
    "headline": "IDN36503 Australian Government Bureau of Meteorology This Flood Watch provides early advice of possible flooding within the specified catchments Initial Flood Watch for parts of the Sydney and South Coast Catchments in New South Wales Issued at 1:59 pm AEDT on Thursday 24 December 2026 Flood Watch Number: 1 ISOLATED MINOR FLOODING IS POSSIBLE IN THE COOKS RIVER, GEORGES RIVER AND ST GEORGES BASIN ",
-   "fetched_at": "2026-12-24T03:45:53+00:00"
+   "fetched_at": "2026-12-24T04:45:57+00:00"
   },
   {
    "id": "IDQ20085",
@@ -95,7 +94,7 @@
     "marine"
    ],
    "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 10:08 am EST on Thursday 24 December 2026 for the period until midnight EST Friday 25 December 2026. Wind Warnings for Thursday 24 December Strong Wind Warning for the following area: Gold Coast Waters Wind Warnings for Friday 25 December Strong Wind Warning for the following area: ",
-   "fetched_at": "2026-12-24T03:45:54+00:00"
+   "fetched_at": "2026-12-24T04:45:57+00:00"
   },
   {
    "id": "IDQ20790",
@@ -106,7 +105,7 @@
     "flood"
    ],
    "headline": "IDQ20790 Australian Government Bureau of Meteorology Moderate Flood Warning for the Mary River Issued at 8:16 am AEST on Thursday 24 December 2026 Flood Warning Number: 5 MODERATE FLOODING POSSIBLE AT MIVA OVERNIGHT THURSDAY INTO FRIDAY MINOR FLOOD PEAK EXPECTED AT GYMPIE THURSDAY MORNING Moderate to heavy rainfall has been observed across the Mary River catchment since Tuesday morning, causing cr",
-   "fetched_at": "2026-12-24T03:45:55+00:00"
+   "fetched_at": "2026-12-24T04:45:58+00:00"
   },
   {
    "id": "IDQ20795",
@@ -117,7 +116,7 @@
     "flood"
    ],
    "headline": "IDQ20795 Australian Government Bureau of Meteorology Final Flood Warning for the Maroochy and Noosa Rivers Issued at 12:27 pm AEST on Thursday 24 December 2026 Flood Warning Number: 4 MINOR RIVERINE FLOODING HAS EASED WITH ELEVATED RIVER LEVELS POSSIBLE DURING HIGH TIDES Upstream floodwaters have passed through the Maroochy and Noosa Rivers, and further minor riverine flooding is not expected. How",
-   "fetched_at": "2026-12-24T03:45:55+00:00"
+   "fetched_at": "2026-12-24T04:45:59+00:00"
   },
   {
    "id": "IDQ20800",
@@ -128,7 +127,7 @@
     "flood"
    ],
    "headline": "IDQ20800 Australian Government Bureau of Meteorology Final Flood Warning for the Stanley River Issued at 11:00 am AEST on Thursday 24 December 2026 Flood Warning Number: 2 FLOODING NO LONGER EXPECTED AT WOODFORD Flooding is no longer expected along the Stanley River at Woodford. Further showers and thunderstorms are possible and warnings will be issued if required. Stanley River to Somerset Dam: F",
-   "fetched_at": "2026-12-24T03:45:56+00:00"
+   "fetched_at": "2026-12-24T04:45:59+00:00"
   },
   {
    "id": "IDQ20842",
@@ -139,7 +138,7 @@
     "flood"
    ],
    "headline": "IDQ20842 Australian Government Bureau of Meteorology Final Flood Warning for the Wallam Creek Issued at 3:36 pm AEST on Tuesday 22 December 2026 Flood Warning Number: 4 MINOR FLOODING EASED AT BOLLON Moderate rainfall was observed along the upper parts of the Wallam Creek catchment over the weekend which has resulted in creek level rises and minor flooding along Wallam Creek at Bollon. Minor flood",
-   "fetched_at": "2026-12-24T03:45:56+00:00"
+   "fetched_at": "2026-12-24T04:46:00+00:00"
   },
   {
    "id": "IDS20201",
@@ -151,7 +150,7 @@
     "marine"
    ],
    "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 9:30 am CDT on Thursday 24 December 2026 for the period until midnight CDT Thursday 24 December 2026. Wind Warnings for Thursday 24 December Strong Wind Warning for the following areas: Upper West Coast and Spencer Gulf The next marine wind warning summary will be issued b",
-   "fetched_at": "2026-12-24T03:45:57+00:00"
+   "fetched_at": "2026-12-24T04:46:00+00:00"
   },
   {
    "id": "IDT20100",
@@ -163,7 +162,7 @@
     "marine"
    ],
    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 11:08 am EDT on Thursday 24 December 2026 for the period until midnight EDT Friday 25 December 2026. Wind Warnings for Thursday 24 December Strong Wind Warning for the following areas: Derwent Estuary, Frederick Henry Bay and Norfolk Bay, Storm Bay, Channel, Banks Strait and Fra",
-   "fetched_at": "2026-12-24T03:45:58+00:00"
+   "fetched_at": "2026-12-24T04:46:01+00:00"
   },
   {
    "id": "IDV20600",
@@ -175,7 +174,7 @@
     "marine"
    ],
    "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 11:40 am EDT on Thursday 24 December 2026 for the period until midnight EDT Friday 25 December 2026. Wind Warnings for Thursday 24 December Gale Warning for the following area: East Gippsland Coast Strong Wind Warning for the following area: Port Phillip Cancellation for the fol",
-   "fetched_at": "2026-12-24T03:45:58+00:00"
+   "fetched_at": "2026-12-24T04:46:01+00:00"
   },
   {
    "id": "IDV29000",
@@ -184,7 +183,7 @@
    "severity": "medium",
    "ptype": [],
    "headline": "IDV29000 Australian Government Bureau of Meteorology Victoria Warning to Sheep Graziers for the East Gippsland forecast district. Issued at 10:51 am EDT on Thursday 24 December 2026. Sheep graziers are warned that cold temperatures, rain and showers and southwesterly winds are expected during Thursday. Areas likely to be affected include the East Gippsland forecast district. There is a risk of los",
-   "fetched_at": "2026-12-24T03:45:59+00:00"
+   "fetched_at": "2026-12-24T04:46:02+00:00"
   },
   {
    "id": "IDW20100",
@@ -196,7 +195,7 @@
     "marine"
    ],
    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 8:08 am WST on Thursday 24 December 2026 for the period until midnight WST Friday 25 December 2026. Wind Warnings for Thursday 24 December Strong Wind Warning for the following areas: Albany Coast and Esperance Coast Wind Warnings for Friday 25 December Strong Wind War",
-   "fetched_at": "2026-12-24T03:45:59+00:00"
+   "fetched_at": "2026-12-24T04:46:03+00:00"
   },
   {
    "id": "IDW30100",
@@ -207,7 +206,7 @@
     "fire"
    ],
    "headline": "IDW30100 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Swan Inland North fire weather district. Issued at 4:58 am WST on Thursday 24 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.au and ",
-   "fetched_at": "2026-12-24T03:46:00+00:00"
+   "fetched_at": "2026-12-24T04:46:03+00:00"
   },
   {
    "id": "IDY21000",
@@ -219,7 +218,7 @@
     "marine"
    ],
    "headline": "IDY21000 40:2:1:04:55S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2358UTC 23 December 2026 GALE WARNING 1 FOR WESTERN AREA SITUATION AT 240000UTC Vigorous flow associated with trough near 39S093E 42S096E. Forecast 39S097E 43S100E at 240600UTC, 40S102E 44S104E at 241200UTC, and then weakening thereafter. AREA AFFECTE",
-   "fetched_at": "2026-12-24T03:46:01+00:00"
+   "fetched_at": "2026-12-24T04:46:04+00:00"
   },
   {
    "id": "IDY21010",
@@ -231,7 +230,7 @@
     "marine"
    ],
    "headline": "IDY21010 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0035UTC 24 December 2026 GALE WARNING 2 FOR SOUTHERN AND WESTERN AREAS SITUATION AT 240000UTC Vigorous southwesterly flow developing. AREA AFFECTED Bounded by 47S080E 44S090E 48S098E 57S085E 59S080E 47S080E. FORECAST Southwesterly quarter winds 30/40 ",
-   "fetched_at": "2026-12-24T03:46:01+00:00"
+   "fetched_at": "2026-12-24T04:46:04+00:00"
   },
   {
    "id": "IDY21092",
@@ -243,7 +242,7 @@
     "marine"
    ],
    "headline": "IDY21092 40:2:1:04:55S125E35050:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2358UTC 23 December 2026 GALE WARNING 12 FOR SOUTHEASTERN AREA IMPACT This is a dangerous weather event that includes cyclonic conditions. It can lead to excessive ship movements including severe roll, pitch, and yaw, leading to reduced ship vessel co",
-   "fetched_at": "2026-12-24T03:46:02+00:00"
+   "fetched_at": "2026-12-24T04:46:05+00:00"
   },
   {
    "id": "IDY28000",
@@ -252,7 +251,7 @@
    "severity": "low",
    "ptype": [],
    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 12:02 pm EDT Thursday on 24 December 2026 A deepening low pressure system in the Tasman Sea extends as a cold front stretching through coastal areas in New South Wales. This cold front is bringing a broad band of rain, and high cloud across southeastern Australia. Behi",
-   "fetched_at": "2026-12-24T03:46:02+00:00"
+   "fetched_at": "2026-12-24T04:46:05+00:00"
   }
  ]
 }

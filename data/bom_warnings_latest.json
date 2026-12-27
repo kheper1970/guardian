@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-27T08:46:33+00:00",
+ "generated": "2026-12-27T09:45:54+00:00",
  "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
- "count": 18,
+ "count": 17,
  "errors": 0,
  "warnings": [
   {
@@ -13,7 +13,7 @@
     "flood"
    ],
    "headline": "IDN36503 Australian Government Bureau of Meteorology This Flood Watch provides early advice of possible flooding within the specified catchments Flood Watch for the Snowy River Catchment Issued at 12:51 pm AEDT on Sunday 27 December 2026 Flood Watch Number: 4 FURTHER RIVER LEVEL RISES AND FLOODING POSSIBLE IN THE SNOWY RIVER CATCHMENT Moderate to locally heavy rainfall with storms is forecast acro",
-   "fetched_at": "2026-12-27T08:46:23+00:00"
+   "fetched_at": "2026-12-27T09:45:44+00:00"
   },
   {
    "id": "IDN36669",
@@ -24,7 +24,7 @@
     "flood"
    ],
    "headline": "IDN36669 Australian Government Bureau of Meteorology Final Flood Warning for the St Georges Basin at Sussex Inlet Issued at 1:25 pm Australian Eastern Daylight Time on Sunday 27 December 2026 Flood Warning Number: 6 NO FURTHER FLOODING IS EXPECTED AT SUSSEX INLET Moderate to heavy rain over the St Georges Basin during the past few days, combined with abnormally high tides, resulted in flooding at ",
-   "fetched_at": "2026-12-27T08:46:24+00:00"
+   "fetched_at": "2026-12-27T09:45:45+00:00"
   },
   {
    "id": "IDQ20008",
@@ -36,7 +36,7 @@
     "wind"
    ],
    "headline": "IDQ20008 SECURITE OCEAN WIND WARNING FOR METAREA 10 Issued by the Australian Bureau of Meteorology Tropical Cyclone Warning Centre at 0659 UTC 27 DECEMBER 2026 GALE WARNING FOR NORTHERN EASTERN AREA SITUATION At 0600 UTC a Tropical Low was centred within 25 nautical miles of latitude fourteen decimal zero south (14.0S) longitude one hundred and forty six decimal four east (146.4E) Recent movement ",
-   "fetched_at": "2026-12-27T08:46:24+00:00"
+   "fetched_at": "2026-12-27T09:45:46+00:00"
   },
   {
    "id": "IDQ20018",
@@ -47,7 +47,7 @@
     "cyclone"
    ],
    "headline": "IDQ20018 TROPICAL CYCLONE TECHNICAL BULLETIN: AUSTRALIA - EASTERN REGION Issued by AUSTRALIAN BUREAU OF METEOROLOGY TROPICAL CYCLONE WARNING CENTRE at: 0714 UTC 27/12/2026 Name: Tropical Low Identifier: 04U Data At: 0600 UTC Latitude: 14.0S Longitude: 146.4E Location Accuracy: within 25nm (45 km) Movement Towards: south (180 deg) Speed of Movement: 8 knots (14 km/h) Maximum 10-Minute Wind: 30 knot",
-   "fetched_at": "2026-12-27T08:46:25+00:00"
+   "fetched_at": "2026-12-27T09:45:46+00:00"
   },
   {
    "id": "IDQ20023",
@@ -60,7 +60,7 @@
     "wind"
    ],
    "headline": "IDQ20023 Australian Bureau of Meteorology Tropical Cyclone Warning Centre Media: The Standard Emergency Warning Signal should NOT be used with this warning. TOP PRIORITY FOR IMMEDIATE BROADCAST TROPICAL CYCLONE ADVICE NUMBER 13 Issued at 4:52 pm EST on Sunday 27 December 2026 Headline: Tropical low to impact the far north Queensland coast overnight tonight with the worst of the rainfall expected d",
-   "fetched_at": "2026-12-27T08:46:26+00:00"
+   "fetched_at": "2026-12-27T09:45:47+00:00"
   },
   {
    "id": "IDQ20085",
@@ -72,7 +72,7 @@
     "marine"
    ],
    "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 5:07 pm EST on Sunday 27 December 2026 for the period until midnight EST Monday 28 December 2026. Wind Warnings for Sunday 27 December Gale Warning for the following areas: Peninsula Coast and Cooktown Coast Wind Warnings for Monday 28 December Gale Warning for the following areas: ",
-   "fetched_at": "2026-12-27T08:46:26+00:00"
+   "fetched_at": "2026-12-27T09:45:47+00:00"
   },
   {
    "id": "IDQ20900",
@@ -84,7 +84,7 @@
     "cyclone"
    ],
    "headline": "IDQ20900 Australian Government Bureau of Meteorology This Flood Watch provides early advice of possible flooding within the specified catchments Flood Watch for parts of the Eastern Cape York Peninsula and North Tropical Coast Issued at 12:04 pm AEST on Sunday 27 December 2026 Flood Watch Number: 2 FLOODING POSSIBLE FROM LATE SUNDAY FOR PARTS OF THE EASTERN CAPE YORK PENINSULA AND NORTH TROPICAL C",
-   "fetched_at": "2026-12-27T08:46:27+00:00"
+   "fetched_at": "2026-12-27T09:45:48+00:00"
   },
   {
    "id": "IDS20201",
@@ -96,7 +96,7 @@
     "marine"
    ],
    "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 3:35 pm CDT on Sunday 27 December 2026 for the period until midnight CDT Monday 28 December 2026. Wind Warnings for Monday 28 December Strong Wind Warning for the following area: Far West Coast The next marine wind warning summary will be issued by 9:30 pm CDT Sunday. ====",
-   "fetched_at": "2026-12-27T08:46:27+00:00"
+   "fetched_at": "2026-12-27T09:45:48+00:00"
   },
   {
    "id": "IDS21037",
@@ -108,22 +108,10 @@
     "wind"
    ],
    "headline": "IDS21037 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Weather Warning for DAMAGING WINDS For people in parts of West Coast and North West Pastoral districts. Issued at 4:49 pm Sunday, 27 December 2026. Damaging winds behind a cool change from Monday evening Weather Situation: A cool change moves into a hot airmass in the west of the state on Monday evenin",
-   "fetched_at": "2026-12-27T08:46:28+00:00"
+   "fetched_at": "2026-12-27T09:45:49+00:00"
   },
   {
    "id": "IDT21033",
-   "title": "Severe Thunderstorm Warning",
-   "issued": "",
-   "severity": "high",
-   "ptype": [
-    "flood",
-    "severe_thunderstorm"
-   ],
-   "headline": "IDT21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY RAINFALL For people in Central North and parts of North East, North West Coast, Central Plateau and Midlands Forecast Districts. Issued at 6:21 pm Sunday, 27 December 2026. Heavy rainfall persisting across parts of central northern Tasmania this evening. Weather Situation",
-   "fetched_at": "2026-12-27T08:46:29+00:00"
-  },
-  {
-   "id": "IDV21033",
    "title": "Cancellation of Severe Thunderstorm Warning",
    "issued": "",
    "severity": "info",
@@ -131,8 +119,8 @@
     "flood",
     "severe_thunderstorm"
    ],
-   "headline": "IDV21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in East Gippsland and West and South Gippsland Forecast Districts. Issued at 4:01 pm Sunday, 27 December 2026. Heavy rainfall in Gippsland has eased. Weather Situation: A slow-moving trough extends across the southern slopes of the Great Dividing Range th",
-   "fetched_at": "2026-12-27T08:46:29+00:00"
+   "headline": "IDT21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in North East, North West Coast, Central North, Central Plateau and Midlands Forecast Districts. Issued at 7:55 pm Sunday, 27 December 2026. Heavy rainfall across parts of central northern Tasmania has eased Weather Situation: A trough in eastern Bass Str",
+   "fetched_at": "2026-12-27T09:45:50+00:00"
   },
   {
    "id": "IDV36110",
@@ -143,7 +131,7 @@
     "flood"
    ],
    "headline": "IDV36110 Australian Government Bureau of Meteorology Final Flood Warning for the Cann and Genoa Rivers Issued at 11:55 am Australian Eastern Daylight Time on Sunday 27 December 2026 Flood Warning Number: 3 MINOR FLOODING NO LONGER LIKELY ALONG THE CANN AND GENOA RIVERS Widespread moderate rainfall has been observed across the Cann and Genoa River catchments since Friday evening. River levels remai",
-   "fetched_at": "2026-12-27T08:46:30+00:00"
+   "fetched_at": "2026-12-27T09:45:50+00:00"
   },
   {
    "id": "IDV36120",
@@ -154,7 +142,7 @@
     "flood"
    ],
    "headline": "IDV36120 Australian Government Bureau of Meteorology Final Flood Warning for the Snowy River Issued at 2:42 pm Australian Eastern Daylight Time on Sunday 27 December 2026 Flood Warning Number: 3 MINOR FLOODING NO LONGER LIKELY ALONG THE SNOWY RIVER Widespread moderate rainfall has been observed across the Snowy River catchment since Friday evening. River levels remain elevated, with further modera",
-   "fetched_at": "2026-12-27T08:46:30+00:00"
+   "fetched_at": "2026-12-27T09:45:51+00:00"
   },
   {
    "id": "IDW20100",
@@ -166,7 +154,7 @@
     "marine"
    ],
    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 3:23 pm WST on Sunday 27 December 2026 for the period until midnight WST Monday 28 December 2026. Wind Warnings for Sunday 27 December Strong Wind Warning for the following areas: Perth Local Waters, Melville Waters, Gascoyne Coast, Geraldton Coast, Lancelin Co",
-   "fetched_at": "2026-12-27T08:46:31+00:00"
+   "fetched_at": "2026-12-27T09:45:51+00:00"
   },
   {
    "id": "IDW21037",
@@ -179,7 +167,7 @@
     "wind"
    ],
    "headline": "IDW21037 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Weather Warning for DAMAGING WINDS For people in Eucla and parts of South Interior and Goldfields districts. Issued at 3:02 pm Sunday, 27 December 2026. Damaging winds behind a cool change on Monday afternoon and evening Weather Situation: A cool change will move into the southeast of the state into a ",
-   "fetched_at": "2026-12-27T08:46:31+00:00"
+   "fetched_at": "2026-12-27T09:45:52+00:00"
   },
   {
    "id": "IDW30000",
@@ -190,7 +178,7 @@
     "fire"
    ],
    "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the South Interior and Eucla fire weather districts. Issued at 1:31 pm WST on Sunday 27 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.a",
-   "fetched_at": "2026-12-27T08:46:32+00:00"
+   "fetched_at": "2026-12-27T09:45:53+00:00"
   },
   {
    "id": "IDY21010",
@@ -202,7 +190,7 @@
     "marine"
    ],
    "headline": "IDY21010 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0535UTC 27 December 2026 GALE WARNING 2 FOR SOUTHERN AREA SITUATION AT 270600UTC Vigorous flow associated with trough near 47S120E 50S122E. Forecast trough near 48S123E 51S125E at 271200UTC, near 50S129E 56S130E at 271800UTC, near 54S136E 56S134E 58S1",
-   "fetched_at": "2026-12-27T08:46:33+00:00"
+   "fetched_at": "2026-12-27T09:45:53+00:00"
   },
   {
    "id": "IDY28000",
@@ -211,7 +199,7 @@
    "severity": "low",
    "ptype": [],
    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:34 pm EDT Sunday on 27 December 2026 Tropical Low (04U) located in the northern Coral Sea is pushing some mid to high level cloud onto the north tropical coast of Queensland. A low centered east of Tasmania is associated with a deck of low cloud over Victoria and Tas",
-   "fetched_at": "2026-12-27T08:46:33+00:00"
+   "fetched_at": "2026-12-27T09:45:54+00:00"
   }
  ]
 }

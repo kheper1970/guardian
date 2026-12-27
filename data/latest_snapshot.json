@@ -1,6 +1,14 @@
 {
- "collected_utc": "2026-12-27T12:45:01.566905+00:00",
+ "collected_utc": "2026-12-27T13:45:01.546657+00:00",
  "earthquakes": [
+  {
+   "mag": 4.9,
+   "place": "47 km NNE of Chamba, India",
+   "time": 1798374543508,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tp",
+   "type": "earthquake"
+  },
   {
    "mag": 5,
    "place": "Reykjanes Ridge",
@@ -140,28 +148,28 @@
    {
     "name": "(2026 YP)",
     "designation": "2026 YP",
-    "approach_utc": "2026-Dec-27 10:05",
+    "approach_utc": "2026-Dec-27 10:04",
     "diameter_min_m": 3,
     "diameter_max_m": 8,
     "hazardous": false,
-    "miss_km": 543233,
-    "miss_au": 0.00363128811550881,
-    "velocity_kph": 8360,
-    "h": 29.404,
-    "time_uncertainty": "00:08"
+    "miss_km": 542952,
+    "miss_au": 0.00362941109249828,
+    "velocity_kph": 8359,
+    "h": 29.436,
+    "time_uncertainty": "00:04"
    },
    {
     "name": "(2026 YD)",
     "designation": "2026 YD",
     "approach_utc": "2026-Dec-27 13:57",
-    "diameter_min_m": 20,
-    "diameter_max_m": 44,
+    "diameter_min_m": 19,
+    "diameter_max_m": 43,
     "hazardous": false,
-    "miss_km": 5228098,
-    "miss_au": 0.0349476741027227,
-    "velocity_kph": 29632,
-    "h": 25.638,
-    "time_uncertainty": "00:11"
+    "miss_km": 5226506,
+    "miss_au": 0.0349370316332172,
+    "velocity_kph": 29623,
+    "h": 25.691,
+    "time_uncertainty": "00:02"
    }
   ],
   "upcoming_count": 7,
@@ -195,15 +203,15 @@
    {
     "name": "(2026 YP2)",
     "designation": "2026 YP2",
-    "approach_utc": "2026-Dec-29 12:20",
+    "approach_utc": "2026-Dec-29 12:22",
     "diameter_min_m": 10,
     "diameter_max_m": 23,
     "hazardous": false,
-    "miss_km": 414383,
-    "miss_au": 0.00276998122175198,
-    "velocity_kph": 52732,
-    "h": 27.059,
-    "time_uncertainty": "00:23"
+    "miss_km": 414491,
+    "miss_au": 0.0027707041604352,
+    "velocity_kph": 52717,
+    "h": 27.069,
+    "time_uncertainty": "00:12"
    },
    {
     "name": "(2026 YS1)",
@@ -221,15 +229,15 @@
    {
     "name": "(2026 XO9)",
     "designation": "2026 XO9",
-    "approach_utc": "2026-Dec-30 05:40",
+    "approach_utc": "2026-Dec-30 05:39",
     "diameter_min_m": 31,
-    "diameter_max_m": 70,
+    "diameter_max_m": 69,
     "hazardous": false,
-    "miss_km": 2886840,
-    "miss_au": 0.0192973354635213,
-    "velocity_kph": 37674,
-    "h": 24.637,
-    "time_uncertainty": "00:05"
+    "miss_km": 2883236,
+    "miss_au": 0.0192732448711856,
+    "velocity_kph": 37634,
+    "h": 24.667,
+    "time_uncertainty": "< 00:01"
    },
    {
     "name": "(2026 XM6)",
@@ -247,15 +255,15 @@
    {
     "name": "(2026 XP5)",
     "designation": "2026 XP5",
-    "approach_utc": "2027-Jan-03 14:05",
+    "approach_utc": "2027-Jan-03 15:39",
     "diameter_min_m": 21,
-    "diameter_max_m": 47,
+    "diameter_max_m": 46,
     "hazardous": false,
-    "miss_km": 835897,
-    "miss_au": 0.00558762575218712,
-    "velocity_kph": 25973,
-    "h": 25.525,
-    "time_uncertainty": "06:10"
+    "miss_km": 843018,
+    "miss_au": 0.00563522936006206,
+    "velocity_kph": 25980,
+    "h": 25.534,
+    "time_uncertainty": "00:09"
    }
   ],
   "source": "JPL CAD",
@@ -696,10 +704,6 @@
    "pubDate": "Mon, 21 Dec 2026 16:32:10 GMT"
   },
   {
-   "title": "Les Tabliers en folie marks 35 years of fighting food insecurity in the Val-Saint-Fran\u00e7ois - The Pulse of the Eastern Townships",
-   "pubDate": "Thu, 24 Dec 2026 11:58:13 GMT"
-  },
-  {
    "title": "The City Colleges of Chicago Foundation Focuses on Food Insecurity and Emergency Funds this Giving Tuesday - City Colleges of Chicago",
    "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
   },
@@ -718,10 +722,18 @@
   {
    "title": "American Heart Association, IMPD tackle food insecurity - www.heart.org",
    "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT"
+  },
+  {
+   "title": "WFP warnings become a reality as food insecurity in Haiti on track to reach record highs - UN World Food Programme",
+   "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT"
   }
  ],
  "australia": {
   "abc_news": [
+   {
+    "title": "Lebanon condemns Israel's 'dangerous escalation' of attacks",
+    "pubDate": "Sun, 27 Dec 2026 13:01:09 +0000"
+   },
    {
     "title": "Beyond The Valley cancels first two days due to extreme weather",
     "pubDate": "Sun, 27 Dec 2026 12:21:39 +0000"
@@ -757,10 +769,6 @@
    {
     "title": "'Grave fears' for kayaker who went missing on Boxing Day",
     "pubDate": "Sun, 27 Dec 2026 03:37:02 +0000"
-   },
-   {
-    "title": "Bunnings email raises possibility data breach is larger than first thought",
-    "pubDate": "Sun, 27 Dec 2026 02:36:05 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -774,6 +782,10 @@
    },
    {
     "title": "LITTLE RIVER RD, LITTLE RIVER",
+    "category": "Advice"
+   },
+   {
+    "title": "NAMATJIRA AV, COOMEALLA",
     "category": "Advice"
    },
    {
@@ -797,6 +809,10 @@
     "category": "Not Applicable"
    },
    {
+    "title": "CHANDOS RD, YANDERRA",
+    "category": "Not Applicable"
+   },
+   {
     "title": "COTSWOLD RD, MATHOURA",
     "category": "Not Applicable"
    },
@@ -817,7 +833,7 @@
     "category": "Not Applicable"
    },
    {
-    "title": "PRINCE EDWARD AV, CULBURRA BEACH",
+    "title": "SIMMS ST, MOAMA",
     "category": "Not Applicable"
    },
    {
@@ -861,12 +877,12 @@
     "pubDate": "Sat, 26 Dec 2026 23:50:42 GMT"
    },
    {
-    "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger - The Guardian",
-    "pubDate": "Sun, 27 Dec 2026 01:28:00 GMT"
+    "title": "Cyclone threat builds as heat surges - News.com.au",
+    "pubDate": "Sun, 27 Dec 2026 05:47:01 GMT"
    },
    {
-    "title": "Cyclone threat builds as heat surges - The Australian",
-    "pubDate": "Sun, 27 Dec 2026 05:36:23 GMT"
+    "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger - The Guardian",
+    "pubDate": "Sun, 27 Dec 2026 01:28:00 GMT"
    },
    {
     "title": "Tropical low expected to reach category one off Far North Queensland - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
@@ -907,12 +923,12 @@
     "pubDate": "Sun, 27 Dec 2026 10:49:59 GMT"
    },
    {
-    "title": "Australia-Laos partnership boosts defense ties, disaster response - Indo-Pacific Defense FORUM",
-    "pubDate": "Sat, 26 Dec 2026 14:00:08 GMT"
+    "title": "Australia v Jamaica 2nd test Highlights - Fox Sports",
+    "pubDate": "Sun, 27 Dec 2026 02:16:17 GMT"
    },
    {
-    "title": "\u2018Lie constantly\u2019: An expert\u2019s survival guide until Australia\u2019s privacy shake-up - SMH.com.au",
-    "pubDate": "Sat, 26 Dec 2026 18:00:00 GMT"
+    "title": "Australia-Laos partnership boosts defense ties, disaster response - Indo-Pacific Defense FORUM",
+    "pubDate": "Sat, 26 Dec 2026 14:00:08 GMT"
    },
    {
     "title": "Box-ticking, NDAs and 14-day deadlines: Federal 'consultation' ain't what it used to be - PS News",
@@ -953,9 +969,9 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-27T12:45:50+00:00",
+  "generated": "2026-12-27T13:45:57+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 17,
+  "count": 16,
   "errors": 0,
   "warnings": [
    {
@@ -967,7 +983,7 @@
      "flood"
     ],
     "headline": "IDN36503 Australian Government Bureau of Meteorology This Flood Watch provides early advice of possible flooding within the specified catchments Flood Watch for the Snowy River Catchment Issued at 12:51 pm AEDT on Sunday 27 December 2026 Flood Watch Number: 4 FURTHER RIVER LEVEL RISES AND FLOODING POSSIBLE IN THE SNOWY RIVER CATCHMENT Moderate to locally heavy rainfall with storms is forecast acro",
-    "fetched_at": "2026-12-27T12:45:40+00:00"
+    "fetched_at": "2026-12-27T13:45:48+00:00"
    },
    {
     "id": "IDN36669",
@@ -978,7 +994,7 @@
      "flood"
     ],
     "headline": "IDN36669 Australian Government Bureau of Meteorology Final Flood Warning for the St Georges Basin at Sussex Inlet Issued at 1:25 pm Australian Eastern Daylight Time on Sunday 27 December 2026 Flood Warning Number: 6 NO FURTHER FLOODING IS EXPECTED AT SUSSEX INLET Moderate to heavy rain over the St Georges Basin during the past few days, combined with abnormally high tides, resulted in flooding at ",
-    "fetched_at": "2026-12-27T12:45:40+00:00"
+    "fetched_at": "2026-12-27T13:45:49+00:00"
    },
    {
     "id": "IDQ20008",
@@ -989,8 +1005,8 @@
      "cyclone",
      "wind"
     ],
-    "headline": "IDQ20008 SECURITE OCEAN WIND WARNING FOR METAREA 10 Issued by the Australian Bureau of Meteorology Tropical Cyclone Warning Centre at 0659 UTC 27 DECEMBER 2026 GALE WARNING FOR NORTHERN EASTERN AREA SITUATION At 0600 UTC a Tropical Low was centred within 25 nautical miles of latitude fourteen decimal zero south (14.0S) longitude one hundred and forty six decimal four east (146.4E) Recent movement ",
-    "fetched_at": "2026-12-27T12:45:41+00:00"
+    "headline": "IDQ20008 SECURITE OCEAN WIND WARNING FOR METAREA 10 Issued by the Australian Bureau of Meteorology Tropical Cyclone Warning Centre at 1303 UTC 27 DECEMBER 2026 GALE WARNING FOR NORTHERN EASTERN AREA SITUATION At 1200 UTC a Tropical Low was centred within 30 nautical miles of latitude fourteen decimal five south (14.5S) longitude one hundred and forty six decimal three east (146.3E) Recent movement",
+    "fetched_at": "2026-12-27T13:45:49+00:00"
    },
    {
     "id": "IDQ20018",
@@ -1000,8 +1016,8 @@
     "ptype": [
      "cyclone"
     ],
-    "headline": "IDQ20018 TROPICAL CYCLONE TECHNICAL BULLETIN: AUSTRALIA - EASTERN REGION Issued by AUSTRALIAN BUREAU OF METEOROLOGY TROPICAL CYCLONE WARNING CENTRE at: 0714 UTC 27/12/2026 Name: Tropical Low Identifier: 04U Data At: 0600 UTC Latitude: 14.0S Longitude: 146.4E Location Accuracy: within 25nm (45 km) Movement Towards: south (180 deg) Speed of Movement: 8 knots (14 km/h) Maximum 10-Minute Wind: 30 knot",
-    "fetched_at": "2026-12-27T12:45:42+00:00"
+    "headline": "IDQ20018 TROPICAL CYCLONE TECHNICAL BULLETIN: AUSTRALIA - EASTERN REGION Issued by AUSTRALIAN BUREAU OF METEOROLOGY TROPICAL CYCLONE WARNING CENTRE at: 1321 UTC 27/12/2026 Name: Tropical Low Identifier: 04U Data At: 1200 UTC Latitude: 14.5S Longitude: 146.3E Location Accuracy: within 30nm (55 km) Movement Towards: south (185 deg) Speed of Movement: 6 knots (11 km/h) Maximum 10-Minute Wind: 35 knot",
+    "fetched_at": "2026-12-27T13:45:50+00:00"
    },
    {
     "id": "IDQ20023",
@@ -1013,8 +1029,8 @@
      "cyclone",
      "wind"
     ],
-    "headline": "IDQ20023 Australian Bureau of Meteorology Tropical Cyclone Warning Centre Media: The Standard Emergency Warning Signal should NOT be used with this warning. TOP PRIORITY FOR IMMEDIATE BROADCAST TROPICAL CYCLONE ADVICE NUMBER 14 Issued at 7:52 pm EST on Sunday 27 December 2026 Headline: Tropical low to impact the far north Queensland coast overnight tonight with the worst of the rainfall expected d",
-    "fetched_at": "2026-12-27T12:45:42+00:00"
+    "headline": "IDQ20023 Australian Bureau of Meteorology Tropical Cyclone Warning Centre Media: The Standard Emergency Warning Signal should NOT be used with this warning. TOP PRIORITY FOR IMMEDIATE BROADCAST TROPICAL CYCLONE ADVICE NUMBER 15 Issued at 10:59 pm EST on Sunday 27 December 2026 Headline: Tropical low 04U to approach the far north Queensland coast Monday morning, with heavy rainfall expected in the ",
+    "fetched_at": "2026-12-27T13:45:51+00:00"
    },
    {
     "id": "IDQ20085",
@@ -1025,8 +1041,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Updated Marine Wind Warning Summary for Queensland Issued at 9:00 pm EST on Sunday 27 December 2026 for the period until midnight EST Monday 28 December 2026. Wind Warnings for Sunday 27 December Gale Warning for the following areas: Peninsula Coast and Cooktown Coast Wind Warnings for Monday 28 December Gale Warning for the following",
-    "fetched_at": "2026-12-27T12:45:43+00:00"
+    "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Updated Marine Wind Warning Summary for Queensland Issued at 11:26 pm EST on Sunday 27 December 2026 for the period until midnight EST Monday 28 December 2026. Wind Warnings for Sunday 27 December Gale Warning for the following areas: Peninsula Coast and Cooktown Coast Wind Warnings for Monday 28 December Gale Warning for the followin",
+    "fetched_at": "2026-12-27T13:45:51+00:00"
    },
    {
     "id": "IDQ20900",
@@ -1038,7 +1054,7 @@
      "cyclone"
     ],
     "headline": "IDQ20900 Australian Government Bureau of Meteorology This Flood Watch provides early advice of possible flooding within the specified catchments Flood Watch for parts of the Eastern Cape York Peninsula and North Tropical Coast Issued at 12:04 pm AEST on Sunday 27 December 2026 Flood Watch Number: 2 FLOODING POSSIBLE FROM LATE SUNDAY FOR PARTS OF THE EASTERN CAPE YORK PENINSULA AND NORTH TROPICAL C",
-    "fetched_at": "2026-12-27T12:45:43+00:00"
+    "fetched_at": "2026-12-27T13:45:52+00:00"
    },
    {
     "id": "IDS20201",
@@ -1050,7 +1066,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 9:30 pm CDT on Sunday 27 December 2026 for the period until midnight CDT Monday 28 December 2026. Wind Warnings for Monday 28 December Strong Wind Warning for the following area: Far West Coast The next marine wind warning summary will be issued by 3:40 am CDT Monday. ====",
-    "fetched_at": "2026-12-27T12:45:44+00:00"
+    "fetched_at": "2026-12-27T13:45:52+00:00"
    },
    {
     "id": "IDS21037",
@@ -1062,19 +1078,7 @@
      "wind"
     ],
     "headline": "IDS21037 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Weather Warning for DAMAGING WINDS For people in parts of West Coast and North West Pastoral districts. Issued at 10:51 pm Sunday, 27 December 2026. Damaging winds behind a cool change from Monday evening Weather Situation: A cool change moves into a hot airmass in the west of the state on Monday eveni",
-    "fetched_at": "2026-12-27T12:45:45+00:00"
-   },
-   {
-    "id": "IDT21033",
-    "title": "Cancellation of Severe Thunderstorm Warning",
-    "issued": "",
-    "severity": "info",
-    "ptype": [
-     "flood",
-     "severe_thunderstorm"
-    ],
-    "headline": "IDT21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in North East, North West Coast, Central North, Central Plateau and Midlands Forecast Districts. Issued at 7:55 pm Sunday, 27 December 2026. Heavy rainfall across parts of central northern Tasmania has eased Weather Situation: A trough in eastern Bass Str",
-    "fetched_at": "2026-12-27T12:45:45+00:00"
+    "fetched_at": "2026-12-27T13:45:53+00:00"
    },
    {
     "id": "IDV36110",
@@ -1085,7 +1089,7 @@
      "flood"
     ],
     "headline": "IDV36110 Australian Government Bureau of Meteorology Final Flood Warning for the Cann and Genoa Rivers Issued at 11:55 am Australian Eastern Daylight Time on Sunday 27 December 2026 Flood Warning Number: 3 MINOR FLOODING NO LONGER LIKELY ALONG THE CANN AND GENOA RIVERS Widespread moderate rainfall has been observed across the Cann and Genoa River catchments since Friday evening. River levels remai",
-    "fetched_at": "2026-12-27T12:45:46+00:00"
+    "fetched_at": "2026-12-27T13:45:54+00:00"
    },
    {
     "id": "IDV36120",
@@ -1096,7 +1100,7 @@
      "flood"
     ],
     "headline": "IDV36120 Australian Government Bureau of Meteorology Final Flood Warning for the Snowy River Issued at 2:42 pm Australian Eastern Daylight Time on Sunday 27 December 2026 Flood Warning Number: 3 MINOR FLOODING NO LONGER LIKELY ALONG THE SNOWY RIVER Widespread moderate rainfall has been observed across the Snowy River catchment since Friday evening. River levels remain elevated, with further modera",
-    "fetched_at": "2026-12-27T12:45:46+00:00"
+    "fetched_at": "2026-12-27T13:45:54+00:00"
    },
    {
     "id": "IDW20100",
@@ -1108,7 +1112,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Sunday 27 December 2026 for the period until midnight WST Monday 28 December 2026. Wind Warnings for Sunday 27 December Strong Wind Warning for the following areas: Perth Local Waters, Melville Waters, Gascoyne Coast, Geraldton Coast, Lancelin Coast, Per",
-    "fetched_at": "2026-12-27T12:45:47+00:00"
+    "fetched_at": "2026-12-27T13:45:55+00:00"
    },
    {
     "id": "IDW21037",
@@ -1121,7 +1125,7 @@
      "wind"
     ],
     "headline": "IDW21037 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Weather Warning for DAMAGING WINDS For people in Eucla and parts of South Interior and Goldfields districts. Issued at 3:02 pm Sunday, 27 December 2026. Damaging winds behind a cool change on Monday afternoon and evening Weather Situation: A cool change will move into the southeast of the state into a ",
-    "fetched_at": "2026-12-27T12:45:48+00:00"
+    "fetched_at": "2026-12-27T13:45:55+00:00"
    },
    {
     "id": "IDW30000",
@@ -1132,7 +1136,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the South Interior and Eucla fire weather districts. Issued at 1:31 pm WST on Sunday 27 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.gov.a",
-    "fetched_at": "2026-12-27T12:45:48+00:00"
+    "fetched_at": "2026-12-27T13:45:56+00:00"
    },
    {
     "id": "IDY21010",
@@ -1144,7 +1148,7 @@
      "marine"
     ],
     "headline": "IDY21010 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1050UTC 27 December 2026 GALE WARNING 2 FOR SOUTHERN AREA SITUATION AT 271200UTC Vigorous flow associated with trough near 48S123E 51S125E. Forecast near 50S129E 56S130E at 271800UTC, near 54S136E 56S134E 58S134E at 280000UTC, near 57S142E 58S138E 60S",
-    "fetched_at": "2026-12-27T12:45:49+00:00"
+    "fetched_at": "2026-12-27T13:45:57+00:00"
    },
    {
     "id": "IDY28000",
@@ -1152,8 +1156,8 @@
     "issued": "",
     "severity": "low",
     "ptype": [],
-    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:34 pm EDT Sunday on 27 December 2026 Tropical Low (04U) located in the northern Coral Sea is pushing some mid to high level cloud onto the north tropical coast of Queensland. A low centered east of Tasmania is associated with a deck of low cloud over Victoria and Tas",
-    "fetched_at": "2026-12-27T12:45:49+00:00"
+    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 12:19 am EDT Monday on 28 December 2026 Tropical Low (04U) located in the northern Coral Sea is pushing some mid to high level cloud onto the coast of Queensland. Patchy low to mid level cloud with embedded thunderstorms can be seen in inland Queensland, just east of a",
+    "fetched_at": "2026-12-27T13:45:57+00:00"
    }
   ]
  },

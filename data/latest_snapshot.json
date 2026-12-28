@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-28T22:45:01.628492+00:00",
+ "collected_utc": "2026-12-28T23:45:01.122570+00:00",
  "earthquakes": [
   {
    "mag": 5.3,
@@ -177,7 +177,7 @@
     "time_uncertainty": "< 00:01"
    }
   ],
-  "upcoming_count": 7,
+  "upcoming_count": 8,
   "upcoming": [
    {
     "name": "(2026 YP2)",
@@ -256,6 +256,19 @@
     "velocity_kph": 25980,
     "h": 25.534,
     "time_uncertainty": "00:09"
+   },
+   {
+    "name": "(2026 YX2)",
+    "designation": "2026 YX2",
+    "approach_utc": "2027-Jan-03 20:58",
+    "diameter_min_m": 8,
+    "diameter_max_m": 19,
+    "hazardous": false,
+    "miss_km": 2884356,
+    "miss_au": 0.0192807293456505,
+    "velocity_kph": 26545,
+    "h": 27.534,
+    "time_uncertainty": "01:20"
    },
    {
     "name": "(2026 YM)",
@@ -696,7 +709,27 @@
  "australia": {
   "abc_news": [
    {
-    "title": "Man dies from chest gunshot wound in north Queensland hospital",
+    "title": "Breaking: Jarman Impey named as AFL player missing in Murray River boating accident",
+    "pubDate": "Mon, 28 Dec 2026 23:00:20 +0000"
+   },
+   {
+    "title": "Are you caught in a relationship comparison trap?",
+    "pubDate": "Mon, 28 Dec 2026 23:00:00 +0000"
+   },
+   {
+    "title": "Fight for memorial to honour victims of Australia's worst industrial disaster",
+    "pubDate": "Mon, 28 Dec 2026 22:58:40 +0000"
+   },
+   {
+    "title": "Fastest Sydney Hobart yachts cross the finish line after 'long race'",
+    "pubDate": "Mon, 28 Dec 2026 22:49:32 +0000"
+   },
+   {
+    "title": "Live: Smith takes another one-hander as Green's double-strike halts NZ",
+    "pubDate": "Mon, 28 Dec 2026 22:45:29 +0000"
+   },
+   {
+    "title": "Man dies after being shot in chest in north Queensland",
     "pubDate": "Mon, 28 Dec 2026 21:29:46 +0000"
    },
    {
@@ -714,26 +747,6 @@
    {
     "title": "Scientists rush to protect endangered frogs isolated on mountains",
     "pubDate": "Mon, 28 Dec 2026 21:06:10 +0000"
-   },
-   {
-    "title": "Heatwave warning for Queensland as more rain on way for far north",
-    "pubDate": "Mon, 28 Dec 2026 20:52:04 +0000"
-   },
-   {
-    "title": "Remote school withdraws only teacher before end of term, forcing early closure",
-    "pubDate": "Mon, 28 Dec 2026 20:40:49 +0000"
-   },
-   {
-    "title": "Heat beat Strikers in last-ball BBL thriller at Gabba",
-    "pubDate": "Mon, 28 Dec 2026 20:38:03 +0000"
-   },
-   {
-    "title": "Police probe man's death at north Queensland home",
-    "pubDate": "Mon, 28 Dec 2026 20:36:49 +0000"
-   },
-   {
-    "title": "Rangers act on feral pigs, buffalo transforming Arnhem Land flood plains",
-    "pubDate": "Mon, 28 Dec 2026 20:33:48 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -758,8 +771,8 @@
     "category": "Advice"
    },
    {
-    "title": "BACK MORUNDAH RD, COROBIMILLA",
-    "category": "Not Applicable"
+    "title": "Waterfall Way, Bellingen",
+    "category": "Advice"
    },
    {
     "title": "BALRANALD RD, MOOLPA",
@@ -771,10 +784,6 @@
    },
    {
     "title": "COTSWOLD RD, MATHOURA",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "DULGUIGAN RD, DULGUIGAN",
     "category": "Not Applicable"
    },
    {
@@ -790,15 +799,15 @@
     "category": "Not Applicable"
    },
    {
+    "title": "LAKEFRONT CR, GABLES",
+    "category": "Not Applicable"
+   },
+   {
     "title": "MIRROOL RD, MURRAMI",
     "category": "Not Applicable"
    },
    {
     "title": "NINTH AV, AUSTRAL",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "PANDANUS PDE",
     "category": "Not Applicable"
    },
    {
@@ -847,23 +856,23 @@
    },
    {
     "title": "States brace for \u2018catastrophic\u2019 40C danger - News.com.au",
-    "pubDate": "Mon, 28 Dec 2026 20:08:15 GMT"
+    "pubDate": "Mon, 28 Dec 2026 20:18:54 GMT"
+   },
+   {
+    "title": "Swathes of south Australia under 'catastrophic' bushfire warnings - RNZ",
+    "pubDate": "Mon, 28 Dec 2026 23:34:48 GMT"
+   },
+   {
+    "title": "\u2018Threaten lives and homes\u2019: Urgent warnings in place for catastrophic bushfires across multiple states - News24",
+    "pubDate": "Mon, 28 Dec 2026 18:04:17 GMT"
    },
    {
     "title": "\u2018Stay home\u2019: Extreme weather warning issued - Yahoo News Australia",
     "pubDate": "Mon, 28 Dec 2026 02:42:00 GMT"
    },
    {
-    "title": "\u2018Leave early\u2019: Thousands of Aussies urged to flee as catastrophic fire conditions loom - News24",
-    "pubDate": "Mon, 28 Dec 2026 01:34:49 GMT"
-   },
-   {
-    "title": "Life-saving advice as catastrophic fire conditions near - https://aapnews.aap.com.au/",
-    "pubDate": "Mon, 28 Dec 2026 08:49:47 GMT"
-   },
-   {
     "title": "VIC Flood Watch: Parts of Gippsland - Early Warning Network",
-    "pubDate": "Sun, 27 Dec 2026 00:06:02 GMT"
+    "pubDate": "Sat, 26 Dec 2026 23:50:42 GMT"
    }
   ],
   "au_security_news": [
@@ -892,12 +901,12 @@
     "pubDate": "Sun, 27 Dec 2026 22:07:13 GMT"
    },
    {
-    "title": "US Attacks On Cuba Must Be Condemned, Time To End AUKUS - Mirage News",
-    "pubDate": "Mon, 28 Dec 2026 21:32:00 GMT"
+    "title": "Australia joins condemnation of US attack on Cuba - The Canberra Times",
+    "pubDate": "Mon, 28 Dec 2026 22:34:56 GMT"
    },
    {
-    "title": "Australia And The US Sign 15-Year MK-54 Lightweight Torpedo Partnership - Ocean News &amp; Technology",
-    "pubDate": "Mon, 28 Dec 2026 18:20:41 GMT"
+    "title": "US Attacks On Cuba Must Be Condemned, Time To End AUKUS - Mirage News",
+    "pubDate": "Mon, 28 Dec 2026 21:32:00 GMT"
    }
   ],
   "au_health_news": [
@@ -934,7 +943,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-28T22:45:58+00:00",
+  "generated": "2026-12-28T23:45:51+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 18,
   "errors": 0,
@@ -948,8 +957,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 7:49 am EDT on Tuesday 29 December 2026 for the period until midnight EDT Wednesday 30 December 2026. Wind Warnings for Tuesday 29 December Strong Wind Warning for the following areas: Batemans Coast and Eden Coast Wind Warnings for Wednesday 30 December Strong Wind Warnin",
-    "fetched_at": "2026-12-28T22:45:48+00:00"
+    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 10:02 am EDT on Tuesday 29 December 2026 for the period until midnight EDT Wednesday 30 December 2026. Wind Warnings for Tuesday 29 December Strong Wind Warning for the following areas: Illawarra Coast, Batemans Coast and Eden Coast Wind Warnings for Wednesday 30 D",
+    "fetched_at": "2026-12-28T23:45:41+00:00"
    },
    {
     "id": "IDN22000",
@@ -960,7 +969,7 @@
      "fire"
     ],
     "headline": "IDN22000 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Southern Riverina fire weather district. Issued at 4:53 am EDT on Tuesday 29 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au and www.bom.gov.au. - Call 000 ",
-    "fetched_at": "2026-12-28T22:45:48+00:00"
+    "fetched_at": "2026-12-28T23:45:42+00:00"
    },
    {
     "id": "IDN36503",
@@ -971,7 +980,7 @@
      "flood"
     ],
     "headline": "IDN36503 Australian Government Bureau of Meteorology This Flood Watch provides early advice of possible flooding within the specified catchments Final Flood Watch for the Snowy River Catchment Issued at 10:24 am AEDT on Monday 28 December 2026 Flood Watch Number: 5 FLOODING NO LONGER EXPECTED IN THE SNOWY RIVER CATCHMENT Flooding is no longer expected in the Snowy River catchment. Showers are fore",
-    "fetched_at": "2026-12-28T22:45:49+00:00"
+    "fetched_at": "2026-12-28T23:45:42+00:00"
    },
    {
     "id": "IDQ20705",
@@ -982,19 +991,18 @@
      "flood"
     ],
     "headline": "IDQ20705 Australian Government Bureau of Meteorology Final Flood Warning for the Daintree and Mossman Rivers Issued at 8:11 am AEST on Tuesday 29 December 2026 Flood Warning Number: 3 FLOODING NO LONGER EXPECTED AT DAINTREE VILLAGE The risk of heavy rainfall has eased for the Daintree and Mossman River catchments as tropical low 04U has weakened very rapidly during Monday. Flooding is no loner exp",
-    "fetched_at": "2026-12-28T22:45:49+00:00"
+    "fetched_at": "2026-12-28T23:45:43+00:00"
    },
    {
     "id": "IDQ20900",
     "title": "This Flood Watch provides early advice of possible flooding within the",
     "issued": "",
-    "severity": "high",
+    "severity": "medium",
     "ptype": [
-     "flood",
-     "severe_weather"
+     "flood"
     ],
-    "headline": "IDQ20900 Australian Government Bureau of Meteorology This Flood Watch provides early advice of possible flooding within the specified catchments Flood Watch for parts of the East and West Cape York Peninsula and parts of the North Tropical Coast Issued at 12:03 pm AEST on Monday 28 December 2026 Flood Watch Number: 3 FLOODING POSSIBLE FROM LATE MONDAY ACROSS THE FLOOD WATCH AREA A tropical low (04",
-    "fetched_at": "2026-12-28T22:45:50+00:00"
+    "headline": "IDQ20900 Australian Government Bureau of Meteorology This Flood Watch provides early advice of possible flooding within the specified catchments Final Flood Watch for parts of the East and West Cape York Peninsula and parts of the North Tropical Coast Issued at 9:36 am AEST on Tuesday 29 December 2026 Flood Watch Number: 4 FLOODING NO LONGER EXPECTED ACROSS THE FLOOD WATCH AREA The risk of heavy r",
+    "fetched_at": "2026-12-28T23:45:43+00:00"
    },
    {
     "id": "IDS20201",
@@ -1005,8 +1013,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Updated Marine Wind Warning Summary for South Australia Issued at 6:59 am CDT on Tuesday 29 December 2026 for the period until midnight CDT Wednesday 30 December 2026. Wind Warnings for Tuesday 29 December Gale Warning for the following areas: South Central Coast, Investigator Strait and Lower South East Coast Strong Wind Warning",
-    "fetched_at": "2026-12-28T22:45:51+00:00"
+    "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Updated Marine Wind Warning Summary for South Australia Issued at 9:30 am CDT on Tuesday 29 December 2026 for the period until midnight CDT Wednesday 30 December 2026. Wind Warnings for Tuesday 29 December Gale Warning for the following areas: South Central Coast, Investigator Strait and Lower South East Coast Strong Wind Warning",
+    "fetched_at": "2026-12-28T23:45:44+00:00"
    },
    {
     "id": "IDS20290",
@@ -1019,7 +1027,7 @@
      "fire"
     ],
     "headline": "IDS20290 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the North East Pastoral, Flinders, Mid North, Mount Lofty Ranges, Riverland, Murraylands, Upper South East and Lower South East fire weather districts. Issued at 6:10 am CDT on Tuesday 29 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire a",
-    "fetched_at": "2026-12-28T22:45:51+00:00"
+    "fetched_at": "2026-12-28T23:45:45+00:00"
    },
    {
     "id": "IDS21038",
@@ -1031,7 +1039,7 @@
      "wind"
     ],
     "headline": "IDS21038 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Weather Warning for DAMAGING WINDS For people in Mount Lofty Ranges, Murraylands, Upper South East, Lower South East and parts of Mid North and Riverland districts. Issued at 4:29 am Tuesday, 29 December 2026. Damaging wind gusts expected later today. Weather Situation: Strong and gusty northwesterly w",
-    "fetched_at": "2026-12-28T22:45:52+00:00"
+    "fetched_at": "2026-12-28T23:45:45+00:00"
    },
    {
     "id": "IDT20100",
@@ -1042,8 +1050,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:27 am EDT on Tuesday 29 December 2026 for the period until midnight EDT Wednesday 30 December 2026. Wind Warnings for Tuesday 29 December Gale Warning for the following areas: Derwent Estuary, Frederick Henry Bay and Norfolk Bay, Storm Bay, Channel, South West Lakes, Far North",
-    "fetched_at": "2026-12-28T22:45:52+00:00"
+    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:17 am EDT on Tuesday 29 December 2026 for the period until midnight EDT Wednesday 30 December 2026. Wind Warnings for Tuesday 29 December Gale Warning for the following areas: Derwent Estuary, Frederick Henry Bay and Norfolk Bay, Storm Bay, Channel, South West Lakes, Far Nort",
+    "fetched_at": "2026-12-28T23:45:46+00:00"
    },
    {
     "id": "IDV20600",
@@ -1054,8 +1062,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 4:10 am EDT on Tuesday 29 December 2026 for the period until midnight EDT Wednesday 30 December 2026. Wind Warnings for Tuesday 29 December Gale Warning for the following areas: Port Phillip, Western Port, West Coast, Central Coast, Central Gippsland Coast and East Gippsland Coa",
-    "fetched_at": "2026-12-28T22:45:53+00:00"
+    "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 10:04 am EDT on Tuesday 29 December 2026 for the period until midnight EDT Wednesday 30 December 2026. Wind Warnings for Tuesday 29 December Gale Warning for the following areas: Port Phillip, Western Port, West Coast, Central Coast, Central Gippsland Coast and East Gippsland Co",
+    "fetched_at": "2026-12-28T23:45:46+00:00"
    },
    {
     "id": "IDV21037",
@@ -1068,7 +1076,7 @@
      "wind"
     ],
     "headline": "IDV21037 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Weather Warning for DAMAGING WINDS For people in South West, Wimmera and parts of Central, Mallee and West and South Gippsland Forecast Districts. Issued at 5:03 am Tuesday, 29 December 2026. Damaging winds expected later today. Weather Situation: Strong and gusty north to northwesterly winds will deve",
-    "fetched_at": "2026-12-28T22:45:53+00:00"
+    "fetched_at": "2026-12-28T23:45:47+00:00"
    },
    {
     "id": "IDV22000",
@@ -1081,7 +1089,7 @@
      "fire"
     ],
     "headline": "IDV22000 Australian Government Bureau of Meteorology Victoria Fire Weather Warning for the Central, Mallee, North Central, Northern Country, South West and Wimmera fire weather districts. Issued at 5:10 am EDT on Tuesday 29 December 2026. The CFA advises that you: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through ABC Local Radio, commercial and designated c",
-    "fetched_at": "2026-12-28T22:45:54+00:00"
+    "fetched_at": "2026-12-28T23:45:47+00:00"
    },
    {
     "id": "IDW20100",
@@ -1092,8 +1100,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 4:22 am WST on Tuesday 29 December 2026 for the period until midnight WST Wednesday 30 December 2026. Wind Warnings for Tuesday 29 December Strong Wind Warning for the following areas: Perth Local Waters, Ningaloo Coast, Gascoyne Coast, Geraldton Coast, Lancelin Coast,",
-    "fetched_at": "2026-12-28T22:45:55+00:00"
+    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 7:01 am WST on Tuesday 29 December 2026 for the period until midnight WST Wednesday 30 December 2026. Wind Warnings for Tuesday 29 December Strong Wind Warning for the following areas: Perth Local Waters, Ningaloo Coast, Gascoyne Coast, Geraldton Coast, Lanceli",
+    "fetched_at": "2026-12-28T23:45:48+00:00"
    },
    {
     "id": "IDY21010",
@@ -1105,7 +1113,7 @@
      "marine"
     ],
     "headline": "IDY21010 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1153UTC 28 December 2026 FINAL GALE WARNING 2 FOR SOUTHERN AREA SITUATION AT 281200UTC Vigorous flow associated with trough near 58S144E 61S142E. Forecast near 59S146E 62S144E at 281500UTC and decaying thereafter. AREA AFFECTED Bounded by 59S139E 58S1",
-    "fetched_at": "2026-12-28T22:45:55+00:00"
+    "fetched_at": "2026-12-28T23:45:49+00:00"
    },
    {
     "id": "IDY21020",
@@ -1116,7 +1124,7 @@
      "marine"
     ],
     "headline": "IDY21020 40:2:1:04:70S100E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1757UTC 28 December 2026 STORM FORCE WARNING 3 FOR SOUTHEASTERN AND SOUTHERN AREAS SITUATION AT 281800UTC Vigorous southwesterly flow developing associated with low 992hPa near 41S135E at 282100UTC, low 989hPa near 42S135E at 290000UTC, developing col",
-    "fetched_at": "2026-12-28T22:45:56+00:00"
+    "fetched_at": "2026-12-28T23:45:49+00:00"
    },
    {
     "id": "IDY21030",
@@ -1128,7 +1136,7 @@
      "marine"
     ],
     "headline": "IDY21030 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1755UTC 28 December 2026 GALE WARNING 4 FOR SOUTHERN AREA SITUATION AT 281800UTC Vigorous flow associated with trough west of area near 54S074E 59S076E. Forecast trough entering area from west near 54S077E 61S081E at 290000UTC, near 55S082E 61S086E at",
-    "fetched_at": "2026-12-28T22:45:56+00:00"
+    "fetched_at": "2026-12-28T23:45:50+00:00"
    },
    {
     "id": "IDY21040",
@@ -1140,7 +1148,7 @@
      "marine"
     ],
     "headline": "IDY21040 40:2:1:04:55S100E25060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1153UTC 28 December 2026 FINAL GALE WARNING 5 FOR WESTERN AREA SITUATION AT 281200UTC Vigorous westerly flow easing. AREA AFFECTED Bounded by 33S125E 34S126E 33S129E 32S128E 33S125E. FORECAST Westerly quarter winds 30/40 knots throughout area. Winds e",
-    "fetched_at": "2026-12-28T22:45:57+00:00"
+    "fetched_at": "2026-12-28T23:45:50+00:00"
    },
    {
     "id": "IDY28000",
@@ -1149,7 +1157,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1800UTC Chart Issued at 5:55 am EDT Tuesday on 29 December 2026 Tropical moisture combining with onshore flow across northern Queensland is producing cloud along the coast and Cape York with isolated thunderstorms. Patches of mid level cloud remain along a dryline through central and southwes",
-    "fetched_at": "2026-12-28T22:45:58+00:00"
+    "fetched_at": "2026-12-28T23:45:51+00:00"
    }
   ]
  },
@@ -1220,11 +1228,6 @@
    {
     "title": "\u2018My baby cries day and night\u2019: Mothers go hungry as famine threatens South Sudan",
     "pubDate": "Sun, 27 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "Famine projected in three areas of South Sudan by March",
-    "pubDate": "Mon, 21 Dec 2026 12:00:00 +0000",
     "source": "UN News"
    },
    {

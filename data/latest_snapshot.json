@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-29T20:45:01.989060+00:00",
+ "collected_utc": "2026-12-29T21:45:01.902388+00:00",
  "earthquakes": [
   {
    "mag": 5,
@@ -60,7 +60,7 @@
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2026-12-29T15:00:00",
+   "time_tag": "2026-12-29T18:00:00",
    "Kp": 3.0,
    "a_running": 15,
    "station_count": 8
@@ -137,8 +137,21 @@
     "time_uncertainty": "00:08"
    }
   ],
-  "upcoming_count": 6,
+  "upcoming_count": 7,
   "upcoming": [
+   {
+    "name": "(2026 YA3)",
+    "designation": "2026 YA3",
+    "approach_utc": "2026-Dec-30 07:07",
+    "diameter_min_m": 9,
+    "diameter_max_m": 20,
+    "hazardous": false,
+    "miss_km": 677956,
+    "miss_au": 0.00453185491431042,
+    "velocity_kph": 34734,
+    "h": 27.386,
+    "time_uncertainty": "< 00:01"
+   },
    {
     "name": "(2026 XO9)",
     "designation": "2026 XO9",
@@ -616,34 +629,58 @@
    "pubDate": "Tue, 29 Dec 2026 17:09:00 GMT"
   },
   {
-   "title": "Yemen 2026: Food Security and Displacement - Emergency Food Security Assessment - ReliefWeb",
-   "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT"
+   "title": "SECU Foundation Awards $1.5 Million to Fight Food Insecurity Across North Carolina - WHKY",
+   "pubDate": "Tue, 29 Dec 2026 13:24:07 GMT"
   },
   {
-   "title": "How NGOs Can Raise Funds for Emergency Food Supplies and Community Food Security - fundsforNGOs",
-   "pubDate": "Tue, 29 Dec 2026 15:47:43 GMT"
+   "title": "WFP Mali Country Brief December 2026 - ReliefWeb",
+   "pubDate": "Tue, 29 Dec 2026 10:14:24 GMT"
   },
   {
-   "title": "Southern Receives $10,000 Grant to Address Student Food Insecurity - Southern Connecticut State University",
-   "pubDate": "Mon, 21 Dec 2026 16:32:10 GMT"
+   "title": "Deepening a Hunger Crisis: U.S. Aggression Against Cuba - Food Tank",
+   "pubDate": "Mon, 28 Dec 2026 15:40:10 GMT"
   },
   {
-   "title": "A record 8.7 million people in South Sudan face severe food insecurity as hunger and child malnutrition are set to worsen in 2027 unless urgent action is taken - Unicef",
+   "title": "SNAP Tracker: People Are Losing Food Assistance as the Harmful 2025 Republican Reconciliation Law Is Implemented - Center on Budget and Policy Priorities",
+   "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT"
+  },
+  {
+   "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties - UN News",
    "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "FAO's Global Emergency and Resilience Appeal 2027 | FAO Emergency and Resilience - Food and Agriculture Organization",
    "pubDate": "Wed, 16 Dec 2026 03:48:13 GMT"
-  },
-  {
-   "title": "The City Colleges of Chicago Foundation Focuses on Food Insecurity and Emergency Funds this Giving Tuesday - City Colleges of Chicago",
-   "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
   }
  ],
  "australia": {
   "abc_news": [
    {
-    "title": "US and Cuba clash at UN as Britain says it 'can't support' strike",
+    "title": "Sydney Hobart overall winner expected today",
+    "pubDate": "Tue, 29 Dec 2026 21:32:04 +0000"
+   },
+   {
+    "title": "Proteas star fined after bat hits spectator during Test win over England",
+    "pubDate": "Tue, 29 Dec 2026 21:12:42 +0000"
+   },
+   {
+    "title": "Sharks make oil rigs home, complicating infrastructure removal plans",
+    "pubDate": "Tue, 29 Dec 2026 21:01:40 +0000"
+   },
+   {
+    "title": "Alice Springs patient referred for urgent ultrasound left waiting for months",
+    "pubDate": "Tue, 29 Dec 2026 20:53:39 +0000"
+   },
+   {
+    "title": "Fires in SA regions contained by CFS crews",
+    "pubDate": "Tue, 29 Dec 2026 20:52:03 +0000"
+   },
+   {
+    "title": "Gemini AI code stolen by hacker, Google says",
+    "pubDate": "Tue, 29 Dec 2026 20:47:01 +0000"
+   },
+   {
+    "title": "US allies criticise Cuba strike as America points finger at Iran",
     "pubDate": "Tue, 29 Dec 2026 20:31:36 +0000"
    },
    {
@@ -657,30 +694,6 @@
    {
     "title": "Green hints at reason for failure to convert Test starts",
     "pubDate": "Tue, 29 Dec 2026 19:51:28 +0000"
-   },
-   {
-    "title": "Wildlife hospital treating up to 300 animals a day as demand surges",
-    "pubDate": "Tue, 29 Dec 2026 19:47:50 +0000"
-   },
-   {
-    "title": "School graduation marks milestone in Canberra family's fight for inclusion",
-    "pubDate": "Tue, 29 Dec 2026 19:40:36 +0000"
-   },
-   {
-    "title": "Renter's Sydney home too hot to sleep in her own bedroom",
-    "pubDate": "Tue, 29 Dec 2026 19:40:07 +0000"
-   },
-   {
-    "title": "Woman killed by ute towing caravan at Cranbourne home",
-    "pubDate": "Tue, 29 Dec 2026 19:26:59 +0000"
-   },
-   {
-    "title": "Scuttled ship shows signs of life months after sinking, as fish return",
-    "pubDate": "Tue, 29 Dec 2026 19:11:47 +0000"
-   },
-   {
-    "title": "Mine worker says safety warnings ignored before deadly explosion",
-    "pubDate": "Tue, 29 Dec 2026 18:55:54 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -741,10 +754,6 @@
     "category": "Not Applicable"
    },
    {
-    "title": "GEORGE DOWNES DR, KULNURA",
-    "category": "Not Applicable"
-   },
-   {
     "title": "GOAN CREEK RD, BALLIMORE",
     "category": "Not Applicable"
    },
@@ -761,7 +770,11 @@
     "category": "Not Applicable"
    },
    {
-    "title": "PACIFIC HWY, NABIAC",
+    "title": "PORT STEPHENS SES UNIT STATION",
+    "category": "Not Applicable"
+   },
+   {
+    "title": "ROBERT ST, MORPETH",
     "category": "Not Applicable"
    }
   ],
@@ -809,8 +822,8 @@
     "pubDate": "Tue, 29 Dec 2026 13:08:00 GMT"
    },
    {
-    "title": "Swathes of south Australia under 'catastrophic' bushfire warnings - RNZ",
-    "pubDate": "Mon, 28 Dec 2026 23:34:48 GMT"
+    "title": "Cyclone threat passes as heavy rain lashes far north Queensland - The Guardian",
+    "pubDate": "Mon, 28 Dec 2026 13:08:00 GMT"
    }
   ],
   "au_security_news": [
@@ -836,7 +849,7 @@
    },
    {
     "title": "Are cyber protection software and apps worth your money? - The Australian",
-    "pubDate": "Tue, 29 Dec 2026 18:37:51 GMT"
+    "pubDate": "Tue, 29 Dec 2026 18:07:53 GMT"
    },
    {
     "title": "\u2018This crisis is real\u2019: how a heartbreaking blow to beekeeping threatens Australia\u2019s food security - The Guardian",
@@ -881,7 +894,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-29T20:45:52+00:00",
+  "generated": "2026-12-29T21:45:49+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 14,
   "errors": 0,
@@ -896,7 +909,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 7:43 am EDT on Wednesday 30 December 2026 for the period until midnight EDT Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Strong Wind Warning for the following areas: Hunter Coast, Batemans Coast and Eden Coast Wind Warnings for Thursday 31 December St",
-    "fetched_at": "2026-12-29T20:45:44+00:00"
+    "fetched_at": "2026-12-29T21:45:41+00:00"
    },
    {
     "id": "IDN21033",
@@ -909,7 +922,7 @@
      "wind"
     ],
     "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS, LARGE HAILSTONES and HEAVY RAINFALL For people in parts of Mid North Coast, Hunter, North West Slopes and Plains and Northern Tablelands Forecast Districts. Issued at 7:13 am Wednesday, 30 December 2026. Severe Thunderstorms moving through the Hunter and Souther",
-    "fetched_at": "2026-12-29T20:45:45+00:00"
+    "fetched_at": "2026-12-29T21:45:42+00:00"
    },
    {
     "id": "IDN22001",
@@ -920,7 +933,7 @@
      "fire"
     ],
     "headline": "IDN22001 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Central Ranges fire weather district. Issued at 5:00 am EDT on Wednesday 30 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au and www.bom.gov.au. - Call 000 (",
-    "fetched_at": "2026-12-29T20:45:45+00:00"
+    "fetched_at": "2026-12-29T21:45:42+00:00"
    },
    {
     "id": "IDN29000",
@@ -929,7 +942,7 @@
     "severity": "medium",
     "ptype": [],
     "headline": "IDN29000 Australian Government Bureau of Meteorology New South Wales Warning to Sheep Graziers for the Snowy Mountains forecast district. Issued at 4:55 am EDT on Wednesday 30 December 2026. Sheep graziers are warned that cold temperatures, showers and southerly winds are expected during Thursday. Areas likely to be affected include parts of the Snowy Mountains forecast district. There is a risk o",
-    "fetched_at": "2026-12-29T20:45:46+00:00"
+    "fetched_at": "2026-12-29T21:45:43+00:00"
    },
    {
     "id": "IDQ20705",
@@ -940,7 +953,7 @@
      "flood"
     ],
     "headline": "IDQ20705 Australian Government Bureau of Meteorology Final Flood Warning for the Daintree and Mossman Rivers Issued at 8:11 am AEST on Tuesday 29 December 2026 Flood Warning Number: 3 FLOODING NO LONGER EXPECTED AT DAINTREE VILLAGE The risk of heavy rainfall has eased for the Daintree and Mossman River catchments as tropical low 04U has weakened very rapidly during Monday. Flooding is no loner exp",
-    "fetched_at": "2026-12-29T20:45:46+00:00"
+    "fetched_at": "2026-12-29T21:45:43+00:00"
    },
    {
     "id": "IDQ20900",
@@ -951,7 +964,7 @@
      "flood"
     ],
     "headline": "IDQ20900 Australian Government Bureau of Meteorology This Flood Watch provides early advice of possible flooding within the specified catchments Final Flood Watch for parts of the East and West Cape York Peninsula and parts of the North Tropical Coast Issued at 9:36 am AEST on Tuesday 29 December 2026 Flood Watch Number: 4 FLOODING NO LONGER EXPECTED ACROSS THE FLOOD WATCH AREA The risk of heavy r",
-    "fetched_at": "2026-12-29T20:45:47+00:00"
+    "fetched_at": "2026-12-29T21:45:44+00:00"
    },
    {
     "id": "IDS20201",
@@ -963,7 +976,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Updated Marine Wind Warning Summary for South Australia Issued at 3:40 am CDT on Wednesday 30 December 2026 for the period until midnight CDT Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Cancellation for the following area: Lower South East Coast Wind Warnings for Thursday 31 December Strong Wind Warning for",
-    "fetched_at": "2026-12-29T20:45:48+00:00"
+    "fetched_at": "2026-12-29T21:45:45+00:00"
    },
    {
     "id": "IDT20100",
@@ -975,7 +988,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:00 am EDT on Wednesday 30 December 2026 for the period until midnight EDT Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Gale Warning for the following areas: Central North Coast, Banks Strait and Franklin Sound, East of Flinders Island, South East Coast an",
-    "fetched_at": "2026-12-29T20:45:48+00:00"
+    "fetched_at": "2026-12-29T21:45:45+00:00"
    },
    {
     "id": "IDV20600",
@@ -987,7 +1000,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 4:10 am EDT on Wednesday 30 December 2026 for the period until midnight EDT Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Strong Wind Warning for the following areas: Western Port, West Coast, Central Coast, Central Gippsland Coast and East Gippsland Coast W",
-    "fetched_at": "2026-12-29T20:45:49+00:00"
+    "fetched_at": "2026-12-29T21:45:46+00:00"
    },
    {
     "id": "IDW20100",
@@ -999,7 +1012,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 1:01 am WST on Wednesday 30 December 2026 for the period until midnight WST Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Strong Wind Warning for the following areas: Gascoyne Coast, Geraldton Coast, Lancelin Coast, Perth Coast and Bunbury ",
-    "fetched_at": "2026-12-29T20:45:49+00:00"
+    "fetched_at": "2026-12-29T21:45:46+00:00"
    },
    {
     "id": "IDY21020",
@@ -1010,7 +1023,7 @@
      "marine"
     ],
     "headline": "IDY21020 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1748UTC 29 December 2026 STORM FORCE WARNING 3 FOR SOUTHEASTERN AND SOUTHERN AREAS SITUATION AT 291800UTC Vigorous flow associated with trough 43S147E to low 970hPa near 50S148E. Forecast 46S152E to low 966hPa near 55S152E at 300000UTC, 47S157E at 959",
-    "fetched_at": "2026-12-29T20:45:50+00:00"
+    "fetched_at": "2026-12-29T21:45:47+00:00"
    },
    {
     "id": "IDY21030",
@@ -1022,7 +1035,7 @@
      "marine"
     ],
     "headline": "IDY21030 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1748UTC 29 December 2026 GALE WARNING 4 FOR SOUTHERN AREA SITUATION AT 291800UTC Vigorous flow associated with trough 54S092E 62S092E. Forecast 56S096E 62S096E at 300000UTC, and 59S101E 63S101E at 300600UTC and weakening thereafter. AREA AFFECTED Boun",
-    "fetched_at": "2026-12-29T20:45:51+00:00"
+    "fetched_at": "2026-12-29T21:45:48+00:00"
    },
    {
     "id": "IDY21040",
@@ -1034,7 +1047,7 @@
      "marine"
     ],
     "headline": "IDY21040 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1748UTC 29 December 2026 GALE WARNING 5 FOR SOUTHERN AREA SITUATION AT 291800UTC Vigorous northwesterly flow developing. AREA AFFECTED Bounded by 54S091E 58S097E 60S082E 53S080E 54S091E. FORECAST Northwesterly quarter winds 30/40 knots developing thro",
-    "fetched_at": "2026-12-29T20:45:51+00:00"
+    "fetched_at": "2026-12-29T21:45:48+00:00"
    },
    {
     "id": "IDY28000",
@@ -1043,7 +1056,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1800UTC Chart Issued at 5:59 am EDT Wednesday on 30 December 2026 Tropical moisture is bringing isolated thunderstorms and patchy cloud to northern parts of the country. A continental trough stretches from northwestern Australia through central Australia into New South Wales. A cold front mov",
-    "fetched_at": "2026-12-29T20:45:52+00:00"
+    "fetched_at": "2026-12-29T21:45:49+00:00"
    }
   ]
  },

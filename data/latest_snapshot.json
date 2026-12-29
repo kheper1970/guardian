@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-29T11:45:01.989105+00:00",
+ "collected_utc": "2026-12-29T12:45:02.087864+00:00",
  "earthquakes": [
   {
    "mag": 4.6,
@@ -76,9 +76,9 @@
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2026-12-29T06:00:00",
-   "Kp": 4.0,
-   "a_running": 27,
+   "time_tag": "2026-12-29T09:00:00",
+   "Kp": 1.67,
+   "a_running": 6,
    "station_count": 8
   },
   "kp_max_24h": 4.0,
@@ -302,8 +302,48 @@
   "threatening": []
  },
  "volcano": {
-  "elevated": [],
-  "error": "HTTP Error 522: <none>"
+  "elevated": [
+   {
+    "volcano": "Great Sitkin",
+    "observatory": "avo",
+    "color": "ORANGE",
+    "alert": "WATCH",
+    "sent_utc": "2026-12-25 19:49:56",
+    "synopsis": "AVO Great Sitkin ORANGE/WATCH - Slow eruption of lava within the summit crater continues; very low-level seismicity persists.",
+    "url": "https://www.avo.alaska.edu/activity/GreatSitkin.php",
+    "region": "Aleutians",
+    "threat": "High Threat",
+    "lat": 52.0765,
+    "lng": -176.1109
+   },
+   {
+    "volcano": "Ahyi Seamount",
+    "observatory": "nmi",
+    "color": "YELLOW",
+    "alert": "ADVISORY",
+    "sent_utc": "2026-12-24 20:55:58",
+    "synopsis": "NMI Ahyi Seamount YELLOW/ADVISORY - No changes observed at Ahyi over the last week.",
+    "url": "https://www.usgs.gov/volcanoes/ahyi-seamount",
+    "region": "Northern Mariana Islands",
+    "threat": "Very Low Threat",
+    "lat": 20.437,
+    "lng": 145.03
+   },
+   {
+    "volcano": "Kilauea",
+    "observatory": "hvo",
+    "color": "YELLOW",
+    "alert": "ADVISORY",
+    "sent_utc": "2026-12-28 20:55:10",
+    "synopsis": "HVO Kilauea YELLOW/ADVISORY - Episode 59 of the ongoing summit eruption of K\u012blauea occurred this morning between 6:15 and 8:15 a.m. HST and is now paused. The onset of the next fountain episode is expected in the coming weeks, based on previous episodes.",
+    "url": "https://www.usgs.gov/volcanoes/kilauea",
+    "region": "Hawaii",
+    "threat": "Very High Threat",
+    "lat": 19.421,
+    "lng": -155.287
+   }
+  ],
+  "total_us_volcanoes": 161
  },
  "gvp_weekly": {
   "volcanoes": [
@@ -550,36 +590,36 @@
  },
  "nuclear_news": [
   {
-   "title": "IAEA Convenes National Nuclear Emergency Competent Authorities as Early Notification and Assistance Conventions Mark 40 Years - International Atomic Energy Agency",
-   "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT"
+   "title": "IAEA Nuclear and Radiological Safety Leadership School Held at Nuclear Plant in China - International Atomic Energy Agency",
+   "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "IAEA Response and Assistance Network (RANET) Capacity Building Centre\u2019s Workshop on Monitoring during a Nuclear or Radiological Emergency held in Fukushima - Ministry of Foreign Affairs of Japan",
    "pubDate": "Fri, 09 Oct 2026 07:00:00 GMT"
   },
   {
-   "title": "IAEA and OECD/NEA Release New Guide for Rating and Communicating Nuclear and Radiological Events - International Atomic Energy Agency",
-   "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT"
+   "title": "IAEA Reviews Bangladesh\u2019s Nuclear and Radiological Emergency Preparedness and Response - International Atomic Energy Agency",
+   "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "UN nuclear agency chief \u2018deeply concerned\u2019 by reports of latest attack on Iran power plant - UN News",
-   "pubDate": "Sat, 04 Apr 2026 07:00:00 GMT"
-  },
-  {
-   "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
-   "pubDate": "Fri, 10 Jul 2026 12:44:51 GMT"
+   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
+   "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "European nuclear regulators warn of escalating accident risks in Ukraine this winter - Bellona Foundation",
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "IAEA\u2019s Grossi Says Iran Nuclear Plant Strike Risks Crossing \u2018Reddest Line\u2019 - NucNet",
-   "pubDate": "Thu, 19 Mar 2026 07:00:00 GMT"
+   "title": "Nuclear accidents: list, INES scale and radiation risks - energynews.pro",
+   "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "IAEA Reviews Bangladesh\u2019s Nuclear and Radiological Emergency Preparedness and Response - International Atomic Energy Agency",
-   "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
+   "title": "IAEA Urges Kenya To Finalise Policies On Radioactive Waste Management - NucNet",
+   "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT"
+  },
+  {
+   "title": "IAEA and OECD/NEA Release New Guide for Rating and Communicating Nuclear and Radiological Events - International Atomic Energy Agency",
+   "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT"
   }
  ],
  "famine_news": [
@@ -721,6 +761,14 @@
     "category": "Not Applicable"
    },
    {
+    "title": "GRETA ST, GERRINGONG",
+    "category": "Not Applicable"
+   },
+   {
+    "title": "GUNDONG RD, TOMINGLEY",
+    "category": "Not Applicable"
+   },
+   {
     "title": "HIBERNAL ST, AUSTRAL",
     "category": "Not Applicable"
    },
@@ -730,14 +778,6 @@
    },
    {
     "title": "KAMMER PL, TAHMOOR",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "MIRROOL RD, MURRAMI",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "PORT STEPHENS SES UNIT STATION",
     "category": "Not Applicable"
    }
   ],
@@ -765,20 +805,20 @@
     "pubDate": "Tue, 29 Dec 2026 01:56:37 GMT"
    },
    {
+    "title": "Swathes of south Australia under 'catastrophic' bushfire warnings - RNZ",
+    "pubDate": "Mon, 28 Dec 2026 23:34:48 GMT"
+   },
+   {
+    "title": "What does 'too late to leave' mean in a Victorian bushfire warning? Shelter in a house, and here is how - Nacionale",
+    "pubDate": "Tue, 29 Dec 2026 06:31:42 GMT"
+   },
+   {
     "title": "\u2018Take shelter now\u2019: Bushfire rages near Murraylands town - Adelaide Now",
     "pubDate": "Tue, 29 Dec 2026 07:31:34 GMT"
    },
    {
-    "title": "Swathes of south Australia under \u2018catastrophic\u2019 bushfire warnings - The Straits Times",
-    "pubDate": "Mon, 28 Dec 2026 23:45:00 GMT"
-   },
-   {
     "title": "Australia Bushfires: What the Emergency Warnings Mean for Residents - Around Prague",
     "pubDate": "Tue, 29 Dec 2026 05:53:26 GMT"
-   },
-   {
-    "title": "Swan Reach fire: emergency warning downgraded after 1,100 hectares burn, no homes lost - Nacionale",
-    "pubDate": "Tue, 29 Dec 2026 11:13:41 GMT"
    },
    {
     "title": "EMERGENCY WARNING: Uncontrolled bushfire threatens Swan Reach - Glam Adelaide",
@@ -799,6 +839,10 @@
     "pubDate": "Tue, 29 Dec 2026 02:55:00 GMT"
    },
    {
+    "title": "Australia and the Colombo Security Conclave: Deepening Indian Ocean Engagement - orfonline.org",
+    "pubDate": "Tue, 29 Dec 2026 12:19:02 GMT"
+   },
+   {
     "title": "'Cuba si, Yankees no': protests erupt across Australia - The Canberra Times",
     "pubDate": "Tue, 29 Dec 2026 09:01:09 GMT"
    },
@@ -811,16 +855,12 @@
     "pubDate": "Tue, 29 Dec 2026 08:43:54 GMT"
    },
    {
+    "title": "Today's news - Michael West Media",
+    "pubDate": "Tue, 29 Dec 2026 10:38:17 GMT"
+   },
+   {
     "title": "Editors\u2019 picks for 2026: \u2018Send the data centres north\u2019 - The Strategist | ASPI's analysis and commentary site",
     "pubDate": "Tue, 29 Dec 2026 01:14:20 GMT"
-   },
-   {
-    "title": "'Slow genocide': Australian pro-Cuban activists in Havana during US strike vow to stay - SBS",
-    "pubDate": "Tue, 29 Dec 2026 06:14:50 GMT"
-   },
-   {
-    "title": "Australia Rejects Trump\u2019s Military Action Against Cuba, Calls For Diplomacy - Arise News",
-    "pubDate": "Tue, 29 Dec 2026 09:56:15 GMT"
    }
   ],
   "au_health_news": [
@@ -857,7 +897,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-29T11:46:27+00:00",
+  "generated": "2026-12-29T12:45:54+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 18,
   "errors": 0,
@@ -872,7 +912,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 10:00 pm EDT on Tuesday 29 December 2026 for the period until midnight EDT Wednesday 30 December 2026. Wind Warnings for Tuesday 29 December Strong Wind Warning for the following areas: Illawarra Coast, Batemans Coast and Eden Coast Wind Warnings for Wednesday 30 December ",
-    "fetched_at": "2026-12-29T11:46:16+00:00"
+    "fetched_at": "2026-12-29T12:45:44+00:00"
    },
    {
     "id": "IDN22000",
@@ -883,7 +923,7 @@
      "fire"
     ],
     "headline": "IDN22000 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Southern Riverina fire weather district. Issued at 4:53 am EDT on Tuesday 29 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au and www.bom.gov.au. - Call 000 ",
-    "fetched_at": "2026-12-29T11:46:17+00:00"
+    "fetched_at": "2026-12-29T12:45:44+00:00"
    },
    {
     "id": "IDN22001",
@@ -894,7 +934,7 @@
      "fire"
     ],
     "headline": "IDN22001 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Central Ranges fire weather district. Issued at 3:55 pm EDT on Tuesday 29 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au and www.bom.gov.au. - Call 000 (Tr",
-    "fetched_at": "2026-12-29T11:46:17+00:00"
+    "fetched_at": "2026-12-29T12:45:45+00:00"
    },
    {
     "id": "IDQ20705",
@@ -905,7 +945,7 @@
      "flood"
     ],
     "headline": "IDQ20705 Australian Government Bureau of Meteorology Final Flood Warning for the Daintree and Mossman Rivers Issued at 8:11 am AEST on Tuesday 29 December 2026 Flood Warning Number: 3 FLOODING NO LONGER EXPECTED AT DAINTREE VILLAGE The risk of heavy rainfall has eased for the Daintree and Mossman River catchments as tropical low 04U has weakened very rapidly during Monday. Flooding is no loner exp",
-    "fetched_at": "2026-12-29T11:46:18+00:00"
+    "fetched_at": "2026-12-29T12:45:46+00:00"
    },
    {
     "id": "IDQ20900",
@@ -916,7 +956,7 @@
      "flood"
     ],
     "headline": "IDQ20900 Australian Government Bureau of Meteorology This Flood Watch provides early advice of possible flooding within the specified catchments Final Flood Watch for parts of the East and West Cape York Peninsula and parts of the North Tropical Coast Issued at 9:36 am AEST on Tuesday 29 December 2026 Flood Watch Number: 4 FLOODING NO LONGER EXPECTED ACROSS THE FLOOD WATCH AREA The risk of heavy r",
-    "fetched_at": "2026-12-29T11:46:18+00:00"
+    "fetched_at": "2026-12-29T12:45:46+00:00"
    },
    {
     "id": "IDS20201",
@@ -928,7 +968,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Updated Marine Wind Warning Summary for South Australia Issued at 9:30 pm CDT on Tuesday 29 December 2026 for the period until midnight CDT Wednesday 30 December 2026. Wind Warnings for Tuesday 29 December Strong Wind Warning for the following areas: South Central Coast, Spencer Gulf, Upper South East Coast and Lower South East C",
-    "fetched_at": "2026-12-29T11:46:19+00:00"
+    "fetched_at": "2026-12-29T12:45:47+00:00"
    },
    {
     "id": "IDS20290",
@@ -941,7 +981,7 @@
      "fire"
     ],
     "headline": "IDS20290 Australian Government Bureau of Meteorology South Australia Fire Weather Warning for the North East Pastoral, Flinders, Mid North, Mount Lofty Ranges, Riverland, Murraylands, Upper South East and Lower South East fire weather districts. Issued at 6:10 am CDT on Tuesday 29 December 2026. The Country Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire a",
-    "fetched_at": "2026-12-29T11:46:20+00:00"
+    "fetched_at": "2026-12-29T12:45:47+00:00"
    },
    {
     "id": "IDS21038",
@@ -954,7 +994,7 @@
      "wind"
     ],
     "headline": "IDS21038 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Weather Warning For people in Mount Lofty Ranges, Mid North, Riverland, Murraylands, Upper South East and Lower South East districts. Issued at 3:29 pm Tuesday, 29 December 2026. Damaging wind gusts are easing across South Australia this afternoon. Weather Situation: A cool change broug",
-    "fetched_at": "2026-12-29T11:46:20+00:00"
+    "fetched_at": "2026-12-29T12:45:48+00:00"
    },
    {
     "id": "IDT20100",
@@ -966,7 +1006,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Tuesday 29 December 2026 for the period until midnight EDT Wednesday 30 December 2026. Wind Warnings for Tuesday 29 December Gale Warning for the following areas: Derwent Estuary, Frederick Henry Bay and Norfolk Bay, Storm Bay, Channel, South West Lakes, Far Nort",
-    "fetched_at": "2026-12-29T11:46:21+00:00"
+    "fetched_at": "2026-12-29T12:45:49+00:00"
    },
    {
     "id": "IDT21033",
@@ -978,7 +1018,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDT21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Western, Upper Derwent Valley and South East Forecast Districts. Issued at 9:00 pm Tuesday, 29 December 2026. Severe thunderstorms have eased. This warning is now cancelled. 143 KM/H WIND GUST WAS RECORDED AT SCOTTS PEAK DAM AT 07:13 PM. The State Emer",
-    "fetched_at": "2026-12-29T11:46:21+00:00"
+    "fetched_at": "2026-12-29T12:45:49+00:00"
    },
    {
     "id": "IDV20600",
@@ -990,7 +1030,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 10:00 pm EDT on Tuesday 29 December 2026 for the period until midnight EDT Wednesday 30 December 2026. Wind Warnings for Tuesday 29 December Gale Warning for the following areas: West Coast, Central Coast, Central Gippsland Coast and East Gippsland Coast Strong Wind Warning for ",
-    "fetched_at": "2026-12-29T11:46:22+00:00"
+    "fetched_at": "2026-12-29T12:45:50+00:00"
    },
    {
     "id": "IDV21037",
@@ -1003,7 +1043,7 @@
      "wind"
     ],
     "headline": "IDV21037 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Weather Warning For people in Central, East Gippsland, South West, West and South Gippsland and Wimmera Forecast Districts. Issued at 10:01 pm Tuesday, 29 December 2026. Damaging winds have now eased as the cool change progresses to eastern parts of the state. Weather Situation: The coo",
-    "fetched_at": "2026-12-29T11:46:23+00:00"
+    "fetched_at": "2026-12-29T12:45:50+00:00"
    },
    {
     "id": "IDV22000",
@@ -1016,7 +1056,7 @@
      "fire"
     ],
     "headline": "IDV22000 Australian Government Bureau of Meteorology Victoria Fire Weather Warning for the Central, Mallee, North Central, Northern Country, South West and Wimmera fire weather districts. Issued at 5:10 am EDT on Tuesday 29 December 2026. The CFA advises that you: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through ABC Local Radio, commercial and designated c",
-    "fetched_at": "2026-12-29T11:46:23+00:00"
+    "fetched_at": "2026-12-29T12:45:51+00:00"
    },
    {
     "id": "IDW20100",
@@ -1028,7 +1068,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:21 pm WST on Tuesday 29 December 2026 for the period until midnight WST Wednesday 30 December 2026. Wind Warnings for Tuesday 29 December Strong Wind Warning for the following areas: Perth Local Waters, Ningaloo Coast, Gascoyne Coast, Geraldton Coast, Lancelin Coast,",
-    "fetched_at": "2026-12-29T11:46:24+00:00"
+    "fetched_at": "2026-12-29T12:45:51+00:00"
    },
    {
     "id": "IDY21020",
@@ -1039,7 +1079,7 @@
      "marine"
     ],
     "headline": "IDY21020 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1145UTC 29 December 2026 STORM FORCE WARNING 3 FOR SOUTHEASTERN AND SOUTHERN AREAS SITUATION AT 291200UTC Vigorous flow associated with trough 39S142E to low 977hPa near 46S144E. Forecast 43S147E to low 970hPa near 50S148E at 291800UTC, 46S152E to low",
-    "fetched_at": "2026-12-29T11:46:24+00:00"
+    "fetched_at": "2026-12-29T12:45:52+00:00"
    },
    {
     "id": "IDY21030",
@@ -1051,7 +1091,7 @@
      "marine"
     ],
     "headline": "IDY21030 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1145UTC 29 December 2026 GALE WARNING 4 FOR SOUTHERN AREA SITUATION AT 291200UTC Vigorous flow associated with trough 54S089E 62S089E. Forecast 54S092E 62S092E at 291800UTC, 56S096E 62S096E at 300000UTC, and 59S101E 63S101E at 300600UTC and weakening ",
-    "fetched_at": "2026-12-29T11:46:25+00:00"
+    "fetched_at": "2026-12-29T12:45:53+00:00"
    },
    {
     "id": "IDY21040",
@@ -1063,7 +1103,7 @@
      "marine"
     ],
     "headline": "IDY21040 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1145UTC 29 December 2026 GALE WARNING 5 FOR SOUTHERN AREA SITUATION AT 291200UTC Vigorous northwesterly flow developing. AREA AFFECTED Bounded by 54S091E 58S097E 60S082E 53S080E 54S091E. FORECAST Northwesterly quarter winds 30/40 knots developing thro",
-    "fetched_at": "2026-12-29T11:46:26+00:00"
+    "fetched_at": "2026-12-29T12:45:53+00:00"
    },
    {
     "id": "IDY28000",
@@ -1072,11 +1112,16 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:18 pm EDT Tuesday on 29 December 2026 Tropical moisture combining with onshore flow across tropical Queensland is producing cloud along the northern coast and Cape York with isolated thunderstorms. Patches of mid level cloud remain along a dryline through central and",
-    "fetched_at": "2026-12-29T11:46:26+00:00"
+    "fetched_at": "2026-12-29T12:45:54+00:00"
    }
   ]
  },
  "iaea": [
+  {
+   "title": "New IAEA Project Seeks to Transform Plastic Waste into Useful Materials and Fuels",
+   "link": "http://www.iaea.org/newscenter/news/new-iaea-project-seeks-to-transform-plastic-waste-into-useful-materials-and-fuels",
+   "pubDate": "Tue, 29 Dec 2026 11:00:08 +0100"
+  },
   {
    "title": "Update 381 \u2013 IAEA Director General Statement on Situation in Ukraine",
    "link": "http://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine",
@@ -1131,19 +1176,14 @@
    "title": "IAEA Supports Introduction of Improved Wheat Varieties in Egypt",
    "link": "http://www.iaea.org/newscenter/news/iaea-supports-introduction-of-improved-wheat-varieties-in-egypt",
    "pubDate": "Thu, 17 Dec 2026 13:52:22 +0100"
-  },
-  {
-   "title": "Lithuania Explores Small Modular Reactor Options with IAEA Support",
-   "link": "http://www.iaea.org/newscenter/news/lithuania-explores-small-modular-reactor-options-with-iaea-support",
-   "pubDate": "Thu, 17 Dec 2026 13:14:32 +0100"
   }
  ],
  "humanitarian_watch": {
   "famine": [
    {
-    "title": "\u2018My baby cries day and night\u2019: Mothers go hungry as famine threatens South Sudan",
-    "pubDate": "Sun, 27 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
+    "title": "GIEWS Country Brief: Cabo Verde 29 - December - 2026",
+    "pubDate": "Tue, 29 Dec 2026 11:21:29 +0000",
+    "source": "ReliefWeb"
    },
    {
     "title": "WFP Mali Country Brief December 2026",
@@ -1159,50 +1199,9 @@
     "title": "UNICEF Viet Nam El Ni\u00f1o Early Warning Situation Report No. 3 (13 October to 28 December 2026)",
     "pubDate": "Tue, 29 Dec 2026 09:17:52 +0000",
     "source": "ReliefWeb"
-   },
-   {
-    "title": "WFP Sudan Country Brief - December 2026",
-    "pubDate": "Tue, 29 Dec 2026 08:19:20 +0000",
-    "source": "ReliefWeb"
-   },
-   {
-    "title": "Kenya: Joint Weekly Moyale Emergency Response Update #10, 19\u201326 December 2026",
-    "pubDate": "Tue, 29 Dec 2026 06:03:09 +0000",
-    "source": "ReliefWeb"
-   },
-   {
-    "title": "\u2018My baby cries day and night\u2019: Mothers go hungry as famine threatens South Sudan",
-    "pubDate": "Tue, 29 Dec 2026 05:49:44 +0000",
-    "source": "ReliefWeb"
-   },
-   {
-    "title": "Haiti: Ha\u00efti - Secteur S\u00e9curit\u00e9 Alimentaire : Bulletin trimestriel 3 | juillet - septembre 2026",
-    "pubDate": "Tue, 29 Dec 2026 02:24:19 +0000",
-    "source": "ReliefWeb"
    }
   ],
-  "conflict": [
-   {
-    "title": "UN envoy urges stronger protection for children caught in armed conflict",
-    "pubDate": "Mon, 28 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-    "pubDate": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "Sudan: 380,000 people now displaced by the escalation amid \u2018colossal\u2019 needs",
-    "pubDate": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "\u2018My baby cries day and night\u2019: Mothers go hungry as famine threatens South Sudan",
-    "pubDate": "Tue, 29 Dec 2026 05:49:44 +0000",
-    "source": "ReliefWeb"
-   }
-  ],
+  "conflict": [],
   "errors": []
  },
  "doomsday_clock": {

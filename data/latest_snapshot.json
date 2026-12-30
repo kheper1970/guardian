@@ -1,6 +1,22 @@
 {
- "collected_utc": "2026-12-30T03:45:01.878314+00:00",
+ "collected_utc": "2026-12-30T04:45:01.749868+00:00",
  "earthquakes": [
+  {
+   "mag": 5.1,
+   "place": "88 km S of Lata, Solomon Islands",
+   "time": 1798604567732,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ay",
+   "type": "earthquake"
+  },
+  {
+   "mag": 5,
+   "place": "West Chile Rise",
+   "time": 1798602490847,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9an",
+   "type": "earthquake"
+  },
   {
    "mag": 5.1,
    "place": "13 km SSE of Aomori, Japan",
@@ -403,83 +419,8 @@
   "new_activity_count": 0
  },
  "reliefweb": {
-  "disasters": [
-   {
-    "title": "Iraq: Flash Floods - Nov 2026",
-    "pubDate": "Sat, 07 Nov 2026 00:00:00 +0000",
-    "link": "https://reliefweb.int/disaster/ff-2026-000206-irq"
-   },
-   {
-    "title": "occupied Palestinian territory: Floods - Nov 2026",
-    "pubDate": "Fri, 06 Nov 2026 00:00:00 +0000",
-    "link": "https://reliefweb.int/disaster/fl-2026-000220-pse"
-   },
-   {
-    "title": "Argentina: Floods - Nov 2026",
-    "pubDate": "Tue, 03 Nov 2026 00:00:00 +0000",
-    "link": "https://reliefweb.int/disaster/fl-2026-000212-arg"
-   },
-   {
-    "title": "Tanzania: Floods - Nov 2026",
-    "pubDate": "Tue, 03 Nov 2026 00:00:00 +0000",
-    "link": "https://reliefweb.int/disaster/fl-2026-000227-tza"
-   },
-   {
-    "title": "Bolivia: Drought - Oct 2026",
-    "pubDate": "Sat, 31 Oct 2026 00:00:00 +0000",
-    "link": "https://reliefweb.int/disaster/dr-2026-000209-bol"
-   },
-   {
-    "title": "Haiti: Floods - Oct 2026",
-    "pubDate": "Sat, 24 Oct 2026 00:00:00 +0000",
-    "link": "https://reliefweb.int/disaster/fl-2026-000201-hti"
-   },
-   {
-    "title": "Paraguay: Floods - Oct 2026",
-    "pubDate": "Mon, 12 Oct 2026 00:00:00 +0000",
-    "link": "https://reliefweb.int/disaster/fl-2026-000229-pry"
-   },
-   {
-    "title": "Congo: Floods - Oct 2026",
-    "pubDate": "Fri, 09 Oct 2026 00:00:00 +0000",
-    "link": "https://reliefweb.int/disaster/fl-2026-000196-cog"
-   },
-   {
-    "title": "Panama: Earthquake - Oct 2026",
-    "pubDate": "Fri, 09 Oct 2026 00:00:00 +0000",
-    "link": "https://reliefweb.int/disaster/eq-2026-000188-pan"
-   },
-   {
-    "title": "Pacific: Drought - Sep 2026",
-    "pubDate": "Mon, 14 Sep 2026 00:00:00 +0000",
-    "link": "https://reliefweb.int/disaster/dr-2026-000211-fji"
-   },
-   {
-    "title": "Indonesia: Drought - Sep 2026",
-    "pubDate": "Tue, 08 Sep 2026 00:00:00 +0000",
-    "link": "https://reliefweb.int/disaster/dr-2026-000178-idn"
-   },
-   {
-    "title": "Bangladesh: Dengue Outbreak - Sep 2026",
-    "pubDate": "Tue, 01 Sep 2026 00:00:00 +0000",
-    "link": "https://reliefweb.int/disaster/ep-2026-000174-bgd"
-   },
-   {
-    "title": "Niger: Floods - Sep 2026",
-    "pubDate": "Tue, 01 Sep 2026 00:00:00 +0000",
-    "link": "https://reliefweb.int/disaster/fl-2026-000181-ner"
-   },
-   {
-    "title": "Ecuador: Floods - Aug 2026",
-    "pubDate": "Sat, 29 Aug 2026 00:00:00 +0000",
-    "link": "https://reliefweb.int/disaster/fl-2026-000193-ecu"
-   },
-   {
-    "title": "Philippines: Floods - Aug 2026",
-    "pubDate": "Sat, 29 Aug 2026 00:00:00 +0000",
-    "link": "https://reliefweb.int/disaster/fl-2026-000169-phl"
-   }
-  ]
+  "error": "TimeoutError: The read operation timed out",
+  "trace": "1\")\n               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/socket.py\", line 725, in readinto\n    return self._sock.recv_into(b)\n           ~~~~~~~~~~~~~~~~~~~~^^^\n  File \"/usr/lib/python3.14/ssl.py\", line 1304, in recv_into\n    return self.read(nbytes, buffer)\n           ~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/ssl.py\", line 1138, in read\n    return self._sslobj.read(len, buffer)\n           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTimeoutError: The read operation timed out\n"
  },
  "nhc_storms": [],
  "eonet": {
@@ -569,36 +510,36 @@
  },
  "nuclear_news": [
   {
-   "title": "IAEA Convenes National Nuclear Emergency Competent Authorities as Early Notification and Assistance Conventions Mark 40 Years - International Atomic Energy Agency",
-   "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT"
+   "title": "IAEA Nuclear and Radiological Safety Leadership School Held at Nuclear Plant in China - International Atomic Energy Agency",
+   "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "IAEA Response and Assistance Network (RANET) Capacity Building Centre\u2019s Workshop on Monitoring during a Nuclear or Radiological Emergency held in Fukushima - Ministry of Foreign Affairs of Japan",
    "pubDate": "Fri, 09 Oct 2026 07:00:00 GMT"
   },
   {
-   "title": "IAEA and OECD/NEA Release New Guide for Rating and Communicating Nuclear and Radiological Events - International Atomic Energy Agency",
-   "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT"
+   "title": "IAEA Reviews Bangladesh\u2019s Nuclear and Radiological Emergency Preparedness and Response - International Atomic Energy Agency",
+   "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "UN nuclear agency chief \u2018deeply concerned\u2019 by reports of latest attack on Iran power plant - UN News",
-   "pubDate": "Sat, 04 Apr 2026 07:00:00 GMT"
-  },
-  {
-   "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
-   "pubDate": "Fri, 10 Jul 2026 12:44:51 GMT"
+   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
+   "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "European nuclear regulators warn of escalating accident risks in Ukraine this winter - Bellona Foundation",
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "IAEA\u2019s Grossi Says Iran Nuclear Plant Strike Risks Crossing \u2018Reddest Line\u2019 - NucNet",
-   "pubDate": "Thu, 19 Mar 2026 07:00:00 GMT"
+   "title": "IAEA Urges Kenya To Finalise Policies On Radioactive Waste Management - NucNet",
+   "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT"
   },
   {
-   "title": "IAEA Reviews Bangladesh\u2019s Nuclear and Radiological Emergency Preparedness and Response - International Atomic Energy Agency",
+   "title": "Nuclear accidents: list, INES scale and radiation risks - energynews.pro",
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
+  },
+  {
+   "title": "IAEA and OECD/NEA Release New Guide for Rating and Communicating Nuclear and Radiological Events - International Atomic Energy Agency",
+   "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT"
   }
  ],
  "famine_news": [
@@ -638,6 +579,18 @@
  "australia": {
   "abc_news": [
    {
+    "title": "The honey biscuit's journey from medieval Europe to modern South Australia",
+    "pubDate": "Wed, 30 Dec 2026 04:40:33 +0000"
+   },
+   {
+    "title": "Steve Smith says he is unsure whether this is his last MCG Test",
+    "pubDate": "Wed, 30 Dec 2026 04:27:13 +0000"
+   },
+   {
+    "title": "Police condemn antisemitic graffiti sprayed in Newcastle's CBD",
+    "pubDate": "Wed, 30 Dec 2026 03:53:50 +0000"
+   },
+   {
     "title": "Where to catch the fireworks in your city this New Year's Eve",
     "pubDate": "Wed, 30 Dec 2026 03:02:07 +0000"
    },
@@ -664,23 +617,15 @@
    {
     "title": "Hawks players gather at club HQ following death of Jarman Impey",
     "pubDate": "Tue, 29 Dec 2026 23:47:16 +0000"
-   },
-   {
-    "title": "Ancient rock art rediscovered with help of AI-equipped drones",
-    "pubDate": "Tue, 29 Dec 2026 23:35:46 +0000"
-   },
-   {
-    "title": "Sophisticated hacking tool found on Grazia website",
-    "pubDate": "Tue, 29 Dec 2026 22:33:11 +0000"
-   },
-   {
-    "title": "Live: Black Caps get vital breakthrough after rain delay in bid for historic win",
-    "pubDate": "Tue, 29 Dec 2026 22:31:36 +0000"
    }
   ],
   "nsw_rfs_incidents": [
    {
     "title": "Broad Arm",
+    "category": "Advice"
+   },
+   {
+    "title": "BROKEN BACK FIRE",
     "category": "Advice"
    },
    {
@@ -704,15 +649,23 @@
     "category": "Advice"
    },
    {
+    "title": "Hopping Harrys Hollow",
+    "category": "Advice"
+   },
+   {
     "title": "IRONBARK RIDGE",
     "category": "Advice"
    },
    {
-    "title": "LILAVALE TRK, PUTTY",
+    "title": "Lilavale",
     "category": "Advice"
    },
    {
-    "title": "LITTLE RIVER RD, LITTLE RIVER",
+    "title": "Mcelhone St, Moree",
+    "category": "Advice"
+   },
+   {
+    "title": "OWENSDALE WICKETTY WEE RD, GARLAND VALLEY",
     "category": "Advice"
    },
    {
@@ -746,18 +699,6 @@
    {
     "title": "Whatleys Creek",
     "category": "Advice"
-   },
-   {
-    "title": "WILPINJONG RD, WILPINJONG",
-    "category": "Advice"
-   },
-   {
-    "title": "BIMBI-QUANDIALLA RD, QUANDIALLA",
-    "category": "Not Applicable"
-   },
-   {
-    "title": "BROKEN BACK TRL, CEDAR CREEK",
-    "category": "Not Applicable"
    }
   ],
   "au_quakes": [
@@ -804,8 +745,8 @@
     "pubDate": "Mon, 28 Dec 2026 10:57:01 GMT"
    },
    {
-    "title": "Swan Reach fire burns 1,000ha as parts of south Australia hit 46.5 deg C - The Star",
-    "pubDate": "Tue, 29 Dec 2026 13:08:00 GMT"
+    "title": "EMERGENCY WARNING: Uncontrolled bushfire threatens Swan Reach - Glam Adelaide",
+    "pubDate": "Tue, 29 Dec 2026 06:32:05 GMT"
    }
   ],
   "au_security_news": [
@@ -830,16 +771,16 @@
     "pubDate": "Tue, 29 Dec 2026 11:38:45 GMT"
    },
    {
-    "title": "Sophisticated hacking tool found on Grazia website - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Wed, 30 Dec 2026 02:18:50 GMT"
+    "title": "Steve Smith\u2019s eyebrow-raising response to speculation over his Test future - The Age",
+    "pubDate": "Wed, 30 Dec 2026 04:12:15 GMT"
    },
    {
-    "title": "Kongsberg wins new naval strike missile order as Australian factory nears completion - PS News",
-    "pubDate": "Tue, 29 Dec 2026 20:14:04 GMT"
+    "title": "\u2018This crisis is real\u2019: a heartbreaking blow to beekeeping threatens Australia\u2019s food security - The Guardian",
+    "pubDate": "Tue, 29 Dec 2026 20:57:00 GMT"
    },
    {
-    "title": "Are cyber protection software and apps worth your money? - The Australian",
-    "pubDate": "Tue, 29 Dec 2026 19:08:01 GMT"
+    "title": "Cuba is a reminder Australia can\u2019t rely on America forever - AFR",
+    "pubDate": "Tue, 29 Dec 2026 02:55:00 GMT"
    }
   ],
   "au_health_news": [
@@ -876,9 +817,9 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-30T03:45:49+00:00",
+  "generated": "2026-12-30T04:46:09+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 11,
+  "count": 12,
   "errors": 0,
   "warnings": [
    {
@@ -890,8 +831,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 2:42 pm EDT on Wednesday 30 December 2026 for the period until midnight EDT Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Strong Wind Warning for the following areas: Sydney Enclosed Waters, Hunter Coast, Sydney Coast, Batemans Coast and Eden C",
-    "fetched_at": "2026-12-30T03:45:42+00:00"
+    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 3:14 pm EDT on Wednesday 30 December 2026 for the period until midnight EDT Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Strong Wind Warning for the following areas: Sydney Enclosed Waters, Macquarie Coast, Hunter Coast, Sydney Coast, Batemans",
+    "fetched_at": "2026-12-30T04:46:02+00:00"
    },
    {
     "id": "IDN22001",
@@ -902,7 +843,7 @@
      "fire"
     ],
     "headline": "IDN22001 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Central Ranges fire weather district. Issued at 5:00 am EDT on Wednesday 30 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au and www.bom.gov.au. - Call 000 (",
-    "fetched_at": "2026-12-30T03:45:43+00:00"
+    "fetched_at": "2026-12-30T04:46:03+00:00"
    },
    {
     "id": "IDN29000",
@@ -911,7 +852,20 @@
     "severity": "medium",
     "ptype": [],
     "headline": "IDN29000 Australian Government Bureau of Meteorology New South Wales Warning to Sheep Graziers for the Snowy Mountains forecast district. Issued at 10:51 am EDT on Wednesday 30 December 2026. Sheep graziers are warned that cold temperatures, showers and southerly winds are expected during Thursday. Areas likely to be affected include parts of the Snowy Mountains forecast district. There is a risk ",
-    "fetched_at": "2026-12-30T03:45:44+00:00"
+    "fetched_at": "2026-12-30T04:46:03+00:00"
+   },
+   {
+    "id": "IDQ21033",
+    "title": "Severe Thunderstorm Warning",
+    "issued": "",
+    "severity": "high",
+    "ptype": [
+     "flood",
+     "severe_thunderstorm",
+     "wind"
+    ],
+    "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY RAINFALL For people in parts of Northern Goldfields and Upper Flinders, Central Highlands and Coalfields and Central West Forecast Districts. Issued at 1:59 pm Wednesday, 30 December 2026. Heavy rainfall developing over the central and northern interior this afternoon. We",
+    "fetched_at": "2026-12-30T04:46:04+00:00"
    },
    {
     "id": "IDS20201",
@@ -923,7 +877,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 9:30 am CDT on Wednesday 30 December 2026 for the period until midnight CDT Thursday 31 December 2026. Wind Warnings for Thursday 31 December Strong Wind Warning for the following area: Spencer Gulf The next marine wind warning summary will be issued by 3:30 pm CDT Wednesd",
-    "fetched_at": "2026-12-30T03:45:44+00:00"
+    "fetched_at": "2026-12-30T04:46:05+00:00"
    },
    {
     "id": "IDT20100",
@@ -935,7 +889,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:02 am EDT on Wednesday 30 December 2026 for the period until midnight EDT Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Strong Wind Warning for the following areas: Derwent Estuary, Frederick Henry Bay and Norfolk Bay, Storm Bay, Channel, Far North West C",
-    "fetched_at": "2026-12-30T03:45:45+00:00"
+    "fetched_at": "2026-12-30T04:46:05+00:00"
    },
    {
     "id": "IDV20600",
@@ -947,7 +901,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 10:00 am EDT on Wednesday 30 December 2026 for the period until midnight EDT Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Strong Wind Warning for the following areas: Central Coast, Central Gippsland Coast and East Gippsland Coast Cancellation for the follo",
-    "fetched_at": "2026-12-30T03:45:45+00:00"
+    "fetched_at": "2026-12-30T04:46:06+00:00"
    },
    {
     "id": "IDW20100",
@@ -959,7 +913,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 8:30 am WST on Wednesday 30 December 2026 for the period until midnight WST Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Strong Wind Warning for the following areas: Gascoyne Coast, Geraldton Coast, Lancelin Coast, Perth Coast and Bunbury Geograph",
-    "fetched_at": "2026-12-30T03:45:46+00:00"
+    "fetched_at": "2026-12-30T04:46:07+00:00"
    },
    {
     "id": "IDY21020",
@@ -970,7 +924,7 @@
      "marine"
     ],
     "headline": "IDY21020 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2351UTC 29 December 2026 STORM FORCE WARNING 3 FOR SOUTHEASTERN AND SOUTHERN AREAS SITUATION AT 300000UTC Vigorous flow associated with cold front 46S153E to low 996hPa near 55S153E. Forecast 50S158E 53S158E to low 958hPa near 57S155E at 300600UTC, 50",
-    "fetched_at": "2026-12-30T03:45:47+00:00"
+    "fetched_at": "2026-12-30T04:46:07+00:00"
    },
    {
     "id": "IDY21030",
@@ -982,7 +936,7 @@
      "marine"
     ],
     "headline": "IDY21030 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2346UTC 29 December 2026 GALE WARNING 4 FOR SOUTHERN AREA SITUATION AT 300000UTC Vigorous flow associated with low 967hPa near 64S095E. Forecast low 970hPa near 64S096E at 300600UTC then weakening thereafter. AREA AFFECTED Bounded by 58S087E 57S109E 6",
-    "fetched_at": "2026-12-30T03:45:47+00:00"
+    "fetched_at": "2026-12-30T04:46:08+00:00"
    },
    {
     "id": "IDY21040",
@@ -994,7 +948,7 @@
      "marine"
     ],
     "headline": "IDY21040 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2342UTC 29 December 2026 GALE WARNING 5 FOR SOUTHERN AREA SITUATION AT 300000UTC Vigorous northwesterly flow associated with trough 54S077E 59S085E. Forecast 54S082E 59S090E at 300600UTC, 54S090E 59S096E at 301200UTC, and easing thereafter. AREA AFFEC",
-    "fetched_at": "2026-12-30T03:45:48+00:00"
+    "fetched_at": "2026-12-30T04:46:08+00:00"
    },
    {
     "id": "IDY28000",
@@ -1003,7 +957,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0000UTC Chart Issued at 12:49 pm EDT Wednesday on 30 December 2026 Tropical moisture is bringing isolated thunderstorms and patchy cloud to northern parts of the country. A continental trough stretches from northwestern Australia through central Australia into New South Wales. A cold front mo",
-    "fetched_at": "2026-12-30T03:45:48+00:00"
+    "fetched_at": "2026-12-30T04:46:09+00:00"
    }
   ]
  },

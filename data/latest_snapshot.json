@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-29T23:45:01.190955+00:00",
+ "collected_utc": "2026-12-30T00:45:01.791010+00:00",
  "earthquakes": [
   {
    "mag": 4.9,
@@ -68,9 +68,9 @@
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2026-12-29T18:00:00",
-   "Kp": 3.0,
-   "a_running": 15,
+   "time_tag": "2026-12-29T21:00:00",
+   "Kp": 4.0,
+   "a_running": 27,
    "station_count": 8
   },
   "kp_max_24h": 4.0,
@@ -105,48 +105,6 @@
  "neo": {
   "count": 3,
   "events": [
-   {
-    "name": "(2026 YP2)",
-    "designation": "2026 YP2",
-    "approach_utc": "2026-Dec-29 12:24",
-    "diameter_min_m": 9,
-    "diameter_max_m": 20,
-    "hazardous": false,
-    "miss_km": 414745,
-    "miss_au": 0.00277239651617941,
-    "velocity_kph": 52689,
-    "h": 27.354,
-    "time_uncertainty": "< 00:01"
-   },
-   {
-    "name": "(2026 YW2)",
-    "designation": "2026 YW2",
-    "approach_utc": "2026-Dec-29 06:31",
-    "diameter_min_m": 20,
-    "diameter_max_m": 44,
-    "hazardous": false,
-    "miss_km": 6660906,
-    "miss_au": 0.0445254049248422,
-    "velocity_kph": 50680,
-    "h": 25.638,
-    "time_uncertainty": "00:44"
-   },
-   {
-    "name": "(2026 YS1)",
-    "designation": "2026 YS1",
-    "approach_utc": "2026-Dec-29 08:36",
-    "diameter_min_m": 23,
-    "diameter_max_m": 50,
-    "hazardous": false,
-    "miss_km": 7352990,
-    "miss_au": 0.049151699268413,
-    "velocity_kph": 42856,
-    "h": 25.358,
-    "time_uncertainty": "00:08"
-   }
-  ],
-  "upcoming_count": 8,
-  "upcoming": [
    {
     "name": "(2026 YA3)",
     "designation": "2026 YA3",
@@ -185,7 +143,10 @@
     "velocity_kph": 37634,
     "h": 24.667,
     "time_uncertainty": "< 00:01"
-   },
+   }
+  ],
+  "upcoming_count": 5,
+  "upcoming": [
    {
     "name": "(2026 XM6)",
     "designation": "2026 XM6",
@@ -254,8 +215,8 @@
   ],
   "source": "JPL CAD",
   "window_utc": [
-   "2026-12-29",
-   "2027-01-06"
+   "2026-12-30",
+   "2027-01-07"
   ]
  },
  "who_news": [
@@ -608,6 +569,10 @@
  },
  "nuclear_news": [
   {
+   "title": "Ukraine: Current status of nuclear power installations - Nuclear Energy Agency (NEA)",
+   "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT"
+  },
+  {
    "title": "IAEA Nuclear and Radiological Safety Leadership School Held at Nuclear Plant in China - International Atomic Energy Agency",
    "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT"
   },
@@ -634,10 +599,6 @@
   {
    "title": "IAEA Urges Kenya To Finalise Policies On Radioactive Waste Management - NucNet",
    "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT"
-  },
-  {
-   "title": "IAEA and OECD/NEA Release New Guide for Rating and Communicating Nuclear and Radiological Events - International Atomic Energy Agency",
-   "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT"
   }
  ],
  "famine_news": [
@@ -677,6 +638,10 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Impey remembered as 'true leader and one-of-a-kind person'",
+    "pubDate": "Tue, 29 Dec 2026 23:47:16 +0000"
+   },
+   {
     "title": "Ancient rock art rediscovered with help of AI-equipped drones",
     "pubDate": "Tue, 29 Dec 2026 23:35:46 +0000"
    },
@@ -685,7 +650,7 @@
     "pubDate": "Tue, 29 Dec 2026 22:33:11 +0000"
    },
    {
-    "title": "Live: Australia counterattacking after NZ claims crucial early scalp",
+    "title": "Live: Smith departs as enormous wicket puts NZ closer to series win",
     "pubDate": "Tue, 29 Dec 2026 22:31:36 +0000"
    },
    {
@@ -711,13 +676,13 @@
    {
     "title": "Two major SA fires and a dozen small outbreaks contained by CFS crews",
     "pubDate": "Tue, 29 Dec 2026 20:52:03 +0000"
-   },
-   {
-    "title": "Google says Gemini AI code stolen by hackers in potential world first",
-    "pubDate": "Tue, 29 Dec 2026 20:47:01 +0000"
    }
   ],
   "nsw_rfs_incidents": [
+   {
+    "title": "BURGESS RD FIRE",
+    "category": "Advice"
+   },
    {
     "title": "DOLOMITE RD, DUNGEREE",
     "category": "Advice"
@@ -732,10 +697,6 @@
    },
    {
     "title": "LITTLE RIVER RD, LITTLE RIVER",
-    "category": "Advice"
-   },
-   {
-    "title": "NEW ENGLAND HWY",
     "category": "Advice"
    },
    {
@@ -759,10 +720,6 @@
     "category": "Advice"
    },
    {
-    "title": "THE WELCOME RD, TICHBORNE",
-    "category": "Advice"
-   },
-   {
     "title": "WILPINJONG RD, WILPINJONG",
     "category": "Advice"
    },
@@ -775,7 +732,7 @@
     "category": "Not Applicable"
    },
    {
-    "title": "BURGESS RD FIRE",
+    "title": "BOORALIE RD, DUFFYS FOREST",
     "category": "Not Applicable"
    },
    {
@@ -796,6 +753,10 @@
    },
    {
     "title": "GRAHAM RD, COLEAMBALLY",
+    "category": "Not Applicable"
+   },
+   {
+    "title": "IVANHOE RD, BALRANALD",
     "category": "Not Applicable"
    }
   ],
@@ -873,12 +834,12 @@
     "pubDate": "Tue, 29 Dec 2026 11:32:39 GMT"
    },
    {
-    "title": "Are cyber protection software and apps worth your money? - The Australian",
-    "pubDate": "Tue, 29 Dec 2026 18:37:55 GMT"
+    "title": "\u2018This crisis is real\u2019: a heartbreaking blow to beekeeping threatens Australia\u2019s food security - The Guardian",
+    "pubDate": "Tue, 29 Dec 2026 20:57:00 GMT"
    },
    {
     "title": "Today's news - Michael West Media",
-    "pubDate": "Tue, 29 Dec 2026 22:16:34 GMT"
+    "pubDate": "Tue, 29 Dec 2026 21:18:27 GMT"
    }
   ],
   "au_health_news": [
@@ -915,7 +876,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-29T23:45:52+00:00",
+  "generated": "2026-12-30T00:45:49+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 14,
   "errors": 0,
@@ -929,8 +890,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 10:02 am EDT on Wednesday 30 December 2026 for the period until midnight EDT Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Strong Wind Warning for the following areas: Hunter Coast, Sydney Coast, Batemans Coast and Eden Coast Wind Warnings for ",
-    "fetched_at": "2026-12-29T23:45:44+00:00"
+    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 11:28 am EDT on Wednesday 30 December 2026 for the period until midnight EDT Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Strong Wind Warning for the following areas: Hunter Coast, Sydney Coast, Batemans Coast and Eden Coast Wind Warnings for Thursday",
+    "fetched_at": "2026-12-30T00:45:41+00:00"
    },
    {
     "id": "IDN21033",
@@ -942,7 +903,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Mid North Coast, Hunter, North West Slopes and Plains and Northern Tablelands Forecast Districts. Issued at 8:47 am Wednesday, 30 December 2026. Storms easing over the Hunter and Southern Mid North Coast this morning. Thunderstorms have temporarily eas",
-    "fetched_at": "2026-12-29T23:45:45+00:00"
+    "fetched_at": "2026-12-30T00:45:41+00:00"
    },
    {
     "id": "IDN22001",
@@ -953,7 +914,7 @@
      "fire"
     ],
     "headline": "IDN22001 Australian Government Bureau of Meteorology New South Wales Fire Weather Warning for the Central Ranges fire weather district. Issued at 5:00 am EDT on Wednesday 30 December 2026. The NSW Rural Fire Service advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.rfs.nsw.gov.au and www.bom.gov.au. - Call 000 (",
-    "fetched_at": "2026-12-29T23:45:45+00:00"
+    "fetched_at": "2026-12-30T00:45:42+00:00"
    },
    {
     "id": "IDN29000",
@@ -961,8 +922,8 @@
     "issued": "",
     "severity": "medium",
     "ptype": [],
-    "headline": "IDN29000 Australian Government Bureau of Meteorology New South Wales Warning to Sheep Graziers for the Snowy Mountains forecast district. Issued at 4:55 am EDT on Wednesday 30 December 2026. Sheep graziers are warned that cold temperatures, showers and southerly winds are expected during Thursday. Areas likely to be affected include parts of the Snowy Mountains forecast district. There is a risk o",
-    "fetched_at": "2026-12-29T23:45:46+00:00"
+    "headline": "IDN29000 Australian Government Bureau of Meteorology New South Wales Warning to Sheep Graziers for the Snowy Mountains forecast district. Issued at 10:51 am EDT on Wednesday 30 December 2026. Sheep graziers are warned that cold temperatures, showers and southerly winds are expected during Thursday. Areas likely to be affected include parts of the Snowy Mountains forecast district. There is a risk ",
+    "fetched_at": "2026-12-30T00:45:42+00:00"
    },
    {
     "id": "IDQ20705",
@@ -973,7 +934,7 @@
      "flood"
     ],
     "headline": "IDQ20705 Australian Government Bureau of Meteorology Final Flood Warning for the Daintree and Mossman Rivers Issued at 8:11 am AEST on Tuesday 29 December 2026 Flood Warning Number: 3 FLOODING NO LONGER EXPECTED AT DAINTREE VILLAGE The risk of heavy rainfall has eased for the Daintree and Mossman River catchments as tropical low 04U has weakened very rapidly during Monday. Flooding is no loner exp",
-    "fetched_at": "2026-12-29T23:45:47+00:00"
+    "fetched_at": "2026-12-30T00:45:43+00:00"
    },
    {
     "id": "IDQ20900",
@@ -984,7 +945,7 @@
      "flood"
     ],
     "headline": "IDQ20900 Australian Government Bureau of Meteorology This Flood Watch provides early advice of possible flooding within the specified catchments Final Flood Watch for parts of the East and West Cape York Peninsula and parts of the North Tropical Coast Issued at 9:36 am AEST on Tuesday 29 December 2026 Flood Watch Number: 4 FLOODING NO LONGER EXPECTED ACROSS THE FLOOD WATCH AREA The risk of heavy r",
-    "fetched_at": "2026-12-29T23:45:47+00:00"
+    "fetched_at": "2026-12-30T00:45:44+00:00"
    },
    {
     "id": "IDS20201",
@@ -996,7 +957,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 9:30 am CDT on Wednesday 30 December 2026 for the period until midnight CDT Thursday 31 December 2026. Wind Warnings for Thursday 31 December Strong Wind Warning for the following area: Spencer Gulf The next marine wind warning summary will be issued by 3:30 pm CDT Wednesd",
-    "fetched_at": "2026-12-29T23:45:48+00:00"
+    "fetched_at": "2026-12-30T00:45:44+00:00"
    },
    {
     "id": "IDT20100",
@@ -1008,7 +969,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:02 am EDT on Wednesday 30 December 2026 for the period until midnight EDT Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Strong Wind Warning for the following areas: Derwent Estuary, Frederick Henry Bay and Norfolk Bay, Storm Bay, Channel, Far North West C",
-    "fetched_at": "2026-12-29T23:45:48+00:00"
+    "fetched_at": "2026-12-30T00:45:45+00:00"
    },
    {
     "id": "IDV20600",
@@ -1020,7 +981,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 10:00 am EDT on Wednesday 30 December 2026 for the period until midnight EDT Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Strong Wind Warning for the following areas: Central Coast, Central Gippsland Coast and East Gippsland Coast Cancellation for the follo",
-    "fetched_at": "2026-12-29T23:45:49+00:00"
+    "fetched_at": "2026-12-30T00:45:45+00:00"
    },
    {
     "id": "IDW20100",
@@ -1031,8 +992,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:01 am WST on Wednesday 30 December 2026 for the period until midnight WST Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Strong Wind Warning for the following areas: Gascoyne Coast, Geraldton Coast, Lancelin Coast, Perth Coast and Bunbury Geograph",
-    "fetched_at": "2026-12-29T23:45:50+00:00"
+    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 8:30 am WST on Wednesday 30 December 2026 for the period until midnight WST Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Strong Wind Warning for the following areas: Gascoyne Coast, Geraldton Coast, Lancelin Coast, Perth Coast and Bunbury Geograph",
+    "fetched_at": "2026-12-30T00:45:46+00:00"
    },
    {
     "id": "IDY21020",
@@ -1042,8 +1003,8 @@
     "ptype": [
      "marine"
     ],
-    "headline": "IDY21020 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2342UTC 29 December 2026 STORM FORCE WARNING 3 FOR SOUTHEASTERN AND SOUTHERN AREAS SITUATION AT 300000UTC Vigorous flow associated with cold front 46S153E to low 996hPa near 55S153E. Forecast 50S158E 53S158E to low 958hPa near 57S155E at 300600UTC, 50",
-    "fetched_at": "2026-12-29T23:45:50+00:00"
+    "headline": "IDY21020 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2351UTC 29 December 2026 STORM FORCE WARNING 3 FOR SOUTHEASTERN AND SOUTHERN AREAS SITUATION AT 300000UTC Vigorous flow associated with cold front 46S153E to low 996hPa near 55S153E. Forecast 50S158E 53S158E to low 958hPa near 57S155E at 300600UTC, 50",
+    "fetched_at": "2026-12-30T00:45:46+00:00"
    },
    {
     "id": "IDY21030",
@@ -1054,8 +1015,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21030 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2341UTC 29 December 2026 GALE WARNING 4 FOR SOUTHERN AREA SITUATION AT 3000000UTC Vigorous flow associated with low 967hPa near 64S095E. Forecast low 970hPa near 64S096E at 3006UTC then weakening thereafter. AREA AFFECTED Bounded by 58S087E 57S109E 62",
-    "fetched_at": "2026-12-29T23:45:51+00:00"
+    "headline": "IDY21030 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2346UTC 29 December 2026 GALE WARNING 4 FOR SOUTHERN AREA SITUATION AT 300000UTC Vigorous flow associated with low 967hPa near 64S095E. Forecast low 970hPa near 64S096E at 300600UTC then weakening thereafter. AREA AFFECTED Bounded by 58S087E 57S109E 6",
+    "fetched_at": "2026-12-30T00:45:47+00:00"
    },
    {
     "id": "IDY21040",
@@ -1067,7 +1028,7 @@
      "marine"
     ],
     "headline": "IDY21040 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2342UTC 29 December 2026 GALE WARNING 5 FOR SOUTHERN AREA SITUATION AT 300000UTC Vigorous northwesterly flow associated with trough 54S077E 59S085E. Forecast 54S082E 59S090E at 300600UTC, 54S090E 59S096E at 301200UTC, and easing thereafter. AREA AFFEC",
-    "fetched_at": "2026-12-29T23:45:51+00:00"
+    "fetched_at": "2026-12-30T00:45:48+00:00"
    },
    {
     "id": "IDY28000",
@@ -1076,7 +1037,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1800UTC Chart Issued at 5:59 am EDT Wednesday on 30 December 2026 Tropical moisture is bringing isolated thunderstorms and patchy cloud to northern parts of the country. A continental trough stretches from northwestern Australia through central Australia into New South Wales. A cold front mov",
-    "fetched_at": "2026-12-29T23:45:52+00:00"
+    "fetched_at": "2026-12-30T00:45:48+00:00"
    }
   ]
  },
@@ -1175,11 +1136,6 @@
     "title": "Sudan: 380,000 people now displaced by the escalation amid \u2018colossal\u2019 needs",
     "pubDate": "Wed, 23 Dec 2026 12:00:00 +0000",
     "source": "UN News"
-   },
-   {
-    "title": "Democratic Republic of the Congo: Comprehensive Food Security, Nutrition and Vulnerability Analysis (CFSVA) December 2026",
-    "pubDate": "Tue, 29 Dec 2026 13:42:46 +0000",
-    "source": "ReliefWeb"
    }
   ],
   "errors": []

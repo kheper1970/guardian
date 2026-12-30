@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-30T16:45:52+00:00",
+ "generated": "2026-12-30T17:45:50+00:00",
  "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
- "count": 14,
+ "count": 15,
  "errors": 0,
  "warnings": [
   {
@@ -13,8 +13,8 @@
     "wind",
     "marine"
    ],
-   "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 10:00 pm EDT on Wednesday 30 December 2026 for the period until midnight EDT Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Strong Wind Warning for the following areas: Macquarie Coast and Hunter Coast Cancellation for the following areas: Sydne",
-   "fetched_at": "2026-12-30T16:45:44+00:00"
+   "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 4:00 am EDT on Thursday 31 December 2026 for the period until midnight EDT Friday 1 January 2027. Wind Warnings for Thursday 31 December Strong Wind Warning for the following areas: Byron Coast, Illawarra Coast, Batemans Coast and Eden Coast Wind Warnings for Frida",
+   "fetched_at": "2026-12-30T17:45:42+00:00"
   },
   {
    "id": "IDN21033",
@@ -26,7 +26,7 @@
     "severe_thunderstorm"
    ],
    "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Northern Rivers and Northern Tablelands Forecast Districts. Issued at 1:39 am Thursday, 31 December 2026. Severe thunderstorms in the northeast have eased. Weather Situation: A southerly change moving up the coast and an inland trough will produce thun",
-   "fetched_at": "2026-12-30T16:45:45+00:00"
+   "fetched_at": "2026-12-30T17:45:42+00:00"
   },
   {
    "id": "IDN29000",
@@ -35,7 +35,19 @@
    "severity": "medium",
    "ptype": [],
    "headline": "IDN29000 Australian Government Bureau of Meteorology New South Wales Warning to Sheep Graziers for the Snowy Mountains forecast district. Issued at 10:47 pm EDT on Wednesday 30 December 2026. Sheep graziers are warned that cold temperatures, showers and southerly winds are expected during Thursday. Areas likely to be affected include parts of the Snowy Mountains forecast district. There is a risk ",
-   "fetched_at": "2026-12-30T16:45:45+00:00"
+   "fetched_at": "2026-12-30T17:45:43+00:00"
+  },
+  {
+   "id": "IDQ20085",
+   "title": "Queensland",
+   "issued": "",
+   "severity": "low",
+   "ptype": [
+    "wind",
+    "marine"
+   ],
+   "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 3:00 am EST on Thursday 31 December 2026 for the period until midnight EST Friday 1 January 2027. Wind Warnings for Friday 1 January Strong Wind Warning for the following areas: Sunshine Coast Waters, Moreton Bay and Gold Coast Waters The next marine wind warning summary will be iss",
+   "fetched_at": "2026-12-30T17:45:43+00:00"
   },
   {
    "id": "IDQ21033",
@@ -47,7 +59,7 @@
     "severe_thunderstorm"
    ],
    "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Wide Bay and Burnett and Southeast Coast Forecast Districts. Issued at 2:29 am Thursday, 31 December 2026. Severe thunderstorms have eased. Weather Situation: Thunderstorms continue but have eased below warning threshold. This warning is now cancelled.",
-   "fetched_at": "2026-12-30T16:45:46+00:00"
+   "fetched_at": "2026-12-30T17:45:44+00:00"
   },
   {
    "id": "IDQ21035",
@@ -59,7 +71,7 @@
     "severe_thunderstorm"
    ],
    "headline": "IDQ21035 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning - Southeast Queensland For people in Cherbourg, Ipswich, Gympie, Logan, Somerset, Scenic Rim, Southern Downs, Western Downs, South Burnett, Toowoomba, Lockyer Valley, Gold Coast, Redland City, Sunshine Coast, Noosa, Brisbane City and Moreton Bay Council Areas. Issue",
-   "fetched_at": "2026-12-30T16:45:47+00:00"
+   "fetched_at": "2026-12-30T17:45:45+00:00"
   },
   {
    "id": "IDS20201",
@@ -70,32 +82,32 @@
     "wind",
     "marine"
    ],
-   "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 9:30 pm CDT on Wednesday 30 December 2026 for the period until midnight CDT Thursday 31 December 2026. Wind Warnings for Thursday 31 December Strong Wind Warning for the following area: Spencer Gulf The next marine wind warning summary will be issued by 3:40 am CDT Thursda",
-   "fetched_at": "2026-12-30T16:45:47+00:00"
+   "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 3:40 am CDT on Thursday 31 December 2026 for the period until midnight CDT Thursday 31 December 2026. Wind Warnings for Thursday 31 December Strong Wind Warning for the following area: Spencer Gulf The next marine wind warning summary will be issued by 9:30 am CDT Thursday",
+   "fetched_at": "2026-12-30T17:45:45+00:00"
   },
   {
    "id": "IDT20100",
    "title": "Updated Marine Wind Warning Summary for Tasmania",
    "issued": "",
-   "severity": "info",
+   "severity": "low",
    "ptype": [
     "wind",
     "marine"
    ],
-   "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Wednesday 30 December 2026 for the period until midnight EDT Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Cancellation for the following areas: Derwent Estuary, Frederick Henry Bay and Norfolk Bay, Storm Bay, Channel, Far North West Coast, C",
-   "fetched_at": "2026-12-30T16:45:48+00:00"
+   "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:00 am EDT on Thursday 31 December 2026 for the period until midnight EDT Friday 1 January 2027. Wind Warnings for Thursday 31 December Strong Wind Warning for the following areas: Central North Coast, South East Coast and South West Coast Wind Warnings for Friday 1 January Str",
+   "fetched_at": "2026-12-30T17:45:46+00:00"
   },
   {
    "id": "IDV20600",
-   "title": "Updated Marine Wind Warning Summary for Victoria",
+   "title": "for the period until midnight EDT Friday 1 January 2027.",
    "issued": "",
-   "severity": "info",
+   "severity": "low",
    "ptype": [
     "wind",
     "marine"
    ],
-   "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Updated Marine Wind Warning Summary for Victoria Issued at 10:00 pm EDT on Wednesday 30 December 2026 for the period until midnight EDT Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Cancellation for the following areas: Central Coast, Central Gippsland Coast and East Gippsland Coast Wind Warnings for Thursday 31 Dec",
-   "fetched_at": "2026-12-30T16:45:48+00:00"
+   "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Marine Wind Warning Summary for Victoria Issued at 4:10 am EDT on Thursday 31 December 2026 for the period until midnight EDT Friday 1 January 2027. Wind Warnings for Thursday 31 December Strong Wind Warning for the following areas: Central Coast, Central Gippsland Coast and East Gippsland Coast Wind Warnings for Friday 1 January Strong",
+   "fetched_at": "2026-12-30T17:45:46+00:00"
   },
   {
    "id": "IDW20100",
@@ -106,19 +118,20 @@
     "wind",
     "marine"
    ],
-   "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Wednesday 30 December 2026 for the period until midnight WST Thursday 31 December 2026. Wind Warnings for Wednesday 30 December Strong Wind Warning for the following areas: Gascoyne Coast, Geraldton Coast, Lancelin Coast, Perth Coast and Bunbury Geograph",
-   "fetched_at": "2026-12-30T16:45:49+00:00"
+   "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 1:01 am WST on Thursday 31 December 2026 for the period until midnight WST Friday 1 January 2027. Wind Warnings for Thursday 31 December Strong Wind Warning for the following areas: Geraldton Coast, Perth Coast and Bunbury Geographe Coast Cancellation for the f",
+   "fetched_at": "2026-12-30T17:45:47+00:00"
   },
   {
    "id": "IDY21020",
    "title": "High Seas Weather Warning for METAREA 10",
    "issued": "",
-   "severity": "low",
+   "severity": "medium",
    "ptype": [
+    "wind",
     "marine"
    ],
-   "headline": "IDY21020 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1144UTC 30 December 2026 STORM FORCE WARNING 3 FOR SOUTHERN AREA SITUATION AT 301200UTC Vigorous flow associated with cold front 50S165E 56S164E to low 953hPa near 58S158E. Forecast 51S171E 56S172E 60S167E to low 946hPa near 59S161E at 301800UTC, 52S1",
-   "fetched_at": "2026-12-30T16:45:50+00:00"
+   "headline": "IDY21020 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1741UTC 30 December 2026 GALE WARNING 3 FOR SOUTHERN AREA SITUATION AT 301800UTC Vigorous flow associated with cold front 51S171E 56S172E 60S167E to low 946hPa near 59S161E. Forecast 52S176E 59S178E 63S172E to low 944hPa near 61S163E at 310000UTC, and",
+   "fetched_at": "2026-12-30T17:45:48+00:00"
   },
   {
    "id": "IDY21030",
@@ -130,7 +143,7 @@
     "marine"
    ],
    "headline": "IDY21030 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0608UTC 30 December 2026 FINAL GALE WARNING 4 FOR SOUTHERN AREA SITUATION AT 300600UTC Vigorous flow associated with low 970hPa near 64S096E, then weakening thereafter. AREA AFFECTED Bounded by 58S104E 57S109E 62S104E 62S097E 58S104E. FORECAST Westerl",
-   "fetched_at": "2026-12-30T16:45:50+00:00"
+   "fetched_at": "2026-12-30T17:45:48+00:00"
   },
   {
    "id": "IDY21040",
@@ -142,7 +155,7 @@
     "marine"
    ],
    "headline": "IDY21040 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1144UTC 30 December 2026 FINAL GALE WARNING 5 FOR SOUTHERN AREA SITUATION AT 301200UTC Vigorous northwesterly flow easing. AREA AFFECTED Bounded by 56S100E 58S099E 55S090E 54S090E 56S100E. FORECAST Northwesterly quarter winds 30/40 knots throughout ar",
-   "fetched_at": "2026-12-30T16:45:51+00:00"
+   "fetched_at": "2026-12-30T17:45:49+00:00"
   },
   {
    "id": "IDY21050",
@@ -153,8 +166,8 @@
     "wind",
     "marine"
    ],
-   "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1144UTC 30 December 2026 GALE WARNING 6 FOR SOUTHERN AREA SITUATION AT 301200UTC Vigorous southwesterly flow developing associated with low 972hPa near 58S145E at 310600UTC and low 971hPa near 58S148E at 311200UTC. AREA AFFECTED Bounded by 56S140E 53S",
-   "fetched_at": "2026-12-30T16:45:51+00:00"
+   "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1742UTC 30 December 2026 GALE WARNING 6 FOR SOUTHERN AREA SITUATION AT 301800UTC Vigorous southwesterly flow developing associated with low 972hPa near 58S145E at 310600UTC, low 971hPa near 58S148E at 311200UTC and low 970hPa near 58S152E at 311800UTC",
+   "fetched_at": "2026-12-30T17:45:49+00:00"
   },
   {
    "id": "IDY28000",
@@ -163,7 +176,7 @@
    "severity": "low",
    "ptype": [],
    "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 11:40 pm EDT Wednesday on 30 December 2026 Tropical moisture is bringing isolated thunderstorms and patchy cloud to northern parts of the country. A continental trough stretches from northern Western Australia into New South Wales with extensive convective cloud and th",
-   "fetched_at": "2026-12-30T16:45:52+00:00"
+   "fetched_at": "2026-12-30T17:45:50+00:00"
   }
  ]
 }

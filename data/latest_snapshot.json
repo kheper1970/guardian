@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-30T17:45:01.780893+00:00",
+ "collected_utc": "2026-12-30T18:45:01.263224+00:00",
  "earthquakes": [
   {
    "mag": 4.6,
@@ -60,9 +60,9 @@
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2026-12-30T12:00:00",
-   "Kp": 3.0,
-   "a_running": 15,
+   "time_tag": "2026-12-30T15:00:00",
+   "Kp": 3.67,
+   "a_running": 22,
    "station_count": 8
   },
   "kp_max_24h": 4.33,
@@ -305,8 +305,8 @@
     "observatory": "hvo",
     "color": "YELLOW",
     "alert": "ADVISORY",
-    "sent_utc": "2026-12-29 19:05:52",
-    "synopsis": "HVO Kilauea YELLOW/ADVISORY - The summit eruption of K\u012blauea is paused after the end of episode 59 fountaining on December 28. The onset of the next fountain episode is expected in the coming weeks, based on previous episodes.",
+    "sent_utc": "2026-12-30 18:25:05",
+    "synopsis": "HVO Kilauea YELLOW/ADVISORY - The summit eruption of K\u012blauea is paused following episode 59 fountaining on December 28. Based on previous episodes and the current rate of inflation, the next fountain episode is expected to occur in the coming weeks.",
     "url": "https://www.usgs.gov/volcanoes/kilauea",
     "region": "Hawaii",
     "threat": "Very High Threat",
@@ -317,82 +317,9 @@
   "total_us_volcanoes": 161
  },
  "gvp_weekly": {
-  "volcanoes": [
-   {
-    "volcano": "Ahyi (United States)",
-    "week": "17 December-23 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Aira (Japan)",
-    "week": "17 December-23 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Great Sitkin (United States)",
-    "week": "17 December-23 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Ibu (Indonesia)",
-    "week": "17 December-23 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Ioto (Japan)",
-    "week": "17 December-23 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Karangetang (Indonesia)",
-    "week": "17 December-23 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "K\u012blauea (United States)",
-    "week": "17 December-23 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Lewotolok (Indonesia)",
-    "week": "17 December-23 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Marapi (Indonesia)",
-    "week": "17 December-23 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Merapi (Indonesia)",
-    "week": "17 December-23 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Sabancaya (Peru)",
-    "week": "17 December-23 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Semeru (Indonesia)",
-    "week": "17 December-23 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Sheveluch (Russia)",
-    "week": "17 December-23 December 2026",
-    "status": "Continuing Eruptive Activity"
-   },
-   {
-    "volcano": "Suwanosejima (Japan)",
-    "week": "17 December-23 December 2026",
-    "status": "Continuing Eruptive Activity"
-   }
-  ],
-  "report_week": "17 December-23 December 2026",
-  "snapshot_utc": "2026-12-23T12:25:20+00:00",
-  "count": 14,
-  "new_activity_count": 0
+  "volcanoes": [],
+  "report_week": null,
+  "error": "no wayback snapshot available"
  },
  "reliefweb": {
   "disasters": [
@@ -607,7 +534,7 @@
    "pubDate": "Wed, 16 Dec 2026 03:48:13 GMT"
   },
   {
-   "title": "A record 8.7 million people in South Sudan face severe food insecurity as hunger and child malnutrition are set to worsen in 2027 unless urgent action is taken - Unicef",
+   "title": "A record 8.7 million people in South Sudan face severe food insecurity as hunger and child malnutrition are set to worsen in 2027 unless urgent action is taken - UNICEF",
    "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT"
   },
   {
@@ -622,44 +549,44 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Is property investing dead? Your 2027 investing questions answered",
+    "pubDate": "Wed, 30 Dec 2026 18:30:00 +0000"
+   },
+   {
+    "title": "Cuba vows not to 'kneel' before US as Trump touts 'good talks'",
+    "pubDate": "Wed, 30 Dec 2026 18:27:28 +0000"
+   },
+   {
+    "title": "Jarman Impey lived life in the fast lane but always behaved, friend says",
+    "pubDate": "Wed, 30 Dec 2026 18:16:23 +0000"
+   },
+   {
+    "title": "2026 was the year we realised how fragile the economy is",
+    "pubDate": "Wed, 30 Dec 2026 18:00:00 +0000"
+   },
+   {
+    "title": "Older people sharper than their parents with 'ageing postponed by a decade'",
+    "pubDate": "Wed, 30 Dec 2026 18:00:00 +0000"
+   },
+   {
+    "title": "What will the weather be like on New Year's Eve in your capital city?",
+    "pubDate": "Wed, 30 Dec 2026 18:00:00 +0000"
+   },
+   {
+    "title": "Mint's profit from coin making rebounds as demand for coinage spikes",
+    "pubDate": "Wed, 30 Dec 2026 18:00:00 +0000"
+   },
+   {
+    "title": "Child abuse victim-survivors 'appalled' after religious group granted $6m",
+    "pubDate": "Wed, 30 Dec 2026 18:00:00 +0000"
+   },
+   {
+    "title": "Flydubai co-pilot to stand trial over alleged plot to attack Israel",
+    "pubDate": "Wed, 30 Dec 2026 17:46:29 +0000"
+   },
+   {
     "title": "Snapchat reaches $541m settlement over teen addiction claims",
     "pubDate": "Wed, 30 Dec 2026 16:18:48 +0000"
-   },
-   {
-    "title": "Meta AI chief apologises for calling humans 'stupid' and using ableist slur",
-    "pubDate": "Wed, 30 Dec 2026 14:27:46 +0000"
-   },
-   {
-    "title": "Gucci bosses face backlash after leaked comments about 'milking' customers",
-    "pubDate": "Wed, 30 Dec 2026 14:26:09 +0000"
-   },
-   {
-    "title": "Russia pummels Ukraine ahead of New Year truce as prisoner swap held",
-    "pubDate": "Wed, 30 Dec 2026 12:46:29 +0000"
-   },
-   {
-    "title": "Adoption rights campaigner portrayed by Judi Dench Philomena Lee dies",
-    "pubDate": "Wed, 30 Dec 2026 09:48:28 +0000"
-   },
-   {
-    "title": "US says it grounded flight of holidaying Iranian soldiers in Thailand",
-    "pubDate": "Wed, 30 Dec 2026 08:50:33 +0000"
-   },
-   {
-    "title": "Dramatic rescue after near-drowning at Esperance's 'most dangerous beach'",
-    "pubDate": "Wed, 30 Dec 2026 08:33:37 +0000"
-   },
-   {
-    "title": "Mazzy Star founding member Suki Ewers dies aged 66",
-    "pubDate": "Wed, 30 Dec 2026 08:10:18 +0000"
-   },
-   {
-    "title": "Quick hits: Inglis inspiration, a Smudge ovation and too much precipitation",
-    "pubDate": "Wed, 30 Dec 2026 07:57:22 +0000"
-   },
-   {
-    "title": "Premier Jess Wilson wants to crack down on jet skis. But what are the rules?",
-    "pubDate": "Wed, 30 Dec 2026 07:39:04 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -814,12 +741,12 @@
     "pubDate": "Wed, 30 Dec 2026 12:24:02 GMT"
    },
    {
-    "title": "Australia distances itself from US military action in Cuba as Prime Minister Albanese calls for diplomacy - The Australia Today",
-    "pubDate": "Wed, 30 Dec 2026 01:07:31 GMT"
-   },
-   {
     "title": "More Bushmasters for Army - Australian Defence Magazine",
     "pubDate": "Tue, 29 Dec 2026 16:38:17 GMT"
+   },
+   {
+    "title": "Australia distances itself from US military action in Cuba as Prime Minister Albanese calls for diplomacy - The Australia Today",
+    "pubDate": "Wed, 30 Dec 2026 01:07:31 GMT"
    },
    {
     "title": "Top 5 of 2026: Defence Connect\u2019s best scoops and exclusives - www.defenceconnect.com.au",
@@ -860,9 +787,9 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-30T17:45:50+00:00",
+  "generated": "2026-12-30T18:45:56+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 15,
+  "count": 14,
   "errors": 0,
   "warnings": [
    {
@@ -875,7 +802,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 4:00 am EDT on Thursday 31 December 2026 for the period until midnight EDT Friday 1 January 2027. Wind Warnings for Thursday 31 December Strong Wind Warning for the following areas: Byron Coast, Illawarra Coast, Batemans Coast and Eden Coast Wind Warnings for Frida",
-    "fetched_at": "2026-12-30T17:45:42+00:00"
+    "fetched_at": "2026-12-30T18:45:48+00:00"
    },
    {
     "id": "IDN21033",
@@ -887,7 +814,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Northern Rivers and Northern Tablelands Forecast Districts. Issued at 1:39 am Thursday, 31 December 2026. Severe thunderstorms in the northeast have eased. Weather Situation: A southerly change moving up the coast and an inland trough will produce thun",
-    "fetched_at": "2026-12-30T17:45:42+00:00"
+    "fetched_at": "2026-12-30T18:45:48+00:00"
    },
    {
     "id": "IDN29000",
@@ -895,8 +822,8 @@
     "issued": "",
     "severity": "medium",
     "ptype": [],
-    "headline": "IDN29000 Australian Government Bureau of Meteorology New South Wales Warning to Sheep Graziers for the Snowy Mountains forecast district. Issued at 10:47 pm EDT on Wednesday 30 December 2026. Sheep graziers are warned that cold temperatures, showers and southerly winds are expected during Thursday. Areas likely to be affected include parts of the Snowy Mountains forecast district. There is a risk ",
-    "fetched_at": "2026-12-30T17:45:43+00:00"
+    "headline": "IDN29000 Australian Government Bureau of Meteorology New South Wales Warning to Sheep Graziers for the Snowy Mountains forecast district. Issued at 5:15 am EDT on Thursday 31 December 2026. Sheep graziers are warned that cold temperatures, showers and southwesterly winds are expected during Thursday and early Friday. Areas likely to be affected include parts of the Snowy Mountains forecast distric",
+    "fetched_at": "2026-12-30T18:45:49+00:00"
    },
    {
     "id": "IDQ20085",
@@ -908,7 +835,7 @@
      "marine"
     ],
     "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 3:00 am EST on Thursday 31 December 2026 for the period until midnight EST Friday 1 January 2027. Wind Warnings for Friday 1 January Strong Wind Warning for the following areas: Sunshine Coast Waters, Moreton Bay and Gold Coast Waters The next marine wind warning summary will be iss",
-    "fetched_at": "2026-12-30T17:45:43+00:00"
+    "fetched_at": "2026-12-30T18:45:50+00:00"
    },
    {
     "id": "IDQ21033",
@@ -920,7 +847,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Wide Bay and Burnett and Southeast Coast Forecast Districts. Issued at 2:29 am Thursday, 31 December 2026. Severe thunderstorms have eased. Weather Situation: Thunderstorms continue but have eased below warning threshold. This warning is now cancelled.",
-    "fetched_at": "2026-12-30T17:45:44+00:00"
+    "fetched_at": "2026-12-30T18:45:50+00:00"
    },
    {
     "id": "IDQ21035",
@@ -932,7 +859,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDQ21035 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning - Southeast Queensland For people in Cherbourg, Ipswich, Gympie, Logan, Somerset, Scenic Rim, Southern Downs, Western Downs, South Burnett, Toowoomba, Lockyer Valley, Gold Coast, Redland City, Sunshine Coast, Noosa, Brisbane City and Moreton Bay Council Areas. Issue",
-    "fetched_at": "2026-12-30T17:45:45+00:00"
+    "fetched_at": "2026-12-30T18:45:51+00:00"
    },
    {
     "id": "IDS20201",
@@ -944,7 +871,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 3:40 am CDT on Thursday 31 December 2026 for the period until midnight CDT Thursday 31 December 2026. Wind Warnings for Thursday 31 December Strong Wind Warning for the following area: Spencer Gulf The next marine wind warning summary will be issued by 9:30 am CDT Thursday",
-    "fetched_at": "2026-12-30T17:45:45+00:00"
+    "fetched_at": "2026-12-30T18:45:51+00:00"
    },
    {
     "id": "IDT20100",
@@ -956,7 +883,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:00 am EDT on Thursday 31 December 2026 for the period until midnight EDT Friday 1 January 2027. Wind Warnings for Thursday 31 December Strong Wind Warning for the following areas: Central North Coast, South East Coast and South West Coast Wind Warnings for Friday 1 January Str",
-    "fetched_at": "2026-12-30T17:45:46+00:00"
+    "fetched_at": "2026-12-30T18:45:52+00:00"
    },
    {
     "id": "IDV20600",
@@ -968,7 +895,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Marine Wind Warning Summary for Victoria Issued at 4:10 am EDT on Thursday 31 December 2026 for the period until midnight EDT Friday 1 January 2027. Wind Warnings for Thursday 31 December Strong Wind Warning for the following areas: Central Coast, Central Gippsland Coast and East Gippsland Coast Wind Warnings for Friday 1 January Strong",
-    "fetched_at": "2026-12-30T17:45:46+00:00"
+    "fetched_at": "2026-12-30T18:45:52+00:00"
    },
    {
     "id": "IDW20100",
@@ -980,7 +907,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 1:01 am WST on Thursday 31 December 2026 for the period until midnight WST Friday 1 January 2027. Wind Warnings for Thursday 31 December Strong Wind Warning for the following areas: Geraldton Coast, Perth Coast and Bunbury Geographe Coast Cancellation for the f",
-    "fetched_at": "2026-12-30T17:45:47+00:00"
+    "fetched_at": "2026-12-30T18:45:53+00:00"
    },
    {
     "id": "IDY21020",
@@ -992,19 +919,7 @@
      "marine"
     ],
     "headline": "IDY21020 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1741UTC 30 December 2026 GALE WARNING 3 FOR SOUTHERN AREA SITUATION AT 301800UTC Vigorous flow associated with cold front 51S171E 56S172E 60S167E to low 946hPa near 59S161E. Forecast 52S176E 59S178E 63S172E to low 944hPa near 61S163E at 310000UTC, and",
-    "fetched_at": "2026-12-30T17:45:48+00:00"
-   },
-   {
-    "id": "IDY21030",
-    "title": "High Seas Weather Warning for METAREA 10",
-    "issued": "",
-    "severity": "medium",
-    "ptype": [
-     "wind",
-     "marine"
-    ],
-    "headline": "IDY21030 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0608UTC 30 December 2026 FINAL GALE WARNING 4 FOR SOUTHERN AREA SITUATION AT 300600UTC Vigorous flow associated with low 970hPa near 64S096E, then weakening thereafter. AREA AFFECTED Bounded by 58S104E 57S109E 62S104E 62S097E 58S104E. FORECAST Westerl",
-    "fetched_at": "2026-12-30T17:45:48+00:00"
+    "fetched_at": "2026-12-30T18:45:54+00:00"
    },
    {
     "id": "IDY21040",
@@ -1016,7 +931,7 @@
      "marine"
     ],
     "headline": "IDY21040 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1144UTC 30 December 2026 FINAL GALE WARNING 5 FOR SOUTHERN AREA SITUATION AT 301200UTC Vigorous northwesterly flow easing. AREA AFFECTED Bounded by 56S100E 58S099E 55S090E 54S090E 56S100E. FORECAST Northwesterly quarter winds 30/40 knots throughout ar",
-    "fetched_at": "2026-12-30T17:45:49+00:00"
+    "fetched_at": "2026-12-30T18:45:54+00:00"
    },
    {
     "id": "IDY21050",
@@ -1028,7 +943,7 @@
      "marine"
     ],
     "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1742UTC 30 December 2026 GALE WARNING 6 FOR SOUTHERN AREA SITUATION AT 301800UTC Vigorous southwesterly flow developing associated with low 972hPa near 58S145E at 310600UTC, low 971hPa near 58S148E at 311200UTC and low 970hPa near 58S152E at 311800UTC",
-    "fetched_at": "2026-12-30T17:45:49+00:00"
+    "fetched_at": "2026-12-30T18:45:55+00:00"
    },
    {
     "id": "IDY28000",
@@ -1037,7 +952,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 11:40 pm EDT Wednesday on 30 December 2026 Tropical moisture is bringing isolated thunderstorms and patchy cloud to northern parts of the country. A continental trough stretches from northern Western Australia into New South Wales with extensive convective cloud and th",
-    "fetched_at": "2026-12-30T17:45:50+00:00"
+    "fetched_at": "2026-12-30T18:45:55+00:00"
    }
   ]
  },
@@ -1106,16 +1021,6 @@
  "humanitarian_watch": {
   "famine": [
    {
-    "title": "Sudan: WFP reaches fewer people as funding falls short",
-    "pubDate": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "\u2018My baby cries day and night\u2019: Mothers go hungry as famine threatens South Sudan",
-    "pubDate": "Sun, 27 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
     "title": "Paraguay: Latin America &amp; The Caribbean - Situation Update: El Ni\u00f1o (as of 28 December 2026)",
     "pubDate": "Wed, 30 Dec 2026 17:02:40 +0000",
     "source": "ReliefWeb"
@@ -1142,21 +1047,6 @@
    }
   ],
   "conflict": [
-   {
-    "title": "UN envoy urges stronger protection for children caught in armed conflict",
-    "pubDate": "Mon, 28 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-    "pubDate": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "Sudan: 380,000 people now displaced by the escalation amid \u2018colossal\u2019 needs",
-    "pubDate": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
    {
     "title": "South Sudan: Blue Nile: Displacement to IDP Sites - Baw, Ed Damazine and Ar Rusayris localities \u00b7December 2026 (Data as of 17\u201327 Dec 2026)",
     "pubDate": "Wed, 30 Dec 2026 12:59:25 +0000",

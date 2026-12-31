@@ -1,5 +1,5 @@
 {
- "collected_utc": "2026-12-31T08:45:02.052501+00:00",
+ "collected_utc": "2026-12-31T09:45:01.222490+00:00",
  "earthquakes": [
   {
    "mag": 4.7,
@@ -108,9 +108,9 @@
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2026-12-31T03:00:00",
-   "Kp": 3.33,
-   "a_running": 18,
+   "time_tag": "2026-12-31T06:00:00",
+   "Kp": 2.33,
+   "a_running": 9,
    "station_count": 8
   },
   "kp_max_24h": 4.0,
@@ -615,6 +615,10 @@
  "australia": {
   "abc_news": [
    {
+    "title": "US rapper Future accused of raping ex-girlfriend",
+    "pubDate": "Thu, 31 Dec 2026 09:14:11 +0000"
+   },
+   {
     "title": "At least 60 people feared buried under avalanche in Indian Kashmir valley",
     "pubDate": "Thu, 31 Dec 2026 08:38:58 +0000"
    },
@@ -649,15 +653,15 @@
    {
     "title": "Prime minister urges Australians to face 2027 challenges 'united'",
     "pubDate": "Thu, 31 Dec 2026 05:02:15 +0000"
-   },
-   {
-    "title": "Man arrested over alleged tomahawk attack in Alice Springs",
-    "pubDate": "Thu, 31 Dec 2026 04:41:10 +0000"
    }
   ],
   "nsw_rfs_incidents": [
    {
     "title": "BACK KOOTINGAL RD, KOOTINGAL",
+    "category": "Advice"
+   },
+   {
+    "title": "Blaxcell St, South Granville",
     "category": "Advice"
    },
    {
@@ -731,10 +735,6 @@
    {
     "title": "TIMOR RD, SCOTTS CREEK",
     "category": "Advice"
-   },
-   {
-    "title": "Whatleys Creek",
-    "category": "Advice"
    }
   ],
   "au_quakes": [
@@ -757,12 +757,12 @@
     "pubDate": "Thu, 31 Dec 2026 00:20:15 GMT"
    },
    {
-    "title": "Heat warning for north Australia, ponchos urged for NYE - https://aapnews.aap.com.au/",
-    "pubDate": "Thu, 31 Dec 2026 02:15:01 GMT"
+    "title": "Indoor Air Quality Alert: California Flooding - IQAir",
+    "pubDate": "Wed, 30 Dec 2026 18:04:36 GMT"
    },
    {
-    "title": "'Incredibly difficult': Fires ease up across Victoria with downgraded warnings - Sky News Australia",
-    "pubDate": "Tue, 29 Dec 2026 18:01:43 GMT"
+    "title": "\u2018Too late\u2019: Dire concerns for bushfire affected - News24",
+    "pubDate": "Tue, 29 Dec 2026 09:52:30 GMT"
    },
    {
     "title": "Swan Reach fire: emergency warning downgraded after 1,100 hectares burn, no homes lost - Nacionale",
@@ -773,16 +773,16 @@
     "pubDate": "Wed, 30 Dec 2026 06:48:44 GMT"
    },
    {
-    "title": "Australian supermarket chain expects to resume online services in January after cyberattacks - reflector.com",
-    "pubDate": "Thu, 31 Dec 2026 03:22:25 GMT"
+    "title": "Out-of-control Murraylands bushfire warning downgraded - NT News",
+    "pubDate": "Tue, 29 Dec 2026 17:45:52 GMT"
    },
    {
     "title": "South Australians warned against illegal fireworks ahead of New Year\u2019s Eve - The Indian Sun",
     "pubDate": "Wed, 30 Dec 2026 05:00:20 GMT"
    },
    {
-    "title": "Swathes of south Australia under bushfire warnings - Manila Standard",
-    "pubDate": "Tue, 29 Dec 2026 14:35:00 GMT"
+    "title": "Australian supermarket chain expects to resume online services in January after cyberattacks - reflector.com",
+    "pubDate": "Thu, 31 Dec 2026 03:22:25 GMT"
    }
   ],
   "au_security_news": [
@@ -795,8 +795,8 @@
     "pubDate": "Thu, 31 Dec 2026 07:00:00 GMT"
    },
    {
-    "title": "Why the Cuba crisis matters to Australia's security - Australia Israel &amp; Jewish Affairs Council (AIJAC)",
-    "pubDate": "Thu, 31 Dec 2026 08:15:06 GMT"
+    "title": "GA CONNECT: cyber incident updates - GOLF.com.au",
+    "pubDate": "Thu, 31 Dec 2026 07:26:29 GMT"
    },
    {
     "title": "CommSec customers have passport details stolen in third-party hack - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
@@ -815,8 +815,8 @@
     "pubDate": "Wed, 30 Dec 2026 19:06:46 GMT"
    },
    {
-    "title": "Austal Defence Australia awarded contract to commence strategic planning for onshoring of Mogami-class General Purpose Frigate - Marine Business News",
-    "pubDate": "Wed, 30 Dec 2026 20:02:53 GMT"
+    "title": "AI perfect tool to plan terrorist attacks: experts - The Australian",
+    "pubDate": "Thu, 31 Dec 2026 09:30:32 GMT"
    }
   ],
   "au_health_news": [
@@ -853,7 +853,7 @@
   ]
  },
  "bom": {
-  "generated": "2026-12-31T08:46:10+00:00",
+  "generated": "2026-12-31T09:45:50+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 15,
   "errors": 0,
@@ -868,7 +868,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Updated Marine Wind Warning Summary for New South Wales Issued at 4:05 pm EDT on Thursday 31 December 2026 for the period until midnight EDT Friday 1 January 2027. Wind Warnings for Thursday 31 December Strong Wind Warning for the following areas: Byron Coast, Illawarra Coast, Batemans Coast and Eden Coast Wind Warnings for Frida",
-    "fetched_at": "2026-12-31T08:46:01+00:00"
+    "fetched_at": "2026-12-31T09:45:42+00:00"
    },
    {
     "id": "IDN21033",
@@ -877,11 +877,10 @@
     "severity": "high",
     "ptype": [
      "flood",
-     "severe_thunderstorm",
-     "wind"
+     "severe_thunderstorm"
     ],
-    "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY RAINFALL, DAMAGING WINDS and LARGE HAILSTONES For people in parts of Northern Rivers, Mid North Coast and Northern Tablelands Forecast Districts. Issued at 7:07 pm Thursday, 31 December 2026. Severe thunderstorms continue in northeastern areas this evening. Weather Situat",
-    "fetched_at": "2026-12-31T08:46:02+00:00"
+    "headline": "IDN21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY RAINFALL For people in parts of Northern Rivers Forecast District. Issued at 8:37 pm Thursday, 31 December 2026. Heavy rainfall continues in the Northern Rivers this evening. Weather Situation: A southerly change stalling along the northern NSW coast and a trough over inl",
+    "fetched_at": "2026-12-31T09:45:42+00:00"
    },
    {
     "id": "IDN29000",
@@ -890,7 +889,7 @@
     "severity": "medium",
     "ptype": [],
     "headline": "IDN29000 Australian Government Bureau of Meteorology New South Wales Warning to Sheep Graziers for the Snowy Mountains forecast district. Issued at 4:34 pm EDT on Thursday 31 December 2026. Sheep graziers are warned that cold temperatures, showers and southwesterly winds are expected during Thursday and early Friday. Areas likely to be affected include parts of the Snowy Mountains forecast distric",
-    "fetched_at": "2026-12-31T08:46:02+00:00"
+    "fetched_at": "2026-12-31T09:45:43+00:00"
    },
    {
     "id": "IDQ20085",
@@ -901,8 +900,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Updated Marine Wind Warning Summary for Queensland Issued at 3:00 pm EST on Thursday 31 December 2026 for the period until midnight EST Friday 1 January 2027. Wind Warnings for Friday 1 January Strong Wind Warning for the following areas: Moreton Bay and Gold Coast Waters Cancellation for the following area: Sunshine Coast Waters The ",
-    "fetched_at": "2026-12-31T08:46:03+00:00"
+    "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Updated Marine Wind Warning Summary for Queensland Issued at 7:33 pm EST on Thursday 31 December 2026 for the period until midnight EST Friday 1 January 2027. Wind Warnings for Friday 1 January Strong Wind Warning for the following areas: Moreton Bay and Gold Coast Waters Cancellation for the following area: Sunshine Coast Waters The ",
+    "fetched_at": "2026-12-31T09:45:44+00:00"
    },
    {
     "id": "IDQ21033",
@@ -915,7 +914,7 @@
      "wind"
     ],
     "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY RAINFALL and DAMAGING WINDS For people in Darling Downs and Granite Belt and parts of Central Highlands and Coalfields, Capricornia, Wide Bay and Burnett, Maranoa and Warrego and Central West Forecast Districts. Issued at 6:22 pm Thursday, 31 December 2026. Severe thunder",
-    "fetched_at": "2026-12-31T08:46:03+00:00"
+    "fetched_at": "2026-12-31T09:45:44+00:00"
    },
    {
     "id": "IDQ21035",
@@ -924,11 +923,10 @@
     "severity": "high",
     "ptype": [
      "flood",
-     "severe_thunderstorm",
-     "wind"
+     "severe_thunderstorm"
     ],
-    "headline": "IDQ21035 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning - Southeast Queensland for HEAVY RAINFALL For people in parts of Southern Downs Council Area. Issued at 6:25 pm Thursday, 31 December 2026. Heavy rain with storms near Stanthorpe The Bureau of Meteorology warns that, at 6:20 pm, a severe thunderstorm likely to produce heavy rainfal",
-    "fetched_at": "2026-12-31T08:46:04+00:00"
+    "headline": "IDQ21035 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning - Southeast Queensland For people in Southern Downs Council Area. Issued at 7:14 pm Thursday, 31 December 2026. Severe thunderstorms in the warning area have temporarily eased. However, the redevelopment of severe thunderstorms remains possible. The situation is being closely monit",
+    "fetched_at": "2026-12-31T09:45:45+00:00"
    },
    {
     "id": "IDS20201",
@@ -940,7 +938,7 @@
      "marine"
     ],
     "headline": "IDS20201 Australian Government Bureau of Meteorology South Australia Marine Wind Warning Summary for South Australia Issued at 3:30 pm CDT on Thursday 31 December 2026 for the period until midnight CDT Thursday 31 December 2026. Wind Warnings for Thursday 31 December Strong Wind Warning for the following area: Spencer Gulf The next marine wind warning summary will be issued by 9:30 pm CDT Thursday",
-    "fetched_at": "2026-12-31T08:46:05+00:00"
+    "fetched_at": "2026-12-31T09:45:45+00:00"
    },
    {
     "id": "IDT20100",
@@ -952,7 +950,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Thursday 31 December 2026 for the period until midnight EDT Friday 1 January 2027. Wind Warnings for Thursday 31 December Strong Wind Warning for the following areas: Central North Coast, South East Coast and South West Coast Wind Warnings for Friday 1 January Str",
-    "fetched_at": "2026-12-31T08:46:05+00:00"
+    "fetched_at": "2026-12-31T09:45:46+00:00"
    },
    {
     "id": "IDV20600",
@@ -964,7 +962,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Marine Wind Warning Summary for Victoria Issued at 4:15 pm EDT on Thursday 31 December 2026 for the period until midnight EDT Friday 1 January 2027. Wind Warnings for Thursday 31 December Strong Wind Warning for the following areas: Central Coast, Central Gippsland Coast and East Gippsland Coast Wind Warnings for Friday 1 January Strong",
-    "fetched_at": "2026-12-31T08:46:06+00:00"
+    "fetched_at": "2026-12-31T09:45:47+00:00"
    },
    {
     "id": "IDW20100",
@@ -976,7 +974,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 1:01 pm WST on Thursday 31 December 2026 for the period until midnight WST Friday 1 January 2027. Wind Warnings for Thursday 31 December Strong Wind Warning for the following area: Geraldton Coast Wind Warnings for Friday 1 January Strong Wind Warning for the following",
-    "fetched_at": "2026-12-31T08:46:07+00:00"
+    "fetched_at": "2026-12-31T09:45:47+00:00"
    },
    {
     "id": "IDW30000",
@@ -987,7 +985,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Mid West and Swan Inland South fire weather districts. Issued at 2:48 pm WST on Thursday 31 December 2026. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.",
-    "fetched_at": "2026-12-31T08:46:07+00:00"
+    "fetched_at": "2026-12-31T09:45:48+00:00"
    },
    {
     "id": "IDY21020",
@@ -999,7 +997,7 @@
      "marine"
     ],
     "headline": "IDY21020 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2340UTC 30 December 2026 FINAL GALE WARNING 3 FOR SOUTHERN AREA SITUATION AT 310000UTC Vigorous flow associated with cold front near 52S176E 59S178E 63S172E to low 944hPa near 61S163E. Forecast low 946hPa near 63S167E and cold front well east of area ",
-    "fetched_at": "2026-12-31T08:46:08+00:00"
+    "fetched_at": "2026-12-31T09:45:48+00:00"
    },
    {
     "id": "IDY21050",
@@ -1011,7 +1009,7 @@
      "marine"
     ],
     "headline": "IDY21050 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0540UTC 31 December 2026 GALE WARNING 6 FOR SOUTHERN AREA SITUATION AT 310600UTC Vigorous southwesterly associated with low 972hPa near 58S145E. Forecast low 971hPa near 58S148E at 311200UTC, low 970hPa near 58S152E at 311800UTC, low 1000hPa near 58S1",
-    "fetched_at": "2026-12-31T08:46:08+00:00"
+    "fetched_at": "2026-12-31T09:45:49+00:00"
    },
    {
     "id": "IDY21060",
@@ -1023,7 +1021,7 @@
      "marine"
     ],
     "headline": "IDY21060 40:2:1:04:55S125E35050:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0540UTC 31 December 2026 GALE WARNING 7 FOR SOUTHEASTERN AREA SITUATION AT 310600UTC Vigorous southerly flow developing associated with a deepening trough near 35S153E 36S154E at 311500UTC, 33S154E 36S155E at 311800UTC, 33S154E 36S155E at 312100UTC, a",
-    "fetched_at": "2026-12-31T08:46:09+00:00"
+    "fetched_at": "2026-12-31T09:45:50+00:00"
    },
    {
     "id": "IDY28000",
@@ -1032,7 +1030,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:11 pm EDT Thursday on 31 December 2026 Tropical moisture is bringing isolated thunderstorms and patchy cloud to northern parts of the country. A continental trough stretches from northern Western Australia into New South Wales with extensive convective cloud and thun",
-    "fetched_at": "2026-12-31T08:46:10+00:00"
+    "fetched_at": "2026-12-31T09:45:50+00:00"
    }
   ]
  },

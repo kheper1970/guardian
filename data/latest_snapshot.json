@@ -1,5 +1,5 @@
 {
- "collected_utc": "2027-01-01T10:45:01.204499+00:00",
+ "collected_utc": "2027-01-01T11:45:01.857132+00:00",
  "earthquakes": [
   {
    "mag": 4.6,
@@ -48,14 +48,6 @@
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9l8",
    "type": "earthquake"
-  },
-  {
-   "mag": 5.1,
-   "place": "248 km ESE of Biak, Indonesia",
-   "time": 1798717024620,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz",
-   "type": "earthquake"
   }
  ],
  "space_weather": {
@@ -67,6 +59,11 @@
   },
   "kp_max_24h": 3.67,
   "alerts_recent": [
+   {
+    "id": "K04W",
+    "issued": "2026-12-05 22:11:38.113",
+    "message": "Space Weather Message Code: WARK04\r\nSerial Number: 5462\r\nIssue Time: 2026 Dec 05 2211 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 05 2210 UTC\nValid To: 2026 Dec 06 1200 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 d"
+   },
    {
     "id": "K04W",
     "issued": "2026-12-04 23:13:08.267",
@@ -86,18 +83,13 @@
     "id": "A20F",
     "issued": "2026-12-02 17:03:10.203",
     "message": "Space Weather Message Code: WATA20\r\nSerial Number: 1142\r\nIssue Time: 2026 Dec 02 1703 UTC\r\n\r\nWATCH: Geomagnetic Storm Category G1 Predicted \nHighest Storm Level Predicted by Day:\nDec 03:  None (Below G1)   Dec 04:  G1 (Minor)   Dec 05:  G1 (Minor)   \nTHIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-exp"
-   },
-   {
-    "id": "EF3A",
-    "issued": "2026-12-02 10:46:18.520",
-    "message": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3782\r\nIssue Time: 2026 Dec 02 1046 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3781\nBegin Time: 2026 Nov 29 1320 UTC\n\nYesterday Maximum 2MeV Flux: 4648 pfu\nMax time: 2026 Dec 01 1545 UTC"
    }
   ]
  },
  "neo": {
   "count": 0,
   "events": [],
-  "upcoming_count": 9,
+  "upcoming_count": 10,
   "upcoming": [
    {
     "name": "(2026 YM3)",
@@ -202,6 +194,19 @@
     "velocity_kph": 9801,
     "h": 26.55,
     "time_uncertainty": "5_15:51"
+   },
+   {
+    "name": "(2026 YW3)",
+    "designation": "2026 YW3",
+    "approach_utc": "2027-Jan-07 20:52",
+    "diameter_min_m": 18,
+    "diameter_max_m": 41,
+    "hazardous": false,
+    "miss_km": 6797676,
+    "miss_au": 0.0454396593415489,
+    "velocity_kph": 32919,
+    "h": 25.816,
+    "time_uncertainty": "00:35"
    },
    {
     "name": "(2026 YK3)",
@@ -550,28 +555,28 @@
    "pubDate": "Fri, 09 Oct 2026 07:00:00 GMT"
   },
   {
-   "title": "IAEA and OECD/NEA Release New Guide for Rating and Communicating Nuclear and Radiological Events - International Atomic Energy Agency",
-   "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT"
-  },
-  {
-   "title": "Transport of Radioactive Material - World Nuclear Association",
-   "pubDate": "Sun, 16 Aug 2026 07:00:00 GMT"
-  },
-  {
-   "title": "UN nuclear agency chief \u2018deeply concerned\u2019 by reports of latest attack on Iran power plant - UN News",
-   "pubDate": "Sat, 04 Apr 2026 07:00:00 GMT"
-  },
-  {
-   "title": "Plan alignment and operational interfaces in nuclear security event response: evidence from T\u00fcrkiye\u2019s all-hazards emergency management system - Frontiers",
-   "pubDate": "Fri, 10 Jul 2026 12:44:51 GMT"
+   "title": "IAEA Reviews Bangladesh\u2019s Nuclear and Radiological Emergency Preparedness and Response - International Atomic Energy Agency",
+   "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
    "title": "European nuclear regulators warn of escalating accident risks in Ukraine this winter - Bellona Foundation",
    "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "Radiation Levels Normal After Barakah Nuclear Plant Drone Attack, Says IAEA - NucNet",
-   "pubDate": "Mon, 18 May 2026 07:00:00 GMT"
+   "title": "Transport of Radioactive Material - World Nuclear Association",
+   "pubDate": "Sun, 16 Aug 2026 07:00:00 GMT"
+  },
+  {
+   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia - CBC",
+   "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
+  },
+  {
+   "title": "IAEA Urges Kenya To Finalise Policies On Radioactive Waste Management - NucNet",
+   "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT"
+  },
+  {
+   "title": "Nuclear accidents: list, INES scale and radiation risks - energynews.pro",
+   "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
   }
  ],
  "famine_news": [
@@ -580,12 +585,16 @@
    "pubDate": "Tue, 29 Dec 2026 15:37:57 GMT"
   },
   {
+   "title": "Yemen 2026: Food Security and Displacement - Emergency Food Security Assessment - ReliefWeb",
+   "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT"
+  },
+  {
    "title": "Foundation provides $60,065 for emergency food assistance in Sweetwater County - wyomingnewsnow.tv",
    "pubDate": "Tue, 29 Dec 2026 17:09:00 GMT"
   },
   {
-   "title": "Yemen 2026: Food Security and Displacement - Emergency Food Security Assessment - ReliefWeb",
-   "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT"
+   "title": "Mali - UN World Food Programme",
+   "pubDate": "Tue, 08 Sep 2026 07:14:10 GMT"
   },
   {
    "title": "Southern Receives $10,000 Grant to Address Student Food Insecurity - Southern Connecticut State University",
@@ -600,12 +609,8 @@
    "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT"
   },
   {
-   "title": "How NGOs Can Raise Funds for Emergency Food Supplies and Community Food Security - fundsforNGOs",
-   "pubDate": "Tue, 29 Dec 2026 15:48:01 GMT"
-  },
-  {
-   "title": "The City Colleges of Chicago Foundation Focuses on Food Insecurity and Emergency Funds this Giving Tuesday - City Colleges of Chicago",
-   "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
+   "title": "American Heart Association, IMPD tackle food insecurity - www.heart.org",
+   "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT"
   }
  ],
  "australia": {
@@ -796,7 +801,7 @@
    },
    {
     "title": "China\u2019s nuclear sub fleet doubles to 12, Pentagon report reveals, raising AUKUS urgency - The Australian",
-    "pubDate": "Fri, 01 Jan 2027 10:00:25 GMT"
+    "pubDate": "Fri, 01 Jan 2027 10:03:31 GMT"
    },
    {
     "title": "Major Aussie pharmacy confirms data breach - News.com.au",
@@ -849,62 +854,58 @@
   ]
  },
  "bom": {
-  "generated": "2027-01-01T10:45:54+00:00",
+  "generated": "2027-01-01T11:45:51+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 17,
   "errors": 0,
   "warnings": [
    {
     "id": "IDD21033",
-    "title": "Severe Thunderstorm Warning",
+    "title": "Cancellation of Severe Thunderstorm Warning",
     "issued": "",
-    "severity": "high",
+    "severity": "info",
     "ptype": [
      "flood",
      "cyclone",
-     "severe_thunderstorm",
-     "wind"
+     "severe_thunderstorm"
     ],
-    "headline": "IDD21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for DAMAGING WINDS and HEAVY RAINFALL For people in parts of Daly district. Issued at 7:50 pm Friday, 1 January 2027. A line of severe storms is moving to the northwest, affecting areas south of Darwin. Weather Situation: A line of organised thunderstorms has developed over the cen",
-    "fetched_at": "2027-01-01T10:45:44+00:00"
+    "headline": "IDD21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Daly district. Issued at 8:59 pm Friday, 1 January 2027. Severe storms have now eased over northwest Top End. This warning is now cancelled. The Northern Territory Emergency Service advises that people should: * avoid driving into water of unknown dept",
+    "fetched_at": "2027-01-01T11:45:41+00:00"
    },
    {
     "id": "IDD21035",
-    "title": "Severe Thunderstorm Warning - Darwin City and Outer Darwin",
+    "title": "Cancellation of Severe Thunderstorm Warning - Darwin City and Outer Darwin",
     "issued": "",
-    "severity": "high",
+    "severity": "info",
     "ptype": [
      "flood",
      "cyclone",
-     "severe_thunderstorm",
-     "wind"
+     "severe_thunderstorm"
     ],
-    "headline": "IDD21035 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning - Darwin City and Outer Darwin for DAMAGING WINDS and HEAVY RAINFALL For people in Bynoe, Cox Peninsula and parts of Litchfield areas. Issued at 7:58 pm Friday, 1 January 2027. A line of severe storms is moving to the northwest, affecting areas south of Darwin. The Bureau of Meteor",
-    "fetched_at": "2027-01-01T10:45:45+00:00"
+    "headline": "IDD21035 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning - Darwin City and Outer Darwin For people in Bynoe, Cox Peninsula and Litchfield areas. Issued at 8:57 pm Friday, 1 January 2027. Severe thunderstorms are no longer affecting Darwin City and Outer Darwin. This warning is now cancelled. The Northern Territory Emergen",
+    "fetched_at": "2027-01-01T11:45:42+00:00"
    },
    {
     "id": "IDD21051",
     "title": "TV CRAWLER MESSAGE",
     "issued": "",
-    "severity": "high",
+    "severity": "info",
     "ptype": [
-     "severe_thunderstorm",
-     "wind"
+     "severe_thunderstorm"
     ],
-    "headline": "IDD21051 Australian Government Bureau of Meteorology TV CRAWLER MESSAGE Issued at 7:58 pm Friday, 1 January 2027. SEVERE THUNDERSTORM WARNING for damaging winds and heavy rainfall issued 7:58 pm Fri for parts of Bynoe, Cox Peninsula and Litchfield. Full Bureau of Met. warning at www.bom.gov.au or 1300 659 210.",
-    "fetched_at": "2027-01-01T10:45:45+00:00"
+    "headline": "IDD21051 Australian Government Bureau of Meteorology TV CRAWLER MESSAGE Issued at 8:57 pm Friday, 1 January 2027. CANCELLATION of SEVERE THUNDERSTORM WARNING for parts of Darwin City and Outer Darwin issued 8:57 pm Fri. Bureau of Met.",
+    "fetched_at": "2027-01-01T11:45:42+00:00"
    },
    {
     "id": "IDN20400",
     "title": "New South Wales",
     "issued": "",
-    "severity": "low",
+    "severity": "info",
     "ptype": [
-     "wind",
      "marine"
     ],
-    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 4:05 pm EDT on Friday 1 January 2027 for the period until midnight EDT Friday 1 January 2027. Wind Warnings for Friday 1 January Strong Wind Warning for the following areas: Sydney Enclosed Waters, Byron Coast, Coffs Coast, Macquarie Coast, Hunter Coast, Sydney Coast, Illa",
-    "fetched_at": "2027-01-01T10:45:46+00:00"
+    "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 10:06 pm EDT on Friday 1 January 2027 for the period until midnight EDT Friday 1 January 2027. Wind Warnings for Friday 1 January Cancellation for the following areas: Sydney Enclosed Waters, Byron Coast, Coffs Coast, Macquarie Coast, Hunter Coast, Sydney Coast, Illawarra ",
+    "fetched_at": "2027-01-01T11:45:43+00:00"
    },
    {
     "id": "IDN36632",
@@ -915,19 +916,18 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Initial Minor Flood Warning for the Paroo River (NSW) at Willara Crossing Issued at 7:37 am Australian Eastern Daylight Time on Friday 1 January 2027 Flood Warning Number: 1 MINOR FLOODING LIKELY AT WILLARA CROSSING FROM FRIDAY MORNING Small local rises have been observed at Caiwarro during Sunday. As these flows move downstream, minor flooding ",
-    "fetched_at": "2027-01-01T10:45:47+00:00"
+    "fetched_at": "2027-01-01T11:45:43+00:00"
    },
    {
     "id": "IDQ20085",
     "title": "Queensland",
     "issued": "",
-    "severity": "low",
+    "severity": "info",
     "ptype": [
-     "wind",
      "marine"
     ],
-    "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Updated Marine Wind Warning Summary for Queensland Issued at 4:04 pm EST on Friday 1 January 2027 for the period until midnight EST Friday 1 January 2027. Wind Warnings for Friday 1 January Strong Wind Warning for the following areas: Sunshine Coast Waters and Gold Coast Waters Cancellation for the following area: Moreton Bay The next",
-    "fetched_at": "2027-01-01T10:45:47+00:00"
+    "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 9:05 pm EST on Friday 1 January 2027 for the period until midnight EST Friday 1 January 2027. Wind Warnings for Friday 1 January Cancellation for the following areas: Sunshine Coast Waters and Gold Coast Waters The next Marine Wind Warning Summary will be issued when required. =====",
+    "fetched_at": "2027-01-01T11:45:44+00:00"
    },
    {
     "id": "IDQ20809",
@@ -938,7 +938,7 @@
      "flood"
     ],
     "headline": "IDQ20809 Australian Government Bureau of Meteorology Minor Flood Warning for Warrill Creek Issued at 4:49 pm AEST on Friday 1 January 2027 Flood Warning Number: 4 A MINOR FLOOD PEAK IS LIKELY FRIDAY EVENING AT AMBERLEY FLOODING HAS EASED AT HARRISVILLE AND KALBAR The creek level at Amberley is rising following moderate to heavy rainfall observed overnight Thursday into Friday. A minor flood peak i",
-    "fetched_at": "2027-01-01T10:45:48+00:00"
+    "fetched_at": "2027-01-01T11:45:44+00:00"
    },
    {
     "id": "IDQ20815",
@@ -949,7 +949,7 @@
      "flood"
     ],
     "headline": "IDQ20815 Australian Government Bureau of Meteorology Flood Warning for the Teviot Brook Issued at 1:30 pm AEST on Friday 1 January 2027 Flood Warning Number: 2 FLOODING OCCURRING ALONG THE TEVIOT BROOK Moderate to heavy rainfall was observed over the Logan River catchment overnight Thursday into Friday. This rainfall has led to river and creek level rises, particularly along the Teviot Brook where",
-    "fetched_at": "2027-01-01T10:45:48+00:00"
+    "fetched_at": "2027-01-01T11:45:45+00:00"
    },
    {
     "id": "IDQ21033",
@@ -961,19 +961,19 @@
      "severe_thunderstorm"
     ],
     "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Central Highlands and Coalfields Forecast District. Issued at 6:28 pm Friday, 1 January 2027. Severe thunderstorms have eased in central areas this evening. This warning is now cancelled. Emergency services advise people to: * Stay out of flood water. ",
-    "fetched_at": "2027-01-01T10:45:49+00:00"
+    "fetched_at": "2027-01-01T11:45:46+00:00"
    },
    {
     "id": "IDT20100",
-    "title": "for the period until midnight EDT Saturday 2 January 2027.",
+    "title": "Updated Marine Wind Warning Summary for Tasmania",
     "issued": "",
-    "severity": "low",
+    "severity": "info",
     "ptype": [
      "wind",
      "marine"
     ],
-    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Friday 1 January 2027 for the period until midnight EDT Saturday 2 January 2027. Wind Warnings for Friday 1 January Strong Wind Warning for the following areas: Central North Coast, Banks Strait and Franklin Sound, East of Flinders Island, South East Coast and South West ",
-    "fetched_at": "2027-01-01T10:45:50+00:00"
+    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Friday 1 January 2027 for the period until midnight EDT Saturday 2 January 2027. Wind Warnings for Friday 1 January Cancellation for the following areas: Central North Coast, Banks Strait and Franklin Sound, East of Flinders Island, South East Coast and South Wes",
+    "fetched_at": "2027-01-01T11:45:46+00:00"
    },
    {
     "id": "IDV20600",
@@ -984,7 +984,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Marine Wind Warning Summary for Victoria Issued at 4:15 pm EDT on Friday 1 January 2027 for the period until midnight EDT Friday 1 January 2027. Wind Warnings for Friday 1 January Cancellation for the following area: East Gippsland Coast The next Marine Wind Warning Summary will be issued when required. =================================",
-    "fetched_at": "2027-01-01T10:45:50+00:00"
+    "fetched_at": "2027-01-01T11:45:47+00:00"
    },
    {
     "id": "IDW20100",
@@ -995,8 +995,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 5:28 pm WST on Friday 1 January 2027 for the period until midnight WST Saturday 2 January 2027. Wind Warnings for Friday 1 January Strong Wind Warning for the following areas: Bunbury Geographe Coast and Leeuwin Coast Wind Warnings for Saturday 2 January Strong Wind Wa",
-    "fetched_at": "2027-01-01T10:45:51+00:00"
+    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Friday 1 January 2027 for the period until midnight WST Saturday 2 January 2027. Wind Warnings for Friday 1 January Strong Wind Warning for the following areas: Bunbury Geographe Coast and Leeuwin Coast Wind Warnings for Saturday 2 January Strong Wind Wa",
+    "fetched_at": "2027-01-01T11:45:47+00:00"
    },
    {
     "id": "IDW30000",
@@ -1007,7 +1007,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Mid West and Swan Inland South fire weather districts. Issued at 6:03 am WST on Friday 1 January 2027. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.g",
-    "fetched_at": "2027-01-01T10:45:51+00:00"
+    "fetched_at": "2027-01-01T11:45:48+00:00"
    },
    {
     "id": "IDW30100",
@@ -1018,7 +1018,7 @@
      "fire"
     ],
     "headline": "IDW30100 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Watheroo, Swan Inland North and Swan Inland South fire weather districts. Issued at 4:31 pm WST on Friday 1 January 2027. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station,",
-    "fetched_at": "2027-01-01T10:45:52+00:00"
+    "fetched_at": "2027-01-01T11:45:49+00:00"
    },
    {
     "id": "IDY21050",
@@ -1030,7 +1030,7 @@
      "marine"
     ],
     "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0719UTC 1 January 2027 FINAL GALE WARNING 6 FOR SOUTHERN AREA SITUATION AT 010600UTC Vigorous westerly winds associated with low 970hPa near 57S157E. Forecast low 973hPa east of area near 57S162E at 011200UTC. AREA AFFECTED Bounded by 55S151E 53S160E ",
-    "fetched_at": "2027-01-01T10:45:52+00:00"
+    "fetched_at": "2027-01-01T11:45:49+00:00"
    },
    {
     "id": "IDY21070",
@@ -1042,7 +1042,7 @@
      "marine"
     ],
     "headline": "IDY21070 40:2:1:04:55S125E35050:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0719UTC 1 January 2027 GALE WARNING 8 FOR SOUTHEASTERN AREA SITUATION AT 010600UTC Vigorous southerly flow associated with trough 35S160E 38S163E. Forecast trough 33S162E 39S165E at 011200UTC, 35S166E 38S167E at 011800UTC, and 35S168E 38S169E at 02000",
-    "fetched_at": "2027-01-01T10:45:53+00:00"
+    "fetched_at": "2027-01-01T11:45:50+00:00"
    },
    {
     "id": "IDY28000",
@@ -1051,7 +1051,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 5:29 pm EDT Friday on 01 January 2027 Tropical moisture is bringing isolated thunderstorms and patchy convective cloud to northern parts of the country. A continental trough stretches from Western Australia, through southern parts of the Top End, and off the central Qu",
-    "fetched_at": "2027-01-01T10:45:54+00:00"
+    "fetched_at": "2027-01-01T11:45:50+00:00"
    }
   ]
  },

@@ -1,6 +1,14 @@
 {
- "collected_utc": "2027-01-01T22:45:01.159942+00:00",
+ "collected_utc": "2027-01-01T23:45:01.221021+00:00",
  "earthquakes": [
+  {
+   "mag": 5.4,
+   "place": "80 km WNW of Kirakira, Solomon Islands",
+   "time": 1798843413385,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn",
+   "type": "earthquake"
+  },
   {
    "mag": 4.9,
    "place": "202 km NW of Oula Xiuma, China",
@@ -79,14 +87,6 @@
    "time": 1798785889406,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg",
-   "type": "earthquake"
-  },
-  {
-   "mag": 4.8,
-   "place": "92 km SSE of Lakatoro, Vanuatu",
-   "time": 1798757262370,
-   "tsunami": false,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8",
    "type": "earthquake"
   }
  ],
@@ -695,6 +695,26 @@
  "australia": {
   "abc_news": [
    {
+    "title": "Live: US and Israel launch fresh strikes on Iran, Trump and IDF confirm",
+    "pubDate": "Fri, 01 Jan 2027 23:08:27 +0000"
+   },
+   {
+    "title": "These kelpies and their owners are training for success",
+    "pubDate": "Fri, 01 Jan 2027 23:00:32 +0000"
+   },
+   {
+    "title": "Fake reviews can sound more human than human. Here's how to spot them",
+    "pubDate": "Fri, 01 Jan 2027 23:00:00 +0000"
+   },
+   {
+    "title": "Alcaraz 'feeling ready' to defend Australian Open crown",
+    "pubDate": "Fri, 01 Jan 2027 22:46:40 +0000"
+   },
+   {
+    "title": "UK enacts groundbreaking law to create smoke-free generation",
+    "pubDate": "Fri, 01 Jan 2027 22:43:14 +0000"
+   },
+   {
     "title": "Why Adelaide 36ers' shock coaching call is paying dividends",
     "pubDate": "Fri, 01 Jan 2027 22:40:58 +0000"
    },
@@ -713,26 +733,6 @@
    {
     "title": "Rainstorm postpones California's Rose Bowl game",
     "pubDate": "Fri, 01 Jan 2027 21:23:30 +0000"
-   },
-   {
-    "title": "Army beats navy in lesser-known Sydney Hobart competition",
-    "pubDate": "Fri, 01 Jan 2027 21:15:33 +0000"
-   },
-   {
-    "title": "Brisbane International 'knocking on the door' to level up",
-    "pubDate": "Fri, 01 Jan 2027 21:06:30 +0000"
-   },
-   {
-    "title": "Life as a small town's only police officer",
-    "pubDate": "Fri, 01 Jan 2027 21:00:27 +0000"
-   },
-   {
-    "title": "Donated ultrasound a family legacy in action for Adelaide wildlife",
-    "pubDate": "Fri, 01 Jan 2027 20:43:36 +0000"
-   },
-   {
-    "title": "Exotic macaw becomes caregiving mum's friend and avenue to step outside",
-    "pubDate": "Fri, 01 Jan 2027 20:33:23 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -766,6 +766,10 @@
    },
    {
     "title": "DOLOMITE RD, DUNGEREE",
+    "category": "Advice"
+   },
+   {
+    "title": "HAY ST, YERONG CREEK",
     "category": "Advice"
    },
    {
@@ -811,10 +815,6 @@
    {
     "title": "Wicketty Wees",
     "category": "Advice"
-   },
-   {
-    "title": "WILPINJONG RD, WILPINJONG",
-    "category": "Advice"
    }
   ],
   "au_quakes": [
@@ -841,8 +841,12 @@
     "pubDate": "Fri, 01 Jan 2027 05:33:35 GMT"
    },
    {
-    "title": "Warning as cyclone threaten to hit Aus - The Australian",
-    "pubDate": "Fri, 01 Jan 2027 02:15:53 GMT"
+    "title": "Rainstorm postpones California's Rose Bowl game - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Fri, 01 Jan 2027 21:23:30 GMT"
+   },
+   {
+    "title": "Warning as cyclone threaten to hit Aus - News.com.au",
+    "pubDate": "Fri, 01 Jan 2027 02:27:44 GMT"
    },
    {
     "title": "Near-miss for worker camp as bushfires menace Port Hedland - The West Australian",
@@ -859,10 +863,6 @@
    {
     "title": "Warning upgraded as bushfire flares in Perth\u2019s east - PerthNow",
     "pubDate": "Thu, 31 Dec 2026 06:30:00 GMT"
-   },
-   {
-    "title": "From Australia to Kenya to South Korea, crowds ring in 2027 with fireworks and hopes for peace - reflector.com",
-    "pubDate": "Fri, 01 Jan 2027 03:21:40 GMT"
    }
   ],
   "au_security_news": [
@@ -879,12 +879,16 @@
     "pubDate": "Thu, 31 Dec 2026 13:05:00 GMT"
    },
    {
-    "title": "Australia fears China tested missile for 'weapon of mass destruction': govt documents - AFP.com",
-    "pubDate": "Fri, 01 Jan 2027 18:01:51 GMT"
+    "title": "Alcaraz 'feeling ready' to defend Australian Open crown - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Fri, 01 Jan 2027 22:46:40 GMT"
    },
    {
-    "title": "'Feeling ready': Alcaraz is good to go for AO - The Nightly",
-    "pubDate": "Fri, 01 Jan 2027 22:02:47 GMT"
+    "title": "Update after Aussie pharmacy giant hacked - News.com.au",
+    "pubDate": "Fri, 01 Jan 2027 23:26:15 GMT"
+   },
+   {
+    "title": "Australia fears China tested missile for 'weapon of mass destruction': govt documents - AFP.com",
+    "pubDate": "Fri, 01 Jan 2027 18:01:51 GMT"
    },
    {
     "title": "How did Herbert Vere Evatt\u2019s foreign-policy views differ from Australia\u2019s traditional ties to Great Britain? - Britannica",
@@ -893,10 +897,6 @@
    {
     "title": "Australians accused of sacrificing their own security for convenience - News24",
     "pubDate": "Fri, 01 Jan 2027 09:10:11 GMT"
-   },
-   {
-    "title": "WA Protesters demand Australia cut US military ties over Cuba strike - 7NEWS",
-    "pubDate": "Fri, 01 Jan 2027 09:43:51 GMT"
    }
   ],
   "au_health_news": [
@@ -933,7 +933,7 @@
   ]
  },
  "bom": {
-  "generated": "2027-01-01T22:45:48+00:00",
+  "generated": "2027-01-01T23:45:49+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 11,
   "errors": 0,
@@ -947,8 +947,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDD20105 Australian Government Bureau of Meteorology Northern Territory Marine Wind Warning Summary for the Northern Territory Issued at 2:30 am CST on Saturday 2 January 2027 for the period until midnight CST Sunday 3 January 2027. Wind Warnings for Sunday 3 January Strong Wind Warning for the following area: Gove Peninsula Coast The next marine wind warning summary will be issued by 8:30 am CST ",
-    "fetched_at": "2027-01-01T22:45:42+00:00"
+    "headline": "IDD20105 Australian Government Bureau of Meteorology Northern Territory Marine Wind Warning Summary for the Northern Territory Issued at 8:50 am CST on Saturday 2 January 2027 for the period until midnight CST Sunday 3 January 2027. Wind Warnings for Sunday 3 January Strong Wind Warning for the following area: Gove Peninsula Coast The next marine wind warning summary will be issued by 2:30 pm CST ",
+    "fetched_at": "2027-01-01T23:45:43+00:00"
    },
    {
     "id": "IDN36632",
@@ -959,7 +959,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Initial Minor Flood Warning for the Paroo River (NSW) at Willara Crossing Issued at 7:37 am Australian Eastern Daylight Time on Friday 1 January 2027 Flood Warning Number: 1 MINOR FLOODING LIKELY AT WILLARA CROSSING FROM FRIDAY MORNING Small local rises have been observed at Caiwarro during Sunday. As these flows move downstream, minor flooding ",
-    "fetched_at": "2027-01-01T22:45:42+00:00"
+    "fetched_at": "2027-01-01T23:45:44+00:00"
    },
    {
     "id": "IDQ20085",
@@ -970,8 +970,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 3:00 am EST on Saturday 2 January 2027 for the period until midnight EST Sunday 3 January 2027. Wind Warnings for Sunday 3 January Strong Wind Warning for the following areas: North East Gulf of Carpentaria, Torres Strait and Mackay Coast The next marine wind warning summary will be",
-    "fetched_at": "2027-01-01T22:45:43+00:00"
+    "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 9:21 am EST on Saturday 2 January 2027 for the period until midnight EST Sunday 3 January 2027. Wind Warnings for Sunday 3 January Strong Wind Warning for the following areas: North East Gulf of Carpentaria, Torres Strait and Mackay Coast The next marine wind warning summary will be",
+    "fetched_at": "2027-01-01T23:45:44+00:00"
    },
    {
     "id": "IDQ20809",
@@ -982,7 +982,7 @@
      "flood"
     ],
     "headline": "IDQ20809 Australian Government Bureau of Meteorology Minor Flood Warning for Warrill Creek Issued at 4:49 pm AEST on Friday 1 January 2027 Flood Warning Number: 4 A MINOR FLOOD PEAK IS LIKELY FRIDAY EVENING AT AMBERLEY FLOODING HAS EASED AT HARRISVILLE AND KALBAR The creek level at Amberley is rising following moderate to heavy rainfall observed overnight Thursday into Friday. A minor flood peak i",
-    "fetched_at": "2027-01-01T22:45:44+00:00"
+    "fetched_at": "2027-01-01T23:45:45+00:00"
    },
    {
     "id": "IDQ20815",
@@ -993,19 +993,19 @@
      "flood"
     ],
     "headline": "IDQ20815 Australian Government Bureau of Meteorology Final Flood Warning for Teviot Brook Issued at 8:04 am AEST on Saturday 2 January 2027 Flood Warning Number: 3 FLOODING EASING ALONG TEVIOT BROOK Moderate to heavy rainfall overnight Thursday into Friday resulted in moderate flooding along Teviot Brook. Flooding has now eased along the upper Teviot Brook. River levels remain elevated downstream ",
-    "fetched_at": "2027-01-01T22:45:44+00:00"
+    "fetched_at": "2027-01-01T23:45:45+00:00"
    },
    {
     "id": "IDT20100",
-    "title": "Updated Marine Wind Warning Summary for Tasmania",
+    "title": "for the period until midnight EDT Sunday 3 January 2027.",
     "issued": "",
     "severity": "low",
     "ptype": [
      "wind",
      "marine"
     ],
-    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 4:00 am EDT on Saturday 2 January 2027 for the period until midnight EDT Sunday 3 January 2027. Wind Warnings for Saturday 2 January Strong Wind Warning for the following areas: Central North Coast, Banks Strait and Franklin Sound, East of Flinders Island, Upper East Coast, Sout",
-    "fetched_at": "2027-01-01T22:45:45+00:00"
+    "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 10:00 am EDT on Saturday 2 January 2027 for the period until midnight EDT Sunday 3 January 2027. Wind Warnings for Saturday 2 January Strong Wind Warning for the following areas: Central North Coast, Banks Strait and Franklin Sound, East of Flinders Island, Upper East Coast, South East ",
+    "fetched_at": "2027-01-01T23:45:46+00:00"
    },
    {
     "id": "IDW20100",
@@ -1016,8 +1016,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 1:01 am WST on Saturday 2 January 2027 for the period until midnight WST Sunday 3 January 2027. Wind Warnings for Saturday 2 January Strong Wind Warning for the following area: Leeuwin Coast Wind Warnings for Sunday 3 January Strong Wind Warning for the followi",
-    "fetched_at": "2027-01-01T22:45:45+00:00"
+    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:19 am WST on Saturday 2 January 2027 for the period until midnight WST Sunday 3 January 2027. Wind Warnings for Saturday 2 January Strong Wind Warning for the following area: Leeuwin Coast Wind Warnings for Sunday 3 January Strong Wind Warning for the following areas",
+    "fetched_at": "2027-01-01T23:45:47+00:00"
    },
    {
     "id": "IDW30100",
@@ -1028,19 +1028,19 @@
      "fire"
     ],
     "headline": "IDW30100 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Watheroo, Swan Inland North and Swan Inland South fire weather districts. Issued at 3:41 am WST on Saturday 2 January 2027. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio statio",
-    "fetched_at": "2027-01-01T22:45:46+00:00"
+    "fetched_at": "2027-01-01T23:45:47+00:00"
    },
    {
     "id": "IDY21070",
     "title": "High Seas Weather Warning for METAREA 10",
     "issued": "",
-    "severity": "medium",
+    "severity": "info",
     "ptype": [
      "wind",
      "marine"
     ],
-    "headline": "IDY21070 40:2:1:04:55S125E35050:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1758UTC 1 January 2027 GALE WARNING 8 FOR SOUTHEASTERN AREA SITUATION AT 011800UTC Vigorous southerly flow associated with trough 34S166E 38S167E. Forecast trough 33S168E 39S170E at 020000UTC. AREA AFFECTED Bounded by 35S163E 34S167E 39S164E 35S163E. ",
-    "fetched_at": "2027-01-01T22:45:46+00:00"
+    "headline": "IDY21070 40:2:1:04:55S125E35050:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2310UTC 1 January 2027 CANCELLATION OF GALE WARNING 8 FOR SOUTHEASTERN AREA SITUATION AT 012300UTC Gales are no longer occurring or expected in this area for the next 24 hours. AREA AFFECTED Bounded by 35S163E 34S167E 39S164E 35S163E. FORECAST Gales a",
+    "fetched_at": "2027-01-01T23:45:48+00:00"
    },
    {
     "id": "IDY21080",
@@ -1051,8 +1051,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21080 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1757UTC 1 January 2027 GALE WARNING 9 FOR SOUTHERN AREA SITUATION AT 011800UTC Vigorous clockwise flow associated with forecast low 970hPa developing near 57S154E at 021800UTC. AREA AFFECTED Bounded by 54S159E 54S150E 57S150E 57S156E 54S159E. FORECAST",
-    "fetched_at": "2027-01-01T22:45:47+00:00"
+    "headline": "IDY21080 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 2345UTC 1 January 2027 GALE WARNING 9 FOR SOUTHERN AREA SITUATION AT 020000UTC Vigorous clockwise flow associated with forecast low 970hPa developing near 57S155E at 021800UTC, and low 967hPa near 58S158E at 030000UTC. AREA AFFECTED Bounded by 55S159E",
+    "fetched_at": "2027-01-01T23:45:48+00:00"
    },
    {
     "id": "IDY28000",
@@ -1061,7 +1061,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1800UTC Chart Issued at 6:40 am EDT Saturday on 02 January 2027 Tropical moisture is bringing isolated thunderstorms and patchy convective cloud to northern parts of the country. A continental trough stretches from southern Western Australia, through parts of the Top End, and scrapes the nort",
-    "fetched_at": "2027-01-01T22:45:47+00:00"
+    "fetched_at": "2027-01-01T23:45:49+00:00"
    }
   ]
  },

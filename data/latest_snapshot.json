@@ -1,5 +1,5 @@
 {
- "collected_utc": "2027-01-01T13:45:01.536891+00:00",
+ "collected_utc": "2027-01-01T14:45:01.642886+00:00",
  "earthquakes": [
   {
    "mag": 4.6,
@@ -88,13 +88,13 @@
     "designation": "2026 YM3",
     "approach_utc": "2027-Jan-02 05:10",
     "diameter_min_m": 6,
-    "diameter_max_m": 12,
+    "diameter_max_m": 13,
     "hazardous": false,
-    "miss_km": 614762,
-    "miss_au": 0.00410943130486379,
-    "velocity_kph": 26419,
-    "h": 28.394,
-    "time_uncertainty": "00:01"
+    "miss_km": 614741,
+    "miss_au": 0.00410928922472549,
+    "velocity_kph": 26418,
+    "h": 28.335,
+    "time_uncertainty": "< 00:01"
    },
    {
     "name": "(2026 YT3)",
@@ -103,62 +103,75 @@
     "diameter_min_m": 12,
     "diameter_max_m": 27,
     "hazardous": false,
-    "miss_km": 2793586,
-    "miss_au": 0.0186739694731761,
+    "miss_km": 2793592,
+    "miss_au": 0.0186740123389925,
     "velocity_kph": 21626,
-    "h": 26.689,
-    "time_uncertainty": "00:02"
+    "h": 26.697,
+    "time_uncertainty": "00:01"
    },
    {
     "name": "(2026 XM6)",
     "designation": "2026 XM6",
-    "approach_utc": "2027-Jan-02 11:18",
-    "diameter_min_m": 41,
-    "diameter_max_m": 93,
+    "approach_utc": "2027-Jan-02 11:17",
+    "diameter_min_m": 42,
+    "diameter_max_m": 95,
     "hazardous": false,
-    "miss_km": 6287276,
-    "miss_au": 0.0420278472369122,
-    "velocity_kph": 36979,
-    "h": 24.037,
-    "time_uncertainty": "00:03"
+    "miss_km": 6286006,
+    "miss_au": 0.0420193515125025,
+    "velocity_kph": 36973,
+    "h": 23.991,
+    "time_uncertainty": "< 00:01"
    },
    {
     "name": "(2026 XP5)",
     "designation": "2026 XP5",
-    "approach_utc": "2027-Jan-03 15:39",
-    "diameter_min_m": 21,
+    "approach_utc": "2027-Jan-03 15:40",
+    "diameter_min_m": 20,
     "diameter_max_m": 46,
     "hazardous": false,
-    "miss_km": 843018,
-    "miss_au": 0.00563522936006206,
-    "velocity_kph": 25980,
-    "h": 25.534,
-    "time_uncertainty": "00:09"
+    "miss_km": 843391,
+    "miss_au": 0.0056377176397267,
+    "velocity_kph": 25985,
+    "h": 25.569,
+    "time_uncertainty": "< 00:01"
    },
    {
     "name": "(2026 YX2)",
     "designation": "2026 YX2",
-    "approach_utc": "2027-Jan-03 20:58",
-    "diameter_min_m": 8,
-    "diameter_max_m": 19,
+    "approach_utc": "2027-Jan-03 21:03",
+    "diameter_min_m": 7,
+    "diameter_max_m": 17,
     "hazardous": false,
-    "miss_km": 2884356,
-    "miss_au": 0.0192807293456505,
-    "velocity_kph": 26545,
-    "h": 27.534,
-    "time_uncertainty": "01:20"
+    "miss_km": 2884865,
+    "miss_au": 0.0192841300414557,
+    "velocity_kph": 26483,
+    "h": 27.78,
+    "time_uncertainty": "< 00:01"
+   },
+   {
+    "name": "(2023 FP1)",
+    "designation": "2023 FP1",
+    "approach_utc": "2027-Jan-03 01:30",
+    "diameter_min_m": 13,
+    "diameter_max_m": 29,
+    "hazardous": false,
+    "miss_km": 4700548,
+    "miss_au": 0.0314212214914989,
+    "velocity_kph": 10446,
+    "h": 26.55,
+    "time_uncertainty": "07:12"
    },
    {
     "name": "(2026 YM)",
     "designation": "2026 YM",
     "approach_utc": "2027-Jan-04 23:33",
-    "diameter_min_m": 21,
-    "diameter_max_m": 47,
+    "diameter_min_m": 22,
+    "diameter_max_m": 48,
     "hazardous": false,
-    "miss_km": 6771235,
-    "miss_au": 0.0452629080067286,
-    "velocity_kph": 24615,
-    "h": 25.506,
+    "miss_km": 6770056,
+    "miss_au": 0.0452550273362069,
+    "velocity_kph": 24611,
+    "h": 25.459,
     "time_uncertainty": "< 00:01"
    },
    {
@@ -168,24 +181,11 @@
     "diameter_min_m": 9,
     "diameter_max_m": 20,
     "hazardous": false,
-    "miss_km": 1262635,
-    "miss_au": 0.00844019388142271,
-    "velocity_kph": 13795,
-    "h": 27.344,
+    "miss_km": 1262492,
+    "miss_au": 0.0084392358367748,
+    "velocity_kph": 13793,
+    "h": 27.342,
     "time_uncertainty": "00:02"
-   },
-   {
-    "name": "(2023 FP1)",
-    "designation": "2023 FP1",
-    "approach_utc": "2027-Jan-05 02:23",
-    "diameter_min_m": 13,
-    "diameter_max_m": 29,
-    "hazardous": false,
-    "miss_km": 3996407,
-    "miss_au": 0.0267143320417208,
-    "velocity_kph": 9801,
-    "h": 26.55,
-    "time_uncertainty": "5_15:51"
    },
    {
     "name": "(2026 YW3)",
@@ -203,15 +203,15 @@
    {
     "name": "(2026 YK3)",
     "designation": "2026 YK3",
-    "approach_utc": "2027-Jan-08 22:00",
+    "approach_utc": "2027-Jan-08 22:06",
     "diameter_min_m": 26,
-    "diameter_max_m": 58,
+    "diameter_max_m": 59,
     "hazardous": false,
-    "miss_km": 5012886,
-    "miss_au": 0.0335090725631291,
-    "velocity_kph": 56912,
-    "h": 25.039,
-    "time_uncertainty": "04:46"
+    "miss_km": 5012900,
+    "miss_au": 0.0335091693108107,
+    "velocity_kph": 56851,
+    "h": 25.017,
+    "time_uncertainty": "00:06"
    }
   ],
   "source": "JPL CAD",
@@ -577,12 +577,16 @@
    "pubDate": "Tue, 29 Dec 2026 15:37:57 GMT"
   },
   {
+   "title": "Yemen 2026: Food Security and Displacement - Emergency Food Security Assessment - ReliefWeb",
+   "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT"
+  },
+  {
    "title": "Foundation provides $60,065 for emergency food assistance in Sweetwater County - wyomingnewsnow.tv",
    "pubDate": "Tue, 29 Dec 2026 17:09:00 GMT"
   },
   {
-   "title": "Yemen 2026: Food Security and Displacement - Emergency Food Security Assessment - ReliefWeb",
-   "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT"
+   "title": "Mali - UN World Food Programme",
+   "pubDate": "Tue, 08 Sep 2026 07:14:10 GMT"
   },
   {
    "title": "Southern Receives $10,000 Grant to Address Student Food Insecurity - Southern Connecticut State University",
@@ -597,18 +601,14 @@
    "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT"
   },
   {
-   "title": "How NGOs Can Raise Funds for Emergency Food Supplies and Community Food Security - fundsforNGOs",
-   "pubDate": "Tue, 29 Dec 2026 15:48:01 GMT"
-  },
-  {
-   "title": "The City Colleges of Chicago Foundation Focuses on Food Insecurity and Emergency Funds this Giving Tuesday - City Colleges of Chicago",
-   "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
+   "title": "American Heart Association, IMPD tackle food insecurity - www.heart.org",
+   "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT"
   }
  ],
  "australia": {
   "abc_news": [
    {
-    "title": "Woman and child among 12 killed in Gaza strikes, officials say",
+    "title": "Woman and child among 18 killed in Gaza strikes, officials say",
     "pubDate": "Fri, 01 Jan 2027 09:58:48 +0000"
    },
    {
@@ -670,19 +670,11 @@
     "category": "Advice"
    },
    {
-    "title": "CENTENNIAL CCT, BYRON BAY",
-    "category": "Advice"
-   },
-   {
     "title": "Devils Hole Creek",
     "category": "Advice"
    },
    {
     "title": "DOLOMITE RD, DUNGEREE",
-    "category": "Advice"
-   },
-   {
-    "title": "Heathcote Rd, Holsworthy",
     "category": "Advice"
    },
    {
@@ -728,6 +720,14 @@
    {
     "title": "UDORA RD, TENANDRA",
     "category": "Advice"
+   },
+   {
+    "title": "Wicketty Wees",
+    "category": "Advice"
+   },
+   {
+    "title": "WILPINJONG RD, WILPINJONG",
+    "category": "Advice"
    }
   ],
   "au_quakes": [
@@ -758,10 +758,6 @@
     "pubDate": "Fri, 01 Jan 2027 02:15:53 GMT"
    },
    {
-    "title": "'Threat to lives': bushfire warning for miners' camp - https://aapnews.aap.com.au/",
-    "pubDate": "Fri, 01 Jan 2027 07:55:01 GMT"
-   },
-   {
     "title": "WA Bushfire Emergency Warning - PIPPINGARRA - Early Warning Network",
     "pubDate": "Thu, 31 Dec 2026 11:25:26 GMT"
    },
@@ -776,40 +772,44 @@
    {
     "title": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace - KSBW",
     "pubDate": "Fri, 01 Jan 2027 06:31:00 GMT"
+   },
+   {
+    "title": "What We Know About the Wagin Police Operation and the Man Being Sought - Around Prague",
+    "pubDate": "Fri, 01 Jan 2027 06:46:26 GMT"
    }
   ],
   "au_security_news": [
    {
     "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal - The Guardian",
-    "pubDate": "Thu, 31 Dec 2026 20:28:16 GMT"
+    "pubDate": "Thu, 31 Dec 2026 20:02:00 GMT"
    },
    {
     "title": "GA CONNECT: cyber incident updates - GOLF.com.au",
     "pubDate": "Fri, 01 Jan 2027 07:06:18 GMT"
    },
    {
-    "title": "WA Protesters demand Australia cut US military ties over Cuba strike - 7NEWS",
-    "pubDate": "Fri, 01 Jan 2027 09:43:51 GMT"
-   },
-   {
     "title": "Australians accused of sacrificing their own security for convenience - News24",
     "pubDate": "Fri, 01 Jan 2027 09:10:11 GMT"
    },
    {
-    "title": "China\u2019s nuclear sub fleet doubles to 12, Pentagon report reveals, raising AUKUS urgency - The Australian",
-    "pubDate": "Fri, 01 Jan 2027 09:33:32 GMT"
+    "title": "WA Protesters demand Australia cut US military ties over Cuba strike - 7NEWS",
+    "pubDate": "Fri, 01 Jan 2027 09:43:51 GMT"
    },
    {
     "title": "On the seventh day of Christmas ... - Defence News",
     "pubDate": "Wed, 30 Dec 2026 22:59:55 GMT"
    },
    {
-    "title": "Chemist Warehouse confirms data breach after taking website offline - Nine.com.au",
-    "pubDate": "Fri, 01 Jan 2027 11:38:03 GMT"
+    "title": "China\u2019s nuclear sub fleet doubles to 12, Pentagon report reveals, raising AUKUS urgency - The Australian",
+    "pubDate": "Fri, 01 Jan 2027 10:03:33 GMT"
    },
    {
-    "title": "Chemist Warehouse customers hit by cybersecurity breach - AFR",
-    "pubDate": "Fri, 01 Jan 2027 05:10:00 GMT"
+    "title": "Chemist Warehouse confirms data breach after taking website offline - Nine.com.au",
+    "pubDate": "Fri, 01 Jan 2027 13:26:48 GMT"
+   },
+   {
+    "title": "Major Aussie pharmacy confirms data breach - News.com.au",
+    "pubDate": "Fri, 01 Jan 2027 05:22:38 GMT"
    }
   ],
   "au_health_news": [
@@ -846,9 +846,9 @@
   ]
  },
  "bom": {
-  "generated": "2027-01-01T13:45:51+00:00",
+  "generated": "2027-01-01T14:45:48+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
-  "count": 15,
+  "count": 13,
   "errors": 0,
   "warnings": [
    {
@@ -862,31 +862,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDD21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Daly district. Issued at 8:59 pm Friday, 1 January 2027. Severe storms have now eased over northwest Top End. This warning is now cancelled. The Northern Territory Emergency Service advises that people should: * avoid driving into water of unknown dept",
-    "fetched_at": "2027-01-01T13:45:43+00:00"
-   },
-   {
-    "id": "IDD21035",
-    "title": "Cancellation of Severe Thunderstorm Warning - Darwin City and Outer Darwin",
-    "issued": "",
-    "severity": "info",
-    "ptype": [
-     "flood",
-     "cyclone",
-     "severe_thunderstorm"
-    ],
-    "headline": "IDD21035 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning - Darwin City and Outer Darwin For people in Bynoe, Cox Peninsula and Litchfield areas. Issued at 8:57 pm Friday, 1 January 2027. Severe thunderstorms are no longer affecting Darwin City and Outer Darwin. This warning is now cancelled. The Northern Territory Emergen",
-    "fetched_at": "2027-01-01T13:45:43+00:00"
-   },
-   {
-    "id": "IDD21051",
-    "title": "TV CRAWLER MESSAGE",
-    "issued": "",
-    "severity": "info",
-    "ptype": [
-     "severe_thunderstorm"
-    ],
-    "headline": "IDD21051 Australian Government Bureau of Meteorology TV CRAWLER MESSAGE Issued at 8:57 pm Friday, 1 January 2027. CANCELLATION of SEVERE THUNDERSTORM WARNING for parts of Darwin City and Outer Darwin issued 8:57 pm Fri. Bureau of Met.",
-    "fetched_at": "2027-01-01T13:45:44+00:00"
+    "fetched_at": "2027-01-01T14:45:41+00:00"
    },
    {
     "id": "IDN20400",
@@ -897,7 +873,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 10:06 pm EDT on Friday 1 January 2027 for the period until midnight EDT Friday 1 January 2027. Wind Warnings for Friday 1 January Cancellation for the following areas: Sydney Enclosed Waters, Byron Coast, Coffs Coast, Macquarie Coast, Hunter Coast, Sydney Coast, Illawarra ",
-    "fetched_at": "2027-01-01T13:45:45+00:00"
+    "fetched_at": "2027-01-01T14:45:42+00:00"
    },
    {
     "id": "IDN36632",
@@ -908,7 +884,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Initial Minor Flood Warning for the Paroo River (NSW) at Willara Crossing Issued at 7:37 am Australian Eastern Daylight Time on Friday 1 January 2027 Flood Warning Number: 1 MINOR FLOODING LIKELY AT WILLARA CROSSING FROM FRIDAY MORNING Small local rises have been observed at Caiwarro during Sunday. As these flows move downstream, minor flooding ",
-    "fetched_at": "2027-01-01T13:45:45+00:00"
+    "fetched_at": "2027-01-01T14:45:42+00:00"
    },
    {
     "id": "IDQ20085",
@@ -919,7 +895,7 @@
      "marine"
     ],
     "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 9:05 pm EST on Friday 1 January 2027 for the period until midnight EST Friday 1 January 2027. Wind Warnings for Friday 1 January Cancellation for the following areas: Sunshine Coast Waters and Gold Coast Waters The next Marine Wind Warning Summary will be issued when required. =====",
-    "fetched_at": "2027-01-01T13:45:46+00:00"
+    "fetched_at": "2027-01-01T14:45:43+00:00"
    },
    {
     "id": "IDQ20809",
@@ -930,7 +906,7 @@
      "flood"
     ],
     "headline": "IDQ20809 Australian Government Bureau of Meteorology Minor Flood Warning for Warrill Creek Issued at 4:49 pm AEST on Friday 1 January 2027 Flood Warning Number: 4 A MINOR FLOOD PEAK IS LIKELY FRIDAY EVENING AT AMBERLEY FLOODING HAS EASED AT HARRISVILLE AND KALBAR The creek level at Amberley is rising following moderate to heavy rainfall observed overnight Thursday into Friday. A minor flood peak i",
-    "fetched_at": "2027-01-01T13:45:46+00:00"
+    "fetched_at": "2027-01-01T14:45:43+00:00"
    },
    {
     "id": "IDQ20815",
@@ -941,7 +917,7 @@
      "flood"
     ],
     "headline": "IDQ20815 Australian Government Bureau of Meteorology Flood Warning for the Teviot Brook Issued at 1:30 pm AEST on Friday 1 January 2027 Flood Warning Number: 2 FLOODING OCCURRING ALONG THE TEVIOT BROOK Moderate to heavy rainfall was observed over the Logan River catchment overnight Thursday into Friday. This rainfall has led to river and creek level rises, particularly along the Teviot Brook where",
-    "fetched_at": "2027-01-01T13:45:47+00:00"
+    "fetched_at": "2027-01-01T14:45:44+00:00"
    },
    {
     "id": "IDT20100",
@@ -953,7 +929,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Friday 1 January 2027 for the period until midnight EDT Saturday 2 January 2027. Wind Warnings for Friday 1 January Cancellation for the following areas: Central North Coast, Banks Strait and Franklin Sound, East of Flinders Island, South East Coast and South Wes",
-    "fetched_at": "2027-01-01T13:45:48+00:00"
+    "fetched_at": "2027-01-01T14:45:44+00:00"
    },
    {
     "id": "IDW20100",
@@ -965,7 +941,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Friday 1 January 2027 for the period until midnight WST Saturday 2 January 2027. Wind Warnings for Friday 1 January Strong Wind Warning for the following areas: Bunbury Geographe Coast and Leeuwin Coast Wind Warnings for Saturday 2 January Strong Wind Wa",
-    "fetched_at": "2027-01-01T13:45:48+00:00"
+    "fetched_at": "2027-01-01T14:45:45+00:00"
    },
    {
     "id": "IDW30000",
@@ -976,7 +952,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Mid West and Swan Inland South fire weather districts. Issued at 6:03 am WST on Friday 1 January 2027. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.g",
-    "fetched_at": "2027-01-01T13:45:49+00:00"
+    "fetched_at": "2027-01-01T14:45:46+00:00"
    },
    {
     "id": "IDW30100",
@@ -987,7 +963,7 @@
      "fire"
     ],
     "headline": "IDW30100 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Watheroo, Swan Inland North and Swan Inland South fire weather districts. Issued at 4:31 pm WST on Friday 1 January 2027. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station,",
-    "fetched_at": "2027-01-01T13:45:49+00:00"
+    "fetched_at": "2027-01-01T14:45:46+00:00"
    },
    {
     "id": "IDY21050",
@@ -999,7 +975,7 @@
      "marine"
     ],
     "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0719UTC 1 January 2027 FINAL GALE WARNING 6 FOR SOUTHERN AREA SITUATION AT 010600UTC Vigorous westerly winds associated with low 970hPa near 57S157E. Forecast low 973hPa east of area near 57S162E at 011200UTC. AREA AFFECTED Bounded by 55S151E 53S160E ",
-    "fetched_at": "2027-01-01T13:45:50+00:00"
+    "fetched_at": "2027-01-01T14:45:47+00:00"
    },
    {
     "id": "IDY21070",
@@ -1011,7 +987,7 @@
      "marine"
     ],
     "headline": "IDY21070 40:2:1:04:55S125E35050:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1155UTC 1 January 2027 GALE WARNING 8 FOR SOUTHEASTERN AREA SITUATION AT 011200UTC Vigorous southerly flow associated with trough 33S162E 39S165E. Forecast trough 34S166E 38S167E at 011800UTC, and 33S168E 39S170E at 020000UTC. AREA AFFECTED Bounded by",
-    "fetched_at": "2027-01-01T13:45:51+00:00"
+    "fetched_at": "2027-01-01T14:45:47+00:00"
    },
    {
     "id": "IDY28000",
@@ -1020,7 +996,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 1200UTC Chart Issued at 12:19 am EDT Saturday on 02 January 2027 Tropical moisture is bringing isolated thunderstorms and patchy convective cloud to northern parts of the country. A continental trough stretches from southern Western Australia, through parts of the Top End, and off the central",
-    "fetched_at": "2027-01-01T13:45:51+00:00"
+    "fetched_at": "2027-01-01T14:45:48+00:00"
    }
   ]
  },

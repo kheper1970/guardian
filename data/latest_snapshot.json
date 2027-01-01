@@ -1,5 +1,5 @@
 {
- "collected_utc": "2027-01-01T08:45:01.534209+00:00",
+ "collected_utc": "2027-01-01T09:45:01.743621+00:00",
  "earthquakes": [
   {
    "mag": 4.6,
@@ -7,6 +7,14 @@
    "time": 1798791712777,
    "tsunami": false,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy",
+   "type": "earthquake"
+  },
+  {
+   "mag": 4.5,
+   "place": "297 km ESE of Katobu, Indonesia",
+   "time": 1798790221222,
+   "tsunami": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qv",
    "type": "earthquake"
   },
   {
@@ -52,7 +60,7 @@
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2027-01-01T03:00:00",
+   "time_tag": "2027-01-01T06:00:00",
    "Kp": 2.67,
    "a_running": 12,
    "station_count": 6
@@ -572,7 +580,7 @@
    "pubDate": "Tue, 29 Dec 2026 15:37:57 GMT"
   },
   {
-   "title": "Foundation provides $60,065 for emergency food assistance in Sweetwater County - WyomingNews.com",
+   "title": "Foundation provides $60,065 for emergency food assistance in Sweetwater County - wyomingnewsnow.tv",
    "pubDate": "Tue, 29 Dec 2026 17:09:00 GMT"
   },
   {
@@ -603,6 +611,10 @@
  "australia": {
   "abc_news": [
    {
+    "title": "PM praises 'terrific' Pat Cummins for 68-minute sandpaper press conference",
+    "pubDate": "Fri, 01 Jan 2027 08:50:55 +0000"
+   },
+   {
     "title": "Police investigate hospital 'incident' that left nine staff members unwell",
     "pubDate": "Fri, 01 Jan 2027 08:30:58 +0000"
    },
@@ -627,7 +639,7 @@
     "pubDate": "Fri, 01 Jan 2027 06:53:26 +0000"
    },
    {
-    "title": "Person dead, major police response to 'serious incident' in WA town",
+    "title": "Manhunt underway after woman killed, another injured in random attack",
     "pubDate": "Fri, 01 Jan 2027 05:49:12 +0000"
    },
    {
@@ -637,10 +649,6 @@
    {
     "title": "Perth set to swelter through 42C on hottest summer day",
     "pubDate": "Fri, 01 Jan 2027 04:42:15 +0000"
-   },
-   {
-    "title": "Aussie cricketers confirm spot in LA 2028 Olympic Games",
-    "pubDate": "Fri, 01 Jan 2027 04:36:02 +0000"
    }
   ],
   "nsw_rfs_incidents": [
@@ -746,7 +754,7 @@
    },
    {
     "title": "WA Bushfire Watch &amp; Act - PIPPINGARRA - Early Warning Network",
-    "pubDate": "Fri, 01 Jan 2027 05:32:32 GMT"
+    "pubDate": "Fri, 01 Jan 2027 05:33:35 GMT"
    },
    {
     "title": "Warning as cyclone threaten to hit Aus - The Australian",
@@ -761,16 +769,16 @@
     "pubDate": "Thu, 31 Dec 2026 00:20:15 GMT"
    },
    {
-    "title": "Tropical low developing with heavy rainfall forecast for NT, Qld - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
-    "pubDate": "Fri, 01 Jan 2027 05:22:42 GMT"
-   },
-   {
     "title": "From Australia to Kenya to South Korea, crowds ring in 2027 with fireworks and hopes for peace - reflector.com",
     "pubDate": "Fri, 01 Jan 2027 03:21:40 GMT"
    },
    {
     "title": "Warning upgraded as bushfire flares in Perth\u2019s east - PerthNow",
     "pubDate": "Thu, 31 Dec 2026 06:30:00 GMT"
+   },
+   {
+    "title": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace - KSBW",
+    "pubDate": "Fri, 01 Jan 2027 06:31:00 GMT"
    }
   ],
   "au_security_news": [
@@ -780,27 +788,27 @@
    },
    {
     "title": "GA CONNECT: cyber incident updates - GOLF.com.au",
-    "pubDate": "Fri, 01 Jan 2027 04:05:47 GMT"
+    "pubDate": "Fri, 01 Jan 2027 07:06:18 GMT"
    },
    {
-    "title": "Fireworks light up Sydney amid more security as world welcomes 2027 - AFR",
-    "pubDate": "Thu, 31 Dec 2026 20:07:00 GMT"
-   },
-   {
-    "title": "\u2018Not if, but when\u2019: AI supercharges terror attack planning - The Australian",
-    "pubDate": "Fri, 01 Jan 2027 05:30:54 GMT"
+    "title": "Australians accused of sacrificing their own security for convenience - News24",
+    "pubDate": "Fri, 01 Jan 2027 09:10:11 GMT"
    },
    {
     "title": "Major Aussie pharmacy confirms data breach - News.com.au",
     "pubDate": "Fri, 01 Jan 2027 05:22:38 GMT"
    },
    {
-    "title": "On the seventh day of Christmas ... - Defence News",
-    "pubDate": "Wed, 30 Dec 2026 22:59:55 GMT"
+    "title": "China\u2019s nuclear sub fleet doubles to 12, Pentagon report reveals, raising AUKUS urgency - The Australian",
+    "pubDate": "Fri, 01 Jan 2027 09:30:26 GMT"
    },
    {
-    "title": "Chemist Warehouse confirms 4300 customers impacted by breach - SMH.com.au",
-    "pubDate": "Fri, 01 Jan 2027 04:41:39 GMT"
+    "title": "Fireworks light up Sydney amid more security as world welcomes 2027 - AFR",
+    "pubDate": "Thu, 31 Dec 2026 20:07:00 GMT"
+   },
+   {
+    "title": "On the seventh day of Christmas ... - Defence News",
+    "pubDate": "Wed, 30 Dec 2026 22:59:55 GMT"
    },
    {
     "title": "Iran 'ready for war' as Trump weighs fresh military action - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
@@ -841,7 +849,7 @@
   ]
  },
  "bom": {
-  "generated": "2027-01-01T08:45:57+00:00",
+  "generated": "2027-01-01T09:45:55+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 14,
   "errors": 0,
@@ -856,7 +864,7 @@
      "marine"
     ],
     "headline": "IDN20400 Australian Government Bureau of Meteorology New South Wales Marine Wind Warning Summary for New South Wales Issued at 4:05 pm EDT on Friday 1 January 2027 for the period until midnight EDT Friday 1 January 2027. Wind Warnings for Friday 1 January Strong Wind Warning for the following areas: Sydney Enclosed Waters, Byron Coast, Coffs Coast, Macquarie Coast, Hunter Coast, Sydney Coast, Illa",
-    "fetched_at": "2027-01-01T08:45:49+00:00"
+    "fetched_at": "2027-01-01T09:45:47+00:00"
    },
    {
     "id": "IDN36632",
@@ -867,7 +875,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Initial Minor Flood Warning for the Paroo River (NSW) at Willara Crossing Issued at 7:37 am Australian Eastern Daylight Time on Friday 1 January 2027 Flood Warning Number: 1 MINOR FLOODING LIKELY AT WILLARA CROSSING FROM FRIDAY MORNING Small local rises have been observed at Caiwarro during Sunday. As these flows move downstream, minor flooding ",
-    "fetched_at": "2027-01-01T08:45:50+00:00"
+    "fetched_at": "2027-01-01T09:45:48+00:00"
    },
    {
     "id": "IDQ20085",
@@ -879,7 +887,7 @@
      "marine"
     ],
     "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Updated Marine Wind Warning Summary for Queensland Issued at 4:04 pm EST on Friday 1 January 2027 for the period until midnight EST Friday 1 January 2027. Wind Warnings for Friday 1 January Strong Wind Warning for the following areas: Sunshine Coast Waters and Gold Coast Waters Cancellation for the following area: Moreton Bay The next",
-    "fetched_at": "2027-01-01T08:45:50+00:00"
+    "fetched_at": "2027-01-01T09:45:48+00:00"
    },
    {
     "id": "IDQ20809",
@@ -890,7 +898,7 @@
      "flood"
     ],
     "headline": "IDQ20809 Australian Government Bureau of Meteorology Minor Flood Warning for Warrill Creek Issued at 4:49 pm AEST on Friday 1 January 2027 Flood Warning Number: 4 A MINOR FLOOD PEAK IS LIKELY FRIDAY EVENING AT AMBERLEY FLOODING HAS EASED AT HARRISVILLE AND KALBAR The creek level at Amberley is rising following moderate to heavy rainfall observed overnight Thursday into Friday. A minor flood peak i",
-    "fetched_at": "2027-01-01T08:45:51+00:00"
+    "fetched_at": "2027-01-01T09:45:49+00:00"
    },
    {
     "id": "IDQ20815",
@@ -901,7 +909,7 @@
      "flood"
     ],
     "headline": "IDQ20815 Australian Government Bureau of Meteorology Flood Warning for the Teviot Brook Issued at 1:30 pm AEST on Friday 1 January 2027 Flood Warning Number: 2 FLOODING OCCURRING ALONG THE TEVIOT BROOK Moderate to heavy rainfall was observed over the Logan River catchment overnight Thursday into Friday. This rainfall has led to river and creek level rises, particularly along the Teviot Brook where",
-    "fetched_at": "2027-01-01T08:45:52+00:00"
+    "fetched_at": "2027-01-01T09:45:50+00:00"
    },
    {
     "id": "IDQ21033",
@@ -913,7 +921,7 @@
      "severe_thunderstorm"
     ],
     "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Cancellation of Severe Thunderstorm Warning For people in Central Highlands and Coalfields Forecast District. Issued at 6:28 pm Friday, 1 January 2027. Severe thunderstorms have eased in central areas this evening. This warning is now cancelled. Emergency services advise people to: * Stay out of flood water. ",
-    "fetched_at": "2027-01-01T08:45:52+00:00"
+    "fetched_at": "2027-01-01T09:45:50+00:00"
    },
    {
     "id": "IDT20100",
@@ -925,7 +933,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Marine Wind Warning Summary for Tasmania Issued at 4:05 pm EDT on Friday 1 January 2027 for the period until midnight EDT Saturday 2 January 2027. Wind Warnings for Friday 1 January Strong Wind Warning for the following areas: Central North Coast, Banks Strait and Franklin Sound, East of Flinders Island, South East Coast and South West ",
-    "fetched_at": "2027-01-01T08:45:53+00:00"
+    "fetched_at": "2027-01-01T09:45:51+00:00"
    },
    {
     "id": "IDV20600",
@@ -936,7 +944,7 @@
      "marine"
     ],
     "headline": "IDV20600 Australian Government Bureau of Meteorology Victoria Marine Wind Warning Summary for Victoria Issued at 4:15 pm EDT on Friday 1 January 2027 for the period until midnight EDT Friday 1 January 2027. Wind Warnings for Friday 1 January Cancellation for the following area: East Gippsland Coast The next Marine Wind Warning Summary will be issued when required. =================================",
-    "fetched_at": "2027-01-01T08:45:53+00:00"
+    "fetched_at": "2027-01-01T09:45:51+00:00"
    },
    {
     "id": "IDW20100",
@@ -947,8 +955,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 1:01 pm WST on Friday 1 January 2027 for the period until midnight WST Saturday 2 January 2027. Wind Warnings for Friday 1 January Strong Wind Warning for the following areas: Bunbury Geographe Coast and Leeuwin Coast Wind Warnings for Saturday 2 January Strong Wind Wa",
-    "fetched_at": "2027-01-01T08:45:54+00:00"
+    "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Marine Wind Warning Summary for Western Australia Issued at 5:28 pm WST on Friday 1 January 2027 for the period until midnight WST Saturday 2 January 2027. Wind Warnings for Friday 1 January Strong Wind Warning for the following areas: Bunbury Geographe Coast and Leeuwin Coast Wind Warnings for Saturday 2 January Strong Wind Wa",
+    "fetched_at": "2027-01-01T09:45:52+00:00"
    },
    {
     "id": "IDW30000",
@@ -959,7 +967,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Mid West and Swan Inland South fire weather districts. Issued at 6:03 am WST on Friday 1 January 2027. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station, www.emergency.wa.g",
-    "fetched_at": "2027-01-01T08:45:54+00:00"
+    "fetched_at": "2027-01-01T09:45:53+00:00"
    },
    {
     "id": "IDW30100",
@@ -970,7 +978,7 @@
      "fire"
     ],
     "headline": "IDW30100 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Watheroo, Swan Inland North and Swan Inland South fire weather districts. Issued at 4:31 pm WST on Friday 1 January 2027. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio station,",
-    "fetched_at": "2027-01-01T08:45:55+00:00"
+    "fetched_at": "2027-01-01T09:45:53+00:00"
    },
    {
     "id": "IDY21050",
@@ -982,7 +990,7 @@
      "marine"
     ],
     "headline": "IDY21050 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0719UTC 1 January 2027 FINAL GALE WARNING 6 FOR SOUTHERN AREA SITUATION AT 010600UTC Vigorous westerly winds associated with low 970hPa near 57S157E. Forecast low 973hPa east of area near 57S162E at 011200UTC. AREA AFFECTED Bounded by 55S151E 53S160E ",
-    "fetched_at": "2027-01-01T08:45:56+00:00"
+    "fetched_at": "2027-01-01T09:45:54+00:00"
    },
    {
     "id": "IDY21070",
@@ -994,7 +1002,7 @@
      "marine"
     ],
     "headline": "IDY21070 40:2:1:04:55S125E35050:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0719UTC 1 January 2027 GALE WARNING 8 FOR SOUTHEASTERN AREA SITUATION AT 010600UTC Vigorous southerly flow associated with trough 35S160E 38S163E. Forecast trough 33S162E 39S165E at 011200UTC, 35S166E 38S167E at 011800UTC, and 35S168E 38S169E at 02000",
-    "fetched_at": "2027-01-01T08:45:56+00:00"
+    "fetched_at": "2027-01-01T09:45:54+00:00"
    },
    {
     "id": "IDY28000",
@@ -1003,7 +1011,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 5:29 pm EDT Friday on 01 January 2027 Tropical moisture is bringing isolated thunderstorms and patchy convective cloud to northern parts of the country. A continental trough stretches from Western Australia, through southern parts of the Top End, and off the central Qu",
-    "fetched_at": "2027-01-01T08:45:57+00:00"
+    "fetched_at": "2027-01-01T09:45:55+00:00"
    }
   ]
  },
@@ -1072,14 +1080,9 @@
  "humanitarian_watch": {
   "famine": [
    {
-    "title": "Sudan: WFP reaches fewer people as funding falls short",
-    "pubDate": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "\u2018My baby cries day and night\u2019: Mothers go hungry as famine threatens South Sudan",
-    "pubDate": "Sun, 27 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
+    "title": "Afghanistan: El-Ni\u00f1o outlook for 2027 (1 January 2027)",
+    "pubDate": "Fri, 01 Jan 2027 09:10:21 +0000",
+    "source": "ReliefWeb"
    },
    {
     "title": "Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 2 (as of 30 December 2026)",
@@ -1097,18 +1100,7 @@
     "source": "ReliefWeb"
    }
   ],
-  "conflict": [
-   {
-    "title": "UN envoy urges stronger protection for children caught in armed conflict",
-    "pubDate": "Mon, 28 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   },
-   {
-    "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-    "pubDate": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "source": "UN News"
-   }
-  ],
+  "conflict": [],
   "errors": []
  },
  "doomsday_clock": {

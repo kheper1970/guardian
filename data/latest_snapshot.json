@@ -1,5 +1,5 @@
 {
- "collected_utc": "2027-01-02T11:45:01.235390+00:00",
+ "collected_utc": "2027-01-02T12:45:01.523166+00:00",
  "earthquakes": [
   {
    "mag": 4.9,
@@ -108,13 +108,18 @@
  ],
  "space_weather": {
   "kp_latest": {
-   "time_tag": "2027-01-02T06:00:00",
-   "Kp": 2.0,
-   "a_running": 7,
+   "time_tag": "2027-01-02T09:00:00",
+   "Kp": 1.67,
+   "a_running": 6,
    "station_count": 6
   },
   "kp_max_24h": 4.0,
   "alerts_recent": [
+   {
+    "id": "TIIA",
+    "issued": "2026-12-06 18:46:42.973",
+    "message": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1535\r\nIssue Time: 2026 Dec 06 1846 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Dec 06 1726 UTC\nEstimate Velocity: 521 km/s\nComment: "
+   },
    {
     "id": "EF3A",
     "issued": "2026-12-06 07:33:34.397",
@@ -134,11 +139,6 @@
     "id": "K04W",
     "issued": "2026-12-04 04:30:03.690",
     "message": "Space Weather Message Code: WARK04\r\nSerial Number: 5460\r\nIssue Time: 2026 Dec 04 0430 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 04 0429 UTC\nValid To: 2026 Dec 04 2359 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 d"
-   },
-   {
-    "id": "EF3A",
-    "issued": "2026-12-03 12:09:35.423",
-    "message": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3783\r\nIssue Time: 2026 Dec 03 1209 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3782\nBegin Time: 2026 Nov 29 1320 UTC\n\nYesterday Maximum 2MeV Flux: 2425 pfu\nMax time: 2026 Dec 02 1305 UTC"
    }
   ]
  },
@@ -216,15 +216,15 @@
    {
     "name": "(2023 FP1)",
     "designation": "2023 FP1",
-    "approach_utc": "2027-Jan-03 01:30",
+    "approach_utc": "2027-Jan-03 02:38",
     "diameter_min_m": 13,
     "diameter_max_m": 29,
     "hazardous": false,
-    "miss_km": 4700548,
-    "miss_au": 0.0314212214914989,
-    "velocity_kph": 10446,
+    "miss_km": 4682240,
+    "miss_au": 0.0312988419257246,
+    "velocity_kph": 10430,
     "h": 26.55,
-    "time_uncertainty": "07:12"
+    "time_uncertainty": "< 00:01"
    },
    {
     "name": "(2027 AB)",
@@ -607,65 +607,7 @@
  },
  "nhc_storms": [],
  "eonet": {
-  "open_total": 14,
-  "tracked": [
-   {
-    "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-12-19T11:11:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375"
-   },
-   {
-    "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-12-15T16:30:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297"
-   },
-   {
-    "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-12-15T13:49:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298"
-   },
-   {
-    "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-12-15T13:49:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299"
-   },
-   {
-    "title": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-12-15T13:48:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27300"
-   },
-   {
-    "title": "Prescribed Fire RX - Spruce 2, Saguache, Colorado",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-12-15T10:30:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27421"
-   },
-   {
-    "title": "Prescribed Fire RX - Spruce Stewardship Sub 1, Saguache, Colorado",
-    "categories": [
-     "Wildfires"
-    ],
-    "date": "2026-12-14T12:10:00Z",
-    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27422"
-   }
-  ]
+  "error": "TimeoutError: The read operation timed out"
  },
  "nuclear_news": [
   {
@@ -701,40 +643,10 @@
    "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT"
   }
  ],
- "famine_news": [
-  {
-   "title": "Carter County receives grant to help residents with food insecurity and emergency housing - 96.9 WXBQ",
-   "pubDate": "Tue, 29 Dec 2026 15:37:57 GMT"
-  },
-  {
-   "title": "Yemen 2026: Food Security and Displacement - Emergency Food Security Assessment - ReliefWeb",
-   "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT"
-  },
-  {
-   "title": "Mali - UN World Food Programme",
-   "pubDate": "Tue, 08 Sep 2026 07:14:10 GMT"
-  },
-  {
-   "title": "Southern Receives $10,000 Grant to Address Student Food Insecurity - Southern Connecticut State University",
-   "pubDate": "Mon, 21 Dec 2026 16:32:10 GMT"
-  },
-  {
-   "title": "The City Colleges of Chicago Foundation Focuses on Food Insecurity and Emergency Funds this Giving Tuesday - City Colleges of Chicago",
-   "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
-  },
-  {
-   "title": "FAO's Global Emergency and Resilience Appeal 2027 | FAO Emergency and Resilience - Food and Agriculture Organization",
-   "pubDate": "Wed, 16 Dec 2026 03:48:13 GMT"
-  },
-  {
-   "title": "American Heart Association, IMPD tackle food insecurity - www.heart.org",
-   "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT"
-  },
-  {
-   "title": "A record 8.7 million people in South Sudan face severe food insecurity as hunger and child malnutrition are set to worsen in 2027 unless urgent action is taken - PMNCH",
-   "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT"
-  }
- ],
+ "famine_news": {
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "trace": " self.parent.error(\n        'http', request, response, code, msg, hdrs)\n  File \"/usr/lib/python3.14/urllib/request.py\", line 531, in error\n    return self._call_chain(*args)\n           ~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/usr/lib/python3.14/urllib/request.py\", line 464, in _call_chain\n    result = func(*args)\n  File \"/usr/lib/python3.14/urllib/request.py\", line 611, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 429: Too Many Requests\n"
+ },
  "australia": {
   "abc_news": [
    {
@@ -804,6 +716,10 @@
     "category": "Advice"
    },
    {
+    "title": "Carwar Av, Carss Park",
+    "category": "Advice"
+   },
+   {
     "title": "CESSNOCK RD, SUNSHINE",
     "category": "Advice"
    },
@@ -852,11 +768,7 @@
     "category": "Advice"
    },
    {
-    "title": "St Johns Rd, Canley Heights",
-    "category": "Advice"
-   },
-   {
-    "title": "SURFSIDE DR, PORT KEMBLA",
+    "title": "Trig Trail",
     "category": "Advice"
    }
   ],
@@ -872,6 +784,10 @@
    {
     "title": "QLD Flood Watch: Parts of the Gulf Country and Western Cape York Peninsula - Early Warning Network",
     "pubDate": "Sat, 02 Jan 2027 03:02:31 GMT"
+   },
+   {
+    "title": "Six homes saved after fire tears through Wilton, police reveal cause - Illawarra Mercury",
+    "pubDate": "Sat, 02 Jan 2027 08:18:16 GMT"
    },
    {
     "title": "Bushfire warning for miners' camp downgraded - Yahoo News Australia",
@@ -896,20 +812,16 @@
    {
     "title": "Rainstorm postpones California's Rose Bowl game - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
     "pubDate": "Fri, 01 Jan 2027 21:23:30 GMT"
-   },
-   {
-    "title": "Near-miss for worker camp as bushfires menace Port Hedland - The West Australian",
-    "pubDate": "Fri, 01 Jan 2027 08:03:00 GMT"
    }
   ],
   "au_security_news": [
    {
-    "title": "Albanese says resumption of Middle East conflict \u2018deeply concerning\u2019 while calling on Iran to halt attacks - The Guardian",
-    "pubDate": "Sat, 02 Jan 2027 08:56:00 GMT"
-   },
-   {
     "title": "On the ninth day of Christmas ... - Defence News",
     "pubDate": "Fri, 01 Jan 2027 21:56:11 GMT"
+   },
+   {
+    "title": "Albanese says resumption of Middle East conflict \u2018deeply concerning\u2019 while calling on Iran to halt attacks - The Guardian",
+    "pubDate": "Sat, 02 Jan 2027 08:56:00 GMT"
    },
    {
     "title": "From the ANI Archive: Fixing Australia\u2019s incredible defence policy - The Australian Naval Institute",
@@ -920,20 +832,20 @@
     "pubDate": "Sat, 02 Jan 2027 06:32:24 GMT"
    },
    {
-    "title": "Update after Aussie pharmacy giant hacked - News.com.au",
-    "pubDate": "Sat, 02 Jan 2027 05:31:06 GMT"
+    "title": "Alcaraz 'feeling ready' to defend Australian Open crown - ABC News &amp; Headlines \u2013 Australian Broadcasting Corporation",
+    "pubDate": "Fri, 01 Jan 2027 22:46:40 GMT"
    },
    {
     "title": "Chemist Warehouse security outage: cyberattack affects customers in Australia and New Zealand - Beinsure",
     "pubDate": "Fri, 01 Jan 2027 20:27:30 GMT"
    },
    {
-    "title": "Albo speaks out in wake of Trump\u2019s fresh attack on Iran - The Nightly",
-    "pubDate": "Sat, 02 Jan 2027 02:24:28 GMT"
+    "title": "Update after Aussie pharmacy giant hacked - News.com.au",
+    "pubDate": "Sat, 02 Jan 2027 05:31:06 GMT"
    },
    {
-    "title": "2006 Cabinet Papers: RAAF Shoot-Down Plan for MCG - MiGFlug",
-    "pubDate": "Sat, 02 Jan 2027 08:23:19 GMT"
+    "title": "Albo speaks out in wake of Trump\u2019s fresh attack on Iran - The Nightly",
+    "pubDate": "Sat, 02 Jan 2027 02:24:28 GMT"
    }
   ],
   "au_health_news": [
@@ -970,7 +882,7 @@
   ]
  },
  "bom": {
-  "generated": "2027-01-02T11:45:54+00:00",
+  "generated": "2027-01-02T12:46:30+00:00",
   "source": "BOM ftp://ftp.bom.gov.au/anon/gen/fwo/",
   "count": 15,
   "errors": 0,
@@ -985,7 +897,7 @@
      "marine"
     ],
     "headline": "IDD20105 Australian Government Bureau of Meteorology Northern Territory Marine Wind Warning Summary for the Northern Territory Issued at 8:30 pm CST on Saturday 2 January 2027 for the period until midnight CST Sunday 3 January 2027. Wind Warnings for Sunday 3 January Strong Wind Warning for the following area: Gove Peninsula Coast The next marine wind warning summary will be issued by 2:30 am CST ",
-    "fetched_at": "2027-01-02T11:45:45+00:00"
+    "fetched_at": "2027-01-02T12:46:21+00:00"
    },
    {
     "id": "IDN36632",
@@ -996,7 +908,7 @@
      "flood"
     ],
     "headline": "IDN36632 Australian Government Bureau of Meteorology Final Flood Warning for the Paroo River (NSW) at Willara Crossing Issued at 1:32 pm Australian Eastern Daylight Time on Saturday 2 January 2027 Flood Warning Number: 2 MINOR FLOODING NO LONGER OCCURRING AT WILLARA CROSSING River levels are falling slowly along the Paroo River at Willara Crossing following a peak near the minor flood level during",
-    "fetched_at": "2027-01-02T11:45:46+00:00"
+    "fetched_at": "2027-01-02T12:46:22+00:00"
    },
    {
     "id": "IDQ20008",
@@ -1008,7 +920,7 @@
      "wind"
     ],
     "headline": "IDQ20008 SECURITE OCEAN WIND WARNING FOR METAREA 10 Issued by the Australian Bureau of Meteorology Tropical Cyclone Warning Centre at 0656 UTC 2 JANUARY 2027 GALE WARNING FOR NORTH EASTERN AREA SITUATION At 0600 UTC a Tropical Low was centred within 20 nautical miles of latitude eleven decimal five south (11.5S) longitude one hundred and fifty two decimal seven east (152.7E) Recent movement : sout",
-    "fetched_at": "2027-01-02T11:45:46+00:00"
+    "fetched_at": "2027-01-02T12:46:22+00:00"
    },
    {
     "id": "IDQ20085",
@@ -1020,7 +932,7 @@
      "marine"
     ],
     "headline": "IDQ20085 Australian Government Bureau of Meteorology Queensland Marine Wind Warning Summary for Queensland Issued at 9:00 pm EST on Saturday 2 January 2027 for the period until midnight EST Sunday 3 January 2027. Wind Warnings for Sunday 3 January Strong Wind Warning for the following areas: North East Gulf of Carpentaria, Torres Strait, Townsville Coast and Mackay Coast The next marine wind warni",
-    "fetched_at": "2027-01-02T11:45:47+00:00"
+    "fetched_at": "2027-01-02T12:46:23+00:00"
    },
    {
     "id": "IDQ20809",
@@ -1031,7 +943,7 @@
      "flood"
     ],
     "headline": "IDQ20809 Australian Government Bureau of Meteorology Final Flood Warning for Warrill Creek Issued at 9:53 am AEST on Saturday 2 January 2027 Flood Warning Number: 5 MINOR FLOODING HAS EASED AT AMBERLEY Rainfall overnight Thursday into Friday resulted in river level rises and minor to moderate flooding along Warrill Creek during Friday. The creek level at Amberley fell below the minor flood level S",
-    "fetched_at": "2027-01-02T11:45:47+00:00"
+    "fetched_at": "2027-01-02T12:46:23+00:00"
    },
    {
     "id": "IDQ20815",
@@ -1042,7 +954,7 @@
      "flood"
     ],
     "headline": "IDQ20815 Australian Government Bureau of Meteorology Final Flood Warning for Teviot Brook Issued at 8:04 am AEST on Saturday 2 January 2027 Flood Warning Number: 3 FLOODING EASING ALONG TEVIOT BROOK Moderate to heavy rainfall overnight Thursday into Friday resulted in moderate flooding along Teviot Brook. Flooding has now eased along the upper Teviot Brook. River levels remain elevated downstream ",
-    "fetched_at": "2027-01-02T11:45:48+00:00"
+    "fetched_at": "2027-01-02T12:46:24+00:00"
    },
    {
     "id": "IDQ20900",
@@ -1053,7 +965,7 @@
      "flood"
     ],
     "headline": "IDQ20900 Australian Government Bureau of Meteorology This Flood Watch provides early advice of possible flooding within the specified catchments Initial Flood Watch for parts of the Gulf Country and Western Cape York Peninsula Issued at 12:19 pm AEST on Saturday 2 January 2027 Flood Watch Number: 1 FLOODING POSSIBLE FROM LATE SUNDAY ACROSS THE FLOOD WATCH AREA A tropical low (05U) may develop in t",
-    "fetched_at": "2027-01-02T11:45:49+00:00"
+    "fetched_at": "2027-01-02T12:46:25+00:00"
    },
    {
     "id": "IDQ21033",
@@ -1066,7 +978,7 @@
      "wind"
     ],
     "headline": "IDQ21033 Australian Government Bureau of Meteorology TOP PRIORITY FOR IMMEDIATE BROADCAST Severe Thunderstorm Warning for HEAVY RAINFALL For people in parts of Gulf Country Forecast District. Issued at 8:41 pm Saturday, 2 January 2027. Heavy rainfall in the north Weather Situation: Slow moving thunderstorms in northeast Gulf Country this evening. Severe thunderstorms are likely to produce heavy ra",
-    "fetched_at": "2027-01-02T11:45:49+00:00"
+    "fetched_at": "2027-01-02T12:46:25+00:00"
    },
    {
     "id": "IDT20100",
@@ -1078,7 +990,7 @@
      "marine"
     ],
     "headline": "IDT20100 Australian Government Bureau of Meteorology Tasmania Updated Marine Wind Warning Summary for Tasmania Issued at 10:00 pm EDT on Saturday 2 January 2027 for the period until midnight EDT Sunday 3 January 2027. Wind Warnings for Saturday 2 January Strong Wind Warning for the following areas: Banks Strait and Franklin Sound, East of Flinders Island, South East Coast and South West Coast Canc",
-    "fetched_at": "2027-01-02T11:45:50+00:00"
+    "fetched_at": "2027-01-02T12:46:26+00:00"
    },
    {
     "id": "IDW20100",
@@ -1090,7 +1002,7 @@
      "marine"
     ],
     "headline": "IDW20100 Australian Government Bureau of Meteorology Western Australia Updated Marine Wind Warning Summary for Western Australia Issued at 7:01 pm WST on Saturday 2 January 2027 for the period until midnight WST Sunday 3 January 2027. Wind Warnings for Saturday 2 January Strong Wind Warning for the following area: Leeuwin Coast Wind Warnings for Sunday 3 January Strong Wind Warning for the followi",
-    "fetched_at": "2027-01-02T11:45:50+00:00"
+    "fetched_at": "2027-01-02T12:46:26+00:00"
    },
    {
     "id": "IDW30000",
@@ -1101,7 +1013,7 @@
      "fire"
     ],
     "headline": "IDW30000 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Roe, Lakes, Stirling North, Stirling Coast and Fitzgerald fire weather districts. Issued at 2:58 pm WST on Saturday 2 January 2027. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radi",
-    "fetched_at": "2027-01-02T11:45:51+00:00"
+    "fetched_at": "2027-01-02T12:46:27+00:00"
    },
    {
     "id": "IDW30100",
@@ -1112,7 +1024,7 @@
      "fire"
     ],
     "headline": "IDW30100 Australian Government Bureau of Meteorology Western Australia Fire Weather Warning for the Watheroo, Swan Inland North and Swan Inland South fire weather districts. Issued at 3:41 am WST on Saturday 2 January 2027. The Department of Fire and Emergency Services advises you to: - Action your Bushfire Survival Plan now. - Monitor the fire and weather situation through your local radio statio",
-    "fetched_at": "2027-01-02T11:45:51+00:00"
+    "fetched_at": "2027-01-02T12:46:28+00:00"
    },
    {
     "id": "IDY21080",
@@ -1123,8 +1035,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21080 40:2:1:04:70S075E25090:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0609UTC 2 January 2027 GALE WARNING 9 FOR SOUTHERN AREA SITUATION AT 020600UTC Vigorous clockwise flow associated with forecast low 970hPa developing near 57S155E at 021800UTC, low 967hPa near 58S158E at 030000UTC, and low 965hPa near 59S160E at 03060",
-    "fetched_at": "2027-01-02T11:45:52+00:00"
+    "headline": "IDY21080 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1155UTC 2 January 2027 GALE WARNING 9 FOR SOUTHERN AREA SITUATION AT 021200UTC Vigorous clockwise flow associated with forecast low 970hPa developing near 57S155E at 021800UTC, low 967hPa near 58S158E at 030000UTC, low 965hPa near 59S160E at 030600UTC",
+    "fetched_at": "2027-01-02T12:46:28+00:00"
    },
    {
     "id": "IDY21090",
@@ -1135,8 +1047,8 @@
      "wind",
      "marine"
     ],
-    "headline": "IDY21090 40:2:1:04:70S125E35045:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 0610UTC 2 January 2027 GALE WARNING 10 FOR SOUTHERN AND SOUTHEASTERN AREA SITUATION AT 020600UTC Vigorous flow associated with forecast developing trough near 49S149E 52S151E at 021500UTC, then 48S152E 53S155E at 021800UTC, then 49S160E 54S162E at 030",
-    "fetched_at": "2027-01-02T11:45:53+00:00"
+    "headline": "IDY21090 40:2:1:04:70S075E35060:01:00 SECURITE High Seas Weather Warning for METAREA 10 Issued by the Australian Government Bureau of Meteorology At 1155UTC 2 January 2027 GALE WARNING 10 FOR SOUTHERN AND SOUTHEASTERN AREA SITUATION AT 021200UTC Vigorous flow associated with forecast developing trough near 49S149E 52S151E at 021500UTC, then 48S152E 53S155E at 021800UTC, then 49S160E 54S162E at 030",
+    "fetched_at": "2027-01-02T12:46:29+00:00"
    },
    {
     "id": "IDY28000",
@@ -1145,7 +1057,7 @@
     "severity": "low",
     "ptype": [],
     "headline": "IDY28000 Australian Government Bureau of Meteorology Bureau National Operations Centre Satellite Notes for 0600UTC Chart Issued at 6:25 pm EDT Saturday on 02 January 2027 Tropical moisture is bringing isolated thunderstorms and patchy convective cloud to northern parts of the country, in the vicinity of a trough on the coast of the Top End. Spotty low level cloud can be seen in Western Australia n",
-    "fetched_at": "2027-01-02T11:45:53+00:00"
+    "fetched_at": "2027-01-02T12:46:29+00:00"
    }
   ]
  },
